@@ -4612,6 +4612,12 @@
     },
     {
       "character": "world",
+      "path": "/media/world/wt-aerial-plate-panorama-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-aerial-plate-panorama-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
       "path": "/media/world/wt-l0-orbital-system-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-l0-orbital-system-latest.png",
       "contentType": "image/png"
@@ -4752,6 +4758,90 @@
       "character": "world",
       "path": "/media/world/wt-l4-z06-cloister-checkpoint-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-l4-z06-cloister-checkpoint-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z00-lower-pillar-plaza-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z00-lower-pillar-plaza-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z00-upper-conservatory-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z00-upper-conservatory-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z01-lower-cold-port-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z01-lower-cold-port-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z01-upper-libra-vault-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z01-upper-libra-vault-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z02-lower-echo-bazaar-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z02-lower-echo-bazaar-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z02-upper-grand-starport-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z02-upper-grand-starport-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z03-lower-noodle-canal-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z03-lower-noodle-canal-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z03-upper-pioneer-campus-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z03-upper-pioneer-campus-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z04-lower-windcable-cliff-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z04-lower-windcable-cliff-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z04-upper-porcelain-terraces-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z04-upper-porcelain-terraces-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z05-lower-steam-foundry-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z05-lower-steam-foundry-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z05-upper-forge-ring-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z05-upper-forge-ring-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z06-lower-greywall-gate-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z06-lower-greywall-gate-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-pov-z06-upper-porcelain-cloister-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-pov-z06-upper-porcelain-cloister-latest.png",
       "contentType": "image/png"
     },
     {

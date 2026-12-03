@@ -6143,6 +6143,14 @@
     "sourcePath": "/characters/world/renn-darrow-expressions-sorrow-latest.webp",
     "sourceSha256": "57a90b6c153b25c05ed813cf2e1d659478a1e8bb37ef382bdb67466a5448d861"
   },
+  "world/wt-aerial-plate-panorama-latest": {
+    "path": "/site/thumbs/world/wt-aerial-plate-panorama-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "1e9b381d121c3b8551bf326df69da67459633fd9eef7426e291635d827b589e8",
+    "sourcePath": "/characters/world/wt-aerial-plate-panorama-latest.webp",
+    "sourceSha256": "995e5bc1b3afff39c1ab1af0fd64a212a9f77ae302edb5a42f611c475efc7b4e"
+  },
   "world/wt-l0-orbital-system-latest": {
     "path": "/site/thumbs/world/wt-l0-orbital-system-latest.webp",
     "width": 480,
@@ -6334,6 +6342,118 @@
     "sha256": "db6c5f60eaa9114604ad8760788ccd9723daddea0c0f03744e95f323dadc0dd4",
     "sourcePath": "/characters/world/wt-l4-z06-cloister-checkpoint-latest.webp",
     "sourceSha256": "367a4396ae178c90f585d400397a41a88ada86bbd33f27e88040a53ed188fac0"
+  },
+  "world/wt-pov-z00-lower-pillar-plaza-latest": {
+    "path": "/site/thumbs/world/wt-pov-z00-lower-pillar-plaza-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "c09157118427e69344b3cdfa660fd628e53393529034afb5bea9aed73a6d5ba4",
+    "sourcePath": "/characters/world/wt-pov-z00-lower-pillar-plaza-latest.webp",
+    "sourceSha256": "245a547d358243df8a4019265163a2a54ce068284f16049d767f6a2db7696bcc"
+  },
+  "world/wt-pov-z00-upper-conservatory-latest": {
+    "path": "/site/thumbs/world/wt-pov-z00-upper-conservatory-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "f5ce3b313366613d90b7c7cb32a16524192e4bb9802abb185999067ae8380c04",
+    "sourcePath": "/characters/world/wt-pov-z00-upper-conservatory-latest.webp",
+    "sourceSha256": "8f95410fced1d83793ec5fcf6c2fca439a3d4d82ceea1d331664a0eb8d2b19f0"
+  },
+  "world/wt-pov-z01-lower-cold-port-latest": {
+    "path": "/site/thumbs/world/wt-pov-z01-lower-cold-port-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "f6e572d1ea09bee3a91af70ab0811f31a259a21444fc03679f0d1ded4cb10caf",
+    "sourcePath": "/characters/world/wt-pov-z01-lower-cold-port-latest.webp",
+    "sourceSha256": "1e3f9baa25dd0822d1c01fcfd3bf989eca6971e7cabf9cacebf8c7d784222e75"
+  },
+  "world/wt-pov-z01-upper-libra-vault-latest": {
+    "path": "/site/thumbs/world/wt-pov-z01-upper-libra-vault-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "e970266d6a526e5f87381a063b5ff3b96a770166b1614625fa02e5daf4724c04",
+    "sourcePath": "/characters/world/wt-pov-z01-upper-libra-vault-latest.webp",
+    "sourceSha256": "10c798d38a6ce3f8ae4086bee25359b4cbd2991228870131c935b5054b7e51a6"
+  },
+  "world/wt-pov-z02-lower-echo-bazaar-latest": {
+    "path": "/site/thumbs/world/wt-pov-z02-lower-echo-bazaar-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "26dfedecb353e624252e94b437e526409ce639fc9fbc8e79de4ce50d67b6103e",
+    "sourcePath": "/characters/world/wt-pov-z02-lower-echo-bazaar-latest.webp",
+    "sourceSha256": "dea2d86cf03ce7ce49fdcc45d924d2404dca59b9cdc66744d68f9c50cbbc575b"
+  },
+  "world/wt-pov-z02-upper-grand-starport-latest": {
+    "path": "/site/thumbs/world/wt-pov-z02-upper-grand-starport-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "336ec6f71d7dca7baf85dce93c3d1df9d142b09fa2c62db480f5c71eeed1b1b2",
+    "sourcePath": "/characters/world/wt-pov-z02-upper-grand-starport-latest.webp",
+    "sourceSha256": "ce6e6ecd39800c4963a16c248620c8c200573cda215243ee4d6b193702d50a62"
+  },
+  "world/wt-pov-z03-lower-noodle-canal-latest": {
+    "path": "/site/thumbs/world/wt-pov-z03-lower-noodle-canal-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "89627465b355304d19386977872b23302f975ecad7d078a82cbe8d2d97c33ee4",
+    "sourcePath": "/characters/world/wt-pov-z03-lower-noodle-canal-latest.webp",
+    "sourceSha256": "1fc0b04f74e462c858440a4918107140aa9b5dc8b0a14c10cbd2a435210b0022"
+  },
+  "world/wt-pov-z03-upper-pioneer-campus-latest": {
+    "path": "/site/thumbs/world/wt-pov-z03-upper-pioneer-campus-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "8817949bdc2691963352dde42958398ce614803bdc4521ec1969bab0eec0b719",
+    "sourcePath": "/characters/world/wt-pov-z03-upper-pioneer-campus-latest.webp",
+    "sourceSha256": "7cc9994d69e8d184ef4e4fc3168472c8269f540c7522b9610a377a10efee95a2"
+  },
+  "world/wt-pov-z04-lower-windcable-cliff-latest": {
+    "path": "/site/thumbs/world/wt-pov-z04-lower-windcable-cliff-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "a0b3695747471ecc4ae8f470fbdf9f0fc64b789ba138a7b158b39db21c86d4f4",
+    "sourcePath": "/characters/world/wt-pov-z04-lower-windcable-cliff-latest.webp",
+    "sourceSha256": "308c463d0a5c4b8210e4a468a773d876378a7f6a5f3ce07fa85be746f0e1d9da"
+  },
+  "world/wt-pov-z04-upper-porcelain-terraces-latest": {
+    "path": "/site/thumbs/world/wt-pov-z04-upper-porcelain-terraces-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "010a76de2cce3c53fa189f83fa85ea2757944221c828676ec81cbc71002b3c49",
+    "sourcePath": "/characters/world/wt-pov-z04-upper-porcelain-terraces-latest.webp",
+    "sourceSha256": "10dcd5fc9f87051d9ea58d238060ba8702e69e1bba1d14f58114218d079731ff"
+  },
+  "world/wt-pov-z05-lower-steam-foundry-latest": {
+    "path": "/site/thumbs/world/wt-pov-z05-lower-steam-foundry-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "990809c4da11460fd88ba0383341762cb7acc398a1e1165f8a27570c4841a6a6",
+    "sourcePath": "/characters/world/wt-pov-z05-lower-steam-foundry-latest.webp",
+    "sourceSha256": "9af0ed5615c88d86e1db9ee1e99b724a4a8151bac69adc9b229536bdbaef70ec"
+  },
+  "world/wt-pov-z05-upper-forge-ring-latest": {
+    "path": "/site/thumbs/world/wt-pov-z05-upper-forge-ring-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "32593f6b8c0301e3b5268cc199dbd76bb8bbeb0c1200986c31fd49db7d03b0b5",
+    "sourcePath": "/characters/world/wt-pov-z05-upper-forge-ring-latest.webp",
+    "sourceSha256": "25a90b58513e00e7141c1d45485e8e779d1a40f48309fb28afc958f050cb06ff"
+  },
+  "world/wt-pov-z06-lower-greywall-gate-latest": {
+    "path": "/site/thumbs/world/wt-pov-z06-lower-greywall-gate-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "c4da15fa38c7deba94e10781f26e21e6fa7074a8cc119ffc2874275159a7149a",
+    "sourcePath": "/characters/world/wt-pov-z06-lower-greywall-gate-latest.webp",
+    "sourceSha256": "ee4bc725ba19a2f8d2885f8e71d4617bd84566bab4facd19610efaa9e32cc9ed"
+  },
+  "world/wt-pov-z06-upper-porcelain-cloister-latest": {
+    "path": "/site/thumbs/world/wt-pov-z06-upper-porcelain-cloister-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "f47a76a3e13a129c5614bab5ed7329c9330a394155cb8040b7511dc25d5ffb32",
+    "sourcePath": "/characters/world/wt-pov-z06-upper-porcelain-cloister-latest.webp",
+    "sourceSha256": "08b31e857ad9ade8f07626b68667ea94ca228477dabc155c56380e6083148812"
   },
   "world/zero-gate-three-relics-latest": {
     "path": "/site/thumbs/world/zero-gate-three-relics-latest.webp",
