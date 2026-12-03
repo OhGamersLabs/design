@@ -18,7 +18,7 @@ const { frontmatter, page } = useData()
 
 const mode = computed(() => {
   const value: unknown = frontmatter.value.pageType
-  if (value === 'overview' || value === 'races' || value === 'cast') return value
+  if (value === 'overview' || value === 'starport' || value === 'races' || value === 'cast') return value
   throw new Error(`Unknown world page layout: ${String(value)}`)
 })
 
@@ -87,6 +87,28 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
       </p>
     </aside>
 
+    <aside v-else-if="mode === 'starport' && world.starport" class="bunny-side-card world-side-card" aria-label="白塔星港导航">
+      <div class="bunny-reference-card__heading">
+        <p class="bunny-side-card__home">
+          <a :href="withBase('/world/')">世界观总览</a> / <span>白塔星港</span>
+        </p>
+        <p class="bunny-side-card__title">白塔 01 号巨城</p>
+        <p class="bunny-layer-card__position">L0–L4 五级建筑图鉴 · 实景视角</p>
+      </div>
+      <nav class="bunny-reference-card__contents" aria-label="白塔星港目录">
+        <a href="#starport-macro">宏观总图与路由（L0–L1）</a>
+        <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">L1 空中俯视广角</a>
+        <a href="#starport-scales">五级工程比例尺规范</a>
+        <a href="#starport-pillars">外环六柱与六角井模块</a>
+        <a v-for="zone in world.starport.zones" :key="zone.id" :href="`#${zone.id}`">
+          {{ zone.code }} · {{ zone.name }}
+        </a>
+      </nav>
+      <p class="bunny-side-card__callout">
+        <b>单图单一尺度铁律</b>全套正交图纸严格按 L0 至 L4 五级真实物理尺比绘制并压印矢量比例尺，点击任意图板即可开启灯箱并按左右键浏览高清原图。
+      </p>
+    </aside>
+
     <aside v-else-if="mode === 'cast' && world.storyCast" class="bunny-side-card world-side-card" aria-label="剧情角色导航">
       <div class="bunny-reference-card__heading">
         <p class="bunny-side-card__home">
@@ -117,6 +139,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
             <p class="world-hero__intro">{{ world.intro }}</p>
             <div class="world-hero__actions">
               <a class="roster-section__more" :href="`#coin-pact`">查看外壳与无字母核蓝图（含七组交互图解） <span aria-hidden="true">↓</span></a>
+              <a class="world-hero__secondary" :href="withBase('/world/starport')">浏览白塔星港建筑图鉴（L0–L4）</a>
               <a class="world-hero__secondary" :href="withBase('/world/races')">浏览五大种族与姓氏谱系</a>
               <a class="world-hero__secondary" :href="withBase('/world/cast')">浏览剧情角色与敌方图鉴</a>
             </div>
@@ -363,6 +386,175 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
             </table>
           </div>
         </div>
+      </template>
+
+      <template v-else-if="mode === 'starport' && world.starport">
+        <div class="vp-doc">
+          <h1 class="world-detail-title">{{ world.starport.title }}</h1>
+          <p class="world-race-detail__tagline">{{ world.starport.subtitle }}</p>
+          <p class="world-detail-lead">{{ world.starport.intro }}</p>
+
+          <dl class="world-starport-facts">
+            <div v-for="fact in world.starport.facts" :key="fact.term" class="world-starport-fact">
+              <dt>{{ fact.term }}</dt>
+              <dd>{{ fact.value }}<small v-if="fact.note">{{ fact.note }}</small></dd>
+            </div>
+          </dl>
+
+          <div class="bunny-section-heading">
+            <h2 id="starport-macro">宏观总图与全城动线路由（L0–L1）</h2>
+            <p>自伴星深空星门与三根轨道天梯起，逐级落焦至直径 20 km 的白塔 01 号六扇区双层圆盘巨城总平面、全城交通与第 01 话剧情路由图及穿云大剖面。</p>
+          </div>
+          <div class="world-starport-plates">
+            <article v-for="plate in world.starport.macroPlates" :key="plate.id" class="world-relic-card world-starport-plate">
+              <div class="world-relic-card__head">
+                <span class="world-pillar-card__code">{{ plate.level }}</span>
+                <h3>{{ plate.caption }}</h3>
+              </div>
+              <WorldImage
+                :id="plate.id"
+                :caption="plate.caption"
+                :detail="plate.detail"
+                group="white-tower-macro"
+              />
+            </article>
+          </div>
+
+          <template v-if="world.starport.aerialPlates.length">
+            <div class="bunny-section-heading">
+              <h2 id="starport-aerial">白塔 01 号 · L1 空中俯视广角实景</h2>
+              <p>严格依据 L1 总平面与大剖面结构比例绘制的剧场动画风空中广角实景，呈现六大扇区、外环六柱、深空轨道环与盘底阴影腔体的空间全景。</p>
+            </div>
+            <div class="world-starport-plates">
+              <article v-for="plate in world.starport.aerialPlates" :key="plate.id" class="world-relic-card world-starport-plate">
+                <div class="world-relic-card__head">
+                  <span class="world-pillar-card__code">{{ plate.level }}</span>
+                  <h3>{{ plate.caption }}</h3>
+                </div>
+                <WorldImage
+                  :id="plate.id"
+                  :caption="plate.caption"
+                  :detail="plate.detail"
+                  group="white-tower-aerial"
+                />
+              </article>
+            </div>
+          </template>
+
+          <div class="bunny-section-heading">
+            <h2 id="starport-scales">五级工程比例尺体系（L0 → L4）</h2>
+            <p>全套工程图纸严守单图单一真实物理尺度铁律，杜绝跨数量级拼贴畸变。</p>
+          </div>
+          <div class="base-body-rules-grid">
+            <article v-for="item in world.starport.scaleLadder" :key="item.code" class="base-body-rule-card world-pillar-card">
+              <span class="world-pillar-card__code">{{ item.code }}</span>
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.body }}</p>
+            </article>
+          </div>
+
+          <div class="bunny-section-heading">
+            <h2 id="starport-pillars">外环六柱分工与标准六角升降井模块（L3）</h2>
+            <p>六座 800 m 级六角星港升降井巨柱沿 20 km 圆盘外缘按 60° 均匀分布，构筑上盘与盘底之间的垂向交通与能源大动脉。</p>
+          </div>
+          <div class="world-three-grid">
+            <article v-for="pillar in world.starport.pillars" :key="pillar.code" class="base-body-rule-card world-pillar-card">
+              <span class="world-pillar-card__code">{{ pillar.code }} · {{ pillar.clock }}</span>
+              <h3>{{ pillar.title }}</h3>
+              <p>{{ pillar.detail }}</p>
+            </article>
+          </div>
+          <div class="world-starport-plates world-starport-plates--spaced">
+            <article v-for="plate in world.starport.modulePlates" :key="plate.id" class="world-relic-card world-starport-plate">
+              <div class="world-relic-card__head">
+                <span class="world-pillar-card__code">{{ plate.level }}</span>
+                <h3>{{ plate.caption }}</h3>
+              </div>
+              <WorldImage
+                :id="plate.id"
+                :caption="plate.caption"
+                :detail="plate.detail"
+                group="white-tower-modules"
+              />
+            </article>
+          </div>
+
+          <div class="bunny-section-heading">
+            <h2 id="starport-zones">七大核心城区建筑与实景档案（00 中枢 + 1–6 区）</h2>
+            <p>按中枢轴线与顺时针六大扇区展开，呈现各区因地制宜的 L2 宏观工程结构、L3 百米地标桥梁图、L4 人体尺度施工图及上盘与盘底第一人称实景视角。</p>
+          </div>
+
+          <section v-for="zone in world.starport.zones" :key="zone.id" :id="zone.id" class="world-race-detail world-starport-zone">
+            <div class="world-starport-zone__head">
+              <div>
+                <span class="world-pillar-card__code">{{ zone.code }} · {{ zone.orientation }}</span>
+                <h3>{{ zone.name }}</h3>
+              </div>
+            </div>
+            <dl class="world-race-detail__dl">
+              <div>
+                <dt>上盘 · {{ zone.upperTitle }}</dt>
+                <dd>{{ zone.upperSummary }}</dd>
+              </div>
+              <div>
+                <dt>盘底 · {{ zone.lowerTitle }}</dt>
+                <dd>{{ zone.lowerSummary }}</dd>
+              </div>
+              <div>
+                <dt>工程结构</dt>
+                <dd>{{ zone.structureNote }}</dd>
+              </div>
+              <div>
+                <dt>剧情锚点</dt>
+                <dd>{{ zone.storyAnchor }}</dd>
+              </div>
+            </dl>
+
+            <div class="world-starport-plates">
+              <article v-for="bp in zone.blueprints" :key="bp.id" class="world-relic-card world-starport-plate">
+                <div class="world-relic-card__head">
+                  <span class="world-pillar-card__code">{{ bp.level }}</span>
+                  <h4>{{ bp.caption }}</h4>
+                </div>
+                <WorldImage
+                  :id="bp.id"
+                  :caption="bp.caption"
+                  :detail="bp.detail"
+                  :group="`starport-${zone.id}-bp`"
+                />
+              </article>
+            </div>
+
+            <div v-if="zone.povPlates.length" class="world-starport-pov">
+              <div class="world-cast-expressions__head">
+                <div>
+                  <span class="world-pillar-card__code">FIRST-PERSON POV · ANIME STILLS</span>
+                  <h4>{{ zone.name }} · 上盘与盘底第一人称实景视角</h4>
+                </div>
+                <p>严格依据本区建筑设计图以人眼高度构图，展现上盘晴空与盘底巨构阴影的实景光影反差。</p>
+              </div>
+              <div class="world-starport-pov__grid">
+                <WorldImage
+                  v-for="pov in zone.povPlates"
+                  :key="pov.id"
+                  :id="pov.id"
+                  :caption="pov.caption"
+                  :detail="pov.detail"
+                  :group="`starport-${zone.id}-pov`"
+                />
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <nav class="bunny-pager" aria-label="相邻页面">
+          <a v-if="neighbors.prev" class="bunny-pager__prev" :href="withBase(neighbors.prev.path)">
+            <small>上一页</small><b>{{ neighbors.prev.title }}</b>
+          </a>
+          <a v-if="neighbors.next" class="bunny-pager__next" :href="withBase(neighbors.next.path)">
+            <small>下一页</small><b>{{ neighbors.next.title }}</b>
+          </a>
+        </nav>
       </template>
 
       <template v-else-if="mode === 'races'">
@@ -682,11 +874,76 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
   border-radius: 14px;
   background: var(--vp-c-bg);
 }
-.world-relic-card__head h3 {
+.world-relic-card__head h3,
+.world-relic-card__head h4 {
   margin: 6px 0 0;
   font-size: 19px;
   font-weight: 700;
   line-height: 1.4;
+}
+.world-starport-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 20px 0 32px;
+}
+.world-starport-fact {
+  padding: 12px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+.world-starport-fact dt {
+  margin: 0;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  font-weight: 600;
+}
+.world-starport-fact dd {
+  margin: 4px 0 0;
+  color: var(--vp-c-text-1);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.world-starport-fact dd small {
+  display: block;
+  margin-top: 2px;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  font-weight: 400;
+}
+.world-starport-plates {
+  display: grid;
+  gap: 22px;
+  margin: 18px 0 28px;
+}
+.world-starport-plates--spaced {
+  margin-top: 22px;
+}
+.world-starport-zone__head h3 {
+  margin: 6px 0 10px !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+}
+.world-starport-pov {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+.world-starport-pov__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.world-starport-pov__grid :deep(.release-image) {
+  margin: 0 !important;
+}
+@media (max-width: 760px) {
+  .world-starport-pov__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .world-relic-card :deep(.release-image) {
   margin: 16px 0 18px;

@@ -145,9 +145,58 @@ export function loadWorld(root = defaultRoot) {
   })
   const readingOrder = [
     { path: '/world/', title: '世界观总览' },
+    { path: '/world/starport', title: '白塔星港建筑图鉴' },
     { path: '/world/races', title: '五大种族与姓氏谱系' },
     { path: '/world/cast', title: '剧情角色与敌方图鉴' },
   ]
+  const rawStarport = source.starport === undefined ? null : record(source.starport)
+  const resolveWorldPlate = (entry) => {
+    const item = record(entry)
+    const id = text(item.id)
+    const image = Object.hasOwn(assets, id) ? assetById(assets, id) : null
+    return {
+      id,
+      level: item.level === undefined ? '' : text(item.level),
+      tier: item.tier === undefined ? '' : text(item.tier),
+      caption: text(item.caption),
+      detail: text(item.detail),
+      image,
+    }
+  }
+  const starport = rawStarport ? {
+    title: text(rawStarport.title),
+    subtitle: text(rawStarport.subtitle),
+    intro: text(rawStarport.intro),
+    facts: parseFacts(rawStarport.facts),
+    scaleLadder: list(rawStarport.scaleLadder).map((entry) => {
+      const item = record(entry)
+      return { code: text(item.code), title: text(item.title), body: text(item.body) }
+    }),
+    pillars: list(rawStarport.pillars).map((entry) => {
+      const item = record(entry)
+      return { code: text(item.code), clock: text(item.clock), title: text(item.title), detail: text(item.detail) }
+    }),
+    macroPlates: list(rawStarport.macroPlates).map(resolveWorldPlate),
+    aerialPlates: rawStarport.aerialPlates === undefined ? [] : list(rawStarport.aerialPlates).map(resolveWorldPlate),
+    modulePlates: list(rawStarport.modulePlates).map(resolveWorldPlate),
+    zones: list(rawStarport.zones).map((entry) => {
+      const zone = record(entry)
+      return {
+        id: text(zone.id),
+        code: text(zone.code),
+        name: text(zone.name),
+        orientation: text(zone.orientation),
+        upperTitle: text(zone.upperTitle),
+        upperSummary: text(zone.upperSummary),
+        lowerTitle: text(zone.lowerTitle),
+        lowerSummary: text(zone.lowerSummary),
+        structureNote: text(zone.structureNote),
+        storyAnchor: text(zone.storyAnchor),
+        blueprints: list(zone.blueprints).map(resolveWorldPlate),
+        povPlates: zone.povPlates === undefined ? [] : list(zone.povPlates).map(resolveWorldPlate),
+      }
+    }),
+  } : null
   const rawCast = source.storyCast === undefined ? null : record(source.storyCast)
   const storyCast = rawCast ? {
     title: text(rawCast.title),
@@ -232,6 +281,7 @@ export function loadWorld(root = defaultRoot) {
     racesById: Object.fromEntries(races.map((r) => [r.id, r])),
     characters,
     storyCast,
+    starport,
     readingOrder,
     assets,
   }

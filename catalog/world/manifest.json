@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "星环纪元核心信物设定",
   "status": "local-review",
-  "asset_count": 47,
+  "asset_count": 71,
   "assets": [
     {
       "id": "acting-cross-d01-appetite-latest",
@@ -1061,6 +1061,558 @@
         "height": 1024,
         "bytes": 1212572,
         "sha256": "57a90b6c153b25c05ed813cf2e1d659478a1e8bb37ef382bdb67466a5448d861",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l0-orbital-system-latest",
+      "character": "world",
+      "title": "wt-l0-orbital-system-latest",
+      "original": {
+        "path": "/media/world/wt-l0-orbital-system-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1916191,
+        "sha256": "d6279098ee96398cacf9a752a4dc478b64e11da26f6bdd987a6c359d076d8662",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l0-orbital-system-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1527088,
+        "sha256": "7977b70469b356a42625eeeccc90da729da3803e8cc0640abc006016c1dde6f1",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l1-circulation-routing-latest",
+      "character": "world",
+      "title": "wt-l1-circulation-routing-latest",
+      "original": {
+        "path": "/media/world/wt-l1-circulation-routing-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3371444,
+        "sha256": "e7f6e73bee87f9e09c2aec3267c6083ae4b4f4035bfd22ef09f63fae1cdd574c",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l1-circulation-routing-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2602328,
+        "sha256": "d7863d9c73bd7eeb37001018151a4fad0602281da4d23cb05acfdf1cbb70ee17",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l1-plate-masterplan-latest",
+      "character": "world",
+      "title": "wt-l1-plate-masterplan-latest",
+      "original": {
+        "path": "/media/world/wt-l1-plate-masterplan-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3571846,
+        "sha256": "0cd48567c45fa037d75e6b139bb31f6ee6fe8bce8d070aa5723a6e840c06c63f",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l1-plate-masterplan-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2764098,
+        "sha256": "d52fa027ba3213e12b2ac1026febe0f62a3fc67ed5d03e72dcc5b6ea23007b1f",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l1-plate-section-latest",
+      "character": "world",
+      "title": "wt-l1-plate-section-latest",
+      "original": {
+        "path": "/media/world/wt-l1-plate-section-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2562737,
+        "sha256": "c36597eae86520235b8475a771e249eb56d559b7c4e58b2b2b5c8371f9eb5d95",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l1-plate-section-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2008130,
+        "sha256": "1e9762f020d99b8f4cb5ce4c035c8ebcd9078ce4450e9090148b071e16378de9",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z00-core-axis-latest",
+      "character": "world",
+      "title": "wt-l2-z00-core-axis-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z00-core-axis-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2484412,
+        "sha256": "9690f64bc459b47189e016b2160b378ba62ebd500d84c76ea34edc7dc4eb7cb2",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z00-core-axis-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1894602,
+        "sha256": "d7a06c520ea486bc1b77588cfea159d4c124be1bf9bcf5ea08f730886dafa642",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z01-libra-sector-latest",
+      "character": "world",
+      "title": "wt-l2-z01-libra-sector-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z01-libra-sector-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2493107,
+        "sha256": "bd4d15158037a4954634484fe67e58df650621c86a3d5cb7c8392fd99eb8e58c",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z01-libra-sector-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1947274,
+        "sha256": "6832f18864c7a4496fa5a1d82e859e05cb42d11618b3811a6a8f1649ccdac507",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z02-starport-sector-latest",
+      "character": "world",
+      "title": "wt-l2-z02-starport-sector-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z02-starport-sector-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2547712,
+        "sha256": "5f2c76b222fdb85f5a9f11f9ef2eec2d0a6d3d8f0c36ae7268191d82f70d51be",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z02-starport-sector-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2037974,
+        "sha256": "ef775cba978981eb7f079901e017ea02b643d6a5708398ea620605edfafa554a",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z03-pioneer-sector-latest",
+      "character": "world",
+      "title": "wt-l2-z03-pioneer-sector-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z03-pioneer-sector-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2606970,
+        "sha256": "9bd5341dfbeb1a3738420b3615b8725fb91475503849d5e0a30b65537aca5e2b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z03-pioneer-sector-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1995394,
+        "sha256": "3d8a360c076f0f6c9afe09c33ebd1c421b49f286e26ec7381fe730b89a4111be",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z04-windcable-sector-latest",
+      "character": "world",
+      "title": "wt-l2-z04-windcable-sector-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z04-windcable-sector-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2849772,
+        "sha256": "5f600111ba1613d981b241b4346fa671885c7e7b12016f19239c198f01cf62f8",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z04-windcable-sector-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2233420,
+        "sha256": "01a6dfe6cd0546d8e51b3019ac111f4615edaaa0bd8fbbb2b2ef593db8920eb6",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z05-forge-sector-latest",
+      "character": "world",
+      "title": "wt-l2-z05-forge-sector-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z05-forge-sector-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2789968,
+        "sha256": "a7caa6a0e2f3b602911ee04bada1a72b261360aa5fa48cff6637c50d34174d14",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z05-forge-sector-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2097164,
+        "sha256": "06e0220bbd4ad8ffe0baf29bbcabbbb324143858b75a4ffe7df589ed47f9598e",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l2-z06-cloister-sector-latest",
+      "character": "world",
+      "title": "wt-l2-z06-cloister-sector-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z06-cloister-sector-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2632280,
+        "sha256": "4b52c7c7da85c0284e78b170ac473c7b317384bd2979f3aadc30a7991ca68dd4",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z06-cloister-sector-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1807198,
+        "sha256": "fbc862fcd8800271c4cdccdd2efb6a45fc57f06f7e1b20ae47396ad4f62ee140",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l3-hex-shaft-module-latest",
+      "character": "world",
+      "title": "wt-l3-hex-shaft-module-latest",
+      "original": {
+        "path": "/media/world/wt-l3-hex-shaft-module-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2073718,
+        "sha256": "3ae6d5a9369a9542a6c19b0c89c452c3543d3bd0e4c0fb0353317e53d74471af",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l3-hex-shaft-module-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1501900,
+        "sha256": "07ff6b2ac94859bd2a4434bb9c6033c3c76daec7c44b5b6955c215f88a2def9e",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l3-z01-vault-spire-latest",
+      "character": "world",
+      "title": "wt-l3-z01-vault-spire-latest",
+      "original": {
+        "path": "/media/world/wt-l3-z01-vault-spire-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2059620,
+        "sha256": "ed5cc11fe15221baae1d33d5bec3171c8f8ca81b35e5883382a7b3fc2a84850f",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l3-z01-vault-spire-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1550664,
+        "sha256": "22c2a76b3ab6bd72ff1943b89adc93a06e26a252ce13e027c901dfa17eb053c7",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l3-z02-starport-embassies-latest",
+      "character": "world",
+      "title": "wt-l3-z02-starport-embassies-latest",
+      "original": {
+        "path": "/media/world/wt-l3-z02-starport-embassies-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2639019,
+        "sha256": "63618012df497c91c4ea636e4691c60ce88cd94dc75b14abe851415410859fc7",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l3-z02-starport-embassies-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2109402,
+        "sha256": "d967440081cc9a63f6dda0f354d2a039b236a276eb5c836207db1e4b09d43c7b",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l3-z03-canal-block-latest",
+      "character": "world",
+      "title": "wt-l3-z03-canal-block-latest",
+      "original": {
+        "path": "/media/world/wt-l3-z03-canal-block-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2833716,
+        "sha256": "eb81967c42e39b185fd1b3a6cade1da933081fabf7140b89f0192d5d4a0ab8cb",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l3-z03-canal-block-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2102176,
+        "sha256": "e4196c6060c0367e6167c33285f1d93e82c81b1006a50207224281a41d75f833",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l3-z04-cliff-windcable-latest",
+      "character": "world",
+      "title": "wt-l3-z04-cliff-windcable-latest",
+      "original": {
+        "path": "/media/world/wt-l3-z04-cliff-windcable-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2576464,
+        "sha256": "ee60748ff42d0038c8477c6bbe0e31b49f087dbe085b226b04eae2a9d9981a2b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l3-z04-cliff-windcable-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1963748,
+        "sha256": "f89637a08a0f0b79466c9d00c8fc655e63adea0324853a4ff63dd7505ae2e1a0",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z00-conservatory-study-latest",
+      "character": "world",
+      "title": "wt-l4-z00-conservatory-study-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z00-conservatory-study-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2266027,
+        "sha256": "6b3ace2a773a2c0d2f05dea3ebc7f9a60e160e264fc3a9c7930e5d20aad1ed91",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z00-conservatory-study-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1784304,
+        "sha256": "b0d5def4e82c55857aaa7b15272e5597da88141643d8406a1dc4d04b597846ce",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z01-vault-colddock-latest",
+      "character": "world",
+      "title": "wt-l4-z01-vault-colddock-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z01-vault-colddock-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2560607,
+        "sha256": "4dd25aa342da771e245de0dbb57ddce5c03be37f0d00c0d533040d3d221d29a5",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z01-vault-colddock-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1904234,
+        "sha256": "61a71c53abf92923fe02c128145879854b8186ace2c1221932198ed1e8926116",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z02-embassy-tavern-latest",
+      "character": "world",
+      "title": "wt-l4-z02-embassy-tavern-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z02-embassy-tavern-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2531530,
+        "sha256": "1b20e474c6e0b5a703409b1eb770027deb3c8290f1c669504731299233d22a5b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z02-embassy-tavern-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1904132,
+        "sha256": "5459ccc87ce210215f40e4cb905dea05abdd14ee28100dfcb9065e063160acac",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z03-noodle-alley-latest",
+      "character": "world",
+      "title": "wt-l4-z03-noodle-alley-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z03-noodle-alley-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2816677,
+        "sha256": "d138541b0f33c40a34553a11fcb76ad7202f30eac261cf074b298222e1f66eb3",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z03-noodle-alley-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2093948,
+        "sha256": "be24c60bf8ab14d5fecd180a13de15f09a81f7d56add732679c4cd5fea673a34",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z03-pioneer-orrery-latest",
+      "character": "world",
+      "title": "wt-l4-z03-pioneer-orrery-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z03-pioneer-orrery-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2642568,
+        "sha256": "638074b98ab5ce0548330de0415bb0e1b3c2caf719f9893089b6178c633b0c93",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z03-pioneer-orrery-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1993714,
+        "sha256": "e372c4f7fb91827d8044d82b29d96732ac5dbbc34161231264c79186b2414bb8",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z04-commuter-flynnloft-latest",
+      "character": "world",
+      "title": "wt-l4-z04-commuter-flynnloft-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z04-commuter-flynnloft-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2370426,
+        "sha256": "da839f66ad0ac2abfb3712407701d6aae32cd0695e69b47ed94708a3b05022dd",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z04-commuter-flynnloft-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1817860,
+        "sha256": "db81f3c52c28665341b1edf98f06b9c1a4b8e3205bc89dc97ccf666cc4370efe",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z05-damper-foundry-latest",
+      "character": "world",
+      "title": "wt-l4-z05-damper-foundry-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z05-damper-foundry-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2465617,
+        "sha256": "b015ea74a3d30985613f5dede311e5676aa389b4c86398e2077cb63cb872110a",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z05-damper-foundry-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1871006,
+        "sha256": "e43e6f60b558549fc796c7e3934982415148a38272b460469776e27eacb0fc3b",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z06-cloister-checkpoint-latest",
+      "character": "world",
+      "title": "wt-l4-z06-cloister-checkpoint-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z06-cloister-checkpoint-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2246802,
+        "sha256": "0071ea078e8fd22fb4c3f3e3707c4cfda66d70016e727f0a819e1386691124c6",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z06-cloister-checkpoint-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1584176,
+        "sha256": "367a4396ae178c90f585d400397a41a88ada86bbd33f27e88040a53ed188fac0",
         "alpha": false
       }
     },

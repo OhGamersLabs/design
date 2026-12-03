@@ -4612,6 +4612,150 @@
     },
     {
       "character": "world",
+      "path": "/media/world/wt-l0-orbital-system-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l0-orbital-system-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l1-circulation-routing-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l1-circulation-routing-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l1-plate-masterplan-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l1-plate-masterplan-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l1-plate-section-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l1-plate-section-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z00-core-axis-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z00-core-axis-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z01-libra-sector-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z01-libra-sector-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z02-starport-sector-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z02-starport-sector-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z03-pioneer-sector-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z03-pioneer-sector-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z04-windcable-sector-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z04-windcable-sector-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z05-forge-sector-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z05-forge-sector-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l2-z06-cloister-sector-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z06-cloister-sector-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l3-hex-shaft-module-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l3-hex-shaft-module-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l3-z01-vault-spire-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l3-z01-vault-spire-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l3-z02-starport-embassies-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l3-z02-starport-embassies-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l3-z03-canal-block-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l3-z03-canal-block-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l3-z04-cliff-windcable-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l3-z04-cliff-windcable-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z00-conservatory-study-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z00-conservatory-study-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z01-vault-colddock-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z01-vault-colddock-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z02-embassy-tavern-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z02-embassy-tavern-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z03-noodle-alley-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z03-noodle-alley-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z03-pioneer-orrery-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z03-pioneer-orrery-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z04-commuter-flynnloft-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z04-commuter-flynnloft-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z05-damper-foundry-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z05-damper-foundry-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z06-cloister-checkpoint-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z06-cloister-checkpoint-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
       "path": "/media/world/zero-gate-three-relics-latest.png",
       "key": "x_ops/design/characters/world/latest/zero-gate-three-relics-latest.png",
       "contentType": "image/png"
