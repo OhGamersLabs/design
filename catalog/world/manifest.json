@@ -1073,8 +1073,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 3410598,
-        "sha256": "2e755c8c4ce8b1e1066604bbedde4a9556262c0b3f0751bbe1ef48b8662c35d8",
+        "bytes": 3094579,
+        "sha256": "00e0e7d81e3d2ac0c5fae88f77d8b2288e00c0b844c462e6eef52c6ff55af0be",
         "alpha": false
       },
       "web": {
@@ -1082,8 +1082,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2893908,
-        "sha256": "995e5bc1b3afff39c1ab1af0fd64a212a9f77ae302edb5a42f611c475efc7b4e",
+        "bytes": 2648336,
+        "sha256": "b1a995855b18e4ac149b924b84df2a19c975ef221c42b91cd019fcc2726729d9",
         "alpha": false
       }
     },
