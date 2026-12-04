@@ -5835,9 +5835,9 @@
     "path": "/site/thumbs/world/coin-core-orthographic-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "42ff6a6fbea04ef436700db544d7df8eac2785b16a6b62380d34d3195a17fff3",
+    "sha256": "743f88a5f19660074edb1f1a7c4fdcae3633072efe383c11fd1101da7fa78170",
     "sourcePath": "/characters/world/coin-core-orthographic-board-latest.webp",
-    "sourceSha256": "855227d59b767780828925fbb65e67cb3dfbd8efcdb7ac7a2f17ee8bfc11cda5"
+    "sourceSha256": "c2e26710f9c95033de47b7a7137ddcd6ad188a1bb1136a70a18a2038dd085a8a"
   },
   "world/eileen-darrow-card-latest": {
     "path": "/site/thumbs/world/eileen-darrow-card-latest.webp",
@@ -6083,9 +6083,17 @@
     "path": "/site/thumbs/world/og-arcade-shell-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "ce50154d3e2aebaa55948c72f2f0a38fe473b7eb581309b3760ba3095948873d",
+    "sha256": "75b527b7498f2b44707e454abc34fed6578a08e18adfbbbb41da124426536ce9",
     "sourcePath": "/characters/world/og-arcade-shell-board-latest.webp",
-    "sourceSha256": "5f3a5f5a1833358bbdb35117d553ac430a3fe296d85c95b857453f2400739de4"
+    "sourceSha256": "248743b74e966fe2b9078410bd0df09d3de142924023371c4636b25ac47da401"
+  },
+  "world/og-emblem-and-coin-standard-latest": {
+    "path": "/site/thumbs/world/og-emblem-and-coin-standard-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "59c33b886be38b92d634622b99793eb71095a37f50b3cbd6b2ee7beeec18469b",
+    "sourcePath": "/characters/world/og-emblem-and-coin-standard-latest.webp",
+    "sourceSha256": "e30bd381b1b24eaec339bd16dd201408af90dbd47ea48cebbf9a92a49c3f9c2a"
   },
   "world/renn-darrow-card-latest": {
     "path": "/site/thumbs/world/renn-darrow-card-latest.webp",
@@ -6459,9 +6467,9 @@
     "path": "/site/thumbs/world/zero-gate-three-relics-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "b8d45fa21f107812f7df95cb341ecd23233297953f262208e9a29e597836bb40",
+    "sha256": "0ac763f8c7b9af8535ef68d2fa362bfb30c3aab739869f2fa88f6f1781857c34",
     "sourcePath": "/characters/world/zero-gate-three-relics-latest.webp",
-    "sourceSha256": "1f4938193f356eb802d8ed3662163247ddd4500fe9a7308ec5bb3594d241bda8"
+    "sourceSha256": "9c528aabca1d3cdb3652e904da82f2fbb1e94bb363dd71ace201634f84379c0d"
   },
   "wylin/arcane-coat-back-latest": {
     "path": "/site/thumbs/wylin/arcane-coat-back-latest.webp",

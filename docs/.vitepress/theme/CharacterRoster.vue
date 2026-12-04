@@ -806,7 +806,10 @@ function padIndex(index: number) {
               <circle r="54" fill="#E6B85C" stroke="#1B1917" stroke-width="2" />
               <circle r="44" fill="none" stroke="#8C621E" stroke-width="1.2" stroke-dasharray="6 4" />
               <circle r="29" fill="#F2CB78" stroke="#1B1917" stroke-width="1.5" />
-              <text x="0" y="7" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="20" fill="#5A3D0C">OG</text>
+              <g transform="translate(-23.8, -13.2) scale(0.22)" fill="none" stroke="#5A3D0C" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M 79.52 103.85 A 48 48 0 1 1 108.00 60.00 A 48 48 0 1 0 204.00 60.00 L 167.50 60.00" />
+                <path d="M 136.48 16.15 A 48 48 0 0 1 192.23 28.51" />
+              </g>
               <text x="0" y="74" text-anchor="middle" font-size="11.5" fill="#57524A">外层 · 惰性黄铜屏蔽壳</text>
             </g>
             <g transform="translate(186, 84)">

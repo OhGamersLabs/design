@@ -62,14 +62,14 @@ const showFigureCheck = computed(() => activeMode.value === 'ruler' || activeMod
     <div class="relic-measurements__layout">
       <div class="relic-measurements__figure">
         <WorldImage
-          v-if="activeMode === 'clean'"
+          v-show="activeMode === 'clean'"
           id="coin-core-orthographic-board-latest"
           caption="核心信物正交三视母版 · 无标尺纯净正投影与包芯剖面原图"
           detail="外币正侧背三视 · 母核正侧背三视与 A-A 包芯全剖视 · 角色右腰匣正侧背三视"
           group="world-relic-props"
         />
         <ReleaseImage
-          v-else
+          v-show="activeMode !== 'clean'"
           :src="spec.resources.ruler"
           :original="spec.resources.ruler"
           :width="spec.rulerCanvas.width"

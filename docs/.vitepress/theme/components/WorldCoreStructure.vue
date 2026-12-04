@@ -137,7 +137,10 @@ const cur = computed(() => states[activeTab.value])
           <g>
             <circle cx="96" cy="72" r="46" fill="var(--bunny-paper)" stroke="var(--bunny-orange)" stroke-width="3.4" />
             <circle cx="96" cy="72" r="36" fill="var(--bunny-fabric)" stroke="var(--bunny-orange)" stroke-width="1.8" />
-            <text x="96" y="80" text-anchor="middle" font-size="22" font-weight="800" fill="var(--bunny-orange)">OG</text>
+            <g transform="translate(66.3, 55.5) scale(0.275)" fill="none" stroke="var(--bunny-orange)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 79.52 103.85 A 48 48 0 1 1 108.00 60.00 A 48 48 0 1 0 204.00 60.00 L 167.50 60.00" />
+              <path d="M 136.48 16.15 A 48 48 0 0 1 192.23 28.51" />
+            </g>
             <text x="96" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bunny-ink-2)">初代 · 阻波黄铜三周年币</text>
           </g>
 
@@ -153,7 +156,10 @@ const cur = computed(() => states[activeTab.value])
             <circle cx="264" cy="72" r="33" fill="none" stroke="var(--bunny-ink)" stroke-width="8.5" />
             <circle cx="264" cy="72" r="33" fill="none" stroke="var(--coin-green)" stroke-width="1.4" stroke-dasharray="5 3" />
             <circle cx="264" cy="72" r="24" fill="var(--bunny-paper)" stroke="var(--bunny-orange)" stroke-width="1.8" />
-            <text x="264" y="80" text-anchor="middle" font-size="20" font-weight="800" fill="var(--bunny-orange)">OG</text>
+            <g transform="translate(243.1, 60.4) scale(0.193)" fill="none" stroke="var(--bunny-orange)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 79.52 103.85 A 48 48 0 1 1 108.00 60.00 A 48 48 0 1 0 204.00 60.00 L 167.50 60.00" />
+              <path d="M 136.48 16.15 A 48 48 0 0 1 192.23 28.51" />
+            </g>
             <text x="264" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="var(--coin-green)">二代 · 零点全透波金瓷壳</text>
           </g>
 

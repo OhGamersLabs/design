@@ -23,6 +23,7 @@ import StoryPage from './StoryPage.vue'
 import CharacterLore from './components/CharacterLore.vue'
 import CharacterPersona from './components/CharacterPersona.vue'
 import ActingStandardsSection from './components/ActingStandardsSection.vue'
+import BrandEmblemStandardsSection from './components/BrandEmblemStandardsSection.vue'
 import './style.css'
 
 export default {
@@ -42,6 +43,7 @@ export default {
     app.component('CharacterLore', CharacterLore)
     app.component('CharacterPersona', CharacterPersona)
     app.component('ActingStandardsSection', ActingStandardsSection)
+    app.component('BrandEmblemStandardsSection', BrandEmblemStandardsSection)
     app.component('AssetImage', AssetImage)
     app.component('OriginNote', OriginNote)
     app.component('LayerStrip', LayerStrip)

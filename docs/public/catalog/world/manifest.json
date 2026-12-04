@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "星环纪元核心信物设定",
   "status": "local-review",
-  "asset_count": 86,
+  "asset_count": 87,
   "assets": [
     {
       "id": "acting-cross-d01-appetite-latest",
@@ -176,8 +176,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 364434,
-        "sha256": "a96119b90e7f51bdeeee117fbcc60cd4bcfb4fdd71b67683e7b38fe1abfe2410",
+        "bytes": 366442,
+        "sha256": "d4c9426f621a931bebd62f16279526902e849527ab1ba16d149369c44ede0ead",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 260490,
-        "sha256": "855227d59b767780828925fbb65e67cb3dfbd8efcdb7ac7a2f17ee8bfc11cda5",
+        "bytes": 262556,
+        "sha256": "c2e26710f9c95033de47b7a7137ddcd6ad188a1bb1136a70a18a2038dd085a8a",
         "alpha": false
       }
     },
@@ -889,8 +889,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 916835,
-        "sha256": "f52dee22ea15d95d49bdd6a70804945396bceb40307367e509976cc1fce0ad51",
+        "bytes": 932801,
+        "sha256": "344be633f57839a3a8529d752f28bc7f018b1b69450cba793fb87fa5d7f160fe",
         "alpha": false
       },
       "web": {
@@ -898,8 +898,31 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 691204,
-        "sha256": "5f3a5f5a1833358bbdb35117d553ac430a3fe296d85c95b857453f2400739de4",
+        "bytes": 703462,
+        "sha256": "248743b74e966fe2b9078410bd0df09d3de142924023371c4636b25ac47da401",
+        "alpha": false
+      }
+    },
+    {
+      "id": "og-emblem-and-coin-standard-latest",
+      "character": "world",
+      "title": "og-emblem-and-coin-standard-latest",
+      "original": {
+        "path": "/media/world/og-emblem-and-coin-standard-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 602292,
+        "sha256": "8766545b5127cc21dae2f7bd23c61182e3978aa98cc3ab24fec2aae365d10586",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/og-emblem-and-coin-standard-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 559604,
+        "sha256": "e30bd381b1b24eaec339bd16dd201408af90dbd47ea48cebbf9a92a49c3f9c2a",
         "alpha": false
       }
     },
@@ -1970,8 +1993,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 1685616,
-        "sha256": "56e5fe0763647418f0bdf3b63d2455dd9d4d4ff95bee237e38c4b628144dcec2",
+        "bytes": 1690203,
+        "sha256": "06091616395014e64f7ed2d2352111251671e9a9236983bc76db93be402ca3f5",
         "alpha": false
       },
       "web": {
@@ -1979,8 +2002,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1306238,
-        "sha256": "1f4938193f356eb802d8ed3662163247ddd4500fe9a7308ec5bb3594d241bda8",
+        "bytes": 1295062,
+        "sha256": "9c528aabca1d3cdb3652e904da82f2fbb1e94bb363dd71ace201634f84379c0d",
         "alpha": false
       }
     }

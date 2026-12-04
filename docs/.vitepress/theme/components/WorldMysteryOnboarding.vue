@@ -142,7 +142,10 @@ const currentStep = computed(() => onboardingSteps[activeOnboarding.value])
           <svg v-if="activeMystery === 0" class="coin-map-svg" viewBox="0 0 360 164" aria-hidden="true">
             <circle cx="132" cy="74" r="45" fill="var(--bunny-paper)" stroke="var(--bunny-orange)" stroke-width="3.4" />
             <circle cx="132" cy="74" r="35" fill="none" stroke="var(--bunny-ink-3)" stroke-width="1.3" />
-            <text x="132" y="82" text-anchor="middle" font-size="20" font-weight="800" fill="var(--bunny-orange)">OG</text>
+            <g transform="translate(103.4, 58.1) scale(0.265)" fill="none" stroke="var(--bunny-orange)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M 79.52 103.85 A 48 48 0 1 1 108.00 60.00 A 48 48 0 1 0 204.00 60.00 L 167.50 60.00" />
+              <path d="M 136.48 16.15 A 48 48 0 0 1 192.23 28.51" />
+            </g>
             <!-- Thin hairline crack right on the right cylindrical rim -->
             <line x1="176" y1="64" x2="176" y2="84" stroke="var(--bunny-ink)" stroke-width="2.2" />
             <rect x="214" y="34" width="64" height="80" rx="8" fill="var(--bunny-ink)" stroke="var(--bunny-orange)" stroke-width="2.4" />

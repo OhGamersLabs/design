@@ -284,6 +284,29 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                 </div>
               </div>
             </article>
+
+            <article class="world-relic-card">
+              <div class="world-relic-card__head">
+                <span class="world-pillar-card__code">RELIC PROP SHEET 04 · OFFICIAL OG EMBLEM &amp; MEDALLION FACES</span>
+                <h3>连体丝带「OG」正面精修四态：曜黑底标准原标、初代阻波黄铜币与二代透波金瓷双配色正圆母版</h3>
+              </div>
+              <WorldImage
+                id="og-emblem-and-coin-standard-latest"
+                caption="品牌连体徽记与两代纪念币正视四态母版"
+                detail="画面左上方曜黑底丝带原标 · 画面右上方初代阻波黄铜正圆币 · 画面左下方二代纯金浮雕币 · 画面右下方铂银镶嵌高反差徽章"
+                group="world-relic-props"
+              />
+              <div class="world-relic-badges">
+                <div class="world-relic-badge">
+                  <b>画面上方 · 品牌连体拓扑与初代阻波黄铜币</b>
+                  <span>统一采用双圆公切连体丝带「OG」造型（具体几何规范见通用规范页）；初代三周年铜币正面冲压同色黄铜浮雕徽记。</span>
+                </div>
+                <div class="world-relic-badge">
+                  <b>画面下方 · 二代透波金瓷纯金款与官号头像铂银款</b>
+                  <span>世界内实物正面采用同色暖金拉丝浮雕徽记，社媒圆形头像与极小尺寸数字徽章衍生香槟铂银高反差镶嵌款。</span>
+                </div>
+              </div>
+            </article>
           </div>
 
           <WorldMysteryOnboarding />

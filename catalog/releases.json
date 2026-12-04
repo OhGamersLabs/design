@@ -4570,6 +4570,12 @@
     },
     {
       "character": "world",
+      "path": "/media/world/og-emblem-and-coin-standard-latest.png",
+      "key": "x_ops/design/characters/world/latest/og-emblem-and-coin-standard-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
       "path": "/media/world/renn-darrow-card-latest.png",
       "key": "x_ops/design/characters/world/latest/renn-darrow-card-latest.png",
       "contentType": "image/png"

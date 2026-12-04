@@ -15,12 +15,22 @@ releaseReady: false
 <BaseBodyHero />
 
 <nav class="bunny-chapters standards-chapters" aria-label="本页章节">
+  <a href="#brand-emblem">品牌徽记与纪念币</a>
   <a href="#tiers">四档素体</a>
   <a href="#proportions">比例对照</a>
   <a href="#rules">画风与调用</a>
   <a href="#acting-system">神态与反同质化规范</a>
   <a href="#角色档案">角色档案</a>
 </nav>
+
+<div class="bunny-section-heading">
+
+## 品牌连体徽记与纪念币标准 {#brand-emblem}
+
+<p>全系列服饰丝印、核心纪念币信物与官方数字门面统一采用等径双圆公切的连体丝带「OG」徽记，严禁混用普通字库分离字母。</p>
+</div>
+
+<BrandEmblemStandardsSection />
 
 <div class="bunny-section-heading">
 
