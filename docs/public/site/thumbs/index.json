@@ -6154,202 +6154,458 @@
   "world/wt-aerial-plate-panorama-latest": {
     "path": "/site/thumbs/world/wt-aerial-plate-panorama-latest.webp",
     "width": 480,
-    "height": 321,
-    "sha256": "68b2d425851bb97c57e7ad71afa08774b15a26eacdbc2fa24e886cb97b6e7b76",
+    "height": 320,
+    "sha256": "2f75517df192d4c48836909008f7b3dcba2ad28d72672ceab52b6d63a1e8081a",
     "sourcePath": "/characters/world/wt-aerial-plate-panorama-latest.webp",
-    "sourceSha256": "b671ead9e33e575a28979553178b215b96f7454775b72cbab9b77ef90080403e"
+    "sourceSha256": "70776f6bf096615a2d474b0c461ce921e2b824d110efb0ac1224c85babe7dd91"
+  },
+  "world/wt-base-checkpoint-freight-latest": {
+    "path": "/site/thumbs/world/wt-base-checkpoint-freight-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "650b8d3962f946272e2406df24667cb5f90bfebb6b7ec2cc23672f03366ab94d",
+    "sourcePath": "/characters/world/wt-base-checkpoint-freight-latest.webp",
+    "sourceSha256": "6d69fd9c1ffbdf0db861b39094f9a48744b19722ab738833239a5610942a39c0"
+  },
+  "world/wt-base-enforcer-screening-latest": {
+    "path": "/site/thumbs/world/wt-base-enforcer-screening-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "f7592ff62f110f6026de40b5e4d3fb21fae5ea7d0b9756961c31eacbd19d62e3",
+    "sourcePath": "/characters/world/wt-base-enforcer-screening-latest.webp",
+    "sourceSha256": "89f3dda6d3e656b25d6e9db844976f3f2cf2517f2edfe6a660fd68a362068e19"
+  },
+  "world/wt-base-master-massdriver-latest": {
+    "path": "/site/thumbs/world/wt-base-master-massdriver-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "cf15c8ad023b502b513e5bb6fbc51e4a3ed206fe291b530b2ed954f771010a41",
+    "sourcePath": "/characters/world/wt-base-master-massdriver-latest.webp",
+    "sourceSha256": "4039d09905ea54eb0da1c5a7c3389c01cf928dda3c9402ce28a484ebaf46590f"
+  },
+  "world/wt-base-shuttle-launch-bay-latest": {
+    "path": "/site/thumbs/world/wt-base-shuttle-launch-bay-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "4da884ac9aabc182a489b88b5febf450a1f0f18bf0488921b0072a11aed8e484",
+    "sourcePath": "/characters/world/wt-base-shuttle-launch-bay-latest.webp",
+    "sourceSha256": "b9840ded64a742a3fccfd4efa9ab2c1e472aa7df39d5875dd8bfaee469d3f1a3"
+  },
+  "world/wt-base-zone-a-sea-corridor-latest": {
+    "path": "/site/thumbs/world/wt-base-zone-a-sea-corridor-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "dd96ee35b5bce95c806f6e5f3b5fefbd1653741de47f436696bfdfdd81ab1812",
+    "sourcePath": "/characters/world/wt-base-zone-a-sea-corridor-latest.webp",
+    "sourceSha256": "c308e8b206d6b4134b3bf928fe2974272e28e55beeb7e638fa4740eaffa2cf15"
+  },
+  "world/wt-base-zone-b-power-hangars-latest": {
+    "path": "/site/thumbs/world/wt-base-zone-b-power-hangars-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "9947d91a79543c151f64e3b49055c7f53a341615b26e164c7b987f65f40782c6",
+    "sourcePath": "/characters/world/wt-base-zone-b-power-hangars-latest.webp",
+    "sourceSha256": "aa042cd17e67bb4ae5d430e0cb33dd0fa5bf07b4ab651cc72676fc3710bc0437"
+  },
+  "world/wt-base-zone-c-massdriver-launch-latest": {
+    "path": "/site/thumbs/world/wt-base-zone-c-massdriver-launch-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "215fe9236c3d1ace4be91a76b5efbdd3e4e487d5e1b9a7183499a70055a7b79e",
+    "sourcePath": "/characters/world/wt-base-zone-c-massdriver-launch-latest.webp",
+    "sourceSha256": "308a0b998b68ab1c983d19ba125230b3b2daad5efe634a81febe310280c4a98a"
+  },
+  "world/wt-cast-five-elders-enforcer-latest": {
+    "path": "/site/thumbs/world/wt-cast-five-elders-enforcer-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "beca79bf17d5fa8456d47fc1725750a4b3556ab529f67d88f16a70892faebb1d",
+    "sourcePath": "/characters/world/wt-cast-five-elders-enforcer-latest.webp",
+    "sourceSha256": "e5fbd12a6b2f8413fec42496533550610946646540c6d3fdd3c941ec041ab054"
+  },
+  "world/wt-cast-foster-mother-latest": {
+    "path": "/site/thumbs/world/wt-cast-foster-mother-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "6e286c3c017285e83d7aac6eb9957e33a1fb8ba374f8aff00975db0e74cf2185",
+    "sourcePath": "/characters/world/wt-cast-foster-mother-latest.webp",
+    "sourceSha256": "26baeb0bb23bd5bd7e6339505c672ddc0c4200ac94d96887431d1d32f7495e49"
+  },
+  "world/wt-cast-guild-noodle-boss-latest": {
+    "path": "/site/thumbs/world/wt-cast-guild-noodle-boss-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "7497de7d1f4146e2412735cb921ef78a3cca83e5dcbcb57befd727567e525bcc",
+    "sourcePath": "/characters/world/wt-cast-guild-noodle-boss-latest.webp",
+    "sourceSha256": "d1247c80c4c22368da5165d101764e0c767d12d715b48a9b584fa6649654fb2b"
+  },
+  "world/wt-cast-old-flynn-latest": {
+    "path": "/site/thumbs/world/wt-cast-old-flynn-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "fb5fd9103b531ccf540ff761c59f13aae2075314dff6e8247c1ed2b1d2fa5f27",
+    "sourcePath": "/characters/world/wt-cast-old-flynn-latest.webp",
+    "sourceSha256": "c63be533d68ef610245fbca1d97765d4c54d53662416e0daff6c2121fdd6836d"
+  },
+  "world/wt-city-foster-mom-yard-latest": {
+    "path": "/site/thumbs/world/wt-city-foster-mom-yard-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "4f29057f0f25cd2fcec5e268d1fa4d2158bfb4bed75d910919e42f88fc0e92f6",
+    "sourcePath": "/characters/world/wt-city-foster-mom-yard-latest.webp",
+    "sourceSha256": "e250b694c1de10711e7da7c6f0048bf02da270bae4bbade011c089c868e3e908"
+  },
+  "world/wt-city-guihang-bridge-latest": {
+    "path": "/site/thumbs/world/wt-city-guihang-bridge-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "124b90382c584a33203720cd3db71ca03cc927c287782dd9ffd27d38a2eba9e7",
+    "sourcePath": "/characters/world/wt-city-guihang-bridge-latest.webp",
+    "sourceSha256": "26e8df3c7630635416f800a1bb1c22c2326db32f672765fc03d9e1425e54c622"
+  },
+  "world/wt-city-guihang-drydock-latest": {
+    "path": "/site/thumbs/world/wt-city-guihang-drydock-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "b7c92be0b48bdb664fddc7077fe1941f3f89656aa77e51d2b5cd190d10dd71d8",
+    "sourcePath": "/characters/world/wt-city-guihang-drydock-latest.webp",
+    "sourceSha256": "e72e605367a8165c956c09f7079ce38fe14de147cb2ad63c7cfff6e68dcceb67"
+  },
+  "world/wt-hero-ground-base-latest": {
+    "path": "/site/thumbs/world/wt-hero-ground-base-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "cdd4f0a54bb695518fe5f6d55d9325fc675f5577ac3de82970377fc359f36260",
+    "sourcePath": "/characters/world/wt-hero-ground-base-latest.webp",
+    "sourceSha256": "9c67516ab5b2341549d72f097cd92e302cbeb867ac9419fca32c361e8f979d0b"
+  },
+  "world/wt-hero-orbital-starport-latest": {
+    "path": "/site/thumbs/world/wt-hero-orbital-starport-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "64c93ad5de1aa632b441ab47be968a9e814d078dbd036e317e5d7626ae2b160c",
+    "sourcePath": "/characters/world/wt-hero-orbital-starport-latest.webp",
+    "sourceSha256": "e4b557acaaae53f493d76894c27d80a068fdbfdb1f859bd6fba60892e93d77f6"
   },
   "world/wt-l0-orbital-system-latest": {
     "path": "/site/thumbs/world/wt-l0-orbital-system-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "26e4e4b2939fb2f0166e21f4c49363ca69682475416f01772d0d1e8415bebf50",
+    "sha256": "e15d4c05e331ffeeb2b1e00cd8ccc00045bab49516bc4069ed6b6df14307fcc5",
     "sourcePath": "/characters/world/wt-l0-orbital-system-latest.webp",
-    "sourceSha256": "7977b70469b356a42625eeeccc90da729da3803e8cc0640abc006016c1dde6f1"
+    "sourceSha256": "e44f2a3235ce3cb00638f8d67af6d4079542d4097f6e32ae74b15f807926dbe9"
   },
   "world/wt-l1-circulation-routing-latest": {
     "path": "/site/thumbs/world/wt-l1-circulation-routing-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "5cf3c372e5caaafd01cdc16f10ccb323f63a16ae8d405fd76116546bd4da32d4",
+    "sha256": "9d62041d331c01041254beca32dd1bfbdf3a3531489193c5cb20959bea0a385f",
     "sourcePath": "/characters/world/wt-l1-circulation-routing-latest.webp",
-    "sourceSha256": "d7863d9c73bd7eeb37001018151a4fad0602281da4d23cb05acfdf1cbb70ee17"
+    "sourceSha256": "41a551150baac1b5b577ce01d8d71ba515b5eb4ba9b9fddd03bdc59a1f8d7577"
   },
   "world/wt-l1-plate-masterplan-latest": {
     "path": "/site/thumbs/world/wt-l1-plate-masterplan-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "88f2d9b706a41c04dc02e69cc104f7454afd8321b5be1e29b00c74e42cb7f7f2",
+    "sha256": "a8ec030d9fa6e2d8afcf1bb1c14d2fc35fa21b536e9c653f0c5140ea609145b5",
     "sourcePath": "/characters/world/wt-l1-plate-masterplan-latest.webp",
-    "sourceSha256": "d52fa027ba3213e12b2ac1026febe0f62a3fc67ed5d03e72dcc5b6ea23007b1f"
+    "sourceSha256": "56913814564366248287ab31dd5c48a1262c1797d7518ce86f8a797a71658bee"
   },
   "world/wt-l1-plate-section-latest": {
     "path": "/site/thumbs/world/wt-l1-plate-section-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "31e11236cf0ac6426a9d1c6e86765eed8739eda9ae036d14fe6986af71881c8f",
+    "sha256": "49b4aaa3a2e81151a8d7d026c5ead44dd3c417d8b601c88aaaa39c35764a5efd",
     "sourcePath": "/characters/world/wt-l1-plate-section-latest.webp",
-    "sourceSha256": "1e9762f020d99b8f4cb5ce4c035c8ebcd9078ce4450e9090148b071e16378de9"
+    "sourceSha256": "baf2c0542cc610644b4dd8207c312cf4b222005d9fef6798e2351ee5b845360a"
   },
   "world/wt-l2-z00-core-axis-latest": {
     "path": "/site/thumbs/world/wt-l2-z00-core-axis-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "f5b2bdcc6fb18c2cec1227161218858df58cf8f66d252ec1797e05414dceae32",
+    "sha256": "dde612c1054688a17998eb8831017b7b36817275269278f3526122da61930554",
     "sourcePath": "/characters/world/wt-l2-z00-core-axis-latest.webp",
-    "sourceSha256": "d7a06c520ea486bc1b77588cfea159d4c124be1bf9bcf5ea08f730886dafa642"
+    "sourceSha256": "8e94ababff0b075bca60963abd8371bb6c86409ed57ec30fb34c008713df4798"
   },
   "world/wt-l2-z01-libra-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z01-libra-sector-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "a60a3d62acbc447af7ad6e3e5927ea88ffa6a4c2cd3141b71af2801d8109ba0c",
+    "sha256": "e4b81caa6392aab6f1ad798b667cfcb99ac8271df2e566f4170c2ad92a2c7c1d",
     "sourcePath": "/characters/world/wt-l2-z01-libra-sector-latest.webp",
-    "sourceSha256": "6832f18864c7a4496fa5a1d82e859e05cb42d11618b3811a6a8f1649ccdac507"
+    "sourceSha256": "ebfe84335143079329f624c6c79131b1b8a7d4e559ab145bb21987202e9a0ff3"
   },
   "world/wt-l2-z02-starport-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z02-starport-sector-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "d57ad31d181770b64b15f6889cd586d5b239cb18a3a6c9ccf2467b1f1686edfc",
+    "sha256": "afac01c20335853f7457715885864d9e127c3d9172dac271cbb27a79f4394e3c",
     "sourcePath": "/characters/world/wt-l2-z02-starport-sector-latest.webp",
-    "sourceSha256": "ef775cba978981eb7f079901e017ea02b643d6a5708398ea620605edfafa554a"
+    "sourceSha256": "24d6ccf735e1ec76df4a655fea0aa194b299ce67bda8c7d2f740ca86b14115e4"
   },
   "world/wt-l2-z03-pioneer-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z03-pioneer-sector-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "666672b70c0b33cd3bc1a2cc531620de33a08021d8d6ea6f0a3c3cbc30a36901",
+    "sha256": "d4e08e0b9f46ce0ebec4f1b24b0899fe1e63aa68a2359b3791435453e3b67b89",
     "sourcePath": "/characters/world/wt-l2-z03-pioneer-sector-latest.webp",
-    "sourceSha256": "3d8a360c076f0f6c9afe09c33ebd1c421b49f286e26ec7381fe730b89a4111be"
+    "sourceSha256": "b0dc35c831af8ee9b102d41cba560037c254f1d20b1979dec0a34122d2c76048"
   },
   "world/wt-l2-z04-windcable-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z04-windcable-sector-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "dea136882bcf6a56286ca8b1cb0840bcc3bfbcab79ff09d5076954aa4a4d20ae",
+    "sha256": "1ea5ad33d3818ce660ebc37434859242312e8e9a60123692d6a0a8b911c516d3",
     "sourcePath": "/characters/world/wt-l2-z04-windcable-sector-latest.webp",
-    "sourceSha256": "01a6dfe6cd0546d8e51b3019ac111f4615edaaa0bd8fbbb2b2ef593db8920eb6"
+    "sourceSha256": "e27cec9c851e0fc987d174e3e4806fe42c4adfaaa4d13487432fde386dde4508"
   },
   "world/wt-l2-z05-forge-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z05-forge-sector-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "d449f388798b213fc4d325a235055e98ea87364ff66a9320bac7a36a9b93a73b",
+    "sha256": "3a92b506cebbf3be87141f08edc6a06bd43e3aec48873a8ca0a93fce9bc27ecb",
     "sourcePath": "/characters/world/wt-l2-z05-forge-sector-latest.webp",
-    "sourceSha256": "06e0220bbd4ad8ffe0baf29bbcabbbb324143858b75a4ffe7df589ed47f9598e"
+    "sourceSha256": "f381ef67303b88138825b4b917eb9ef2815445753900506db38c2804668f52aa"
   },
   "world/wt-l2-z06-cloister-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z06-cloister-sector-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "5f86d5b5d4da2e781a4d8ee982924d2ba1323cc80da050ab82fca3358da4f353",
+    "sha256": "7bc9a1d5469b176e44cbacdc56337527042879afb53a52277d20d744a4efa3ee",
     "sourcePath": "/characters/world/wt-l2-z06-cloister-sector-latest.webp",
-    "sourceSha256": "fbc862fcd8800271c4cdccdd2efb6a45fc57f06f7e1b20ae47396ad4f62ee140"
+    "sourceSha256": "b05d98e84dec1fe8f07a3562ff9c4b2379341dd263c411b8e60bf96cd38fafc1"
   },
   "world/wt-l3-hex-shaft-module-latest": {
     "path": "/site/thumbs/world/wt-l3-hex-shaft-module-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "6aa7ac68ff262f1bea933e58a267788fd85a61893c0d41bffc37f6ed8964a972",
+    "sha256": "08d9097eeb5876fe9368ed5c4522ca785898a3af5c4487b90a8ad5f7f8439198",
     "sourcePath": "/characters/world/wt-l3-hex-shaft-module-latest.webp",
-    "sourceSha256": "07ff6b2ac94859bd2a4434bb9c6033c3c76daec7c44b5b6955c215f88a2def9e"
+    "sourceSha256": "e28b75158e09d1dc1b29d311a75e372cabf8b3ab1f9ed3cdde76279739b680cf"
   },
   "world/wt-l3-z01-vault-spire-latest": {
     "path": "/site/thumbs/world/wt-l3-z01-vault-spire-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "72b8533b691a7e1b920ee750c49fb5269e592c3774121e87e452b1462b3a0910",
+    "sha256": "e4d950e9701b7e453d362a126697be0e964c2d67f07789094747c84e3666134a",
     "sourcePath": "/characters/world/wt-l3-z01-vault-spire-latest.webp",
-    "sourceSha256": "22c2a76b3ab6bd72ff1943b89adc93a06e26a252ce13e027c901dfa17eb053c7"
+    "sourceSha256": "5d1051273f6a9014c10365b6ee0a57daadd3189c92271913a8f4cf79a23a28ee"
   },
   "world/wt-l3-z02-starport-embassies-latest": {
     "path": "/site/thumbs/world/wt-l3-z02-starport-embassies-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "cbfec13c455906ad9b8d7acc22ed73380027f80361287e2c8806bb81ba766eec",
+    "sha256": "77b1b4dcdc4ed56c2f5b411b0b59079fd8cecb65c02175c42bdf49eed618cdad",
     "sourcePath": "/characters/world/wt-l3-z02-starport-embassies-latest.webp",
-    "sourceSha256": "d967440081cc9a63f6dda0f354d2a039b236a276eb5c836207db1e4b09d43c7b"
+    "sourceSha256": "b3036abead95b4a82a0267dc1853e2e9d23771d444092beaf925d9e5f7661fed"
   },
   "world/wt-l3-z03-canal-block-latest": {
     "path": "/site/thumbs/world/wt-l3-z03-canal-block-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "0c9530f54d52bc86cfb0c13136c2d2a523b29a2f8bb48ed65236564c23f5879c",
+    "sha256": "e9429c283e44f7bb422c8b44186112f3a13ae0d3791a440557cbce57288995ed",
     "sourcePath": "/characters/world/wt-l3-z03-canal-block-latest.webp",
-    "sourceSha256": "e4196c6060c0367e6167c33285f1d93e82c81b1006a50207224281a41d75f833"
+    "sourceSha256": "f78987576f2d15bc7cc804cac1a96e19b7a1e10d6f9bc607049b8f82d7f8244a"
   },
   "world/wt-l3-z04-cliff-windcable-latest": {
     "path": "/site/thumbs/world/wt-l3-z04-cliff-windcable-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "da68a4e01d2b0053a525622ea3c3ae3ceb2913c54927bbc1b897974fc44e6414",
+    "sha256": "d362574d1b8d54d26a2df5eb62230b6b8d26e6ce821b45f54ffcad78ba2a5fa4",
     "sourcePath": "/characters/world/wt-l3-z04-cliff-windcable-latest.webp",
-    "sourceSha256": "f89637a08a0f0b79466c9d00c8fc655e63adea0324853a4ff63dd7505ae2e1a0"
+    "sourceSha256": "ebc7752aea145075ca35f3ab55df33fab111e044f86d4d693d28aa56b2d3e766"
   },
   "world/wt-l4-z00-conservatory-study-latest": {
     "path": "/site/thumbs/world/wt-l4-z00-conservatory-study-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "9885e92f0d3d6455e0557871af3c6907e8598b94027e76b2ffdc536bc73523be",
+    "sha256": "c705070350cd46f28bfd005bc13a4e488ecf2831a76e70e4d94375a47cee86b1",
     "sourcePath": "/characters/world/wt-l4-z00-conservatory-study-latest.webp",
-    "sourceSha256": "b0d5def4e82c55857aaa7b15272e5597da88141643d8406a1dc4d04b597846ce"
+    "sourceSha256": "148b33450e2c0cdcba4fa456c02f6b3db48559a8bd9568805cde1c0250b53891"
   },
   "world/wt-l4-z01-vault-colddock-latest": {
     "path": "/site/thumbs/world/wt-l4-z01-vault-colddock-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "ed56325f068aa71906909a5d7a64e8edb08dc9535964244afc6ecd3ee0002e83",
+    "sha256": "bdb282923385d14d1071a0a7a32652aee96a5225de4bd36b12a536de0b54f13a",
     "sourcePath": "/characters/world/wt-l4-z01-vault-colddock-latest.webp",
-    "sourceSha256": "61a71c53abf92923fe02c128145879854b8186ace2c1221932198ed1e8926116"
+    "sourceSha256": "c53ff69d5e7697e4f71acdabcd2803c72f68821ff3f23f1954f606f259457ac5"
   },
   "world/wt-l4-z02-embassy-tavern-latest": {
     "path": "/site/thumbs/world/wt-l4-z02-embassy-tavern-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "43ec61c5b394d5bb7982a3c15fdc0500c014a665aa6bf6206a5f8c9bebb33518",
+    "sha256": "ad22f7dc185651f3733dda8d8d8dcf0f873a7989d0ce4449f0c0287be1195958",
     "sourcePath": "/characters/world/wt-l4-z02-embassy-tavern-latest.webp",
-    "sourceSha256": "5459ccc87ce210215f40e4cb905dea05abdd14ee28100dfcb9065e063160acac"
+    "sourceSha256": "ba15d0061c6715a9d0993d1325a0e509313614811ef7cdfaccdfa21c4e215947"
   },
   "world/wt-l4-z03-noodle-alley-latest": {
     "path": "/site/thumbs/world/wt-l4-z03-noodle-alley-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "599f1d66a49bf24362078ba8cf35672fb164e2651ed6365ce119401ca8248143",
+    "sha256": "a58e7162b5281e2e42140023602e9bb10e1c5cd9bc57bf3fc07e76281b13e438",
     "sourcePath": "/characters/world/wt-l4-z03-noodle-alley-latest.webp",
-    "sourceSha256": "be24c60bf8ab14d5fecd180a13de15f09a81f7d56add732679c4cd5fea673a34"
+    "sourceSha256": "1fb566aebad2a7709b3bf9c6c310e73c193f2043dc995e170076aa9421abb300"
   },
   "world/wt-l4-z03-pioneer-orrery-latest": {
     "path": "/site/thumbs/world/wt-l4-z03-pioneer-orrery-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "4628914cca055157c7433fa6759a0b99ed25aaab6befcf69baa37a760e8b43c2",
+    "sha256": "7f5a4dedaad9698f8d1f3281583992462f25fa3436da8c5fd48bce28e2eb6802",
     "sourcePath": "/characters/world/wt-l4-z03-pioneer-orrery-latest.webp",
-    "sourceSha256": "e372c4f7fb91827d8044d82b29d96732ac5dbbc34161231264c79186b2414bb8"
+    "sourceSha256": "ed572b611599fae06c161fbb6dfce6edcfdfeb151d523c6c002596446dfd3982"
   },
   "world/wt-l4-z04-commuter-flynnloft-latest": {
     "path": "/site/thumbs/world/wt-l4-z04-commuter-flynnloft-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "b4165df1b9a19b324f1cd35b7abb9531f1b1290c31044269dd8981a3cac38dd9",
+    "sha256": "3562fff02f332bc21f235ab9efff47d806946916bdd9611e01792296e0d63fbc",
     "sourcePath": "/characters/world/wt-l4-z04-commuter-flynnloft-latest.webp",
-    "sourceSha256": "db81f3c52c28665341b1edf98f06b9c1a4b8e3205bc89dc97ccf666cc4370efe"
+    "sourceSha256": "89e3aeee751c828dbfa001b07126c8038294dd52908c39bb8568006fa2f7e148"
   },
   "world/wt-l4-z05-damper-foundry-latest": {
     "path": "/site/thumbs/world/wt-l4-z05-damper-foundry-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "a9885c70f1b86c9e9fcfaa34d8d4ef6e678f12d953dbe7d6006033533f16be5a",
+    "sha256": "cb6cef43d49bba2ee19d4db0380c0955b4be87f6c48902cd25fe7c2f75edf5fa",
     "sourcePath": "/characters/world/wt-l4-z05-damper-foundry-latest.webp",
-    "sourceSha256": "e43e6f60b558549fc796c7e3934982415148a38272b460469776e27eacb0fc3b"
+    "sourceSha256": "3a0cc60252ce67cedf7c3c4feb54863a47b392f881c9963aa021dfe6ec3916dd"
   },
   "world/wt-l4-z06-cloister-checkpoint-latest": {
     "path": "/site/thumbs/world/wt-l4-z06-cloister-checkpoint-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "db6c5f60eaa9114604ad8760788ccd9723daddea0c0f03744e95f323dadc0dd4",
+    "sha256": "6f70664f0fc2d3b3cef1343417a82d1712c66365ab478d230b5a713b9b8292e6",
     "sourcePath": "/characters/world/wt-l4-z06-cloister-checkpoint-latest.webp",
-    "sourceSha256": "367a4396ae178c90f585d400397a41a88ada86bbd33f27e88040a53ed188fac0"
+    "sourceSha256": "e2bff5619c438c5b2336c1355eeb7182440b15489694a266d924ba5e3bdc086b"
+  },
+  "world/wt-port-three-view-master-latest": {
+    "path": "/site/thumbs/world/wt-port-three-view-master-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "13579e22772516a0d1f75d86f7437c44b059f8c6577202e311351bdceca3eb5e",
+    "sourcePath": "/characters/world/wt-port-three-view-master-latest.webp",
+    "sourceSha256": "81fe7256286a0a8fc1f6241395d9aa01b1e649c227df48085efd61f9f6509b8b"
+  },
+  "world/wt-port-z02-oneill-concourse-latest": {
+    "path": "/site/thumbs/world/wt-port-z02-oneill-concourse-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "e6940876dd95638b7afe4bd65c5e05f62c4b51f5021848e5c5a509238a53b86f",
+    "sourcePath": "/characters/world/wt-port-z02-oneill-concourse-latest.webp",
+    "sourceSha256": "c2c815189db9558dc36388a5a3e1b67c4a21cfd0326d066da0adad0f13668ea8"
+  },
+  "world/wt-port-z03-military-dock-latest": {
+    "path": "/site/thumbs/world/wt-port-z03-military-dock-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "af1572e570d944bf01ce91560479fb69c81d8d51eb01249b22cfa7247c199df1",
+    "sourcePath": "/characters/world/wt-port-z03-military-dock-latest.webp",
+    "sourceSha256": "8a0e0a86d0e1204b5669b28de4c13e4bb2e99a1233d15fcd77a98999dcbc3273"
+  },
+  "world/wt-port-z03-military-keyroom-latest": {
+    "path": "/site/thumbs/world/wt-port-z03-military-keyroom-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "baed0a563d444c097f8794f5cedef991887042f6b3a48634d16120a9f6568268",
+    "sourcePath": "/characters/world/wt-port-z03-military-keyroom-latest.webp",
+    "sourceSha256": "6038598ebe7fb4814c06f1b905e0ef9c1149de1d65893f63af6dcfabfe4c5b66"
+  },
+  "world/wt-port-z05-drifting-anchor-latest": {
+    "path": "/site/thumbs/world/wt-port-z05-drifting-anchor-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "bdc86a00d48e7f7cebafc0ca347afb84d1038fd005aa072844fd99d290e73b98",
+    "sourcePath": "/characters/world/wt-port-z05-drifting-anchor-latest.webp",
+    "sourceSha256": "ed944473ae8ec2911e31136f79a30dfb4eb7cd27c5e34b503117717435294328"
+  },
+  "world/wt-port-z05-freeport-piers-latest": {
+    "path": "/site/thumbs/world/wt-port-z05-freeport-piers-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "30891a8609e6b29f4c92652cfe782cea1141005b836343e9461907b916a5121a",
+    "sourcePath": "/characters/world/wt-port-z05-freeport-piers-latest.webp",
+    "sourceSha256": "a4c606847993e0992d20bb52eb2aa47aafde6fbbba91fcad9d4d9a430ac029b5"
+  },
+  "world/wt-port-z05-freeport-tail-latest": {
+    "path": "/site/thumbs/world/wt-port-z05-freeport-tail-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "5fb7bb937b62b6361797719ccc05befdbcbb98915e317a07972e810832cc5825",
+    "sourcePath": "/characters/world/wt-port-z05-freeport-tail-latest.webp",
+    "sourceSha256": "f778e884b61902724af75b7dac1e5717c1ec637a8c81e9064b2d7afbd7fff729"
+  },
+  "world/wt-pov-base-gray-freight-night-latest": {
+    "path": "/site/thumbs/world/wt-pov-base-gray-freight-night-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "eac2438163854a2463420f2111191b59f64fc1f40bebd151162efef4fc800ce7",
+    "sourcePath": "/characters/world/wt-pov-base-gray-freight-night-latest.webp",
+    "sourceSha256": "d0c5c48700ba7cfd4a3513b9283a81d27429b1ae7faa78a88bd6ec07385c6dd8"
+  },
+  "world/wt-pov-foster-mom-yard-latest": {
+    "path": "/site/thumbs/world/wt-pov-foster-mom-yard-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "b2aae71ea3ad213a9ea7f96a661393c3d9df8b9663ac0ec4ad49b9de7335a1bb",
+    "sourcePath": "/characters/world/wt-pov-foster-mom-yard-latest.webp",
+    "sourceSha256": "7f959e177314e9c51619c58b23974261acdefc5ef8a4cec392cbe5922c457258"
+  },
+  "world/wt-pov-guihang-drydock-latest": {
+    "path": "/site/thumbs/world/wt-pov-guihang-drydock-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "dd0b9df17370d36a54c8f11a5e7d5de2f0362081acc3f2ca0f310d4f8fe3debe",
+    "sourcePath": "/characters/world/wt-pov-guihang-drydock-latest.webp",
+    "sourceSha256": "2c779512453aed7b712c8cc90f2dfdfe36cbe199f4414c478745805378d9310e"
+  },
+  "world/wt-pov-maglev-bridge-approach-latest": {
+    "path": "/site/thumbs/world/wt-pov-maglev-bridge-approach-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "1f85defbf747646c703c3ad75912a3852b65e2d31c2a982fb767ebb610702327",
+    "sourcePath": "/characters/world/wt-pov-maglev-bridge-approach-latest.webp",
+    "sourceSha256": "51e6055ce2266788767fd849574f1763ad6422fa21b347cbb7dee8d723143199"
+  },
+  "world/wt-pov-massdriver-launch-hall-latest": {
+    "path": "/site/thumbs/world/wt-pov-massdriver-launch-hall-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "8f52df5f6c934b6ecb1bdba10bea18d4ac53d8f1df117f1ba2cfe0fa1fdeb7be",
+    "sourcePath": "/characters/world/wt-pov-massdriver-launch-hall-latest.webp",
+    "sourceSha256": "7d304676199aba113755049190b94a0f6c81f17db72ff7af3c427303e7668fd1"
+  },
+  "world/wt-pov-starport-dispatch-hub-latest": {
+    "path": "/site/thumbs/world/wt-pov-starport-dispatch-hub-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "67774a8321e871bacc91e7c567ba9a5c8e448f88ee5219e82a7983e39a864650",
+    "sourcePath": "/characters/world/wt-pov-starport-dispatch-hub-latest.webp",
+    "sourceSha256": "f0aa3c54f07c5085e83a093149ab4ee9c11ce2344dfc4a84802d748bbb8aef76"
+  },
+  "world/wt-pov-starport-freeport-dock-latest": {
+    "path": "/site/thumbs/world/wt-pov-starport-freeport-dock-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "b0f107de430c41f746653abb947acb423435241c06330fe29bec1c3b0819e538",
+    "sourcePath": "/characters/world/wt-pov-starport-freeport-dock-latest.webp",
+    "sourceSha256": "3701107c848533a0173830a2defe51aaa9a964e05f8cafafce55fb127c3b5d91"
+  },
+  "world/wt-pov-starport-gravity-ring-latest": {
+    "path": "/site/thumbs/world/wt-pov-starport-gravity-ring-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "a8311c8a3fc52918d7360139215d3700101f7496a9b0364faa8b234c1c405a83",
+    "sourcePath": "/characters/world/wt-pov-starport-gravity-ring-latest.webp",
+    "sourceSha256": "8f4b3b50b9d7cda4460dfd7f0de71760d8e72c3d8607f28a843ea5bec71c0028"
+  },
+  "world/wt-pov-starport-military-gateview-latest": {
+    "path": "/site/thumbs/world/wt-pov-starport-military-gateview-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "e02461b53e8d027cdd8de751ae0769f80c283cf1ae994d28117ddd56ad48d3de",
+    "sourcePath": "/characters/world/wt-pov-starport-military-gateview-latest.webp",
+    "sourceSha256": "a2af8f7710645878c67862f5c2469ecce17f7de8b516c1363508d5608e7144d0"
   },
   "world/wt-pov-z00-lower-pillar-plaza-latest": {
     "path": "/site/thumbs/world/wt-pov-z00-lower-pillar-plaza-latest.webp",
@@ -6462,6 +6718,142 @@
     "sha256": "f8e8a19d5f8e3491dd5ad683bb4ce2f0e5036c9135b4208f4c9cd7adb041e2db",
     "sourcePath": "/characters/world/wt-pov-z06-upper-porcelain-cloister-latest.webp",
     "sourceSha256": "b966ac1ba75e42a3da4070761949a61338de515520579d0822571b43c084c2b3"
+  },
+  "world/wt-prop-fire-theft-kit-latest": {
+    "path": "/site/thumbs/world/wt-prop-fire-theft-kit-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "991ee74286d3f5274e3535e4154a5cc1e842d2d5643ba1280e184bbbea918418",
+    "sourcePath": "/characters/world/wt-prop-fire-theft-kit-latest.webp",
+    "sourceSha256": "1be5c70b2d7df1c19b31f15501ae74787328650fc8200e7b07e91d5bbbc5b7a2"
+  },
+  "world/wt-prop-mother-core-bracelets-latest": {
+    "path": "/site/thumbs/world/wt-prop-mother-core-bracelets-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "61d90b364d25d6355bb5b41cee0fe8f50571689583e9d59bbb3c9aeb43dfeea6",
+    "sourcePath": "/characters/world/wt-prop-mother-core-bracelets-latest.webp",
+    "sourceSha256": "9e1c0109a3c2a016dbbe1d9360a45b5ace06925561670c8756ca313b88ba0be8"
+  },
+  "world/wt-prop-soren-enforcer-gear-latest": {
+    "path": "/site/thumbs/world/wt-prop-soren-enforcer-gear-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "23396904e76c5954969be0f913985ce337f6aa749372d3ba721d3e58590006a3",
+    "sourcePath": "/characters/world/wt-prop-soren-enforcer-gear-latest.webp",
+    "sourceSha256": "94c9a8ebc78aaf27eec03c10baff4e00ce410e8c212d1bb6ed1ee4d20ba8ef4f"
+  },
+  "world/wt-ship-guihang-ark-latest": {
+    "path": "/site/thumbs/world/wt-ship-guihang-ark-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "f5aaaf8769efde27ec2962c54a32507cc3f5c87936f514ade04eed4da142b4b4",
+    "sourcePath": "/characters/world/wt-ship-guihang-ark-latest.webp",
+    "sourceSha256": "6132e191482e5a117d4da18c1bcb07247dc0eca2949be5eed1b0fd6a9d2cce4e"
+  },
+  "world/wt-ship-orbital-shuttle-latest": {
+    "path": "/site/thumbs/world/wt-ship-orbital-shuttle-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "c38c3d71a89b26c0dfcedda91b20be20357fec11c639c64fc06232a2ea551442",
+    "sourcePath": "/characters/world/wt-ship-orbital-shuttle-latest.webp",
+    "sourceSha256": "4e140dd7cab474ff7ebd2cac4bef282aada9149b8d1102f59ec301e4abab40e9"
+  },
+  "world/wt-ships-enforcer-navy-latest": {
+    "path": "/site/thumbs/world/wt-ships-enforcer-navy-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "ee93235d36e3ed6e3ba07a52e6a2c8bf1b9547028dd952b5af433bdb4a8a5013",
+    "sourcePath": "/characters/world/wt-ships-enforcer-navy-latest.webp",
+    "sourceSha256": "b1e9e3eadca53a691c41f2dddc10f05d58da6b9c99ef311f89eceb489ad0c192"
+  },
+  "world/wt-ships-explorer-fleet-latest": {
+    "path": "/site/thumbs/world/wt-ships-explorer-fleet-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "8f21f26875128dcae5f3ad469b228c2cae867d28d3acf8df4d4893d7ab7dcad1",
+    "sourcePath": "/characters/world/wt-ships-explorer-fleet-latest.webp",
+    "sourceSha256": "dfe12e77a4e9d9d289dd5bf3496ada9ed535307b75f2553a2644288c9aff5586"
+  },
+  "world/wt-space-inner-local-gate-latest": {
+    "path": "/site/thumbs/world/wt-space-inner-local-gate-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "dbef1750ea8487c5de94dc174449331735a39a860a128a0f7c47a0f41cf0e440",
+    "sourcePath": "/characters/world/wt-space-inner-local-gate-latest.webp",
+    "sourceSha256": "c12ca957bcb9648cf5f4bb595e247f2d4fa6b19090e87f7230c3a54450a9ec95"
+  },
+  "world/wt-space-shattered-outpost-latest": {
+    "path": "/site/thumbs/world/wt-space-shattered-outpost-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "b999e0b28463f56934779ca55e55c31bb94cb06c4db3ce8965280be53fc6640d",
+    "sourcePath": "/characters/world/wt-space-shattered-outpost-latest.webp",
+    "sourceSha256": "f9d3113012c3cbe4c1beb42f7d7a08ae9c4ed8424615b5cc0b1d89076b108d84"
+  },
+  "world/wt-space-shipyard-sat3-latest": {
+    "path": "/site/thumbs/world/wt-space-shipyard-sat3-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "0644a7a4bc60260c27cc0edb94890eae273044985fee889a848e55149dd72de9",
+    "sourcePath": "/characters/world/wt-space-shipyard-sat3-latest.webp",
+    "sourceSha256": "84489fcf2e508f385fb80dbeaf0bed3b349c1440f5f9181602f3b1d88066d405"
+  },
+  "world/wt-space-zero-gate-fortress-latest": {
+    "path": "/site/thumbs/world/wt-space-zero-gate-fortress-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "57a49318b85736053355b711611629a12a9c4f2d8e7a1b19bf1e49a525e8e5de",
+    "sourcePath": "/characters/world/wt-space-zero-gate-fortress-latest.webp",
+    "sourceSha256": "79083d9bbd54a513fc1822458eef023f143941920763ce8573a7584b20b1315c"
+  },
+  "world/wt-starchart-binary-storm-latest": {
+    "path": "/site/thumbs/world/wt-starchart-binary-storm-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "a4c2a9d5e125668ae9101b4a9e92b5780347540102b3e9625a0bb5acc4baa67f",
+    "sourcePath": "/characters/world/wt-starchart-binary-storm-latest.webp",
+    "sourceSha256": "c91c19cb1f93fb7126c3601cdff337a227d4fc63eef918bfff549bc2ffd72b93"
+  },
+  "world/wt-starchart-five-races-latest": {
+    "path": "/site/thumbs/world/wt-starchart-five-races-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "ccfe7321e9b7afb0319238e8ab973e8acf14c42e09d758fcb37c3a16fed8b0c0",
+    "sourcePath": "/characters/world/wt-starchart-five-races-latest.webp",
+    "sourceSha256": "6fc29fa2ab0c8b7eea84e295d2e880f5c9a96cfe288a7fc53e35eb51f5a6ddb3"
+  },
+  "world/wt-starchart-shattered-ring-latest": {
+    "path": "/site/thumbs/world/wt-starchart-shattered-ring-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "b1c9dc93a6ccd34a739e20ea6343d3566f9fd15301e63e139cd46d3b6bc96f9d",
+    "sourcePath": "/characters/world/wt-starchart-shattered-ring-latest.webp",
+    "sourceSha256": "b91b24b2c320f8797a4818fc7876413f7516a452edf75e5663ec096b97c40789"
+  },
+  "world/wt-starchart-terran-domain-latest": {
+    "path": "/site/thumbs/world/wt-starchart-terran-domain-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "2d89541e8f72801e80d9051603a67831e4e6845afedddeb7aa7f93b900596c90",
+    "sourcePath": "/characters/world/wt-starchart-terran-domain-latest.webp",
+    "sourceSha256": "e0a5a756d80b57119934a5b84761aa47da4a41c0cbe11a9109b6226b6a90834e"
+  },
+  "world/wt-starchart-zero-frontier-latest": {
+    "path": "/site/thumbs/world/wt-starchart-zero-frontier-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "6581e60cad6d917ce2e474f1decf7829d5b85647ecabf0eb6814d5b5ef6965de",
+    "sourcePath": "/characters/world/wt-starchart-zero-frontier-latest.webp",
+    "sourceSha256": "9f9d296f8712602278cf176a586829d5a4f4dc95c1ffa380fbbaad00fa3fb7f1"
+  },
+  "world/wt-vehicles-maglev-tiltrotor-latest": {
+    "path": "/site/thumbs/world/wt-vehicles-maglev-tiltrotor-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "4fd9007827d767fdca9350b199a381db0785776085603ca6ff8a877b075c9a6f",
+    "sourcePath": "/characters/world/wt-vehicles-maglev-tiltrotor-latest.webp",
+    "sourceSha256": "3fa7d7b447ae748edced4e636783a5236e8b53563e12a4d87648c82c08d8c99d"
   },
   "world/zero-gate-three-relics-latest": {
     "path": "/site/thumbs/world/zero-gate-three-relics-latest.webp",

@@ -87,25 +87,29 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
       </p>
     </aside>
 
-    <aside v-else-if="mode === 'starport' && world.starport" class="bunny-side-card world-side-card" aria-label="白塔星港导航">
+    <aside v-else-if="mode === 'starport' && world.starport" class="bunny-side-card world-side-card" aria-label="白塔三地与人类母域导航">
       <div class="bunny-reference-card__heading">
         <p class="bunny-side-card__home">
-          <a :href="withBase('/world/')">世界观总览</a> / <span>白塔星港</span>
+          <a :href="withBase('/world/')">世界观总览</a> / <span>白塔三地全尺度图鉴</span>
         </p>
-        <p class="bunny-side-card__title">白塔 01 号巨城</p>
-        <p class="bunny-layer-card__position">L0–L4 五级建筑图鉴 · 实景视角</p>
+        <p class="bunny-side-card__title">白塔三地与母域（L0–L7）</p>
+        <p class="bunny-layer-card__position">八级全尺度工程蓝图 · 实景 · 舰船道具</p>
       </div>
-      <nav class="bunny-reference-card__contents" aria-label="白塔星港目录">
-        <a href="#starport-macro">宏观总图与路由（L0–L1）</a>
-        <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">L1 空中俯视广角</a>
-        <a href="#starport-scales">五级工程比例尺规范</a>
-        <a href="#starport-pillars">外环六柱与六角井模块</a>
+      <nav class="bunny-reference-card__contents" aria-label="白塔三地图鉴目录">
+        <a href="#starport-macro">宏观星海与外围节点（L0–L3）</a>
+        <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">三大据点史诗全景</a>
+        <a href="#starport-scales">八级工程比例尺（L0–L7）</a>
+        <a href="#starport-pillars">外环六井与六角标准模块（L5）</a>
+        <a href="#starport-zones">白塔星城七大城区（00 与 1–6 区）</a>
         <a v-for="zone in world.starport.zones" :key="zone.id" :href="`#${zone.id}`">
           {{ zone.code }} · {{ zone.name }}
         </a>
+        <a v-if="world.starport.groundBase" href="#starport-ground-base">白塔轨道地面基地（24 km 质量投射轨）</a>
+        <a v-if="world.starport.orbitalStarport" href="#starport-orbital-port">白塔轨道星港（1,600 km 近中轨船坞）</a>
+        <a v-if="world.starport.l7Assets" href="#starport-l7-assets">L7 舰船载具与核心道具</a>
       </nav>
       <p class="bunny-side-card__callout">
-        <b>单图单一尺度铁律</b>全套正交图纸严格按 L0 至 L4 五级真实物理尺比绘制并压印矢量比例尺，点击任意图板即可开启灯箱并按左右键浏览高清原图。
+        <b>单图单一尺度铁律</b>全套正交工程蓝图严格按 L0 至 L7 八级真实物理尺比绘制并压印纯中文比例尺，点击任意图板即可开启灯箱并按左右键浏览高清原图。
       </p>
     </aside>
 
@@ -139,7 +143,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
             <p class="world-hero__intro">{{ world.intro }}</p>
             <div class="world-hero__actions">
               <a class="roster-section__more" :href="`#coin-pact`">查看外壳与无字母核蓝图（含七组交互图解） <span aria-hidden="true">↓</span></a>
-              <a class="world-hero__secondary" :href="withBase('/world/starport')">浏览白塔星港建筑图鉴（L0–L4）</a>
+              <a class="world-hero__secondary" :href="withBase('/world/starport')">浏览白塔三地全尺度图鉴（L0–L7）</a>
               <a class="world-hero__secondary" :href="withBase('/world/races')">浏览五大种族与姓氏谱系</a>
               <a class="world-hero__secondary" :href="withBase('/world/cast')">浏览剧情角色与敌方图鉴</a>
             </div>
@@ -275,8 +279,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                   <span>初代三周年铜皮、克露丝二代透波金瓷 OG 壳、分离态凸星榫阳片与凹星卯阴片及波导快抽腰匣，力量归伙伴而负荷归己身。</span>
                 </div>
                 <div class="world-relic-badge">
-                  <b>中列 · 索伦·韦恩「统御外模与伪币」</b>
-                  <span>冷银拼黑曜空腔六角圣匣外模，批量冲压表面光洁纯白六角瓷盖、底层暗藏哑黑六角铁座与四根暗红神经刺针的稳压章。</span>
+                  <b>中列 · 索伦·韦恩「空间固化空腔六角外模」</b>
+                  <span>冷银拼黑曜空腔六角圣匣外模，借六角周期晶格衍生全城空间固化封锁力场与执印院空间阻滞短杖，死盯零号母门裂隙与五长老动向。</span>
                 </div>
                 <div class="world-relic-badge">
                   <b>画面右列 · 德雷克·莫罗「剥夺残环」</b>
@@ -425,8 +429,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           </dl>
 
           <div class="bunny-section-heading">
-            <h2 id="starport-macro">宏观总图与全城动线路由（L0–L1）</h2>
-            <p>自伴星深空星门与三根轨道天梯起，逐级落焦至直径 20 km 的白塔 01 号六扇区双层圆盘巨城总平面、全城交通与第 01 话剧情路由图及穿云大剖面。</p>
+            <h2 id="starport-macro">宏观星海、母域外围节点与全城总图（L0–L3）</h2>
+            <p>自五大种族深空星域、人类母域六星与宜居主星（Ø 12,700 km）起，串联三号船坞工业卫星、Ø 40 km 内环局域跃迁门、40 光年外零号边疆要塞与纷争圈矿带双星，逐级落焦至白塔星城 20 km 六扇区双层圆盘总平面、动线路由与跨海大剖面。</p>
           </div>
           <div class="world-starport-plates">
             <article v-for="plate in world.starport.macroPlates" :key="plate.id" class="world-relic-card world-starport-plate">
@@ -445,8 +449,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
 
           <template v-if="world.starport.aerialPlates.length">
             <div class="bunny-section-heading">
-              <h2 id="starport-aerial">白塔 01 号 · L1 空中俯视广角实景</h2>
-              <p>严格依据 L1 总平面与大剖面结构比例绘制的剧场动画风空中广角实景，呈现六大扇区、外环六柱、深空轨道环与盘底阴影腔体的空间全景。</p>
+              <h2 id="starport-aerial">白塔三地 · 三大据点史诗全景</h2>
+              <p>严格依据三地正交总图与唯一母版工程坐标绘制的硬边动画风大远景全景，直观对照地表首府白塔星城、东海外海 24 km 跨海质量投射轨地面基地，以及 1,600 km 近中轨自由悬停工业船坞型白塔轨道星港。</p>
             </div>
             <div class="world-starport-plates">
               <article v-for="plate in world.starport.aerialPlates" :key="plate.id" class="world-relic-card world-starport-plate">
@@ -465,8 +469,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           </template>
 
           <div class="bunny-section-heading">
-            <h2 id="starport-scales">五级工程比例尺体系（L0 → L4）</h2>
-            <p>全套工程图纸严守单图单一真实物理尺度铁律，杜绝跨数量级拼贴畸变。</p>
+            <h2 id="starport-scales">八级统一工程比例尺体系（L0 → L7）</h2>
+            <p>全套工程图纸与载具道具板严守单图单一真实物理尺度铁律，自千光年星海无缝衔接至单兵掌心道具，杜绝跨数量级拼贴畸变。</p>
           </div>
           <div class="base-body-rules-grid">
             <article v-for="item in world.starport.scaleLadder" :key="item.code" class="base-body-rule-card world-pillar-card">
@@ -477,8 +481,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           </div>
 
           <div class="bunny-section-heading">
-            <h2 id="starport-pillars">外环六柱分工与标准六角升降井模块（L3）</h2>
-            <p>六座 800 m 级六角星港升降井巨柱沿 20 km 圆盘外缘按 60° 均匀分布，构筑上盘与盘底之间的垂向交通与能源大动脉。</p>
+            <h2 id="starport-pillars">外环六井分工与标准六角升降井模块（L5）</h2>
+            <p>六座 800 m 级外环六角主井沿 20 km 圆盘外缘按 60° 均匀分布，统筹城内垂运巨井、大气层穿梭艇起降台与排涝通风主井，构筑上盘与盘底之间的垂向交通大动脉。</p>
           </div>
           <div class="world-three-grid">
             <article v-for="pillar in world.starport.pillars" :key="pillar.code" class="base-body-rule-card world-pillar-card">
@@ -503,8 +507,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           </div>
 
           <div class="bunny-section-heading">
-            <h2 id="starport-zones">七大核心城区建筑与实景档案（00 中枢 + 1–6 区）</h2>
-            <p>按中枢轴线与顺时针六大扇区展开，呈现各区因地制宜的 L2 宏观工程结构、L3 百米地标桥梁图、L4 人体尺度施工图及上盘与盘底第一人称实景视角。</p>
+            <h2 id="starport-zones">白塔星城七大核心城区建筑与实景档案（00 中枢 + 1–6 区）</h2>
+            <p>按 00 号白塔主塔与顺时针六大扇区展开，呈现各区因地制宜的 L4 扇区工程总图、L5 街区与干坞总图、L6 真人体尺度施工图及上盘与盘底第一人称实景视角。</p>
           </div>
 
           <section v-for="zone in world.starport.zones" :key="zone.id" :id="zone.id" class="world-race-detail world-starport-zone">
@@ -566,6 +570,119 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                   :group="`starport-${zone.id}-pov`"
                 />
               </div>
+            </div>
+          </section>
+
+          <section v-if="world.starport.groundBase" id="starport-ground-base" class="world-race-detail world-starport-zone">
+            <div class="bunny-section-heading">
+              <h2>{{ world.starport.groundBase.title }}</h2>
+              <p>{{ world.starport.groundBase.intro }}</p>
+            </div>
+            <dl v-if="world.starport.groundBase.facts.length" class="world-starport-facts">
+              <div v-for="fact in world.starport.groundBase.facts" :key="fact.term" class="world-starport-fact">
+                <dt>{{ fact.term }}</dt>
+                <dd>{{ fact.value }}<small v-if="fact.note">{{ fact.note }}</small></dd>
+              </div>
+            </dl>
+            <div class="world-starport-plates">
+              <article v-for="bp in world.starport.groundBase.blueprints" :key="bp.id" class="world-relic-card world-starport-plate">
+                <div class="world-relic-card__head">
+                  <span class="world-pillar-card__code">{{ bp.level }}</span>
+                  <h3>{{ bp.caption }}</h3>
+                </div>
+                <WorldImage
+                  :id="bp.id"
+                  :caption="bp.caption"
+                  :detail="bp.detail"
+                  group="white-tower-ground-base-bp"
+                />
+              </article>
+            </div>
+            <div v-if="world.starport.groundBase.povPlates.length" class="world-starport-pov">
+              <div class="world-cast-expressions__head">
+                <div>
+                  <span class="world-pillar-card__code">GROUND BASE POV · ANIME STILLS</span>
+                  <h3>白塔轨道地面基地 · 第一人称关键实景视角</h3>
+                </div>
+                <p>涵盖 100 km 跨海磁浮桥抵岛、A 区南翼灰区货运夜场双铅封走私，以及 C 区 24 km 超导质量投射轨发射大厅发车全流程。</p>
+              </div>
+              <div class="world-starport-pov__grid">
+                <WorldImage
+                  v-for="pov in world.starport.groundBase.povPlates"
+                  :key="pov.id"
+                  :id="pov.id"
+                  :caption="pov.caption"
+                  :detail="pov.detail"
+                  group="white-tower-ground-base-pov"
+                />
+              </div>
+            </div>
+          </section>
+
+          <section v-if="world.starport.orbitalStarport" id="starport-orbital-port" class="world-race-detail world-starport-zone">
+            <div class="bunny-section-heading">
+              <h2>{{ world.starport.orbitalStarport.title }}</h2>
+              <p>{{ world.starport.orbitalStarport.intro }}</p>
+            </div>
+            <dl v-if="world.starport.orbitalStarport.facts.length" class="world-starport-facts">
+              <div v-for="fact in world.starport.orbitalStarport.facts" :key="fact.term" class="world-starport-fact">
+                <dt>{{ fact.term }}</dt>
+                <dd>{{ fact.value }}<small v-if="fact.note">{{ fact.note }}</small></dd>
+              </div>
+            </dl>
+            <div class="world-starport-plates">
+              <article v-for="bp in world.starport.orbitalStarport.blueprints" :key="bp.id" class="world-relic-card world-starport-plate">
+                <div class="world-relic-card__head">
+                  <span class="world-pillar-card__code">{{ bp.level }}</span>
+                  <h3>{{ bp.caption }}</h3>
+                </div>
+                <WorldImage
+                  :id="bp.id"
+                  :caption="bp.caption"
+                  :detail="bp.detail"
+                  group="white-tower-orbital-port-bp"
+                />
+              </article>
+            </div>
+            <div v-if="world.starport.orbitalStarport.povPlates.length" class="world-starport-pov">
+              <div class="world-cast-expressions__head">
+                <div>
+                  <span class="world-pillar-card__code">ORBITAL STARPORT POV · ANIME STILLS</span>
+                  <h3>白塔轨道星港 · 第一人称舱内与泊位实景视角</h3>
+                </div>
+                <p>从 1.00 G 封闭装甲奥尼尔居住筒内壁廊道、中轴零重调度大厅，到腹侧自由船台探险泊位与背侧重装甲军港眺望 Ø 40 km 内环局域跃迁门。</p>
+              </div>
+              <div class="world-starport-pov__grid">
+                <WorldImage
+                  v-for="pov in world.starport.orbitalStarport.povPlates"
+                  :key="pov.id"
+                  :id="pov.id"
+                  :caption="pov.caption"
+                  :detail="pov.detail"
+                  group="white-tower-orbital-port-pov"
+                />
+              </div>
+            </div>
+          </section>
+
+          <section v-if="world.starport.l7Assets" id="starport-l7-assets" class="world-race-detail world-starport-zone">
+            <div class="bunny-section-heading">
+              <h2>{{ world.starport.l7Assets.title }}</h2>
+              <p>{{ world.starport.l7Assets.intro }}</p>
+            </div>
+            <div class="world-starport-plates">
+              <article v-for="plate in world.starport.l7Assets.plates" :key="plate.id" class="world-relic-card world-starport-plate">
+                <div class="world-relic-card__head">
+                  <span class="world-pillar-card__code">{{ plate.level }}</span>
+                  <h3>{{ plate.caption }}</h3>
+                </div>
+                <WorldImage
+                  :id="plate.id"
+                  :caption="plate.caption"
+                  :detail="plate.detail"
+                  group="white-tower-l7-assets"
+                />
+              </article>
             </div>
           </section>
         </div>

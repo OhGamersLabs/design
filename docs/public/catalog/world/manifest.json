@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "星环纪元核心信物设定",
   "status": "local-review",
-  "asset_count": 87,
+  "asset_count": 136,
   "assets": [
     {
       "id": "acting-cross-d01-appetite-latest",
@@ -1094,19 +1094,387 @@
       "original": {
         "path": "/media/world/wt-aerial-plate-panorama-latest.png",
         "mime_type": "image/png",
-        "width": 3520,
-        "height": 2352,
-        "bytes": 16238462,
-        "sha256": "949701e2a2a3ddc25747dadfe78b42e86790c9aed384fe812ca94349d01b9ee5",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2591904,
+        "sha256": "0b6c62e3eb846351773409da96fce47085483a62e6c35c479a04e81b08a758bb",
         "alpha": false
       },
       "web": {
         "path": "/characters/world/wt-aerial-plate-panorama-latest.webp",
         "mime_type": "image/webp",
-        "width": 2048,
-        "height": 1368,
-        "bytes": 4654836,
-        "sha256": "b671ead9e33e575a28979553178b215b96f7454775b72cbab9b77ef90080403e",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2278178,
+        "sha256": "70776f6bf096615a2d474b0c461ce921e2b824d110efb0ac1224c85babe7dd91",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-checkpoint-freight-latest",
+      "character": "world",
+      "title": "wt-base-checkpoint-freight-latest",
+      "original": {
+        "path": "/media/world/wt-base-checkpoint-freight-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3108195,
+        "sha256": "38e013b1c0370d537ef238218ba85444984e7b3ceb1ff4a79e8701572054c21f",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-checkpoint-freight-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2437540,
+        "sha256": "6d69fd9c1ffbdf0db861b39094f9a48744b19722ab738833239a5610942a39c0",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-enforcer-screening-latest",
+      "character": "world",
+      "title": "wt-base-enforcer-screening-latest",
+      "original": {
+        "path": "/media/world/wt-base-enforcer-screening-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3170588,
+        "sha256": "9f6d10ff3cff25d0c8d87fb2da6a8fa883033f0fe2bc2874e5303ff976ac014e",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-enforcer-screening-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2360030,
+        "sha256": "89f3dda6d3e656b25d6e9db844976f3f2cf2517f2edfe6a660fd68a362068e19",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-master-massdriver-latest",
+      "character": "world",
+      "title": "wt-base-master-massdriver-latest",
+      "original": {
+        "path": "/media/world/wt-base-master-massdriver-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2712999,
+        "sha256": "921a3dad72f9b7989a10e0074dbcd4871cdd2ac92ba2404c3359788dc8c0a713",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-master-massdriver-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2137622,
+        "sha256": "4039d09905ea54eb0da1c5a7c3389c01cf928dda3c9402ce28a484ebaf46590f",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-shuttle-launch-bay-latest",
+      "character": "world",
+      "title": "wt-base-shuttle-launch-bay-latest",
+      "original": {
+        "path": "/media/world/wt-base-shuttle-launch-bay-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2077526,
+        "sha256": "b3e456444e742b0396310b4643d4b23f56ecaf8def6fecc317693d56445e55da",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-shuttle-launch-bay-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1639348,
+        "sha256": "b9840ded64a742a3fccfd4efa9ab2c1e472aa7df39d5875dd8bfaee469d3f1a3",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-zone-a-sea-corridor-latest",
+      "character": "world",
+      "title": "wt-base-zone-a-sea-corridor-latest",
+      "original": {
+        "path": "/media/world/wt-base-zone-a-sea-corridor-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2698173,
+        "sha256": "5fc2bdaa7d4616bf753bb46c881540179a40a0c0d9e38ea52cefefced3a53ebd",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-zone-a-sea-corridor-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2175896,
+        "sha256": "c308e8b206d6b4134b3bf928fe2974272e28e55beeb7e638fa4740eaffa2cf15",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-zone-b-power-hangars-latest",
+      "character": "world",
+      "title": "wt-base-zone-b-power-hangars-latest",
+      "original": {
+        "path": "/media/world/wt-base-zone-b-power-hangars-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2813837,
+        "sha256": "af787736d9e9ec74b5b328c56a31656d42f5e6def9d1211f47a21388d77361af",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-zone-b-power-hangars-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2232744,
+        "sha256": "aa042cd17e67bb4ae5d430e0cb33dd0fa5bf07b4ab651cc72676fc3710bc0437",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-base-zone-c-massdriver-launch-latest",
+      "character": "world",
+      "title": "wt-base-zone-c-massdriver-launch-latest",
+      "original": {
+        "path": "/media/world/wt-base-zone-c-massdriver-launch-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2643542,
+        "sha256": "c1434a67e2afe2a68c4d78e3793991b1dcf184c559ff4bd2f76c07564d6ce84d",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-base-zone-c-massdriver-launch-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2028606,
+        "sha256": "308a0b998b68ab1c983d19ba125230b3b2daad5efe634a81febe310280c4a98a",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-cast-five-elders-enforcer-latest",
+      "character": "world",
+      "title": "wt-cast-five-elders-enforcer-latest",
+      "original": {
+        "path": "/media/world/wt-cast-five-elders-enforcer-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1554418,
+        "sha256": "fd5306199c579e0e58844e1e3e22f972c57117655b87c97e81d889431c4f2b0e",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-cast-five-elders-enforcer-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1162396,
+        "sha256": "e5fbd12a6b2f8413fec42496533550610946646540c6d3fdd3c941ec041ab054",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-cast-foster-mother-latest",
+      "character": "world",
+      "title": "wt-cast-foster-mother-latest",
+      "original": {
+        "path": "/media/world/wt-cast-foster-mother-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1940666,
+        "sha256": "dac6048efb252e063974d4a67ce54a8804a90736adc3ef207eb94c9512a80f15",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-cast-foster-mother-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1439250,
+        "sha256": "26baeb0bb23bd5bd7e6339505c672ddc0c4200ac94d96887431d1d32f7495e49",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-cast-guild-noodle-boss-latest",
+      "character": "world",
+      "title": "wt-cast-guild-noodle-boss-latest",
+      "original": {
+        "path": "/media/world/wt-cast-guild-noodle-boss-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2016901,
+        "sha256": "09e8b8abeb5281d6c1c51d2612a82968c566b17925206aef15cebdffce93060b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-cast-guild-noodle-boss-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1516876,
+        "sha256": "d1247c80c4c22368da5165d101764e0c767d12d715b48a9b584fa6649654fb2b",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-cast-old-flynn-latest",
+      "character": "world",
+      "title": "wt-cast-old-flynn-latest",
+      "original": {
+        "path": "/media/world/wt-cast-old-flynn-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1729012,
+        "sha256": "a7a492c69e018bca459ba190f7b9e8242d8c658f5d4f9662df8c3df15ed639c4",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-cast-old-flynn-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1264294,
+        "sha256": "c63be533d68ef610245fbca1d97765d4c54d53662416e0daff6c2121fdd6836d",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-city-foster-mom-yard-latest",
+      "character": "world",
+      "title": "wt-city-foster-mom-yard-latest",
+      "original": {
+        "path": "/media/world/wt-city-foster-mom-yard-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2538352,
+        "sha256": "26e5ccc1e672d3ca2ba3481c2e4c15f880582b7b082974399a56a99fca9d3556",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-city-foster-mom-yard-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1954086,
+        "sha256": "e250b694c1de10711e7da7c6f0048bf02da270bae4bbade011c089c868e3e908",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-city-guihang-bridge-latest",
+      "character": "world",
+      "title": "wt-city-guihang-bridge-latest",
+      "original": {
+        "path": "/media/world/wt-city-guihang-bridge-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2394678,
+        "sha256": "383220b8f7ec08173aea7f94ac97418fd3a7130813ec44ebf1479eece41b8616",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-city-guihang-bridge-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1840168,
+        "sha256": "26e8df3c7630635416f800a1bb1c22c2326db32f672765fc03d9e1425e54c622",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-city-guihang-drydock-latest",
+      "character": "world",
+      "title": "wt-city-guihang-drydock-latest",
+      "original": {
+        "path": "/media/world/wt-city-guihang-drydock-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2573475,
+        "sha256": "e302ccccc4a464d9f9b0dfb2993db7f39778aa75be466158c1c3dec92aa18db1",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-city-guihang-drydock-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2014286,
+        "sha256": "e72e605367a8165c956c09f7079ce38fe14de147cb2ad63c7cfff6e68dcceb67",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-hero-ground-base-latest",
+      "character": "world",
+      "title": "wt-hero-ground-base-latest",
+      "original": {
+        "path": "/media/world/wt-hero-ground-base-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2842467,
+        "sha256": "c4ca9b00d0dce5804ba37af9fdb92295e9dd43bdee5bbf162d9bcc78bb357852",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-hero-ground-base-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2261506,
+        "sha256": "9c67516ab5b2341549d72f097cd92e302cbeb867ac9419fca32c361e8f979d0b",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-hero-orbital-starport-latest",
+      "character": "world",
+      "title": "wt-hero-orbital-starport-latest",
+      "original": {
+        "path": "/media/world/wt-hero-orbital-starport-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2609913,
+        "sha256": "8a8cf9d05c55014198bb9a87483465f690295e1b4316aa130fd5362ed2919254",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-hero-orbital-starport-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2069356,
+        "sha256": "e4b557acaaae53f493d76894c27d80a068fdbfdb1f859bd6fba60892e93d77f6",
         "alpha": false
       }
     },
@@ -1119,8 +1487,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 1916191,
-        "sha256": "d6279098ee96398cacf9a752a4dc478b64e11da26f6bdd987a6c359d076d8662",
+        "bytes": 1646664,
+        "sha256": "d6781436534a3388690e4d3f982b21b9b3495dfff8f17799a4a005b041aa2a6c",
         "alpha": false
       },
       "web": {
@@ -1128,8 +1496,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1527088,
-        "sha256": "7977b70469b356a42625eeeccc90da729da3803e8cc0640abc006016c1dde6f1",
+        "bytes": 1359888,
+        "sha256": "e44f2a3235ce3cb00638f8d67af6d4079542d4097f6e32ae74b15f807926dbe9",
         "alpha": false
       }
     },
@@ -1142,8 +1510,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 3371444,
-        "sha256": "e7f6e73bee87f9e09c2aec3267c6083ae4b4f4035bfd22ef09f63fae1cdd574c",
+        "bytes": 3026349,
+        "sha256": "588aa7f28cb9da0569ae86644fa0249a5571014dd031e07255a5621ca76ca5a8",
         "alpha": false
       },
       "web": {
@@ -1151,8 +1519,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2602328,
-        "sha256": "d7863d9c73bd7eeb37001018151a4fad0602281da4d23cb05acfdf1cbb70ee17",
+        "bytes": 2319380,
+        "sha256": "41a551150baac1b5b577ce01d8d71ba515b5eb4ba9b9fddd03bdc59a1f8d7577",
         "alpha": false
       }
     },
@@ -1165,8 +1533,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 3571846,
-        "sha256": "0cd48567c45fa037d75e6b139bb31f6ee6fe8bce8d070aa5723a6e840c06c63f",
+        "bytes": 3167228,
+        "sha256": "b8a026a2568feac670c0601de481a74451ba951c5c3e87e918b32ae66be0402d",
         "alpha": false
       },
       "web": {
@@ -1174,8 +1542,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2764098,
-        "sha256": "d52fa027ba3213e12b2ac1026febe0f62a3fc67ed5d03e72dcc5b6ea23007b1f",
+        "bytes": 2450158,
+        "sha256": "56913814564366248287ab31dd5c48a1262c1797d7518ce86f8a797a71658bee",
         "alpha": false
       }
     },
@@ -1188,8 +1556,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2562737,
-        "sha256": "c36597eae86520235b8475a771e249eb56d559b7c4e58b2b2b5c8371f9eb5d95",
+        "bytes": 2185977,
+        "sha256": "d7267143a8950bf54296b0c917f7cafa78cd47899b3c22d0b47fb4730162748a",
         "alpha": false
       },
       "web": {
@@ -1197,8 +1565,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2008130,
-        "sha256": "1e9762f020d99b8f4cb5ce4c035c8ebcd9078ce4450e9090148b071e16378de9",
+        "bytes": 1756916,
+        "sha256": "baf2c0542cc610644b4dd8207c312cf4b222005d9fef6798e2351ee5b845360a",
         "alpha": false
       }
     },
@@ -1211,8 +1579,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2484412,
-        "sha256": "9690f64bc459b47189e016b2160b378ba62ebd500d84c76ea34edc7dc4eb7cb2",
+        "bytes": 2322196,
+        "sha256": "160f259e01de7e1c9d1e86ed9d26a0811755166b4f187ad2a872c286462d019b",
         "alpha": false
       },
       "web": {
@@ -1220,8 +1588,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1894602,
-        "sha256": "d7a06c520ea486bc1b77588cfea159d4c124be1bf9bcf5ea08f730886dafa642",
+        "bytes": 1819338,
+        "sha256": "8e94ababff0b075bca60963abd8371bb6c86409ed57ec30fb34c008713df4798",
         "alpha": false
       }
     },
@@ -1234,8 +1602,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2493107,
-        "sha256": "bd4d15158037a4954634484fe67e58df650621c86a3d5cb7c8392fd99eb8e58c",
+        "bytes": 2491764,
+        "sha256": "8189e8e6dedd2bf6607522b2f70df994982223d61aba2f685be8fddc8b6db1d4",
         "alpha": false
       },
       "web": {
@@ -1243,8 +1611,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1947274,
-        "sha256": "6832f18864c7a4496fa5a1d82e859e05cb42d11618b3811a6a8f1649ccdac507",
+        "bytes": 1944948,
+        "sha256": "ebfe84335143079329f624c6c79131b1b8a7d4e559ab145bb21987202e9a0ff3",
         "alpha": false
       }
     },
@@ -1257,8 +1625,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2547712,
-        "sha256": "5f2c76b222fdb85f5a9f11f9ef2eec2d0a6d3d8f0c36ae7268191d82f70d51be",
+        "bytes": 2472653,
+        "sha256": "7ae51a49ba01271d9b27a1c2aba0a0b054a7b26e46f7cdb3bac15cca7019b128",
         "alpha": false
       },
       "web": {
@@ -1266,8 +1634,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2037974,
-        "sha256": "ef775cba978981eb7f079901e017ea02b643d6a5708398ea620605edfafa554a",
+        "bytes": 1993084,
+        "sha256": "24d6ccf735e1ec76df4a655fea0aa194b299ce67bda8c7d2f740ca86b14115e4",
         "alpha": false
       }
     },
@@ -1280,8 +1648,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2606970,
-        "sha256": "9bd5341dfbeb1a3738420b3615b8725fb91475503849d5e0a30b65537aca5e2b",
+        "bytes": 2606929,
+        "sha256": "620a58eaab6e031783a56cf5ae94b62c3303c3564f878952ae74d0de70607796",
         "alpha": false
       },
       "web": {
@@ -1289,8 +1657,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1995394,
-        "sha256": "3d8a360c076f0f6c9afe09c33ebd1c421b49f286e26ec7381fe730b89a4111be",
+        "bytes": 1994662,
+        "sha256": "b0dc35c831af8ee9b102d41cba560037c254f1d20b1979dec0a34122d2c76048",
         "alpha": false
       }
     },
@@ -1303,8 +1671,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2849772,
-        "sha256": "5f600111ba1613d981b241b4346fa671885c7e7b12016f19239c198f01cf62f8",
+        "bytes": 2847206,
+        "sha256": "559025fbcdeb3e2412ea4fcc509369704b831b7d037a1c13ba091a0d0a49d3cf",
         "alpha": false
       },
       "web": {
@@ -1312,8 +1680,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2233420,
-        "sha256": "01a6dfe6cd0546d8e51b3019ac111f4615edaaa0bd8fbbb2b2ef593db8920eb6",
+        "bytes": 2229428,
+        "sha256": "e27cec9c851e0fc987d174e3e4806fe42c4adfaaa4d13487432fde386dde4508",
         "alpha": false
       }
     },
@@ -1326,8 +1694,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2789968,
-        "sha256": "a7caa6a0e2f3b602911ee04bada1a72b261360aa5fa48cff6637c50d34174d14",
+        "bytes": 2789797,
+        "sha256": "6f9379971cb57a291cd65a6a4ec41ff85341f9d7e9f78b5256d21d0dc5861ed3",
         "alpha": false
       },
       "web": {
@@ -1335,8 +1703,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2097164,
-        "sha256": "06e0220bbd4ad8ffe0baf29bbcabbbb324143858b75a4ffe7df589ed47f9598e",
+        "bytes": 2094766,
+        "sha256": "f381ef67303b88138825b4b917eb9ef2815445753900506db38c2804668f52aa",
         "alpha": false
       }
     },
@@ -1349,8 +1717,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2632280,
-        "sha256": "4b52c7c7da85c0284e78b170ac473c7b317384bd2979f3aadc30a7991ca68dd4",
+        "bytes": 2632718,
+        "sha256": "3313605665abd9b2a504c2e16a7d3e18d5ee4c8236bd83af22e3cd2c9d8371c4",
         "alpha": false
       },
       "web": {
@@ -1358,8 +1726,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1807198,
-        "sha256": "fbc862fcd8800271c4cdccdd2efb6a45fc57f06f7e1b20ae47396ad4f62ee140",
+        "bytes": 1807098,
+        "sha256": "b05d98e84dec1fe8f07a3562ff9c4b2379341dd263c411b8e60bf96cd38fafc1",
         "alpha": false
       }
     },
@@ -1372,8 +1740,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2073718,
-        "sha256": "3ae6d5a9369a9542a6c19b0c89c452c3543d3bd0e4c0fb0353317e53d74471af",
+        "bytes": 2070384,
+        "sha256": "60245a873fa9806e7766eefb1d64081bd3f83d98e3c2b628a4a49fd935308946",
         "alpha": false
       },
       "web": {
@@ -1381,8 +1749,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1501900,
-        "sha256": "07ff6b2ac94859bd2a4434bb9c6033c3c76daec7c44b5b6955c215f88a2def9e",
+        "bytes": 1498138,
+        "sha256": "e28b75158e09d1dc1b29d311a75e372cabf8b3ab1f9ed3cdde76279739b680cf",
         "alpha": false
       }
     },
@@ -1395,8 +1763,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2059620,
-        "sha256": "ed5cc11fe15221baae1d33d5bec3171c8f8ca81b35e5883382a7b3fc2a84850f",
+        "bytes": 2060229,
+        "sha256": "f9e13d6534de5990dd8d17fba07b9f0973e0a804d04ca473762a68904c5418af",
         "alpha": false
       },
       "web": {
@@ -1404,8 +1772,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1550664,
-        "sha256": "22c2a76b3ab6bd72ff1943b89adc93a06e26a252ce13e027c901dfa17eb053c7",
+        "bytes": 1549704,
+        "sha256": "5d1051273f6a9014c10365b6ee0a57daadd3189c92271913a8f4cf79a23a28ee",
         "alpha": false
       }
     },
@@ -1418,8 +1786,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2639019,
-        "sha256": "63618012df497c91c4ea636e4691c60ce88cd94dc75b14abe851415410859fc7",
+        "bytes": 2637823,
+        "sha256": "0f71e5f5b988b56dadf901cf15fbc5b79e40e24e2a97e03d38169a629a1fc7c4",
         "alpha": false
       },
       "web": {
@@ -1427,8 +1795,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2109402,
-        "sha256": "d967440081cc9a63f6dda0f354d2a039b236a276eb5c836207db1e4b09d43c7b",
+        "bytes": 2106720,
+        "sha256": "b3036abead95b4a82a0267dc1853e2e9d23771d444092beaf925d9e5f7661fed",
         "alpha": false
       }
     },
@@ -1441,8 +1809,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2833716,
-        "sha256": "eb81967c42e39b185fd1b3a6cade1da933081fabf7140b89f0192d5d4a0ab8cb",
+        "bytes": 2829357,
+        "sha256": "b333818c434d87330eeef0e767106c8413316124d430bbc73f775b8215ab06a8",
         "alpha": false
       },
       "web": {
@@ -1450,8 +1818,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2102176,
-        "sha256": "e4196c6060c0367e6167c33285f1d93e82c81b1006a50207224281a41d75f833",
+        "bytes": 2097916,
+        "sha256": "f78987576f2d15bc7cc804cac1a96e19b7a1e10d6f9bc607049b8f82d7f8244a",
         "alpha": false
       }
     },
@@ -1464,8 +1832,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2576464,
-        "sha256": "ee60748ff42d0038c8477c6bbe0e31b49f087dbe085b226b04eae2a9d9981a2b",
+        "bytes": 2576394,
+        "sha256": "844009d106d04dfe6aa2a0cd844fc67d4aa738bf9b0a9c40d56e19247b504672",
         "alpha": false
       },
       "web": {
@@ -1473,8 +1841,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1963748,
-        "sha256": "f89637a08a0f0b79466c9d00c8fc655e63adea0324853a4ff63dd7505ae2e1a0",
+        "bytes": 1963546,
+        "sha256": "ebc7752aea145075ca35f3ab55df33fab111e044f86d4d693d28aa56b2d3e766",
         "alpha": false
       }
     },
@@ -1487,8 +1855,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2266027,
-        "sha256": "6b3ace2a773a2c0d2f05dea3ebc7f9a60e160e264fc3a9c7930e5d20aad1ed91",
+        "bytes": 2258199,
+        "sha256": "714aebaff9f6b93657fc8de5cdba95e98fcc709670bb432cddd920c66bdeadd1",
         "alpha": false
       },
       "web": {
@@ -1496,8 +1864,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1784304,
-        "sha256": "b0d5def4e82c55857aaa7b15272e5597da88141643d8406a1dc4d04b597846ce",
+        "bytes": 1777272,
+        "sha256": "148b33450e2c0cdcba4fa456c02f6b3db48559a8bd9568805cde1c0250b53891",
         "alpha": false
       }
     },
@@ -1510,8 +1878,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2560607,
-        "sha256": "4dd25aa342da771e245de0dbb57ddce5c03be37f0d00c0d533040d3d221d29a5",
+        "bytes": 2560705,
+        "sha256": "845311d3e63ba9e6a0e3096bbb7e0b1be7f7387d641b4f7051491c4d6cdcbe18",
         "alpha": false
       },
       "web": {
@@ -1519,8 +1887,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1904234,
-        "sha256": "61a71c53abf92923fe02c128145879854b8186ace2c1221932198ed1e8926116",
+        "bytes": 1902964,
+        "sha256": "c53ff69d5e7697e4f71acdabcd2803c72f68821ff3f23f1954f606f259457ac5",
         "alpha": false
       }
     },
@@ -1533,8 +1901,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2531530,
-        "sha256": "1b20e474c6e0b5a703409b1eb770027deb3c8290f1c669504731299233d22a5b",
+        "bytes": 2533189,
+        "sha256": "c63d683bb165034689cd45f56706c289dbe24f820de08973b244fa746ee765ef",
         "alpha": false
       },
       "web": {
@@ -1542,8 +1910,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1904132,
-        "sha256": "5459ccc87ce210215f40e4cb905dea05abdd14ee28100dfcb9065e063160acac",
+        "bytes": 1904772,
+        "sha256": "ba15d0061c6715a9d0993d1325a0e509313614811ef7cdfaccdfa21c4e215947",
         "alpha": false
       }
     },
@@ -1556,8 +1924,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2816677,
-        "sha256": "d138541b0f33c40a34553a11fcb76ad7202f30eac261cf074b298222e1f66eb3",
+        "bytes": 2805730,
+        "sha256": "9a33e6ee8bbfc3c919a53ba1dc9948a85c142aecea34770223fcfdb3c19caf93",
         "alpha": false
       },
       "web": {
@@ -1565,8 +1933,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 2093948,
-        "sha256": "be24c60bf8ab14d5fecd180a13de15f09a81f7d56add732679c4cd5fea673a34",
+        "bytes": 2070252,
+        "sha256": "1fb566aebad2a7709b3bf9c6c310e73c193f2043dc995e170076aa9421abb300",
         "alpha": false
       }
     },
@@ -1579,8 +1947,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2642568,
-        "sha256": "638074b98ab5ce0548330de0415bb0e1b3c2caf719f9893089b6178c633b0c93",
+        "bytes": 2641589,
+        "sha256": "5c3267989f960604f6efed44939fea61b2f1e422d8be9ee59dfb69e7ecfaec4b",
         "alpha": false
       },
       "web": {
@@ -1588,8 +1956,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1993714,
-        "sha256": "e372c4f7fb91827d8044d82b29d96732ac5dbbc34161231264c79186b2414bb8",
+        "bytes": 1991656,
+        "sha256": "ed572b611599fae06c161fbb6dfce6edcfdfeb151d523c6c002596446dfd3982",
         "alpha": false
       }
     },
@@ -1602,8 +1970,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2370426,
-        "sha256": "da839f66ad0ac2abfb3712407701d6aae32cd0695e69b47ed94708a3b05022dd",
+        "bytes": 2204436,
+        "sha256": "8481796a6edcdac5ab979db9767291fc9545ad5cb27c4e22e670c228c076fbf8",
         "alpha": false
       },
       "web": {
@@ -1611,8 +1979,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1817860,
-        "sha256": "db81f3c52c28665341b1edf98f06b9c1a4b8e3205bc89dc97ccf666cc4370efe",
+        "bytes": 1707216,
+        "sha256": "89e3aeee751c828dbfa001b07126c8038294dd52908c39bb8568006fa2f7e148",
         "alpha": false
       }
     },
@@ -1625,8 +1993,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2465617,
-        "sha256": "b015ea74a3d30985613f5dede311e5676aa389b4c86398e2077cb63cb872110a",
+        "bytes": 2463307,
+        "sha256": "d46c1e7754f817153620bcfaa27417496391d84f6726727a408713d6a8c30ebd",
         "alpha": false
       },
       "web": {
@@ -1634,8 +2002,8 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1871006,
-        "sha256": "e43e6f60b558549fc796c7e3934982415148a38272b460469776e27eacb0fc3b",
+        "bytes": 1867830,
+        "sha256": "3a0cc60252ce67cedf7c3c4feb54863a47b392f881c9963aa021dfe6ec3916dd",
         "alpha": false
       }
     },
@@ -1648,8 +2016,8 @@
         "mime_type": "image/png",
         "width": 1536,
         "height": 1024,
-        "bytes": 2246802,
-        "sha256": "0071ea078e8fd22fb4c3f3e3707c4cfda66d70016e727f0a819e1386691124c6",
+        "bytes": 2030482,
+        "sha256": "91de7e8df8a551be867c7bcd5ef448c0845dd45a7f421097ca1efb9765737941",
         "alpha": false
       },
       "web": {
@@ -1657,8 +2025,376 @@
         "mime_type": "image/webp",
         "width": 1536,
         "height": 1024,
-        "bytes": 1584176,
-        "sha256": "367a4396ae178c90f585d400397a41a88ada86bbd33f27e88040a53ed188fac0",
+        "bytes": 1439062,
+        "sha256": "e2bff5619c438c5b2336c1355eeb7182440b15489694a266d924ba5e3bdc086b",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-three-view-master-latest",
+      "character": "world",
+      "title": "wt-port-three-view-master-latest",
+      "original": {
+        "path": "/media/world/wt-port-three-view-master-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1275056,
+        "sha256": "a05848d01c9b35e33d31028479e988789826f1e9ff39768593c764b3c0f8e534",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-three-view-master-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 990560,
+        "sha256": "81fe7256286a0a8fc1f6241395d9aa01b1e649c227df48085efd61f9f6509b8b",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-z02-oneill-concourse-latest",
+      "character": "world",
+      "title": "wt-port-z02-oneill-concourse-latest",
+      "original": {
+        "path": "/media/world/wt-port-z02-oneill-concourse-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2874155,
+        "sha256": "db4282ff0a422303bdc8861a332496a28559da20b582cdbe0f5ef9048ff8d5fe",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-z02-oneill-concourse-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2292470,
+        "sha256": "c2c815189db9558dc36388a5a3e1b67c4a21cfd0326d066da0adad0f13668ea8",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-z03-military-dock-latest",
+      "character": "world",
+      "title": "wt-port-z03-military-dock-latest",
+      "original": {
+        "path": "/media/world/wt-port-z03-military-dock-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1166349,
+        "sha256": "d69bc8c9b113fb232fb8919e41da5004d1e6c0ee59e6e83c2d5edd017c40c59b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-z03-military-dock-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 879270,
+        "sha256": "8a0e0a86d0e1204b5669b28de4c13e4bb2e99a1233d15fcd77a98999dcbc3273",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-z03-military-keyroom-latest",
+      "character": "world",
+      "title": "wt-port-z03-military-keyroom-latest",
+      "original": {
+        "path": "/media/world/wt-port-z03-military-keyroom-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1950226,
+        "sha256": "e87c2e43c90316599c9184b8c28aac4fa6763aee218a86ff19b24185f73ca0d3",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-z03-military-keyroom-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1556408,
+        "sha256": "6038598ebe7fb4814c06f1b905e0ef9c1149de1d65893f63af6dcfabfe4c5b66",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-z05-drifting-anchor-latest",
+      "character": "world",
+      "title": "wt-port-z05-drifting-anchor-latest",
+      "original": {
+        "path": "/media/world/wt-port-z05-drifting-anchor-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2630044,
+        "sha256": "b57dd6f493d5e49f98d77ddbff75e8e35611eb8c90afe515189153722437d37b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-z05-drifting-anchor-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2122666,
+        "sha256": "ed944473ae8ec2911e31136f79a30dfb4eb7cd27c5e34b503117717435294328",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-z05-freeport-piers-latest",
+      "character": "world",
+      "title": "wt-port-z05-freeport-piers-latest",
+      "original": {
+        "path": "/media/world/wt-port-z05-freeport-piers-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2118761,
+        "sha256": "578ea3299861e1241d1d0793eaafffc648ae82f77a55bbe93a701770602c6b5d",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-z05-freeport-piers-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1714348,
+        "sha256": "a4c606847993e0992d20bb52eb2aa47aafde6fbbba91fcad9d4d9a430ac029b5",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-port-z05-freeport-tail-latest",
+      "character": "world",
+      "title": "wt-port-z05-freeport-tail-latest",
+      "original": {
+        "path": "/media/world/wt-port-z05-freeport-tail-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1983824,
+        "sha256": "744d48475ddcda4a116472968bc7af506be902d38e3e8d30a5ab1152a14fd3e8",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-port-z05-freeport-tail-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1592280,
+        "sha256": "f778e884b61902724af75b7dac1e5717c1ec637a8c81e9064b2d7afbd7fff729",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-base-gray-freight-night-latest",
+      "character": "world",
+      "title": "wt-pov-base-gray-freight-night-latest",
+      "original": {
+        "path": "/media/world/wt-pov-base-gray-freight-night-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2861035,
+        "sha256": "f4f013ba42c0882efc7b2b5f2b920b3137b70bae9612cafc36bd18f5a7b0d7bb",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-base-gray-freight-night-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2256790,
+        "sha256": "d0c5c48700ba7cfd4a3513b9283a81d27429b1ae7faa78a88bd6ec07385c6dd8",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-foster-mom-yard-latest",
+      "character": "world",
+      "title": "wt-pov-foster-mom-yard-latest",
+      "original": {
+        "path": "/media/world/wt-pov-foster-mom-yard-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3160367,
+        "sha256": "78ff902956c07fcdd2602e4ba4e07f9843c6249ad1e036e2955d8eedaa86a280",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-foster-mom-yard-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2614876,
+        "sha256": "7f959e177314e9c51619c58b23974261acdefc5ef8a4cec392cbe5922c457258",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-guihang-drydock-latest",
+      "character": "world",
+      "title": "wt-pov-guihang-drydock-latest",
+      "original": {
+        "path": "/media/world/wt-pov-guihang-drydock-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2571632,
+        "sha256": "4778277791fe8ddc44821bacce9a1eb5de6cbfc05d5b675063602096ce51c005",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-guihang-drydock-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2103314,
+        "sha256": "2c779512453aed7b712c8cc90f2dfdfe36cbe199f4414c478745805378d9310e",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-maglev-bridge-approach-latest",
+      "character": "world",
+      "title": "wt-pov-maglev-bridge-approach-latest",
+      "original": {
+        "path": "/media/world/wt-pov-maglev-bridge-approach-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2854159,
+        "sha256": "059b4db5d145b47ad2138ddf3bcebc617f3557f304cc09a0c992e3976f7b83c6",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-maglev-bridge-approach-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2239276,
+        "sha256": "51e6055ce2266788767fd849574f1763ad6422fa21b347cbb7dee8d723143199",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-massdriver-launch-hall-latest",
+      "character": "world",
+      "title": "wt-pov-massdriver-launch-hall-latest",
+      "original": {
+        "path": "/media/world/wt-pov-massdriver-launch-hall-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3101532,
+        "sha256": "ea454caf9ef7d6f40e43fffa71924448739afcad2f19ba66c70ecce041a5d40d",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-massdriver-launch-hall-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2461212,
+        "sha256": "7d304676199aba113755049190b94a0f6c81f17db72ff7af3c427303e7668fd1",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-starport-dispatch-hub-latest",
+      "character": "world",
+      "title": "wt-pov-starport-dispatch-hub-latest",
+      "original": {
+        "path": "/media/world/wt-pov-starport-dispatch-hub-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2662568,
+        "sha256": "6e53644c4a89bbf49e5026d06f75ba56ba46e6b1c41c41b61646dcff9b713fbe",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-starport-dispatch-hub-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2131356,
+        "sha256": "f0aa3c54f07c5085e83a093149ab4ee9c11ce2344dfc4a84802d748bbb8aef76",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-starport-freeport-dock-latest",
+      "character": "world",
+      "title": "wt-pov-starport-freeport-dock-latest",
+      "original": {
+        "path": "/media/world/wt-pov-starport-freeport-dock-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 3066925,
+        "sha256": "f5b049abb528a690fb4890ae02c02bbb750361fdad65961e341b9b516f8d5766",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-starport-freeport-dock-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2463644,
+        "sha256": "3701107c848533a0173830a2defe51aaa9a964e05f8cafafce55fb127c3b5d91",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-starport-gravity-ring-latest",
+      "character": "world",
+      "title": "wt-pov-starport-gravity-ring-latest",
+      "original": {
+        "path": "/media/world/wt-pov-starport-gravity-ring-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2999776,
+        "sha256": "da99af1a8bd5e00ad3a4d2c72c33484440db91001dcc2e36f098e6d4ad439ba2",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-starport-gravity-ring-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2432020,
+        "sha256": "8f4b3b50b9d7cda4460dfd7f0de71760d8e72c3d8607f28a843ea5bec71c0028",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-pov-starport-military-gateview-latest",
+      "character": "world",
+      "title": "wt-pov-starport-military-gateview-latest",
+      "original": {
+        "path": "/media/world/wt-pov-starport-military-gateview-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2255637,
+        "sha256": "6c6e9494b0415c1f6496ba816b02108e4e08c607175586ea14d548a4b89c4c4e",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-pov-starport-military-gateview-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1782238,
+        "sha256": "a2af8f7710645878c67862f5c2469ecce17f7de8b516c1363508d5608e7144d0",
         "alpha": false
       }
     },
@@ -1981,6 +2717,397 @@
         "height": 1368,
         "bytes": 2274872,
         "sha256": "b966ac1ba75e42a3da4070761949a61338de515520579d0822571b43c084c2b3",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-prop-fire-theft-kit-latest",
+      "character": "world",
+      "title": "wt-prop-fire-theft-kit-latest",
+      "original": {
+        "path": "/media/world/wt-prop-fire-theft-kit-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2268591,
+        "sha256": "535c9699de061d33917ce1ee521062690788c155cf82630c71a0c8e79ab3d0cb",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-prop-fire-theft-kit-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1752248,
+        "sha256": "1be5c70b2d7df1c19b31f15501ae74787328650fc8200e7b07e91d5bbbc5b7a2",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-prop-mother-core-bracelets-latest",
+      "character": "world",
+      "title": "wt-prop-mother-core-bracelets-latest",
+      "original": {
+        "path": "/media/world/wt-prop-mother-core-bracelets-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1968595,
+        "sha256": "fa2437569e0ec10e42033736e6ec2dcf77c421adfcd0f4dc06b71b01e81540ce",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-prop-mother-core-bracelets-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1448218,
+        "sha256": "9e1c0109a3c2a016dbbe1d9360a45b5ace06925561670c8756ca313b88ba0be8",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-prop-soren-enforcer-gear-latest",
+      "character": "world",
+      "title": "wt-prop-soren-enforcer-gear-latest",
+      "original": {
+        "path": "/media/world/wt-prop-soren-enforcer-gear-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1838799,
+        "sha256": "bf5a17fb75c12d51f18e5def21abf1fed326e8f31437d59e53535c049470ddc1",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-prop-soren-enforcer-gear-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1353668,
+        "sha256": "94c9a8ebc78aaf27eec03c10baff4e00ce410e8c212d1bb6ed1ee4d20ba8ef4f",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-ship-guihang-ark-latest",
+      "character": "world",
+      "title": "wt-ship-guihang-ark-latest",
+      "original": {
+        "path": "/media/world/wt-ship-guihang-ark-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1510109,
+        "sha256": "db76a4db04c34ceebfff3c6fc54adcd8abdbf309fcf42be71eb98ed61d1ec0f8",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-ship-guihang-ark-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1190278,
+        "sha256": "6132e191482e5a117d4da18c1bcb07247dc0eca2949be5eed1b0fd6a9d2cce4e",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-ship-orbital-shuttle-latest",
+      "character": "world",
+      "title": "wt-ship-orbital-shuttle-latest",
+      "original": {
+        "path": "/media/world/wt-ship-orbital-shuttle-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2060746,
+        "sha256": "68a34c84a11281a81fd29387fd36a9752ea905264a964fb9e364e42eb6b87c64",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-ship-orbital-shuttle-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1583504,
+        "sha256": "4e140dd7cab474ff7ebd2cac4bef282aada9149b8d1102f59ec301e4abab40e9",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-ships-enforcer-navy-latest",
+      "character": "world",
+      "title": "wt-ships-enforcer-navy-latest",
+      "original": {
+        "path": "/media/world/wt-ships-enforcer-navy-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1292313,
+        "sha256": "10254fdbfd51e69c1be67479a1ea76ce2a5cfd969f9e39054b49b1f0c4082e7d",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-ships-enforcer-navy-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 972190,
+        "sha256": "b1e9e3eadca53a691c41f2dddc10f05d58da6b9c99ef311f89eceb489ad0c192",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-ships-explorer-fleet-latest",
+      "character": "world",
+      "title": "wt-ships-explorer-fleet-latest",
+      "original": {
+        "path": "/media/world/wt-ships-explorer-fleet-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1362924,
+        "sha256": "bc8ff79fd3cc7cd48a17b1d7e8f8561b808a2e444f8766c4d02b238185694f2d",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-ships-explorer-fleet-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1147910,
+        "sha256": "dfe12e77a4e9d9d289dd5bf3496ada9ed535307b75f2553a2644288c9aff5586",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-space-inner-local-gate-latest",
+      "character": "world",
+      "title": "wt-space-inner-local-gate-latest",
+      "original": {
+        "path": "/media/world/wt-space-inner-local-gate-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1710806,
+        "sha256": "9698d2afe4a8f62671eb700c710c2cfb05d44ef14756be92089bed3e335272d8",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-space-inner-local-gate-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1399324,
+        "sha256": "c12ca957bcb9648cf5f4bb595e247f2d4fa6b19090e87f7230c3a54450a9ec95",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-space-shattered-outpost-latest",
+      "character": "world",
+      "title": "wt-space-shattered-outpost-latest",
+      "original": {
+        "path": "/media/world/wt-space-shattered-outpost-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1690613,
+        "sha256": "814a66eb93bdcb8be32625ade66a42b96885b243765df788ad93aa460e91bdb9",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-space-shattered-outpost-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1376758,
+        "sha256": "f9d3113012c3cbe4c1beb42f7d7a08ae9c4ed8424615b5cc0b1d89076b108d84",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-space-shipyard-sat3-latest",
+      "character": "world",
+      "title": "wt-space-shipyard-sat3-latest",
+      "original": {
+        "path": "/media/world/wt-space-shipyard-sat3-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2018764,
+        "sha256": "bddfa9197996cf2c657ccd78a78ac92a37abd7f70641a96f6c97e2dbd189f448",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-space-shipyard-sat3-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1637634,
+        "sha256": "84489fcf2e508f385fb80dbeaf0bed3b349c1440f5f9181602f3b1d88066d405",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-space-zero-gate-fortress-latest",
+      "character": "world",
+      "title": "wt-space-zero-gate-fortress-latest",
+      "original": {
+        "path": "/media/world/wt-space-zero-gate-fortress-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2039057,
+        "sha256": "ab1db2c09dcb2de75e5b8109447f6f22225ad9758d855789bee4c3123cc2a791",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-space-zero-gate-fortress-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1623418,
+        "sha256": "79083d9bbd54a513fc1822458eef023f143941920763ce8573a7584b20b1315c",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-starchart-binary-storm-latest",
+      "character": "world",
+      "title": "wt-starchart-binary-storm-latest",
+      "original": {
+        "path": "/media/world/wt-starchart-binary-storm-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1954128,
+        "sha256": "19603ac440ae2084a8de3a83fe9d3ad60692d1df6b9f45013c68a7cf2005742b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-starchart-binary-storm-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1536244,
+        "sha256": "c91c19cb1f93fb7126c3601cdff337a227d4fc63eef918bfff549bc2ffd72b93",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-starchart-five-races-latest",
+      "character": "world",
+      "title": "wt-starchart-five-races-latest",
+      "original": {
+        "path": "/media/world/wt-starchart-five-races-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2200389,
+        "sha256": "cfea022b2d29d5db1b7d8f095e1c3b5bd0c06073f63bb36d8b28c06adf0602f2",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-starchart-five-races-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1798806,
+        "sha256": "6fc29fa2ab0c8b7eea84e295d2e880f5c9a96cfe288a7fc53e35eb51f5a6ddb3",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-starchart-shattered-ring-latest",
+      "character": "world",
+      "title": "wt-starchart-shattered-ring-latest",
+      "original": {
+        "path": "/media/world/wt-starchart-shattered-ring-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1762009,
+        "sha256": "1edf8637a123dfb9261feb724ded747e3de439ca9346b2ba13952f7209f7bb16",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-starchart-shattered-ring-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1442860,
+        "sha256": "b91b24b2c320f8797a4818fc7876413f7516a452edf75e5663ec096b97c40789",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-starchart-terran-domain-latest",
+      "character": "world",
+      "title": "wt-starchart-terran-domain-latest",
+      "original": {
+        "path": "/media/world/wt-starchart-terran-domain-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1386816,
+        "sha256": "1da0c2a5db5b4a25a2a3b8ec8d85ade4edfd722de67648b7798503f8e0603587",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-starchart-terran-domain-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1138224,
+        "sha256": "e0a5a756d80b57119934a5b84761aa47da4a41c0cbe11a9109b6226b6a90834e",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-starchart-zero-frontier-latest",
+      "character": "world",
+      "title": "wt-starchart-zero-frontier-latest",
+      "original": {
+        "path": "/media/world/wt-starchart-zero-frontier-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1690390,
+        "sha256": "602713a7b9c49331995afa27e7ef85701ebde83f9b67a33fd270e110376f879c",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-starchart-zero-frontier-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1328106,
+        "sha256": "9f9d296f8712602278cf176a586829d5a4f4dc95c1ffa380fbbaad00fa3fb7f1",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-vehicles-maglev-tiltrotor-latest",
+      "character": "world",
+      "title": "wt-vehicles-maglev-tiltrotor-latest",
+      "original": {
+        "path": "/media/world/wt-vehicles-maglev-tiltrotor-latest.png",
+        "mime_type": "image/png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1526316,
+        "sha256": "4cbf1f640947b0fa3c6396feb22a1bff691f69ff697751c820155e6d3f84b6a4",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-vehicles-maglev-tiltrotor-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 1193308,
+        "sha256": "3fa7d7b447ae748edced4e636783a5236e8b53563e12a4d87648c82c08d8c99d",
         "alpha": false
       }
     },

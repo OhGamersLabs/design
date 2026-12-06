@@ -85,7 +85,7 @@ const castLinks = [
 
         <rect x="300" y="6" width="370" height="38" fill="var(--bunny-paper)" stroke="var(--bunny-red)" stroke-width="1.8" />
         <text x="485" y="30" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--bunny-ink)">
-          副领队索伦·韦恩抢出「空腔六角外模」→ 铸天秤稳压章制衡五长老
+          副领队索伦·韦恩抢出「空腔六角外模」→ 执全城空间固化封网制衡五长老
         </text>
 
         <rect x="300" y="55" width="370" height="38" fill="var(--bunny-paper)" stroke="var(--coin-green)" stroke-width="2.4" />
@@ -100,7 +100,7 @@ const castLinks = [
       </svg>
 
       <p class="coin-map-stage__caption">
-        <b>因果闭环：</b>同一场零号母门浩劫，同步造就了达罗兄妹手里的唯一炽环母核、索伦的空腔六角外模与稳压伪币、莫罗胸口的掠夺残环，以及跨越世代重返零号母门的终极悬念。
+        <b>因果闭环：</b>同一场零号母门浩劫，同步造就了达罗兄妹手里的唯一炽环母核、索伦的空腔六角空间固化外模、莫罗胸口的掠夺残环，以及跨越世代重返零号母门的终极悬念。
       </p>
     </div>
 
@@ -161,8 +161,8 @@ const castLinks = [
             <polygon points="100,4 118,14 118,30 100,40 82,30 82,14" fill="none" stroke="var(--bunny-ink)" stroke-width="2.6" />
             <text x="100" y="26" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bunny-ink)">统御</text>
           </svg>
-          <h4>白瓷体面之下，尽是黑铁锁针</h4>
-          <p>以六重周期密铺外模冲压「天秤稳压章」：表层覆光洁纯白六角瓷盖，底层将黑铁四刺针钉入异族胸骨，痛苦全转嫁受控者。</p>
+          <h4>以绝对静态空间封网，死死按住母门与野心</h4>
+          <p>以六重周期密铺空腔外模构筑空间固化封锁力场与执印院空间阻滞短杖，在白塔 6 区零振动实验室与轨道星港背侧军港建立禁折跃铁幕，死死按住五长老重启母门的疯念。</p>
         </article>
 
         <article class="coin-lock-card">
@@ -204,7 +204,7 @@ const castLinks = [
           </div>
           <h4>索伦·韦恩（Soren Vane）</h4>
           <p>
-            十年前达罗父母麾下温厚可靠的世交副领队。挚友殉难后，深信真母核已毁的他在百零八层温室裸手修剪白玫瑰，凭唯一空腔先驱六角外模铸造残缺稳压章与五长老相互制衡；内环终章被十人真核共链击破伪币大阵，目送归航号破封升空。
+            十年前达罗父母麾下温厚可靠的世交副领队。亲历零号门边噩梦并深信真母核已毁的他，在百零八层白玫瑰玻璃温室孤身守夜，凭唯一空腔先驱六角外模掌管空间固化封网与五长老相互制衡；内环终章目送旅游古迹归航号在双核合鸣中破壁升空。
           </p>
         </div>
 

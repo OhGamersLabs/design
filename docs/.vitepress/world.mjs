@@ -163,6 +163,19 @@ export function loadWorld(root = defaultRoot) {
       image,
     }
   }
+  const parseSiteSection = (raw) => {
+    if (raw === undefined || raw === null) return null
+    const section = record(raw)
+    return {
+      title: text(section.title),
+      subtitle: text(section.subtitle),
+      intro: text(section.intro),
+      facts: section.facts === undefined ? [] : parseFacts(section.facts),
+      blueprints: section.blueprints === undefined ? [] : list(section.blueprints).map(resolveWorldPlate),
+      povPlates: section.povPlates === undefined ? [] : list(section.povPlates).map(resolveWorldPlate),
+      plates: section.plates === undefined ? [] : list(section.plates).map(resolveWorldPlate),
+    }
+  }
   const starport = rawStarport ? {
     title: text(rawStarport.title),
     subtitle: text(rawStarport.subtitle),
@@ -196,6 +209,9 @@ export function loadWorld(root = defaultRoot) {
         povPlates: zone.povPlates === undefined ? [] : list(zone.povPlates).map(resolveWorldPlate),
       }
     }),
+    groundBase: parseSiteSection(rawStarport.groundBase),
+    orbitalStarport: parseSiteSection(rawStarport.orbitalStarport),
+    l7Assets: parseSiteSection(rawStarport.l7Assets),
   } : null
   const rawCast = source.storyCast === undefined ? null : record(source.storyCast)
   const storyCast = rawCast ? {
