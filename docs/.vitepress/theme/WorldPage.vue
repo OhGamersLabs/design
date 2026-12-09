@@ -104,7 +104,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
         <a v-for="zone in world.starport.zones" :key="zone.id" :href="`#${zone.id}`">
           {{ zone.code }} · {{ zone.name }}
         </a>
-        <a v-if="world.starport.groundBase" href="#starport-ground-base">白塔轨道地面基地（24 km 质量投射轨）</a>
+        <a v-if="world.starport.vernacularKitMatrices" href="#starport-kit-matrices">全城街道家具、细部节点与跨区边界（L5.6）</a>
+        <a v-if="world.starport.groundBase" href="#starport-ground-base">白塔轨道地面基地（11 km 质量投射轨）</a>
         <a v-if="world.starport.orbitalStarport" href="#starport-orbital-port">白塔轨道星港（1,600 km 近中轨船坞）</a>
         <a v-if="world.starport.l7Assets" href="#starport-l7-assets">L7 舰船载具与核心道具</a>
       </nav>
@@ -430,7 +431,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
 
           <div class="bunny-section-heading">
             <h2 id="starport-macro">宏观星海、母域外围节点与全城总图（L0–L3）</h2>
-            <p>自五大种族深空星域、人类母域六星与宜居主星（Ø 12,700 km）起，串联三号船坞工业卫星、Ø 40 km 内环局域跃迁门、40 光年外零号边疆要塞与纷争圈矿带双星，逐级落焦至白塔星城 20 km 六扇区双层圆盘总平面、动线路由与跨海大剖面。</p>
+            <p>自五大种族深空星域、人类母域六星与宜居主星（Ø 12,700 km）起，串联三号船坞工业卫星、Ø 40 km 内环局域跃迁门、40 光年外零号边疆要塞与纷争圈矿带双星，逐级落焦至白塔星城 12 km 六扇区双层圆盘总平面、动线路由与跨海大剖面。</p>
           </div>
           <div class="world-starport-plates">
             <article v-for="plate in world.starport.macroPlates" :key="plate.id" class="world-relic-card world-starport-plate">
@@ -450,7 +451,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           <template v-if="world.starport.aerialPlates.length">
             <div class="bunny-section-heading">
               <h2 id="starport-aerial">白塔三地 · 三大据点史诗全景</h2>
-              <p>严格依据三地正交总图与唯一母版工程坐标绘制的硬边动画风大远景全景，直观对照地表首府白塔星城、东海外海 24 km 跨海质量投射轨地面基地，以及 1,600 km 近中轨自由悬停工业船坞型白塔轨道星港。</p>
+              <p>严格依据三地正交总图与唯一母版工程坐标绘制的硬边动画风大远景全景，直观对照地表首府白塔星城、东北 26 km 火山环礁 11 km 质量投射轨地面基地，以及 1,600 km 近中轨自由悬停工业船坞型白塔轨道星港。</p>
             </div>
             <div class="world-starport-plates">
               <article v-for="plate in world.starport.aerialPlates" :key="plate.id" class="world-relic-card world-starport-plate">
@@ -482,7 +483,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
 
           <div class="bunny-section-heading">
             <h2 id="starport-pillars">外环六井分工与标准六角升降井模块（L5）</h2>
-            <p>六座 800 m 级外环六角主井沿 20 km 圆盘外缘按 60° 均匀分布，统筹城内垂运巨井、大气层穿梭艇起降台与排涝通风主井，构筑上盘与盘底之间的垂向交通大动脉。</p>
+            <p>六座 800 m 级外环六角主井沿 12 km 圆盘外缘按 60° 均匀分布，统筹城内垂运巨井、大气层穿梭艇起降台与排涝通风主井，构筑上盘与盘底之间的垂向交通大动脉。</p>
           </div>
           <div class="world-three-grid">
             <article v-for="pillar in world.starport.pillars" :key="pillar.code" class="base-body-rule-card world-pillar-card">
@@ -552,6 +553,99 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
               </article>
             </div>
 
+            <div v-if="zone.vernacularPlate || zone.kitPlate || zone.vernacularArchitecture" class="world-starport-vernacular">
+              <div class="world-cast-expressions__head">
+                <div>
+                  <span class="world-pillar-card__code">EVERYDAY VERNACULAR &amp; KIT-OF-PARTS · {{ zone.vernacularPlate?.level || 'L5.5' }} / {{ zone.kitPlate?.level || 'L5.6' }}</span>
+                  <h4>{{ zone.name }} · 普通建筑风貌与 2×6 建筑构件解构图鉴</h4>
+                </div>
+                <p>占本区 85% 街块肌理的日常/普通建筑原型及 6 大模组构件解构（基座柱廊 / 窗墙开间 / 转角陡坡 / 冠顶檐口 / 附着构件 / 接地收口），锚定 1.75 m 纯人族人体尺度与共享 Trimsheet 色卡。</p>
+              </div>
+
+              <div v-if="zone.vernacularPlate || zone.kitPlate" class="world-starport-plates">
+                <article v-if="zone.vernacularPlate" class="world-relic-card world-starport-plate">
+                  <div class="world-relic-card__head">
+                    <span class="world-pillar-card__code">{{ zone.vernacularPlate.level }}</span>
+                    <h4>{{ zone.vernacularPlate.caption }}</h4>
+                  </div>
+                  <WorldImage
+                    :id="zone.vernacularPlate.id"
+                    :caption="zone.vernacularPlate.caption"
+                    :detail="zone.vernacularPlate.detail"
+                    :group="`starport-${zone.id}-vernacular`"
+                  />
+                </article>
+                <article v-if="zone.kitPlate" class="world-relic-card world-starport-plate">
+                  <div class="world-relic-card__head">
+                    <span class="world-pillar-card__code">{{ zone.kitPlate.level }}</span>
+                    <h4>{{ zone.kitPlate.caption }}</h4>
+                  </div>
+                  <WorldImage
+                    :id="zone.kitPlate.id"
+                    :caption="zone.kitPlate.caption"
+                    :detail="zone.kitPlate.detail"
+                    :group="`starport-${zone.id}-vernacular`"
+                  />
+                </article>
+              </div>
+
+              <div v-if="zone.vernacularArchitecture" class="world-starport-vernacular__grid">
+                <article
+                  v-for="(tier, tierKey) in { upper: zone.vernacularArchitecture.upper, lower: zone.vernacularArchitecture.lower }"
+                  :key="tier.subdistrictId"
+                  class="world-vernacular-tier"
+                >
+                  <div class="world-vernacular-tier__head">
+                    <span class="world-pillar-card__code">{{ tierKey === 'upper' ? 'UPPER TIER · 上盘普通建筑' : 'LOWER TIER · 盘底普通建筑' }} · {{ tier.subdistrictId }}</span>
+                    <h5>{{ tier.title }}</h5>
+                    <p class="world-vernacular-tier__dna">{{ tier.dna }}</p>
+                  </div>
+
+                  <div class="world-vernacular-meta">
+                    <span class="world-vernacular-swatches" aria-label="色卡">
+                      <i
+                        v-for="hex in tier.paletteHex"
+                        :key="hex"
+                        class="world-vernacular-swatch"
+                        :style="{ backgroundColor: hex }"
+                        :title="hex"
+                      />
+                    </span>
+                    <span class="world-vernacular-tag">绿化率 {{ Math.round(tier.greeneryRatio * 100) }}%</span>
+                    <span v-for="trim in tier.trimsheets" :key="trim" class="world-vernacular-tag">{{ trim.split('_').slice(0, 2).join('_') }}</span>
+                  </div>
+
+                  <dl class="world-vernacular-grammar">
+                    <div>
+                      <dt>基座 Podium</dt>
+                      <dd>{{ tier.facadeGrammar.podium }}</dd>
+                    </div>
+                    <div>
+                      <dt>墙身与窗型</dt>
+                      <dd>{{ tier.facadeGrammar.bayAndFenestration }}</dd>
+                    </div>
+                    <div>
+                      <dt>冠顶与檐口</dt>
+                      <dd>{{ tier.facadeGrammar.rooflineAndCornice }}</dd>
+                    </div>
+                  </dl>
+
+                  <div class="world-relic-badges">
+                    <div v-for="arch in tier.archetypes" :key="arch.name" class="world-relic-badge">
+                      <b>{{ arch.name }} <small>({{ arch.floors }} · {{ arch.heightM }} · 面宽 {{ arch.frontageM }})</small></b>
+                      <span>{{ arch.use }}<template v-if="arch.signs.length"> · {{ arch.signs.join(' / ') }}</template></span>
+                    </div>
+                  </div>
+
+                  <p class="world-vernacular-notes">
+                    <b>光影：</b>{{ tier.lightingMood }}
+                    <br />
+                    <b>红线：</b>{{ tier.prohibitions.join('；') }}
+                  </p>
+                </article>
+              </div>
+            </div>
+
             <div v-if="zone.povPlates.length" class="world-starport-pov">
               <div class="world-cast-expressions__head">
                 <div>
@@ -569,6 +663,57 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                   :detail="pov.detail"
                   :group="`starport-${zone.id}-pov`"
                 />
+              </div>
+            </div>
+          </section>
+
+          <section v-if="world.starport.vernacularKitMatrices" id="starport-kit-matrices" class="world-race-detail world-starport-zone">
+            <div class="bunny-section-heading">
+              <span class="world-pillar-card__code">{{ world.starport.vernacularKitMatrices.subtitle }}</span>
+              <h2>{{ world.starport.vernacularKitMatrices.title }}</h2>
+              <p>{{ world.starport.vernacularKitMatrices.intro }}</p>
+            </div>
+            <div class="world-starport-plates">
+              <article v-for="plate in world.starport.vernacularKitMatrices.plates" :key="plate.id" class="world-relic-card world-starport-plate">
+                <div class="world-relic-card__head">
+                  <span class="world-pillar-card__code">{{ plate.level }}</span>
+                  <h3>{{ plate.caption }}</h3>
+                </div>
+                <WorldImage
+                  :id="plate.id"
+                  :caption="plate.caption"
+                  :detail="plate.detail"
+                  group="white-tower-kit-matrices"
+                />
+              </article>
+            </div>
+            <div v-if="world.starport.vernacularKitMatrices.boundaryTransitions.length" class="world-starport-vernacular">
+              <div class="world-cast-expressions__head">
+                <div>
+                  <span class="world-pillar-card__code">RADIAL SECTOR SEAMS · 12 BOUNDARY TRANSITIONS</span>
+                  <h3>全城十二条跨扇区边界过渡与硬隔离规范</h3>
+                </div>
+                <p>沿 0° / 60° / 120° / 180° / 240° / 300° 六条放射轴锁死上盘 320 m 礼仪/交通脊与盘底封锁闸口的材质渐变、绿化硬切线与防卫隔离。</p>
+              </div>
+              <div class="base-body-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>方位 / 层位</th>
+                      <th>相邻扇区</th>
+                      <th>风貌衔接与材质过渡规则</th>
+                      <th>硬隔离 / 关卡红线</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr v-for="seam in world.starport.vernacularKitMatrices.boundaryTransitions" :key="seam.id">
+                      <td><b>{{ seam.azimuthDeg }}</b><small class="world-table-note">{{ seam.tier }}</small></td>
+                      <td>{{ seam.sectors }}</td>
+                      <td>{{ seam.blendRule }}</td>
+                      <td>{{ seam.hardBarrier }}</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
             </div>
           </section>
@@ -604,7 +749,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                   <span class="world-pillar-card__code">GROUND BASE POV · ANIME STILLS</span>
                   <h3>白塔轨道地面基地 · 第一人称关键实景视角</h3>
                 </div>
-                <p>涵盖 100 km 跨海磁浮桥抵岛、A 区南翼灰区货运夜场双铅封走私，以及 C 区 24 km 超导质量投射轨发射大厅发车全流程。</p>
+                <p>涵盖 22.4 km 跨海磁浮高架抵岛、A 区南翼灰区货运夜场双铅封走私，以及 C 区 11 km 超导质量投射轨发射大厅发车全流程。</p>
               </div>
               <div class="world-starport-pov__grid">
                 <WorldImage
@@ -1070,6 +1215,107 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
   margin-top: 24px;
   padding-top: 20px;
   border-top: 1px solid var(--vp-c-divider);
+}
+.world-starport-vernacular {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+.world-starport-vernacular__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+.world-vernacular-tier {
+  padding: 18px 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.world-vernacular-tier__head h5 {
+  margin: 5px 0 4px;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--vp-c-text-1);
+}
+.world-vernacular-tier__dna {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+}
+.world-vernacular-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.world-vernacular-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-right: 4px;
+}
+.world-vernacular-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1px solid var(--vp-c-divider);
+}
+.world-vernacular-tag {
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+.world-vernacular-grammar {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+}
+.world-vernacular-grammar dt {
+  margin: 0;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--vp-c-text-2);
+}
+.world-vernacular-grammar dd {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--vp-c-text-1);
+}
+.world-vernacular-tier .world-relic-badge small {
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+}
+.world-vernacular-notes {
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px dashed var(--vp-c-divider);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+}
+.world-vernacular-notes b {
+  color: var(--vp-c-text-1);
+}
+@media (max-width: 900px) {
+  .world-starport-vernacular__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .world-starport-pov__grid {
   display: grid;

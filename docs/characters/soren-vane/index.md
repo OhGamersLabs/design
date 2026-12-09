@@ -63,7 +63,7 @@ releaseReady: false
 
 ## 衣层由内到外 {#layers}
 
-<p>从标准青年男素体出发，按第 0 到第 3 层依次穿戴米白亚麻衬衣与角色左腕探针腕表、挽袖深炭羊毛马甲与米白亚麻执政长衫。点开任意一图，可用左右键逐层翻看。</p>
+<p>从标准青年男素体出发，按第 0 到第 3 层依次穿戴米白亚麻衬衣与角色左腕零号裂隙遥测滑轨、挽袖深炭羊毛马甲与米白亚麻执政长衫。点开任意一图，可用左右键逐层翻看。</p>
 </div>
 
 <LayerStrip />
@@ -76,19 +76,19 @@ releaseReady: false
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="expressions-baseline-latest" detail="第 1 板 · 常态与认知（3 面孔：双手交叠平舒学者眉院长基准 / 角色左手拇指轻抚角色右食指早年细痕沉思 / 角色右手挽角色左袖低看发光探针高扬双眉顿悟）" group="soren52-expressions-spectrum" />
+  <AssetImage id="expressions-baseline-latest" detail="第 1 板 · 常态与认知（3 面孔：双手交叠平舒学者眉院长基准 / 角色左手拇指轻抚角色右食指早年细痕沉思 / 角色右手挽开角色左袖审视超薄零号裂隙遥测滑轨平眉微敛警觉）" group="soren52-expressions-spectrum" />
   <AssetImage id="expressions-joy-latest" detail="第 2 板 · 温室欣悦与长辈暖意（3 面孔：穿深炭马甲角色左手托纯白玫瑰角色右手执修枝剪浅笑 / 微倾身双手摊开柔弧眉叔父暖笑 / 背手偏首微睁石板蓝眸静听温室夜雨）" group="soren52-expressions-spectrum" />
   <AssetImage id="expressions-anger-latest" detail="第 3 板 · 朝堂威压与守夜铁腕（3 面孔：双臂拢前刚性圆角半框镜片泛冷白反光平眉镇压 / 角色右手裸掌五指平按桌面垂眸驳回越权 / 角色左手稳提空腔先驱六角外模孤身镇场）" group="soren52-expressions-spectrum" />
   <AssetImage id="expressions-sorrow-latest" detail="第 4 板 · 克制追忆与深夜独怆（3 面孔：双手裸手轻捧折叠纯白棉手帕敛眉追思 / 角色右手握带刺白玫瑰指腹渗血珠仰望夜穹湿眸不落泪 / 角色右手轻触案头空腔六角外模沧桑微苦笑）" group="soren52-expressions-spectrum" />
   <AssetImage id="expressions-burden-latest" detail="第 5 板 · 积劳隐痛与赴局决意（3 面孔：角色右手轻按胸口亚麻衣襟半垂睑忍耐闷痛 / 下方冷青全息微光映亮镜片窥见噬环天灾缩瞳 / 角色右手拉平角色左腕亚麻袖口从容赴局）" group="soren52-expressions-spectrum" />
-  <AssetImage id="expressions-desires-latest" detail="第 6 板 · 六欲克制与暗藏温情（3 面孔：角色左手托白瓷茶托角色右手持杯盖轻拨苦茶单挑角色右眉微哂 / 摘下刚性细钛镜平放桌面交叠双手闭目静憩 / 角色左手持平安回执角色右手食指抵镜框偏脸翘唇暗喜）" group="soren52-expressions-spectrum" />
+  <AssetImage id="expressions-desires-latest" detail="第 6 板 · 六欲克制与暗藏温情（3 面孔：角色左手托白瓷茶托角色右手持杯盖轻拨苦茶单挑角色右眉微哂 / 摘下刚性细钛镜平放桌面交叠双手闭目静憩 / 挑葱花排成一排被当场抓包角色左手停筷角色右手食指推镜框偏眸窘迫）" group="soren52-expressions-spectrum" />
 </div>
 
 <div class="bunny-expression-grid">
   <AssetImage id="face-sheet-latest" detail="正面、3/4 与角色右侧面清朗裸脸骨相及刚性细钛圆角老花镜动态眉眼基准" use-thumb />
 </div>
 
-<p class="bunny-expression-note">五十二岁执印官六板十八面孔严守金属镜架几何刚性与温暖裸手五指解剖：日常与政务态架起对称细钛圆角半框老花镜，以平舒学者眉、拨盖品苦茶单挑角色右眉、镜片冷白反光平眉镇压及扶镜偏脸暗喜拉开层次；百零八层温室态脱下亚麻长衫仅穿挽袖深炭羊毛马甲裸手剪花或背手听夜雨；深夜独处静憩时完整摘下刚性细钛镜平放桌面，眉眼舒展闭目养神。</p>
+<p class="bunny-expression-note">五十二岁执印官六板十八面孔严守金属镜架几何刚性与温暖裸手五指解剖：日常与政务态架起对称细钛圆角半框老花镜，以平舒学者眉、拨盖品苦茶单挑角色右眉、镜片冷白反光平眉镇压及挑葱花被抓包停筷推镜窘迫拉开层次；百零八层温室态脱下亚麻长衫仅穿挽袖深炭羊毛马甲裸手剪花或背手听夜雨；深夜独处静憩时完整摘下刚性细钛镜平放桌面，眉眼舒展闭目养神。</p>
 
 <CharacterPersona
   section="spectrum"
@@ -134,4 +134,4 @@ releaseReady: false
   spectrum-note="就近对照上方四十二岁副领队四张分板特写，逐格核验前十一格裸眼至第十二格雨夜首次架镜的转折弧光"
 />
 
-<p class="bunny-section-links"><a href="/characters/soren-vane/body">第 0 层：身体</a> · <a href="/characters/soren-vane/inner-shirt">第 1 层：米白亚麻衬衣与零点探针腕表</a> · <a href="/characters/soren-vane/vest-rig">第 2 层：深炭羊毛马甲与温室园丁态</a> · <a href="/characters/soren-vane/magistrate-coat">第 3 层：米白亚麻执政长衫与空腔外模</a></p>
+<p class="bunny-section-links"><a href="/characters/soren-vane/body">第 0 层：身体</a> · <a href="/characters/soren-vane/inner-shirt">第 1 层：米白亚麻衬衣与零号裂隙遥测滑轨</a> · <a href="/characters/soren-vane/vest-rig">第 2 层：深炭羊毛马甲与温室园丁态</a> · <a href="/characters/soren-vane/magistrate-coat">第 3 层：米白亚麻执政长衫与空腔外模</a></p>

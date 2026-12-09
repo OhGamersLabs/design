@@ -72,24 +72,24 @@ releaseReady: false
 
 <div class="bunny-expression-grid">
   <AssetImage id="expressions-cognition-latest" detail="罗伊第 1 板 · 常态与认知（4 面孔：歪脖搭颈半垂睡眼痞散基准 / 挂颈滚币高低眉斜睨摸底 / 二指扣半透红镜破局锁定 / 高推发冠脱臼式见鬼懵圈）" group="roy-expressions-spectrum" />
-  <AssetImage id="expressions-joy-latest" detail="罗伊第 2 板 · 喜的四重层次（4 面孔：睁眸卧蚕少年爽朗朗笑 / 挂颈拇指弹币露尖犬齿坏笑 / 红镜沁汗绝境赌徒狞笑 / 食指蹭鼻下眨单眼出千得逞）" group="roy-expressions-spectrum" />
-  <AssetImage id="expressions-anger-latest" detail="罗伊第 3 板 · 怒的四级梯度（4 面孔：歪头小指掏耳翻白眼敷衍 / 抓乱后脑黑发咋舌烦躁 / 热汗刺闭单眼咬肌死顶 / 歪头揩唇角血迹疯犬反笑杀心）" group="roy-expressions-spectrum" />
+  <AssetImage id="expressions-joy-latest" detail="罗伊第 2 板 · 喜的四重层次（4 面孔：睁眸卧蚕少年爽朗朗笑 / 挂颈拇指弹币露尖犬齿坏笑 / 红镜沁汗压线翻盘亢奋笑 / 食指蹭鼻下眨单眼打赌赢局俏皮笑）" group="roy-expressions-spectrum" />
+  <AssetImage id="expressions-anger-latest" detail="罗伊第 3 板 · 怒的四级梯度（4 面孔：歪头小指掏耳翻白眼敷衍 / 抓乱后脑黑发咋舌烦躁 / 热汗刺闭单眼咬肌死顶 / 沉肩攥拳压眉炽瞳护短怒视）" group="roy-expressions-spectrum" />
   <AssetImage id="expressions-sorrow-latest" detail="罗伊第 4 板 · 哀的四段弧光（4 面孔：仰靠冷墙望天失焦抽离 / 耸单肩苦眉暗眸闭唇装没事假笑 / 猛拧头手背狠抹泛红眼尾死撑 / 独处俯首碎发间紧闭红睑滴泪）" group="roy-expressions-spectrum" />
   <AssetImage id="expressions-fear-pain-latest" detail="罗伊第 5 板 · 惧与生理脆弱（3 面孔：挂颈缩脖挠后颈冒汗讪笑 / 劫后余生煞白手抖捏币惊喘 / 捂角色左锁骨淤伤痛眯单眼倒抽冷气）" group="roy-expressions-spectrum" />
   <AssetImage id="expressions-disgust-latest" detail="罗伊第 6 板 · 恶的双重排斥（2 面孔：端苦味营养膏挤皱鼻根吐舌反胃 / 插兜歪头半垂眼帘单侧挑唇冷嗤）" group="roy-expressions-spectrum" />
-  <AssetImage id="expressions-desires-latest" detail="罗伊第 7 板 · 六欲本能全开（6 面孔：捧悬赏单亮瞳舔唇角物欲 / 放下空红油碗吐舌扇风嘶哈痛辣欲 / 倒抖空皮夹死鱼眼叹穷 / 敞领仰首迎百米狂风闭目自由欲 / 炸呆毛揉挤单侧脸肉起床气赖床 / 弓背血丝红眼狠咬铜币翻本博弈瘾）" group="roy-expressions-spectrum" />
+  <AssetImage id="expressions-desires-latest" detail="罗伊第 7 板 · 六欲本能全开（6 面孔：捧悬赏单亮瞳舔唇角物欲 / 放下空红油碗吐舌扇风嘶哈痛辣欲 / 晃剩三币出海玻璃罐挤眼苦笑 / 敞领仰首迎百米狂风闭目自由欲 / 炸呆毛揉挤单侧脸肉起床气赖床 / 弓背亮眼咬铜币边不服输翻盘欲）" group="roy-expressions-spectrum" />
   <AssetImage id="expressions-affection-latest" detail="罗伊第 8 板 · 爱与情感破防（3 面孔：挂颈内挑八字忧眉前扑伸手急呼 / 仰头望天单手拍额耳红咬唇窘迫破防 / 前伸宽掌揉乱妹妹短发宠溺暖笑）" group="roy-expressions-spectrum" />
 </div>
 
 <div class="bunny-expression-grid">
   <AssetImage id="female-expressions-cognition-latest" detail="罗娅第 1 板 · 常态与认知（4 面孔：挺脊抱臂笃定干练基准 / 轻触颈间 09 六角铝牌垂眸心算 / 半透橙镜弹道定焦 / 高推发冠执笔悬停算漏微怔）" group="roya-expressions-spectrum" />
-  <AssetImage id="female-expressions-joy-latest" detail="罗娅第 2 板 · 喜的三重层次（3 面孔：轻拢耳发睁眸卧蚕明朗真笑 / 挂颈抱臂昂下巴猫系小得意 / 晃私房零钞歪头挑眉看穿坏笑）" group="roya-expressions-spectrum" />
-  <AssetImage id="female-expressions-anger-latest" detail="罗娅第 3 板 · 怒的四级梯度（4 面孔：高推发冠平直半月死鱼眼吐槽 / 捏赤字单嘴弯眼冷查账低气压 / 前倾指鼻竖眉露小虎牙清脆训斥 / 疾风拉低刚性橙镜越框寒眸微启唇处决）" group="roya-expressions-spectrum" />
+  <AssetImage id="female-expressions-joy-latest" detail="罗娅第 2 板 · 喜的三重层次（3 面孔：轻拢耳发睁眸卧蚕明朗真笑 / 挂颈抱臂昂下巴猫系小得意 / 两指捏起搜出的黄铜锚币歪头挑眉坏笑）" group="roya-expressions-spectrum" />
+  <AssetImage id="female-expressions-anger-latest" detail="罗娅第 3 板 · 怒的四级梯度（4 面孔：高推发冠平直半月死鱼眼吐槽 / 拎起黑市假星图卷压眉冷笑算账 / 前倾指鼻竖眉露小虎牙清脆训斥 / 疾风平移拉低刚性橙镜越框寒眸护兄锁敌）" group="roya-expressions-spectrum" />
   <AssetImage id="female-expressions-sorrow-latest" detail="罗娅第 4 板 · 哀的四段弧光（4 面孔：深夜执细针缝补衣袖柔和倦意 / 八字柔眉单侧提唇逞强淡苦笑 / 昂颌侧仰红眶咬唇攥袖死撑体面 / 劣势情感决堤双拳揪衣襟孩童化大哭）" group="roya-expressions-spectrum" />
   <AssetImage id="female-expressions-fear-pain-latest" detail="罗娅第 5 板 · 惧与生理脆弱（3 面孔：悬举甜点银叉斜瞟冒汗抓包心虚 / 失联缩瞳四指握拳竖裸拇指抵唇冒汗急算 / 按压太阳穴单眼半阖透支眩晕）" group="roya-expressions-spectrum" />
   <AssetImage id="female-expressions-disgust-latest" detail="罗娅第 6 板 · 恶的双重排斥（2 面孔：后仰远伸两指拎油污脏布皱鼻嫌恶 / 挂颈抱臂后撤半步仰颌垂帘冷眼俯视）" group="roya-expressions-spectrum" />
-  <AssetImage id="female-expressions-desires-pleasure-latest" detail="罗娅第 7 板 · 六欲秩序与私欲篇（3 面孔：执笔划完账册归零对勾舒眉轻吁满足 / 捧白瓷红茶闭目深嗅茶雾唇角沾奶油 / 夜凉独处裹厚麻花软毯半垂暖眸猫蜷）" group="roya-expressions-spectrum" />
-  <AssetImage id="female-expressions-desires-drive-latest" detail="罗娅第 8 板 · 六欲要强执念篇（2 面孔：凌晨五点淡黑眼圈闭目死掐鼻根硬抗困意 / 前倾竖食指微撅下唇战术争锋寸步不让）" group="roya-expressions-spectrum" />
+  <AssetImage id="female-expressions-desires-pleasure-latest" detail="罗娅第 7 板 · 六欲秩序与私欲篇（3 面孔：执笔划完出海账册对勾舒眉轻吁满足 / 手剥小院金橘拈瓣微眯酸甜笑 / 卸镜松肩捧粗陶温茶杯晒暖松弛笑）" group="roya-expressions-spectrum" />
+  <AssetImage id="female-expressions-desires-drive-latest" detail="罗娅第 8 板 · 六欲要强执念篇（2 面孔：熬夜核星图账本淡青倦影闭目死掐鼻根硬抗困意 / 前倾竖食指微撅下唇战术争锋寸步不让）" group="roya-expressions-spectrum" />
   <AssetImage id="female-expressions-affection-latest" detail="罗娅第 9 板 · 爱与情感破防（3 面孔：挂颈紧扣衣襟内挑忧眉替哥急呼 / 递创可贴满脸通红竖眉张口凶巴巴顶嘴 / 卸下重担松肩偏头温软小妹安心浅笑）" group="roya-expressions-spectrum" />
 </div>
 
@@ -103,7 +103,7 @@ releaseReady: false
   <AssetImage id="female-face-sheet-latest" detail="罗娅 · 裸颜少女 2×3 多角度与神态参考（Option A）" use-thumb />
 </div>
 
-<p class="bunny-expression-note">表情谱系严格由双主角截然相反的人格认知坐标与心理防御机制驱动：哥哥罗伊（ESTP 外倾感觉主导 · 8w7 护短破局赌徒）以躯干斜倚松垮与外放肢体动势为底色，用放下空辣碗吐舌扇风、敞领迎高空狂风闭目深吸、炸呆毛揉挤脸肉起床气、猛拧头手背擦红眼尾与仰头拍额耳红咬唇破防兑现市井硬汉反差；妹妹罗娅（ESTJ 外倾思维主导 · 1w2 铁面秩序管家）以挺拔抱臂和零漫符肌肉克制为底色，用执笔划完账册归零对勾舒眉轻吁、闭目嗅红茶唇沾白奶油、淡黑眼圈死掐鼻根抗困、昂颌侧仰咬唇撑体面、双拳揪衣襟退行大哭与递创可贴红脸张口顶嘴立住立体鲜活的少女管家灵魂。</p>
+<p class="bunny-expression-note">表情谱系严格由双主角截然相反的人格认知坐标与心理防御机制驱动：哥哥罗伊（ESTP 外倾感觉主导 · 8w7 护短破局赌徒）以躯干斜倚松垮与外放肢体动势为底色，用放下空辣碗吐舌扇风、敞领迎高空狂风闭目深吸、炸呆毛揉挤脸肉起床气、猛拧头手背擦红眼尾与仰头拍额耳红咬唇破防兑现市井硬汉反差；妹妹罗娅（ESTJ 外倾思维主导 · 1w2 铁面秩序管家）以挺拔抱臂和零漫符肌肉克制为底色，用执笔划完出海账册对勾舒眉轻吁、手剥小院金橘拈瓣酸甜笑、捧粗陶温茶杯松肩晒暖、熬夜死掐鼻根抗困、昂颌侧仰咬唇撑体面、双拳揪衣襟退行大哭与递创可贴红脸张口顶嘴立住立体鲜活的少女管家灵魂。</p>
 
 <CharacterPersona section="spectrum" />
 
@@ -142,7 +142,7 @@ releaseReady: false
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="child-roy-expressions-shipyard-latest" detail="幼年罗伊第 1 板 · 船坞日常与铜币约定（3 面孔，从左往右：双手叉腰露小虎牙船坞皮猴灿笑 / 趴原木工作台垫颌瞪圆琥珀眼偷看造船 / 缠白纱布小双手郑重捧起无字黄铜币的男子汉约定）" group="child-roy-expressions-spectrum" />
+  <AssetImage id="child-roy-expressions-shipyard-latest" detail="幼年罗伊第 1 板 · 船坞日常与铜币约定（3 面孔，从左往右：双手叉腰露小虎牙船坞皮猴灿笑 / 趴原木工作台垫颌瞪圆琥珀眼偷看工坊测绘打磨 / 缠白纱布小双手郑重捧起无字黄铜币的男子汉约定）" group="child-roy-expressions-spectrum" />
   <AssetImage id="child-roy-expressions-rainy-latest" detail="幼年罗伊第 2 板 · 暴雨夜护妹与孤勇决绝（3 面孔，从左往右：湿发张开缠绷带双臂护身前的小狼崽怒视 / 低头双手死攥白棉手帕咬唇蓄泪不落 / 侧身回望雨幕以角色右手隔风衣按紧胸前硬币的早熟决绝）" group="child-roy-expressions-spectrum" />
 </div>
 

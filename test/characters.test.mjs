@@ -339,7 +339,7 @@ test('world lore registry loads all five races and covers every listed character
   for (const parentId of ['renn-darrow', 'eileen-darrow']) {
     const card = world.storyCast.standardCards.find((c) => c.id === parentId)
     assert.ok(card, `Missing standardCard for ${parentId}`)
-    assert.equal(card.updated, '2026-11-25')
+    assert.equal(card.updated, '2026-12-07')
     assert.equal(card.expressionPlates.length, 6)
     for (const plate of card.expressionPlates) {
       assert.ok(plate.image, `Missing resolved image for ${plate.id}`)

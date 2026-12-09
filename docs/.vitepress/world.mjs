@@ -176,6 +176,36 @@ export function loadWorld(root = defaultRoot) {
       plates: section.plates === undefined ? [] : list(section.plates).map(resolveWorldPlate),
     }
   }
+  const parseVernacularTier = (raw) => {
+    const tier = record(raw)
+    const fg = record(tier.facadeGrammar)
+    return {
+      subdistrictId: text(tier.subdistrictId),
+      title: text(tier.title),
+      dna: text(tier.dna),
+      facadeGrammar: {
+        podium: text(fg.podium),
+        bayAndFenestration: text(fg.bayAndFenestration),
+        rooflineAndCornice: text(fg.rooflineAndCornice),
+      },
+      archetypes: list(tier.archetypes).map((a) => {
+        const item = record(a)
+        return {
+          name: text(item.name),
+          floors: text(item.floors),
+          heightM: text(item.heightM),
+          frontageM: text(item.frontageM),
+          use: text(item.use),
+          signs: item.signs === undefined ? [] : list(item.signs).map(text),
+        }
+      }),
+      trimsheets: list(tier.trimsheets).map(text),
+      paletteHex: list(tier.paletteHex).map(text),
+      greeneryRatio: number(tier.greeneryRatio),
+      lightingMood: text(tier.lightingMood),
+      prohibitions: list(tier.prohibitions).map(text),
+    }
+  }
   const starport = rawStarport ? {
     title: text(rawStarport.title),
     subtitle: text(rawStarport.subtitle),
@@ -194,6 +224,9 @@ export function loadWorld(root = defaultRoot) {
     modulePlates: list(rawStarport.modulePlates).map(resolveWorldPlate),
     zones: list(rawStarport.zones).map((entry) => {
       const zone = record(entry)
+      const rawVernacular = zone.vernacularArchitecture === undefined || zone.vernacularArchitecture === null
+        ? null
+        : record(zone.vernacularArchitecture)
       return {
         id: text(zone.id),
         code: text(zone.code),
@@ -206,9 +239,43 @@ export function loadWorld(root = defaultRoot) {
         structureNote: text(zone.structureNote),
         storyAnchor: text(zone.storyAnchor),
         blueprints: list(zone.blueprints).map(resolveWorldPlate),
+        vernacularPlate: zone.vernacularPlate === undefined || zone.vernacularPlate === null
+          ? null
+          : resolveWorldPlate(zone.vernacularPlate),
+        kitPlate: zone.kitPlate === undefined || zone.kitPlate === null
+          ? null
+          : resolveWorldPlate(zone.kitPlate),
+        vernacularArchitecture: rawVernacular
+          ? {
+            upper: parseVernacularTier(rawVernacular.upper),
+            lower: parseVernacularTier(rawVernacular.lower),
+          }
+          : null,
         povPlates: zone.povPlates === undefined ? [] : list(zone.povPlates).map(resolveWorldPlate),
       }
     }),
+    vernacularKitMatrices: rawStarport.vernacularKitMatrices === undefined || rawStarport.vernacularKitMatrices === null
+      ? null
+      : (() => {
+        const m = record(rawStarport.vernacularKitMatrices)
+        return {
+          title: text(m.title),
+          subtitle: text(m.subtitle),
+          intro: text(m.intro),
+          plates: list(m.plates).map(resolveWorldPlate),
+          boundaryTransitions: m.boundaryTransitions === undefined ? [] : list(m.boundaryTransitions).map((entry) => {
+            const seam = record(entry)
+            return {
+              id: text(seam.id),
+              tier: text(seam.tier),
+              azimuthDeg: text(seam.azimuthDeg),
+              sectors: text(seam.sectors),
+              blendRule: text(seam.blendRule),
+              hardBarrier: text(seam.hardBarrier),
+            }
+          }),
+        }
+      })(),
     groundBase: parseSiteSection(rawStarport.groundBase),
     orbitalStarport: parseSiteSection(rawStarport.orbitalStarport),
     l7Assets: parseSiteSection(rawStarport.l7Assets),
