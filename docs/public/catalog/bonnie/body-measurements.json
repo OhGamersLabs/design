@@ -20,7 +20,7 @@
     "front": {
       "source": {
         "path": ".release/bonnie/body-front-latest.png",
-        "sha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "sha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "width": 2352,
         "height": 3520
       },
@@ -189,7 +189,7 @@
     "side": {
       "source": {
         "path": ".release/bonnie/body-side-latest.png",
-        "sha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "sha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "width": 2352,
         "height": 3520
       },
@@ -348,7 +348,7 @@
     "back": {
       "source": {
         "path": ".release/bonnie/body-back-latest.png",
-        "sha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "sha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "width": 2352,
         "height": 3520
       },

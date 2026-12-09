@@ -373,10 +373,10 @@
       "label": "首层白衣红裤 · 正面",
       "source": {
         "path": ".release/bonnie/innerwear-front-latest.png",
-        "sha256": "1e11fadcc0a7bd02bde43d77d3f80b4343e57c2c67bc91aea88930bbb6ef84b6",
+        "sha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
         "width": 2352,
         "height": 3520,
-        "bytes": 1406138
+        "bytes": 5255744
       },
       "resources": {
         "original": "/media/bonnie/innerwear-front-latest.png",
@@ -385,13 +385,13 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "bodySourceSha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "anchors": [
           {
             "id": "crown",
             "source": [
-              1204,
-              106
+              1203,
+              102
             ],
             "reference": [
               1204,
@@ -406,7 +406,7 @@
             "id": "chin",
             "source": [
               1181,
-              576
+              578
             ],
             "reference": [
               1181,
@@ -420,8 +420,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1015,
-              1165
+              1013,
+              1168
             ],
             "reference": [
               1015,
@@ -435,8 +435,8 @@
           {
             "id": "waistRight",
             "source": [
-              1336,
-              1165
+              1335,
+              1168
             ],
             "reference": [
               1336,
@@ -453,39 +453,39 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; native image anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 0.9942345644206372,
           "scaleRange": [
             0.9484863407033295,
             1.0405872201044648
           ],
           "translation": [
-            0.0,
-            0.0
+            7.82051029038621,
+            3.3471384268395923
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.3877357616354133,
+          "maxResidualPx": 2.2543908115760147,
           "residuals": [
             {
               "id": "crown",
-              "distancePx": 0.0,
+              "distancePx": 1.2462817741833263,
               "tolerancePx": 13.95964195094446,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 2.2543908115760147,
               "tolerancePx": 7.976938257682549,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 0.3874005430876565,
               "tolerancePx": 35.896222159571465,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 0.9579492699108705,
               "tolerancePx": 35.896222159571465,
               "withinTolerance": true
             }
@@ -951,10 +951,10 @@
       "label": "首层白衣红裤 · 侧面",
       "source": {
         "path": ".release/bonnie/innerwear-side-latest.png",
-        "sha256": "ab2fc7412079a94c05f4adb590dba6305be0fcd54bc4aef8006fc38b2b11be8c",
+        "sha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
         "width": 2352,
         "height": 3520,
-        "bytes": 843965
+        "bytes": 3529730
       },
       "resources": {
         "original": "/media/bonnie/innerwear-side-latest.png",
@@ -963,13 +963,13 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "bodySourceSha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "anchors": [
           {
             "id": "noseTip",
             "source": [
-              1380,
-              442
+              1358,
+              438
             ],
             "reference": [
               1380,
@@ -983,8 +983,8 @@
           {
             "id": "chin",
             "source": [
-              1303,
-              560
+              1288,
+              557
             ],
             "reference": [
               1303,
@@ -1001,27 +1001,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; native image anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 1.0194638266617702,
           "scaleRange": [
             0.9037076428583593,
             1.1537180445258626
           ],
           "translation": [
-            0.0,
-            0.0
+            -7.250642673521952,
+            -6.183253764230642
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 3.2702798163339253,
+          "maxResidualPx": 3.2702798163339937,
           "residuals": [
             {
               "id": "noseTip",
-              "distancePx": 0.0,
+              "distancePx": 3.2702798163339937,
               "tolerancePx": 8.07785530664708,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 3.270279816333856,
               "tolerancePx": 9.09731913330885,
               "withinTolerance": true
             }
@@ -1061,12 +1061,12 @@
           "visibility": "estimated",
           "points": [
             [
-              1126,
-              656
+              1116,
+              653
             ],
             [
-              1370,
-              1082
+              1360,
+              1079
             ]
           ],
           "tolerancePx": [
@@ -1105,12 +1105,12 @@
           "visibility": "visible",
           "points": [
             [
-              1120,
-              602
+              1110,
+              599
             ],
             [
-              1120,
-              656
+              1110,
+              653
             ]
           ],
           "tolerancePx": [
@@ -1127,12 +1127,12 @@
           "visibility": "visible",
           "points": [
             [
-              1110,
-              1247
+              1100,
+              1244
             ],
             [
-              1110,
-              1618
+              1100,
+              1615
             ]
           ],
           "tolerancePx": [
@@ -1146,12 +1146,12 @@
           "visibility": "visible",
           "points": [
             [
-              1110,
-              1568
+              1100,
+              1565
             ],
             [
-              1110,
-              1618
+              1100,
+              1615
             ]
           ],
           "tolerancePx": [
@@ -1168,12 +1168,12 @@
           "visibility": "estimated",
           "points": [
             [
-              1110,
-              1247
+              1100,
+              1244
             ],
             [
-              1035,
-              1648
+              1025,
+              1645
             ]
           ],
           "tolerancePx": [
@@ -1198,12 +1198,12 @@
           "visibility": "visible",
           "points": [
             [
-              1126,
-              656
+              1116,
+              653
             ],
             [
-              1306,
-              1078
+              1296,
+              1075
             ]
           ],
           "tolerancePx": [
@@ -1285,7 +1285,7 @@
       "label": "首层白衣红裤 · 背面",
       "source": {
         "path": ".release/bonnie/innerwear-back-latest.png",
-        "sha256": "850e4796e7954593a03336ff2eb4b7bd59bdbdde5d5a2d75e36b5656ba0fb824",
+        "sha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
         "width": 2352,
         "height": 3520
       },
@@ -1296,12 +1296,12 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "bodySourceSha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "anchors": [
           {
             "id": "posteriorHairTip",
             "source": [
-              1174,
+              1176,
               600
             ],
             "reference": [
@@ -1317,7 +1317,7 @@
             "id": "waistLeft",
             "source": [
               1020,
-              1165
+              1158
             ],
             "reference": [
               1020,
@@ -1332,7 +1332,7 @@
             "id": "waistRight",
             "source": [
               1326,
-              1165
+              1158
             ],
             "reference": [
               1326,
@@ -1349,33 +1349,33 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 1.0102201257861636,
           "scaleRange": [
             0.9276761421603644,
             1.1015825637715426
           ],
           "translation": [
-            0.0,
-            0.0
+            -12.665094339622783,
+            -5.267295597484349
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.7088988939576388,
+          "maxResidualPx": 2.2819064895756536,
           "residuals": [
             {
               "id": "posteriorHairTip",
-              "distancePx": 0.0,
+              "distancePx": 1.6064081517576774,
               "tolerancePx": 12.06132075471698,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 2.2819064895756536,
               "tolerancePx": 38.204402515723274,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 0.9865910561665988,
               "tolerancePx": 38.204402515723274,
               "withinTolerance": true
             }
@@ -1392,11 +1392,11 @@
           "points": [
             [
               1175,
-              1075
+              1074
             ],
             [
               1175,
-              1159
+              1158
             ]
           ],
           "tolerancePx": [
@@ -1411,11 +1411,11 @@
           "points": [
             [
               1175,
-              1159
+              1158
             ],
             [
               1175,
-              1244
+              1243
             ]
           ],
           "tolerancePx": [
@@ -1430,11 +1430,11 @@
           "points": [
             [
               1070,
-              651
+              650
             ],
             [
               1175,
-              1075
+              1074
             ]
           ],
           "tolerancePx": [
@@ -1449,11 +1449,11 @@
           "points": [
             [
               987,
-              681
+              680
             ],
             [
               1362,
-              681
+              680
             ]
           ],
           "tolerancePx": [
@@ -1468,11 +1468,11 @@
           "points": [
             [
               968,
-              961
+              960
             ],
             [
               1380,
-              961
+              960
             ]
           ],
           "tolerancePx": [
@@ -1487,11 +1487,11 @@
           "points": [
             [
               1170,
-              605
+              604
             ],
             [
               1170,
-              661
+              660
             ]
           ],
           "tolerancePx": [
@@ -1506,11 +1506,11 @@
           "points": [
             [
               1008,
-              1094
+              1093
             ],
             [
               1343,
-              1094
+              1093
             ]
           ],
           "tolerancePx": [
@@ -1525,11 +1525,11 @@
           "points": [
             [
               964,
-              1281
+              1280
             ],
             [
               1383,
-              1281
+              1280
             ]
           ],
           "tolerancePx": [
@@ -1544,11 +1544,11 @@
           "points": [
             [
               1175,
-              1244
+              1243
             ],
             [
               1175,
-              1598
+              1597
             ]
           ],
           "tolerancePx": [
@@ -1563,11 +1563,11 @@
           "points": [
             [
               1000,
-              1257
+              1256
             ],
             [
               1000,
-              1638
+              1637
             ]
           ],
           "tolerancePx": [
@@ -1582,11 +1582,11 @@
           "points": [
             [
               1175,
-              1244
+              1243
             ],
             [
               872,
-              1605
+              1604
             ]
           ],
           "tolerancePx": [
@@ -1601,11 +1601,11 @@
           "points": [
             [
               1175,
-              1244
+              1243
             ],
             [
               1158,
-              1660
+              1659
             ]
           ],
           "tolerancePx": [
@@ -1620,11 +1620,11 @@
           "points": [
             [
               1000,
-              1587
+              1586
             ],
             [
               1000,
-              1638
+              1637
             ]
           ],
           "tolerancePx": [
@@ -1639,11 +1639,11 @@
           "points": [
             [
               886,
-              1501
+              1500
             ],
             [
               1462,
-              1501
+              1500
             ]
           ],
           "tolerancePx": [
@@ -1658,11 +1658,11 @@
           "points": [
             [
               872,
-              1605
+              1604
             ],
             [
               1158,
-              1660
+              1659
             ]
           ],
           "tolerancePx": [
@@ -1703,7 +1703,7 @@
       "label": "袜装层 · 正面",
       "source": {
         "path": ".release/bonnie/hosiery-front-latest.png",
-        "sha256": "b0a6dba3fa258e7c883220fb86ab56ae6733cca67e70466da7b795bb0c5713c3",
+        "sha256": "7a76136acdcade7d466200692c4982479e41f06250107034d5613034632fe532",
         "width": 2352,
         "height": 3520
       },
@@ -1713,13 +1713,13 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "bodySourceSha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "anchors": [
           {
             "id": "crown",
             "source": [
-              1204,
-              106
+              1201,
+              102
             ],
             "reference": [
               1204,
@@ -1733,8 +1733,8 @@
           {
             "id": "chin",
             "source": [
-              1181,
-              576
+              1179,
+              575
             ],
             "reference": [
               1181,
@@ -1748,8 +1748,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1015,
-              1165
+              1014,
+              1167
             ],
             "reference": [
               1015,
@@ -1763,8 +1763,8 @@
           {
             "id": "waistRight",
             "source": [
-              1336,
-              1165
+              1333,
+              1167
             ],
             "reference": [
               1336,
@@ -1781,39 +1781,39 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 0.9951751941779853,
           "scaleRange": [
             0.9497786577989682,
             1.042072137393564
           ],
           "translation": [
-            0.0,
-            0.0
+            7.951714280165788,
+            3.8818725825216234
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.3893081491025032,
+          "maxResidualPx": 2.07464028290528,
           "residuals": [
             {
               "id": "crown",
-              "distancePx": 0.0,
+              "distancePx": 1.0406040805891295,
               "tolerancePx": 13.966226359245898,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 0.2844114993967722,
               "tolerancePx": 7.980700776711942,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 2.07464028290528,
               "tolerancePx": 35.91315349520373,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 1.5009428622267158,
               "tolerancePx": 35.91315349520373,
               "withinTolerance": true
             }
@@ -1830,11 +1830,11 @@
           "points": [
             [
               1175,
-              1090
+              1064
             ],
             [
               1175,
-              1168
+              1167
             ]
           ],
           "tolerancePx": [
@@ -1849,11 +1849,11 @@
           "points": [
             [
               1175,
-              1168
+              1167
             ],
             [
               1175,
-              1314
+              1319
             ]
           ],
           "tolerancePx": [
@@ -1894,7 +1894,7 @@
       "label": "袜装层 · 侧面",
       "source": {
         "path": ".release/bonnie/hosiery-side-latest.png",
-        "sha256": "c2605b6378f7f9f43dac40499d022863381b976925f7677ddbc93de77bd88811",
+        "sha256": "856d17465073c5b7449b759cda42759ce1f312a91037c8be26d53d1991ece1a4",
         "width": 2352,
         "height": 3520
       },
@@ -1904,13 +1904,13 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "bodySourceSha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "anchors": [
           {
             "id": "noseTip",
             "source": [
-              1380,
-              442
+              1367,
+              440
             ],
             "reference": [
               1380,
@@ -1924,8 +1924,8 @@
           {
             "id": "chin",
             "source": [
-              1303,
-              560
+              1297,
+              557
             ],
             "reference": [
               1303,
@@ -1942,27 +1942,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 1.032653719941901,
           "scaleRange": [
             0.9144029044387222,
             1.1693021839406552
           ],
           "translation": [
-            0.0,
-            0.0
+            -33.994754962612205,
+            -13.777879391037686
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 2.7467795686615593,
+          "maxResidualPx": 2.746779568661671,
           "residuals": [
             {
               "id": "noseTip",
-              "distancePx": 0.0,
+              "distancePx": 2.746779568661671,
               "tolerancePx": 8.130614879767604,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 2.746779568661447,
               "tolerancePx": 9.163268599709506,
               "withinTolerance": true
             }
@@ -2027,7 +2027,7 @@
       "label": "鞋靴层 · 正面",
       "source": {
         "path": ".release/bonnie/shoes-front-latest.png",
-        "sha256": "ffd9acf66cc0a87355336356a1972a495c597ccef405a4d63845549cc2ce35f6",
+        "sha256": "09b790b376dda0248f4dfdbc8382b013aac000a0a1b5793dbbfee60c7e828c43",
         "width": 2352,
         "height": 3520
       },
@@ -2037,13 +2037,13 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "bodySourceSha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "anchors": [
           {
             "id": "crown",
             "source": [
-              1204,
-              106
+              1203,
+              102
             ],
             "reference": [
               1204,
@@ -2058,7 +2058,7 @@
             "id": "chin",
             "source": [
               1181,
-              576
+              575
             ],
             "reference": [
               1181,
@@ -2072,8 +2072,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1015,
-              1165
+              1014,
+              1166
             ],
             "reference": [
               1015,
@@ -2087,8 +2087,8 @@
           {
             "id": "waistRight",
             "source": [
-              1336,
-              1165
+              1332,
+              1166
             ],
             "reference": [
               1336,
@@ -2105,39 +2105,39 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 0.9962776562356704,
           "scaleRange": [
             0.9520479300152667,
             1.04072914658914
           ],
           "translation": [
-            0.0,
-            0.0
+            5.901671501319697,
+            3.550133096716877
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.8710434031388121,
+          "maxResidualPx": 3.0636878509025918,
           "residuals": [
             {
               "id": "crown",
-              "distancePx": 0.0,
+              "distancePx": 0.9314834312353114,
               "tolerancePx": 13.973943593649693,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 1.56035439021154,
               "tolerancePx": 7.985110624942681,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 1.1465876382686984,
               "tolerancePx": 33.940442499770725,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 3.0636878509025918,
               "tolerancePx": 33.940442499770725,
               "withinTolerance": true
             }
@@ -2154,11 +2154,11 @@
           "points": [
             [
               1175,
-              1090
+              1066
             ],
             [
               1175,
-              1168
+              1166
             ]
           ],
           "tolerancePx": [
@@ -2173,11 +2173,11 @@
           "points": [
             [
               1175,
-              1168
+              1166
             ],
             [
               1175,
-              1314
+              1318
             ]
           ],
           "tolerancePx": [
@@ -2219,7 +2219,7 @@
       "label": "鞋靴层 · 右侧面",
       "source": {
         "path": ".release/bonnie/shoes-side-latest.png",
-        "sha256": "b87ed8a1b1d84ed24eec593be13ea28509f3dae28f31c385e7dfb5227786cfc5",
+        "sha256": "375b19038c4da1954fda2140fb7e202dfbe968d62ce751238decf4c596aa8835",
         "width": 2352,
         "height": 3520
       },
@@ -2229,13 +2229,13 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "bodySourceSha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "anchors": [
           {
             "id": "noseTip",
             "source": [
-              1380,
-              442
+              1366,
+              440
             ],
             "reference": [
               1380,
@@ -2249,8 +2249,8 @@
           {
             "id": "chin",
             "source": [
-              1303,
-              560
+              1296,
+              554
             ],
             "reference": [
               1303,
@@ -2267,27 +2267,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 1.0528609745194457,
           "scaleRange": [
             0.9308338759395479,
             1.1933445158096698
           ],
           "translation": [
-            0.0,
-            0.0
+            -59.85795708538217,
+            -22.27190433616454
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.9360732233443299,
+          "maxResidualPx": 1.9360732233444267,
           "residuals": [
             {
               "id": "noseTip",
-              "distancePx": 0.0,
+              "distancePx": 1.9360732233442333,
               "tolerancePx": 8.211443898077782,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 1.9360732233444267,
               "tolerancePx": 9.26430487259723,
               "withinTolerance": true
             }
@@ -2353,7 +2353,7 @@
       "label": "鞋靴层 · 背面",
       "source": {
         "path": ".release/bonnie/shoes-back-latest.png",
-        "sha256": "0df3e43f08e59fa74de3e3ec1fd1bdaa8e90fa275e2946fc0a7653d833ad2c5f",
+        "sha256": "e749d4dfac41bbf3a5a750eb2372d33d6af5d5bb9d09fd7775b2ed075bbfbb65",
         "width": 2352,
         "height": 3520
       },
@@ -2363,13 +2363,13 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "bodySourceSha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "anchors": [
           {
             "id": "posteriorHairTip",
             "source": [
               1174,
-              600
+              598
             ],
             "reference": [
               1174,
@@ -2384,7 +2384,7 @@
             "id": "waistLeft",
             "source": [
               1020,
-              1165
+              1154
             ],
             "reference": [
               1020,
@@ -2398,8 +2398,8 @@
           {
             "id": "waistRight",
             "source": [
-              1326,
-              1165
+              1325,
+              1154
             ],
             "reference": [
               1326,
@@ -2416,33 +2416,33 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 1.0138081376168822,
           "scaleRange": [
             0.9314656735912076,
             1.1065072257710797
           ],
           "translation": [
-            0.0,
-            0.0
+            -15.863612091269488,
+            -5.375482638219864
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.472399703316762,
+          "maxResidualPx": 1.8331218749768232,
           "residuals": [
             {
               "id": "posteriorHairTip",
-              "distancePx": 0.0,
+              "distancePx": 0.9476547989820954,
               "tolerancePx": 12.082848825701292,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 1.8331218749768232,
               "tolerancePx": 38.27616275233764,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 1.4984983258013758,
               "tolerancePx": 38.27616275233764,
               "withinTolerance": true
             }
@@ -2459,11 +2459,11 @@
           "points": [
             [
               1175,
-              1075
+              1072
             ],
             [
               1175,
-              1159
+              1154
             ]
           ],
           "tolerancePx": [
@@ -2478,11 +2478,11 @@
           "points": [
             [
               1175,
-              1159
+              1154
             ],
             [
               1175,
-              1244
+              1235
             ]
           ],
           "tolerancePx": [
@@ -2524,7 +2524,7 @@
       "label": "手部装备层 · 正面",
       "source": {
         "path": ".release/bonnie/hands-front-latest.png",
-        "sha256": "cd4c4f9c9bc193d45e606f9e513f931d4b0219b61be8def8c558500c89a682ee",
+        "sha256": "0ce81b093b6cbb201f085e0196d1e72add5343b059326936eb6b30eeb599f27b",
         "width": 2352,
         "height": 3520
       },
@@ -2534,13 +2534,13 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "bodySourceSha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "anchors": [
           {
             "id": "crown",
             "source": [
-              1204,
-              106
+              1199,
+              99
             ],
             "reference": [
               1204,
@@ -2554,7 +2554,7 @@
           {
             "id": "chin",
             "source": [
-              1181,
+              1178,
               576
             ],
             "reference": [
@@ -2569,8 +2569,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1015,
-              1165
+              1011,
+              1166
             ],
             "reference": [
               1015,
@@ -2584,8 +2584,8 @@
           {
             "id": "waistRight",
             "source": [
-              1336,
-              1165
+              1331,
+              1166
             ],
             "reference": [
               1336,
@@ -2602,39 +2602,39 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 0.9938660892929775,
           "scaleRange": [
             0.9487983830953873,
             1.0389806555013927
           ],
           "translation": [
-            0.0,
-            0.0
+            11.486481156609898,
+            5.86116737400414
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.9651494599936854,
+          "maxResidualPx": 2.647488837929481,
           "residuals": [
             {
               "id": "crown",
-              "distancePx": 0.0,
+              "distancePx": 1.9499714292264312,
               "tolerancePx": 13.957062625050842,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 2.647488837929481,
               "tolerancePx": 7.97546435717191,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 1.3176268102328392,
               "tolerancePx": 34.89572351798061,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 1.7027987161285272,
               "tolerancePx": 34.89572351798061,
               "withinTolerance": true
             }
@@ -2651,11 +2651,11 @@
           "points": [
             [
               1175,
-              1090
+              1063
             ],
             [
               1175,
-              1168
+              1166
             ]
           ],
           "tolerancePx": [
@@ -2670,11 +2670,11 @@
           "points": [
             [
               1175,
-              1168
+              1166
             ],
             [
               1175,
-              1314
+              1316
             ]
           ],
           "tolerancePx": [
@@ -2716,7 +2716,7 @@
       "label": "手部装备层 · 右侧面",
       "source": {
         "path": ".release/bonnie/hands-side-latest.png",
-        "sha256": "895b50474593050ea82437de4a15cd7bb36f622e896ad6ba0403856ac60baf66",
+        "sha256": "65066a053e777cc1bf9e970e9992cf36bb7ba0e2ba39a290cf4add9d3f8a2e45",
         "width": 2352,
         "height": 3520
       },
@@ -2726,13 +2726,13 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "bodySourceSha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "anchors": [
           {
             "id": "noseTip",
             "source": [
-              1380,
-              442
+              1365,
+              440
             ],
             "reference": [
               1380,
@@ -2746,8 +2746,8 @@
           {
             "id": "chin",
             "source": [
-              1303,
-              560
+              1294,
+              554
             ],
             "reference": [
               1303,
@@ -2764,27 +2764,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 1.0488994843931918,
           "scaleRange": [
             0.9274173993633595,
             1.1883353385352187
           ],
           "translation": [
-            0.0,
-            0.0
+            -53.011864500748516,
+            -20.30304374341631
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.4891822223292102,
+          "maxResidualPx": 1.4891822223292253,
           "residuals": [
             {
               "id": "noseTip",
-              "distancePx": 0.0,
+              "distancePx": 1.4891822223291953,
               "tolerancePx": 8.195597937572767,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 1.4891822223292253,
               "tolerancePx": 9.24449742196596,
               "withinTolerance": true
             }
@@ -2850,7 +2850,7 @@
       "label": "手部装备层 · 背面",
       "source": {
         "path": ".release/bonnie/hands-back-latest.png",
-        "sha256": "39c1d83f9f6f2e30d5e371270718cc1dde3a8e6e6953048714555f79b9530fbe",
+        "sha256": "de5d950d4e4b6014df273c3adfdec2ac3e31e5b89fea4ee8d7e74445a205defc",
         "width": 2352,
         "height": 3520
       },
@@ -2860,13 +2860,13 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "bodySourceSha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "anchors": [
           {
             "id": "posteriorHairTip",
             "source": [
               1174,
-              600
+              598
             ],
             "reference": [
               1174,
@@ -2881,7 +2881,7 @@
             "id": "waistLeft",
             "source": [
               1020,
-              1165
+              1150
             ],
             "reference": [
               1020,
@@ -2895,8 +2895,8 @@
           {
             "id": "waistRight",
             "source": [
-              1326,
-              1165
+              1325,
+              1150
             ],
             "reference": [
               1326,
@@ -2913,33 +2913,33 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 1.0197716803524934,
           "scaleRange": [
             0.9437591773336717,
             1.106213813850732
           ],
           "translation": [
-            0.0,
-            0.0
+            -22.85884772014151,
+            -8.432776553842018
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 2.2905835583555367,
+          "maxResidualPx": 2.780096063585305,
           "residuals": [
             {
               "id": "posteriorHairTip",
-              "distancePx": 0.0,
+              "distancePx": 1.4348160474294658,
               "tolerancePx": 12.118630082114962,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 2.780096063585305,
               "tolerancePx": 34.316346885639895,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 2.439813087247159,
               "tolerancePx": 34.316346885639895,
               "withinTolerance": true
             }
@@ -2956,11 +2956,11 @@
           "points": [
             [
               1175,
-              1075
+              1069
             ],
             [
               1175,
-              1159
+              1150
             ]
           ],
           "tolerancePx": [
@@ -2975,11 +2975,11 @@
           "points": [
             [
               1175,
-              1159
+              1150
             ],
             [
               1175,
-              1244
+              1233
             ]
           ],
           "tolerancePx": [
@@ -3021,7 +3021,7 @@
       "label": "腿部装备层 · 正面",
       "source": {
         "path": ".release/bonnie/thigh-gear-front-latest.png",
-        "sha256": "cfb06f244ce603654028dfe185c3b94cc71662b95466ce8531e6b069c3baa3d5",
+        "sha256": "73c2468d35321cdaaa3df6fce21c13ad717be878da32139dc75b4cdbfa993575",
         "width": 2352,
         "height": 3520
       },
@@ -3031,13 +3031,13 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "bodySourceSha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "anchors": [
           {
             "id": "crown",
             "source": [
-              1204,
-              106
+              1202,
+              97
             ],
             "reference": [
               1204,
@@ -3052,7 +3052,7 @@
             "id": "chin",
             "source": [
               1181,
-              576
+              575
             ],
             "reference": [
               1181,
@@ -3066,8 +3066,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1015,
-              1165
+              1012,
+              1161
             ],
             "reference": [
               1015,
@@ -3081,8 +3081,8 @@
           {
             "id": "waistRight",
             "source": [
-              1336,
-              1165
+              1333,
+              1162
             ],
             "reference": [
               1336,
@@ -3099,39 +3099,39 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 0.9962635413819205,
           "scaleRange": [
             0.9510351217245979,
             1.0415412397436592
           ],
           "translation": [
-            0.0,
-            0.0
+            6.416494086569855,
+            7.047673390287059
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 2.6885792350505233,
+          "maxResidualPx": 4.38392472133658,
           "residuals": [
             {
               "id": "crown",
-              "distancePx": 0.0,
+              "distancePx": 2.315969049504356,
               "tolerancePx": 13.973844789673443,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 4.38392472133658,
               "tolerancePx": 7.985054165527682,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 1.3409312880383304,
               "tolerancePx": 34.93648020349265,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 1.5916117280075481,
               "tolerancePx": 34.93648020349265,
               "withinTolerance": true
             }
@@ -3147,12 +3147,12 @@
           "visibility": "estimated",
           "points": [
             [
-              1175,
-              1090
+              1181,
+              1060
             ],
             [
-              1175,
-              1168
+              1172,
+              1162
             ]
           ],
           "tolerancePx": [
@@ -3166,12 +3166,12 @@
           "visibility": "estimated",
           "points": [
             [
-              1175,
-              1168
+              1172,
+              1162
             ],
             [
-              1175,
-              1314
+              1176,
+              1316
             ]
           ],
           "tolerancePx": [
@@ -3213,7 +3213,7 @@
       "label": "腿部装备层 · 右侧面",
       "source": {
         "path": ".release/bonnie/thigh-gear-side-latest.png",
-        "sha256": "b8c0fc26506ffe9acc4131d79ba1246b4b20affe915b0d6541ceefdc66f40960",
+        "sha256": "0e04ffadcd7cf9c70c12a44e41085162b320bb48c881b7b9c59f9b278ee173e2",
         "width": 2352,
         "height": 3520
       },
@@ -3223,13 +3223,13 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "bodySourceSha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "anchors": [
           {
             "id": "noseTip",
             "source": [
-              1380,
-              442
+              1365,
+              437
             ],
             "reference": [
               1380,
@@ -3243,8 +3243,8 @@
           {
             "id": "chin",
             "source": [
-              1303,
-              560
+              1291,
+              550
             ],
             "reference": [
               1303,
@@ -3261,27 +3261,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 1.0431351055083584,
           "scaleRange": [
             0.9224469692089821,
             1.181057242081015
           ],
           "translation": [
-            0.0,
-            0.0
+            -43.78342011509994,
+            -13.787174568374894
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 0.11475186809138957,
+          "maxResidualPx": 0.11475186809138957,
           "residuals": [
             {
               "id": "noseTip",
-              "distancePx": 0.0,
+              "distancePx": 0.11475186809138957,
               "tolerancePx": 8.172540422033434,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 0.11475186809138957,
               "tolerancePx": 9.215675527541793,
               "withinTolerance": true
             }
@@ -3347,7 +3347,7 @@
       "label": "腿部装备层 · 背面",
       "source": {
         "path": ".release/bonnie/thigh-gear-back-latest.png",
-        "sha256": "420676daf1dfa7e71097f5bacedbe43d773db091d5ec793aee5e5a1c1de82fc5",
+        "sha256": "955a28476e74c2fcca93469e2aa7d26087df1c4225b0780cc4c476bb6c76dae4",
         "width": 2352,
         "height": 3520
       },
@@ -3357,13 +3357,13 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "bodySourceSha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "anchors": [
           {
             "id": "posteriorHairTip",
             "source": [
-              1174,
-              600
+              1175,
+              593
             ],
             "reference": [
               1174,
@@ -3377,8 +3377,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1020,
-              1165
+              1019,
+              1145
             ],
             "reference": [
               1020,
@@ -3392,8 +3392,8 @@
           {
             "id": "waistRight",
             "source": [
-              1326,
-              1165
+              1324,
+              1144
             ],
             "reference": [
               1326,
@@ -3410,33 +3410,33 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 1.020496932613777,
           "scaleRange": [
             0.9413220603035335,
             1.1071365983816404
           ],
           "translation": [
-            0.0,
-            0.0
+            -23.369402978422613,
+            -3.6907199309683847
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 2.7039584144447177,
+          "maxResidualPx": 3.4900793201177436,
           "residuals": [
             {
               "id": "posteriorHairTip",
-              "distancePx": 0.0,
+              "distancePx": 2.254477286770094,
               "tolerancePx": 12.122981595682662,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 3.4900793201177436,
               "tolerancePx": 35.34844785443421,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 2.1612153580481976,
               "tolerancePx": 35.34844785443421,
               "withinTolerance": true
             }
@@ -3453,11 +3453,11 @@
           "points": [
             [
               1175,
-              1075
+              1052
             ],
             [
               1175,
-              1159
+              1147
             ]
           ],
           "tolerancePx": [
@@ -3472,11 +3472,11 @@
           "points": [
             [
               1175,
-              1159
+              1147
             ],
             [
               1175,
-              1244
+              1217
             ]
           ],
           "tolerancePx": [
@@ -3518,7 +3518,7 @@
       "label": "前长后短夹克 · 正面",
       "source": {
         "path": ".release/bonnie/jacket-front-latest.png",
-        "sha256": "a2d801be55c84ef0a9ce44d14c5a047c793eac76f0f8ccc7d80a1162fa03e279",
+        "sha256": "c59c7aacb76b7fb66040fd67f9cc8610e4c5d6607d5f4fdca0082d47aece29b2",
         "width": 2352,
         "height": 3520
       },
@@ -3529,13 +3529,13 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "8a7e89a1ace87747641d3da9aa2e7ea5efbf5b12071e86fc7479454de65176f6",
+        "bodySourceSha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
         "anchors": [
           {
             "id": "crown",
             "source": [
-              1204,
-              106
+              1202,
+              61
             ],
             "reference": [
               1204,
@@ -3549,8 +3549,8 @@
           {
             "id": "chin",
             "source": [
-              1181,
-              576
+              1178,
+              551
             ],
             "reference": [
               1181,
@@ -3567,27 +3567,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 0.959181638385215,
           "scaleRange": [
             0.9162160506310653,
             1.00411817826951
           ],
           "translation": [
-            0.0,
-            0.0
+            51.073850321594136,
+            47.4904186541242
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 0.010191863813165718,
+          "maxResidualPx": 0.010191863813278574,
           "residuals": [
             {
               "id": "crown",
-              "distancePx": 0.0,
+              "distancePx": 0.010191863813052862,
               "tolerancePx": 13.714271468696506,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 0.010191863813278574,
               "tolerancePx": 7.83672655354086,
               "withinTolerance": true
             }
@@ -3603,12 +3603,12 @@
           "visibility": "visible",
           "points": [
             [
-              1044,
-              656
+              1041,
+              631
             ],
             [
-              1027,
-              1172
+              1024,
+              1152
             ]
           ],
           "tolerancePx": [
@@ -3626,11 +3626,11 @@
           "points": [
             [
               1309,
-              656
+              631
             ],
             [
               1323,
-              1171
+              1151
             ]
           ],
           "tolerancePx": [
@@ -3647,12 +3647,12 @@
           "visibility": "visible",
           "points": [
             [
-              1044,
-              656
+              1041,
+              631
             ],
             [
-              1027,
-              1172
+              1024,
+              1152
             ]
           ],
           "tolerancePx": [
@@ -3669,12 +3669,12 @@
           "visibility": "visible",
           "points": [
             [
-              1030,
-              1079
+              1027,
+              1058
             ],
             [
-              1027,
-              1172
+              1024,
+              1152
             ]
           ],
           "tolerancePx": [
@@ -3692,11 +3692,11 @@
           "points": [
             [
               1317,
-              1081
+              1060
             ],
             [
               1323,
-              1171
+              1151
             ]
           ],
           "tolerancePx": [
@@ -3713,12 +3713,12 @@
           "visibility": "visible",
           "points": [
             [
-              1027,
-              1172
+              1024,
+              1152
             ],
             [
-              1026,
-              1294
+              1023,
+              1276
             ]
           ],
           "tolerancePx": [
@@ -3757,12 +3757,12 @@
           "visibility": "visible",
           "points": [
             [
-              1586,
-              1352
+              1589,
+              1334
             ],
             [
-              1587,
-              1402
+              1590,
+              1385
             ]
           ],
           "tolerancePx": [
@@ -3776,12 +3776,12 @@
           "visibility": "visible",
           "points": [
             [
-              1534,
-              808
+              1536,
+              784
             ],
             [
-              1567,
-              987
+              1570,
+              965
             ]
           ],
           "tolerancePx": [
@@ -3795,12 +3795,12 @@
           "visibility": "visible",
           "points": [
             [
-              1547,
-              922
+              1549,
+              900
             ],
             [
-              1578,
-              922
+              1581,
+              900
             ]
           ],
           "tolerancePx": [
@@ -3815,11 +3815,11 @@
           "points": [
             [
               1309,
-              656
+              631
             ],
             [
-              1534,
-              808
+              1536,
+              784
             ]
           ],
           "tolerancePx": [
@@ -3861,7 +3861,7 @@
       "label": "前长后短夹克 · 右侧面",
       "source": {
         "path": ".release/bonnie/jacket-side-latest.png",
-        "sha256": "86adeb583b6bdc6a407f07f9ca69c6968ea5496157cfdd96317d6d146f3bda5e",
+        "sha256": "86d8db69a2c96ad6978caf9de536d9631fd156ed89c63aeff716ac7361d2f11d",
         "width": 2352,
         "height": 3520
       },
@@ -3872,12 +3872,12 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "192a14daa61b4667b74c5a8ef0aceac86383eae1caf4d3377fa87280cade2033",
+        "bodySourceSha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
         "anchors": [
           {
             "id": "noseTip",
             "source": [
-              1380,
+              1365,
               442
             ],
             "reference": [
@@ -3892,8 +3892,8 @@
           {
             "id": "chin",
             "source": [
-              1303,
-              560
+              1297,
+              553
             ],
             "reference": [
               1303,
@@ -3910,27 +3910,27 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "limited",
-          "scale": 1.0,
+          "scale": 1.0819710829153142,
           "scaleRange": [
             0.9549317084085803,
             1.2288275531686836
           ],
           "translation": [
-            0.0,
-            0.0
+            -98.60351136028316,
+            -37.28061375036884
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 2.008865714192214,
+          "maxResidualPx": 2.0088657141922432,
           "residuals": [
             {
               "id": "noseTip",
-              "distancePx": 0.0,
+              "distancePx": 2.0088657141922432,
               "tolerancePx": 8.327884331661256,
               "withinTolerance": true
             },
             {
               "id": "chin",
-              "distancePx": 0.0,
+              "distancePx": 2.008865714192184,
               "tolerancePx": 9.40985541457657,
               "withinTolerance": true
             }
@@ -3946,12 +3946,12 @@
           "visibility": "visible",
           "points": [
             [
-              1113,
-              645
+              1097,
+              634
             ],
             [
-              1326,
-              1167
+              1310,
+              1156
             ]
           ],
           "tolerancePx": [
@@ -3968,12 +3968,12 @@
           "visibility": "visible",
           "points": [
             [
-              1334,
-              1052
+              1318,
+              1041
             ],
             [
-              1326,
-              1167
+              1310,
+              1156
             ]
           ],
           "tolerancePx": [
@@ -4040,7 +4040,7 @@
       "label": "前长后短夹克 · 背面",
       "source": {
         "path": ".release/bonnie/jacket-back-latest.png",
-        "sha256": "3f06292e1ecedf9ea9669228339ecb56a971c3f6575eee692f0e5e853ba0bceb",
+        "sha256": "ba2409d02fd27e879b6fe5c52ac20d6072892cb59013f5461b1f784c75e23ae5",
         "width": 2352,
         "height": 3520
       },
@@ -4051,13 +4051,13 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "bodySourceSha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "anchors": [
           {
             "id": "posteriorHairTip",
             "source": [
-              1174,
-              600
+              1171,
+              592
             ],
             "reference": [
               1174,
@@ -4071,8 +4071,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1020,
-              1165
+              1023,
+              1142
             ],
             "reference": [
               1020,
@@ -4086,8 +4086,8 @@
           {
             "id": "waistRight",
             "source": [
-              1326,
-              1165
+              1319,
+              1144
             ],
             "reference": [
               1326,
@@ -4104,33 +4104,33 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 1.0268902511670222,
           "scaleRange": [
             0.9453957833181486,
             1.1084495062448418
           ],
           "translation": [
-            0.0,
-            0.0
+            -29.15515078324961,
+            -8.463380952896614
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 1.3294038480380093,
+          "maxResidualPx": 1.5497618609797652,
           "residuals": [
             {
               "id": "posteriorHairTip",
-              "distancePx": 0.0,
+              "distancePx": 0.8606763791404459,
               "tolerancePx": 12.161341507002133,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 1.5497618609797652,
               "tolerancePx": 34.430244018672354,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 1.4694958721197635,
               "tolerancePx": 34.430244018672354,
               "withinTolerance": true
             }
@@ -4146,12 +4146,12 @@
           "visibility": "visible",
           "points": [
             [
-              1048,
-              644
+              1047,
+              641
             ],
             [
-              1179,
-              1037
+              1178,
+              1034
             ]
           ],
           "tolerancePx": [
@@ -4165,12 +4165,12 @@
           "visibility": "visible",
           "points": [
             [
-              1179,
-              1069
+              1178,
+              1066
             ],
             [
-              1179,
-              1037
+              1178,
+              1034
             ]
           ],
           "tolerancePx": [
@@ -4184,12 +4184,12 @@
           "visibility": "estimated",
           "points": [
             [
-              1179,
-              1069
+              1178,
+              1066
             ],
             [
-              1178,
-              1150
+              1177,
+              1147
             ]
           ],
           "tolerancePx": [
@@ -4203,12 +4203,12 @@
           "visibility": "estimated",
           "points": [
             [
-              1178,
-              1150
+              1177,
+              1147
             ],
             [
-              1178,
-              1222
+              1177,
+              1219
             ]
           ],
           "tolerancePx": [
@@ -4250,7 +4250,7 @@
       "label": "袜装层 · 背面",
       "source": {
         "path": ".release/bonnie/hosiery-back-latest.png",
-        "sha256": "0489f1bf5a507def59bbdc95f7f05d36b88e81dedaec9c170e7830af5baa706e",
+        "sha256": "3daddf87ba68b170e95e16faafe573da54b848fb597984d045c9f2491316d7fc",
         "width": 2352,
         "height": 3520
       },
@@ -4260,12 +4260,12 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "507e9254bb3e3fdb8bd8ff0e7a766c697027ed5361d5b8437f4c082535983403",
+        "bodySourceSha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
         "anchors": [
           {
             "id": "posteriorHairTip",
             "source": [
-              1174,
+              1179,
               600
             ],
             "reference": [
@@ -4280,8 +4280,8 @@
           {
             "id": "waistLeft",
             "source": [
-              1020,
-              1165
+              1022,
+              1156
             ],
             "reference": [
               1020,
@@ -4295,8 +4295,8 @@
           {
             "id": "waistRight",
             "source": [
-              1326,
-              1165
+              1331,
+              1156
             ],
             "reference": [
               1326,
@@ -4313,33 +4313,33 @@
         "fitEvidence": {
           "method": "least-squares uniform scale + translation; final native anchors; no rotation",
           "status": "registered",
-          "scale": 1.0,
+          "scale": 1.0113065425617134,
           "scaleRange": [
             0.9333107996986908,
             1.1008961320481143
           ],
           "translation": [
-            0.0,
-            0.0
+            -17.311569442657174,
+            -4.9748839799030975
           ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
+          "rmsPx": 3.0304137697616333,
+          "maxResidualPx": 3.8636536333681843,
           "residuals": [
             {
               "id": "posteriorHairTip",
-              "distancePx": 0.0,
+              "distancePx": 2.076216495431471,
               "tolerancePx": 12.06783925537028,
               "withinTolerance": true
             },
             {
               "id": "waistLeft",
-              "distancePx": 0.0,
+              "distancePx": 3.8636536333681843,
               "tolerancePx": 36.20351776611084,
               "withinTolerance": true
             },
             {
               "id": "waistRight",
-              "distancePx": 0.0,
+              "distancePx": 2.883006852808683,
               "tolerancePx": 36.20351776611084,
               "withinTolerance": true
             }
@@ -4356,11 +4356,11 @@
           "points": [
             [
               1175,
-              1075
+              1074
             ],
             [
               1175,
-              1159
+              1156
             ]
           ],
           "tolerancePx": [
@@ -4375,11 +4375,11 @@
           "points": [
             [
               1175,
-              1159
+              1156
             ],
             [
               1175,
-              1244
+              1227
             ]
           ],
           "tolerancePx": [
@@ -4884,7 +4884,7 @@
       "sha256": "072d0bfbc9a13ba11fa00bc03c8e88d4e2a56249cddf656c2a9fa7b965d6939f"
     }
   },
-  "bodyMeasurementsSha256": "8f4631faac5b07fd28fb7d3d20e938e9f603002a5591e9e36583920261a54801",
+  "bodyMeasurementsSha256": "b4a4a379c7085aec90793cb034c56f05c6520b21eb15f090640586cc745d54a5",
   "defaultSourceId": "jacket-highlow-base-aligned-front",
   "summaryMetricIds": [
     "topLength",

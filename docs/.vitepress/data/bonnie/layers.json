@@ -236,7 +236,7 @@
     "front": "goggles-front-latest",
     "side": "goggles-side-latest",
     "back": "goggles-back-latest",
-    "summary": "白色切面战术护目镜，常态挂在颈间",
+    "summary": "白色切面战术护目镜，半埋式推在额上",
     "facts": [
       {
         "term": "外形",
@@ -244,11 +244,11 @@
       },
       {
         "term": "位置",
-        "value": "挂在颈间"
+        "value": "推在额上"
       },
       {
         "term": "佩戴",
-        "value": "颈间挂戴护目镜，额头与银发完全无遮挡"
+        "value": "头部只有护目镜"
       },
       {
         "term": "外层",
