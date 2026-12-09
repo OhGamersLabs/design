@@ -1379,17 +1379,17 @@
     "path": "/site/thumbs/bonnie/jacket-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "2b990232bc9628e34aae232176aafb76f725ed9f236f5196c16cb8399b6d9b7d",
+    "sha256": "94734435140ca4c2201e39c6228680bba09d6af55ad8d4b5d2f8eb814c2fc926",
     "sourcePath": "/characters/bonnie/jacket-board-latest.webp",
-    "sourceSha256": "4a2e7d08aa85b38643ebef1aa0efce097994e6d4c79f1ba978a769e99c057cdc"
+    "sourceSha256": "efb1995bb317c47b0f128e4ecdc9791e4b6de6e02b6793ed5d9bee9fbe65304d"
   },
   "bonnie/jacket-details-board-latest": {
     "path": "/site/thumbs/bonnie/jacket-details-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "f2fc2cd89cceafb56c62de707079bb8d216fda2982673832122264eb304c2eed",
+    "sha256": "de100d8dc2bbad89837dc897c4b08f0ed0ce5d1e7d7b937a1eb6135d49d261f3",
     "sourcePath": "/characters/bonnie/jacket-details-board-latest.webp",
-    "sourceSha256": "fd6dabfcfd15245f3cc9122b63949d4f8f10588a41b65d53e05335acb417c5f9"
+    "sourceSha256": "4ffe1e55603c9c880fb4ada271dbfcadd80991bfa46ee9d4c3aeb674479671fa"
   },
   "bonnie/jacket-front-latest": {
     "path": "/site/thumbs/bonnie/jacket-front-latest.webp",
@@ -2091,9 +2091,9 @@
     "path": "/site/thumbs/darrow/belt-guards-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "325e9b748d2ddbf9337bb64a3328d397a56ab5f91af685910d36fd35c1b7242a",
+    "sha256": "05719e497d8f6cadcc1cee2fa9bd715c68cddc78edcac1c4507ad9e7c6f8df8a",
     "sourcePath": "/characters/darrow/belt-guards-board-latest.webp",
-    "sourceSha256": "0ab4e436c3356332a91cb1e8441430c9c7c00902bf1d43d7fd0c3eada5b1c52f"
+    "sourceSha256": "72ceb76b649cc2ff7a2ced7acdb986cb4bae9b8d7290ade63172f5b41afad2db"
   },
   "darrow/belt-guards-front-latest": {
     "path": "/site/thumbs/darrow/belt-guards-front-latest.webp",
@@ -2203,9 +2203,9 @@
     "path": "/site/thumbs/darrow/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 329,
-    "sha256": "94dbeea0470c77fb8e0ccbc8bcdf39433a2ab05d412e787624160a9197625eb8",
+    "sha256": "023a58cdd7641ed42c868551815852d1cbe3da7b905936ee323d5e4420b1f22b",
     "sourcePath": "/characters/darrow/breakdown-sheet-latest.webp",
-    "sourceSha256": "5707c62db998ce9f0ae9ea137cfb0e1c0de4c4972ad8a61386f459c97682a418"
+    "sourceSha256": "95dcc24e5f114226e2c69f8d66c0863e99bd91b273fd83817cec5ce75fbf5a2a"
   },
   "darrow/character-card-latest": {
     "path": "/site/thumbs/darrow/character-card-latest.webp",
@@ -3123,9 +3123,9 @@
     "path": "/site/thumbs/dorji/vanguard-armor-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "00fb4ac4900706e7c44197d3005da9e8401985c1d076476cdd244b631c326783",
+    "sha256": "ff2e81f2ecedbc3a16411f5f2cce6e471bf508d7e43e21e20f98e333d426d65f",
     "sourcePath": "/characters/dorji/vanguard-armor-board-latest.webp",
-    "sourceSha256": "071a3c3d921e66d6b4311c65e60d8cf05ffaa326371386ae15dd3f476339f05a"
+    "sourceSha256": "fba7252a793cb8d605d733a3362ea17c893bd33df43d9a9dfc088974cd01c1ad"
   },
   "dorji/vanguard-armor-front-latest": {
     "path": "/site/thumbs/dorji/vanguard-armor-front-latest.webp",
@@ -3299,9 +3299,9 @@
     "path": "/site/thumbs/dorji/vanguard-breakdown-sheet-latest.webp",
     "width": 480,
     "height": 391,
-    "sha256": "9a8a8c0ae122202f979e572709d1f16ea45e7e734e7ce2fe0aa7ddc6a5e4491a",
+    "sha256": "b0722d704d25c8e75c1b2aace638ad4af55fab5bf85f8d63f0fcc8c9e34bf2ba",
     "sourcePath": "/characters/dorji/vanguard-breakdown-sheet-latest.webp",
-    "sourceSha256": "5f4cab649fe1392222bb7b6cee1851001d170184bec28f62520771867d1dba2f"
+    "sourceSha256": "ad5705c30e822a1f369784bcd95112119924bac24f99d77fa013a7c981b0df68"
   },
   "dorji/vanguard-expressions-sheet-latest": {
     "path": "/site/thumbs/dorji/vanguard-expressions-sheet-latest.webp",
@@ -3515,9 +3515,9 @@
     "path": "/site/thumbs/gunnar/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 287,
-    "sha256": "c2858c12928d5a544211c0c8b7a25fc78d2b32c89271ba9bed7e408d8bc6c374",
+    "sha256": "45860322123888c8c11e35135e952d45ac0fb2e1ecd17408ed0a7646fe5e20b2",
     "sourcePath": "/characters/gunnar/breakdown-sheet-latest.webp",
-    "sourceSha256": "c38e000a567296eab8735b4437a8b6b33b6fbcade0d9e7f261631d3d2737f73b"
+    "sourceSha256": "519b67d405856132480b4e310dd0d087ff0f8620acca5d1cef2ec6890299baf4"
   },
   "gunnar/character-card-latest": {
     "path": "/site/thumbs/gunnar/character-card-latest.webp",
@@ -3867,9 +3867,9 @@
     "path": "/site/thumbs/kyuzo/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 273,
-    "sha256": "954a0f0db28b216c20f9c850932da0328012f1732c8bae93ea4e04f70e06f914",
+    "sha256": "cb1298f2de002e47dc985e525123a80d1df75320ed16eb909a07b099047b6486",
     "sourcePath": "/characters/kyuzo/breakdown-sheet-latest.webp",
-    "sourceSha256": "38ea93a3f1651562ac23c2e498a929bf400f1c785af094f56aa651d907bc48c7"
+    "sourceSha256": "ba6ecf23349c304d8facc5a654f80b69aa055db8c5b347eb967253b04539b1ce"
   },
   "kyuzo/character-card-latest": {
     "path": "/site/thumbs/kyuzo/character-card-latest.webp",
@@ -4051,9 +4051,9 @@
     "path": "/site/thumbs/kyuzo/masamune-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "3ad9dabb406df86a20b613b17cb7b63119b17b55e39ec81cb3c4b9553f2f0eed",
+    "sha256": "cd08de8dea5c36683cd594ca80977541c587eef090358d0f2494f8eaf69d61ea",
     "sourcePath": "/characters/kyuzo/masamune-board-latest.webp",
-    "sourceSha256": "ef9d81101a1eb658d6b24b52bdbda6971421eb63fd176576c97e150d1e772c2e"
+    "sourceSha256": "3ec2a5b3a21e2e6869d00102dff2b8dfc3e926f2391c44bdc617f0e69da273d0"
   },
   "kyuzo/masamune-front-latest": {
     "path": "/site/thumbs/kyuzo/masamune-front-latest.webp",
@@ -4211,9 +4211,9 @@
     "path": "/site/thumbs/miu/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 391,
-    "sha256": "13aa9ac86d47019cc8f8097795eec11880d3cb90bc230488b2244ee2dd0efa25",
+    "sha256": "6978836e94129182cef27ae3bb72e8939ca27724abbf12105ead4736500bda11",
     "sourcePath": "/characters/miu/breakdown-sheet-latest.webp",
-    "sourceSha256": "25c805dd2bb9be211f9ecd36bb0b132db0585419f6c70159d07504939a7c769f"
+    "sourceSha256": "0269f0aabf7f2a85fa6a3ce6222c736a5b8fbf2579393aa1e74560c89c5bdb35"
   },
   "miu/catgirl-body-back-latest": {
     "path": "/site/thumbs/miu/catgirl-body-back-latest.webp",
@@ -4275,9 +4275,9 @@
     "path": "/site/thumbs/miu/catgirl-breakdown-sheet-latest.webp",
     "width": 480,
     "height": 391,
-    "sha256": "e3111b84a4e275ce83ba1f296e39f279959b3ed08bad6e6506b9f882bf627bfc",
+    "sha256": "afdda40cd6de37ab0284e487d91ed8bd17feffd18ec62a0d3b1ff2c67ee06db4",
     "sourcePath": "/characters/miu/catgirl-breakdown-sheet-latest.webp",
-    "sourceSha256": "e6b9a8e6dd32caa4454a125ee6556ef49b3352fe1705270b69af42eea0760ba7"
+    "sourceSha256": "1a552da45c093672601e2dc8fe4c0a86c779b4010c92121835452b02235653af"
   },
   "miu/catgirl-expressions-sheet-latest": {
     "path": "/site/thumbs/miu/catgirl-expressions-sheet-latest.webp",
@@ -4307,9 +4307,9 @@
     "path": "/site/thumbs/miu/catgirl-limbs-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "4b624dd8c0cd338f13be05c240f607bc081bf5606a54dbc2e9d6696402538e8f",
+    "sha256": "c72c2ef77ba0e85eb5e95bc76803b7dd8011d6e62ea863179e0a63a0f0d10c23",
     "sourcePath": "/characters/miu/catgirl-limbs-board-latest.webp",
-    "sourceSha256": "8fb4f6c5bf829df73ee964fc3db4695c4f67f6d13d14624e0cdbd0a2db22c9a8"
+    "sourceSha256": "dad5acb001ee1a71da6217048659e2454090a2e44f57db89f08397d7a7666431"
   },
   "miu/catgirl-limbs-front-latest": {
     "path": "/site/thumbs/miu/catgirl-limbs-front-latest.webp",
@@ -4819,9 +4819,9 @@
     "path": "/site/thumbs/rook/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 334,
-    "sha256": "2554bcd7e3f885139e41524d52033028c50deca39b9461ed86556e26efe30ca6",
+    "sha256": "4514c529e3109ca461d474663fccee5a9c039fcd07ed860e1defe88ae3600882",
     "sourcePath": "/characters/rook/breakdown-sheet-latest.webp",
-    "sourceSha256": "8b1dd6aa22c69aba27da0af73fd0885f9d98704020caee7142708d11cc9fc75f"
+    "sourceSha256": "61ef66d0df7126e48d7c7d391818dd89e79b4b79acbcf003dc10c942708cc326"
   },
   "rook/character-card-combat-latest": {
     "path": "/site/thumbs/rook/character-card-combat-latest.webp",
@@ -5027,9 +5027,9 @@
     "path": "/site/thumbs/rook/shoulder-pods-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "d20e45c77c7844e5c6ef2d8d23690a007ba5358cedc73e2738b806b352e145e0",
+    "sha256": "2c9711d40fcb8077d131d6d48d546784f8e5c4d353b542c59bafd422b05f3d19",
     "sourcePath": "/characters/rook/shoulder-pods-board-latest.webp",
-    "sourceSha256": "6fd38314228b140667d165532e42e936ffb953e80b52a00e609eca6d6d534518"
+    "sourceSha256": "b622942fbc28957ed04839d92da6e0816bdb8c648280329287d79fde9034d94f"
   },
   "rook/shoulder-pods-front-latest": {
     "path": "/site/thumbs/rook/shoulder-pods-front-latest.webp",
@@ -5163,9 +5163,9 @@
     "path": "/site/thumbs/soren-vane/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 300,
-    "sha256": "e88d772b2e30cf6c8be702265335ead5e844fb998082bcd750cd6d1521f40a94",
+    "sha256": "b34f35a228b13ae2a11794ce28a3e54c771cf602a0faff0a28a332e6cc5fb22b",
     "sourcePath": "/characters/soren-vane/breakdown-sheet-latest.webp",
-    "sourceSha256": "d638cd3381d80fad1e094308d539aa3d4510c099564b467a2ba6116321731407"
+    "sourceSha256": "26ac262574212147490d570589cd24e891411ccb19ee74912a77726a454ac943"
   },
   "soren-vane/character-card-latest": {
     "path": "/site/thumbs/soren-vane/character-card-latest.webp",
@@ -5371,9 +5371,9 @@
     "path": "/site/thumbs/soren-vane/vest-rig-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "3a371891fca073430c333e0d78771ed8327bc047efd0bef8dc19a8d1d1afe184",
+    "sha256": "ddbd925381efd5e732d0da8bdf36b135a11c5f174dc0c781a291d76d35dfff3d",
     "sourcePath": "/characters/soren-vane/vest-rig-board-latest.webp",
-    "sourceSha256": "5e7737999f907b232b7d3462a3c9a3f27df09d642fdd08779cfd4ecf63d7d9ce"
+    "sourceSha256": "df6abf60a08c6e429bc0f01d90eadd145fd41ab660f91ac677630bc2350ea8c9"
   },
   "soren-vane/vest-rig-front-latest": {
     "path": "/site/thumbs/soren-vane/vest-rig-front-latest.webp",
@@ -7107,9 +7107,9 @@
     "path": "/site/thumbs/wylin/breakdown-sheet-latest.webp",
     "width": 480,
     "height": 387,
-    "sha256": "00f63aed5128651850376865afe755ec4ea45235ec6c4af02c46de6683189e17",
+    "sha256": "a73275bd9a2d6229f51b8e380386993e17b9b13ad1d64447cb80f20dfdc7d229",
     "sourcePath": "/characters/wylin/breakdown-sheet-latest.webp",
-    "sourceSha256": "9ce82895181b332e7e50d88e5c61af1de88e0825eede1152bdaea58aff0e5f08"
+    "sourceSha256": "a7746a0d8370c1783449dfcdef7c12c80c24397928dfac8079c819494dda44f6"
   },
   "wylin/character-card-latest": {
     "path": "/site/thumbs/wylin/character-card-latest.webp",

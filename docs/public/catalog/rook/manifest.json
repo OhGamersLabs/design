@@ -406,8 +406,8 @@
         "mime_type": "image/png",
         "width": 3840,
         "height": 2676,
-        "bytes": 4905849,
-        "sha256": "b8993cfe7da1fe0ccdf6092da1214d8aea4c50e74350a86e6ab99ac4d479d268",
+        "bytes": 4905725,
+        "sha256": "56ecf44ff2257d20a11201a53f3f3aa6c4dcdb5330e821861814d61f7487e1e1",
         "alpha": false
       },
       "web": {
@@ -415,8 +415,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 1427,
-        "bytes": 1264976,
-        "sha256": "8b1dd6aa22c69aba27da0af73fd0885f9d98704020caee7142708d11cc9fc75f",
+        "bytes": 1265378,
+        "sha256": "61ef66d0df7126e48d7c7d391818dd89e79b4b79acbcf003dc10c942708cc326",
         "alpha": false
       }
     },
@@ -1004,8 +1004,8 @@
         "mime_type": "image/png",
         "width": 3520,
         "height": 2352,
-        "bytes": 3773273,
-        "sha256": "97fe5a4f994e13d037f6b11447fc3638ba58fac2b1441b04ef8d580e22d29c00",
+        "bytes": 3885623,
+        "sha256": "aa95f9985d10e9dfdf8fcde6d2b39b846e4fa2ca20bba5a374ebe79904707416",
         "alpha": false
       },
       "web": {
@@ -1013,8 +1013,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 1368,
-        "bytes": 1139380,
-        "sha256": "6fd38314228b140667d165532e42e936ffb953e80b52a00e609eca6d6d534518",
+        "bytes": 1157638,
+        "sha256": "b622942fbc28957ed04839d92da6e0816bdb8c648280329287d79fde9034d94f",
         "alpha": false
       }
     },
