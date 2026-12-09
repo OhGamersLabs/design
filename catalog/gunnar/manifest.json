@@ -36,19 +36,19 @@
       "original": {
         "path": "/media/gunnar/armor-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4002545,
-        "sha256": "3617e00e8d1615c064346bb4a3a9db96c48372b3f7e26aca7f47831818bba20a",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3147441,
+        "sha256": "3e161ee8c4bb802c9a3827687603319346d9f951af3cac5122467d089875b893",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/armor-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1268884,
-        "sha256": "af3708d239028e0d528cad2424aa49ca6327dfd464c1e6863b0d5742204f685f",
+        "bytes": 1350956,
+        "sha256": "aebfee1e4abbb0176cd4f423f444e793223b9cacea5142dcd29d8f8219961de0",
         "alpha": false
       }
     },
@@ -82,19 +82,19 @@
       "original": {
         "path": "/media/gunnar/armor-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4264802,
-        "sha256": "a6bd6081ebb84d80f0e853895aeeae3f704552f9f0c64d72daa1127cf9a7f242",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3238619,
+        "sha256": "b26093d9d620ef25ee11ba10d110d316148c4c27558649eee3edc076ab226faf",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/armor-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1352842,
-        "sha256": "f681e173ad5498edec66cd8d9ab6f14e9e140797f9631062047aaedef6ea01db",
+        "bytes": 1372628,
+        "sha256": "181e4a1c304b05efc996b11ccb033aa17424fe2545581aa5791f0b355835304e",
         "alpha": false
       }
     },
@@ -105,19 +105,19 @@
       "original": {
         "path": "/media/gunnar/armor-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3389580,
-        "sha256": "7c96242ecaf1ef1ce52a1b604bac28c95455fbce6f0076822483e2b8aab8a14f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2750827,
+        "sha256": "f0d7399780c93b4488cf499515c21b19c6a538e83653d06284c0594419c14363",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/armor-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1108872,
-        "sha256": "6e18779e8222c03754ba886a59e15a3ada3decf9a1cc01b53a997750d2df717d",
+        "bytes": 1068010,
+        "sha256": "ee022ef9b894ed07efb048e56e5ab32a11a08180b3e79c8226997e5990ef8bdf",
         "alpha": false
       }
     },
@@ -128,10 +128,10 @@
       "original": {
         "path": "/media/gunnar/armor-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3711290,
-        "sha256": "755a6021f3bf30df6154f49e0792f4575997a9345f111da8ea4467b726329842",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2944318,
+        "sha256": "aa0e3c934e3c0aa1e1110494fee6663d150e14074af121c2bafde1a3f4415d53",
         "alpha": false
       },
       "web": {
@@ -139,8 +139,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1644504,
-        "sha256": "d9bb6f1a6d96a34284683f28961fa630e889d222a7728fcd4aff113f479fc476",
+        "bytes": 1577708,
+        "sha256": "b972873520d96ed4654ae74297e9bcde9cc811eb87cf2a01fe339a1b4cb03e77",
         "alpha": false
       }
     },
@@ -151,10 +151,10 @@
       "original": {
         "path": "/media/gunnar/armor-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3843805,
-        "sha256": "8ba69125835923ac66a4cd872e66576eac257085c4ebf3d423f0221f58a84366",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2880207,
+        "sha256": "d2967a7ba48c838a27c6a0438764f733f5972fbc7b916d1f0be31cbd432fadf1",
         "alpha": false
       },
       "web": {
@@ -162,8 +162,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1699624,
-        "sha256": "2746f8e1acd2bafed24e95a86c11767fddce67eda60aa1207c3cc66793004c2c",
+        "bytes": 1521094,
+        "sha256": "354cc3c496319bc24043e6671e472f18b73c598279b17a0e8fbec24aeee9ef78",
         "alpha": false
       }
     },
@@ -174,10 +174,10 @@
       "original": {
         "path": "/media/gunnar/armor-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3079298,
-        "sha256": "9194a54e035fa7fe560b8e9e6c70a5538c805f8592ecd72add564d165c8682eb",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2539854,
+        "sha256": "9732fe7828ad058cea8010bc88d66f5439a30cab9e57ddfc4582975e64a0e47e",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1394336,
-        "sha256": "4f0555fc17c27c593c46fe67df72edc1cf36cceb88d8756347f4251b6b14b71b",
+        "bytes": 1278266,
+        "sha256": "9148fd960448ba49b50de1b9753cd7d03cbb327e9ad67c44c9417d16dc74600a",
         "alpha": false
       }
     },
@@ -197,10 +197,10 @@
       "original": {
         "path": "/media/gunnar/armor-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3107399,
-        "sha256": "d7cbd7e972d3761d497a2056c791875df0b47c9a901da72152cad023e389bbb8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2601436,
+        "sha256": "9fe057c3db4175aacfc1aab95e4a90e9d23518994fdfd86724ee914a19095745",
         "alpha": false
       },
       "web": {
@@ -208,8 +208,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1402226,
-        "sha256": "4828fd22d60e3faa8055c4edf2469aa201526927dadc33e7a98e1de3082e489b",
+        "bytes": 1327212,
+        "sha256": "9abc901961a74e1226d95a621693383d412a8fc768b2c893418719448ffb54f8",
         "alpha": false
       }
     },
@@ -220,19 +220,19 @@
       "original": {
         "path": "/media/gunnar/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3376366,
-        "sha256": "1d103d58330dffb9f351368653bce97932da163209d1decc698e992de26b1dc2",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2409788,
+        "sha256": "021196753103dd062bfd9144f4e7eaf81693fb9950fe7aa414aa404c48a8a2b4",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1148810,
-        "sha256": "e7ad6856b9230635a40fd9a2e5cfb602c63dc28de554d9f64432c9268fe1a0b6",
+        "bytes": 1056560,
+        "sha256": "160b6bc9d820b81b62db2570a7a1026b185aaed1510b5e6325a7479bc7ddc0c2",
         "alpha": false
       }
     },
@@ -243,19 +243,19 @@
       "original": {
         "path": "/media/gunnar/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3406421,
-        "sha256": "97caafdeb4cf9b9ee4b8328998ec169af44c56de9418e189c5920abbd3ee37dd",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2435317,
+        "sha256": "acf6115da79604990de481fef23204facff1f7d85b5379e4017224df728fe50d",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1165960,
-        "sha256": "20edd1c4665510de1582760af2dfc8aa00c0e14dba7aa4532b3dcfd8266207c6",
+        "bytes": 1069894,
+        "sha256": "df88784e7817a00d05f5f4abb5573983345c95035d748fd21760d5c9f05d39aa",
         "alpha": false
       }
     },
@@ -266,19 +266,19 @@
       "original": {
         "path": "/media/gunnar/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2985720,
-        "sha256": "98d22608bc9e8a74080b46854d2a1dc10e82811340351ab9e60b0a3ff704eb88",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2208066,
+        "sha256": "66763d3b7b14e0e55c0be81479d932668d7d65ac12860f90b1850a0e1698994b",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1039618,
-        "sha256": "1604be5aaffec9ed29445e8aa639811d51da01ad4e75f1632a9c6c3bbafdfa8e",
+        "bytes": 865714,
+        "sha256": "7e301eace0d65a896b61c0710206e4ffd17c4f9b81813a72bac9bd79f62a9a39",
         "alpha": false
       }
     },
@@ -289,10 +289,10 @@
       "original": {
         "path": "/media/gunnar/body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3022735,
-        "sha256": "0a6f6890c5352cfedd17e4327465e98b3866ebd3080ddec1c6368479129fcf06",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2352765,
+        "sha256": "f9f7718c0f3334f29ddc35ae24e9058a728cfb3e086b297b09b8428a1c0d36f1",
         "alpha": false
       },
       "web": {
@@ -300,8 +300,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1409260,
-        "sha256": "6d51e4281f2dfff41e55e687a1c42309496f06f689f5d5330de14c27af715d23",
+        "bytes": 1505120,
+        "sha256": "b5653c28b093eb12dc4b05ab4fecec6483cbb7633a0e31cb31875abf6655788a",
         "alpha": false
       }
     },
@@ -312,10 +312,10 @@
       "original": {
         "path": "/media/gunnar/body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3030232,
-        "sha256": "b6fa4597aecdfcd1a7f3fe948b9fb8c2fb21c53f74974e77dea4c81e3b849423",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2351356,
+        "sha256": "27cfc74444742c4d67b0d13e161d875f4d5585b8af803c97e6dfcfa07e8556ec",
         "alpha": false
       },
       "web": {
@@ -323,8 +323,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1407072,
-        "sha256": "6995d7d5a12fe36556780ee39b818f8c2d16ccb8eff23dcccb2bc46ea5287200",
+        "bytes": 1504180,
+        "sha256": "25f7ab477e9a11adb55d173b6de60da9659793bad9ef63a98bfe7fe9f5b2d721",
         "alpha": false
       }
     },
@@ -335,10 +335,10 @@
       "original": {
         "path": "/media/gunnar/body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2762173,
-        "sha256": "d9c124094be87fda0f6c1ffceccd02d84c9268a2a539081775587e310c1e38ed",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2118555,
+        "sha256": "2d4491e4daa052cf26625ce40b37a02baf67a5b5aaed2de9619ee1299c6f8d4b",
         "alpha": false
       },
       "web": {
@@ -346,8 +346,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1313224,
-        "sha256": "1c24a6c11496b16e60044f7f9c75587a1dd0e0e3d98378a1591fb86e7329b66f",
+        "bytes": 1249036,
+        "sha256": "55f8081181f0d6a15ef3babf9dea03ef6ed888e2a9226cd38b26ffedc2f1bee7",
         "alpha": false
       }
     },
@@ -358,10 +358,10 @@
       "original": {
         "path": "/media/gunnar/body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2830780,
-        "sha256": "9ae3edd869003c4967ed0479ac165d414ebc77b682d26b8bf8302102d77870fd",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2123249,
+        "sha256": "12c68c0812e3638440d71626cd221e56330ea5ae5ffeccc69ec5287c8a28ba77",
         "alpha": false
       },
       "web": {
@@ -369,8 +369,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1341318,
-        "sha256": "345db16b2816f8345620e0943f002841683a3c224e4a8a477d3ce42734ddb676",
+        "bytes": 1252018,
+        "sha256": "2623f8d38cc2a1e268e3effab8ccb5bd9443f60ec36905bf3d1fe251d9762ba1",
         "alpha": false
       }
     },
@@ -427,19 +427,19 @@
       "original": {
         "path": "/media/gunnar/combat-suit-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3598600,
-        "sha256": "7c24fa379f3e79e083f97cb1ab249a587886ce9546943e18557d5bfbf84e47c4",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2659438,
+        "sha256": "c0dd8dd8ad9411626043d5fe6b2e87bdb320a2f53f4a59361c9615220615eafd",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/combat-suit-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1178108,
-        "sha256": "b8c791e17c41fd4573f19874e7ea415a606723dbc6cfdf1b5d11e84bb6eaf9b0",
+        "bytes": 1174470,
+        "sha256": "23cbf3dafa6a39f023a9605375e5a9f99f05365da233df74f766f9cbbda08465",
         "alpha": false
       }
     },
@@ -473,19 +473,19 @@
       "original": {
         "path": "/media/gunnar/combat-suit-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3798632,
-        "sha256": "95fbb8c2e923322dae3025f00524fd46daf705580b22d9bb69d7592145065017",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2773845,
+        "sha256": "6a2306fc8d952a3413e5d773bff72a7ab889e1cdbe814e6d719cf6f59b4f4f09",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/combat-suit-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1239550,
-        "sha256": "75e9952357f1a2d8dda2f216b9069db9514377b7bce1b492880f89f71732d7ce",
+        "bytes": 1217178,
+        "sha256": "143d11c0c03bcf22f9c978fc48b1137cc4304d1ef3f10872b867bb9645ccbeca",
         "alpha": false
       }
     },
@@ -496,19 +496,19 @@
       "original": {
         "path": "/media/gunnar/combat-suit-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3199693,
-        "sha256": "8c4e822d9712410406c6d398f44ba69cc5ded431de26490708a7ab7ff34b173e",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2412568,
+        "sha256": "aeed3dbeac04b1427e501a9d5ba4bc298ceefd1879d6c6104ad0c8e5a583b7a1",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/combat-suit-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1072182,
-        "sha256": "358719bffe3ab1faf00c2ffcc3dd34678e513db32f0d3df86a652b035cf47295",
+        "bytes": 953328,
+        "sha256": "00bb7bf8c34dbfe922c326d00769d7cc1ab7974ca95e9dd5007452b0d44def05",
         "alpha": false
       }
     },
@@ -519,10 +519,10 @@
       "original": {
         "path": "/media/gunnar/combat-suit-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3388086,
-        "sha256": "8d4394362ef26d4c9cfd32e14c8613de806bab78892b5b0a7f6263b066b11157",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2537071,
+        "sha256": "ef118fc099afacd58658f04c4fa83c54fb78ad2e08b79c191182a32044c1c2fa",
         "alpha": false
       },
       "web": {
@@ -530,8 +530,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1547000,
-        "sha256": "17ba1321de34223f9d314366a5cba80e1fd3c63d41f4d9db50cc3497dac92824",
+        "bytes": 1594784,
+        "sha256": "6aeed279c046883c9e3bd6da185caf23ffdf55106d7fec283a8e7268f06cf695",
         "alpha": false
       }
     },
@@ -542,10 +542,10 @@
       "original": {
         "path": "/media/gunnar/combat-suit-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3531138,
-        "sha256": "68b676cd9a34e62133cab4339160b0a0fdb493b48c37b4da8aed53a9d7f4104e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2578737,
+        "sha256": "12775d783c436a708de79c30160f1573f04320529f1e1814b0a9060a9393c4dd",
         "alpha": false
       },
       "web": {
@@ -553,8 +553,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1597142,
-        "sha256": "d4ef660b1900513226080542a55c0e8d761ebceedc637337a798b4dfeea92894",
+        "bytes": 1619606,
+        "sha256": "224b0f39675a12e3957f9dad2579ad948c5c6e3b3793a9b3ceb694cd6ec4369d",
         "alpha": false
       }
     },
@@ -565,10 +565,10 @@
       "original": {
         "path": "/media/gunnar/combat-suit-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2961225,
-        "sha256": "41f368aec4a45e6fffa21abb2419f7b1252ffcfdcd88b990df867d35f76b5cc5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2301709,
+        "sha256": "43d9b4ccdf092b4eb82176f144802779c4f52294ead474e67b98fb8a04141732",
         "alpha": false
       },
       "web": {
@@ -576,8 +576,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1358038,
-        "sha256": "c67cc85a891d07d7ef037a6bbcc53efc760ace0bcf174c038b826ef76b5061b9",
+        "bytes": 1416576,
+        "sha256": "65c698e3dfc5764508fc03d69e96622c9d3a8cd09b69e7fbe7dac1ac552aa333",
         "alpha": false
       }
     },
@@ -588,10 +588,10 @@
       "original": {
         "path": "/media/gunnar/combat-suit-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2989149,
-        "sha256": "3fcde915f7ad9a1a15ffad75a8aeef99b6f046250f7980f3c2a2b5948bdd5d94",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2308290,
+        "sha256": "be29fc3fdd7c85fa741b7f65ae3a2540e9fbd1d69d686f959c6608cec24b726a",
         "alpha": false
       },
       "web": {
@@ -599,8 +599,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1373674,
-        "sha256": "1dc7a7d01324c9ae931925e4f3f2691414a72d7d0dd038a3c93aeb26b0f935ab",
+        "bytes": 1141028,
+        "sha256": "8214897608f393e4959ba50c1635b726be6ab6e034e497221218408f71e27724",
         "alpha": false
       }
     },
@@ -657,19 +657,19 @@
       "original": {
         "path": "/media/gunnar/rifle-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4449595,
-        "sha256": "31684820f5da45514421b6bf48226fb2f0c4cdf3a660e7b73f95a89198679603",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3665714,
+        "sha256": "335f54dc1ff2c4327345cd6426fc9d2d4faca826572af63179d70b16aa3ee75d",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/rifle-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1414966,
-        "sha256": "b5048a5b0bec3abfb058007aff31069dcb8582e57d8f58f9086ce467e3296683",
+        "bytes": 1486732,
+        "sha256": "46f51a41c5870830a671e401c340ca161eb3a8d460ccee84b91e1a5340f8839a",
         "alpha": false
       }
     },
@@ -703,19 +703,19 @@
       "original": {
         "path": "/media/gunnar/rifle-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4596311,
-        "sha256": "72e8f0d233ea0cff203dd7c55c20c2ee996d10f708ac76e6ff89f5cf979055ad",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3443959,
+        "sha256": "72e0281f604801428f66a9f6ea56ea51efa745e77dbcc1e7573584b7dd86d468",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/rifle-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1433276,
-        "sha256": "75a1f33fab59dcde97fc0d95c502d84271686ce88438677688ea7dab7a7d3b03",
+        "bytes": 1459050,
+        "sha256": "5fdaabcd9db8118c20f68fd590a793359794d77a46f8862a2e717c82fb13f5c3",
         "alpha": false
       }
     },
@@ -726,19 +726,19 @@
       "original": {
         "path": "/media/gunnar/rifle-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3679854,
-        "sha256": "bc5051064925caacca84a25c17cb7001012cfc231f096a3b96062d0219355b22",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3343974,
+        "sha256": "e6e2e5c2a4f23c6c0c920f29472848f051c3784aea2cc53425e69069c5b56843",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/rifle-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1194250,
-        "sha256": "e7855248feaccc251cb2de7e9afd0cad33dfbb0694cdbe4de4a8b9baa022c34e",
+        "bytes": 1263142,
+        "sha256": "24a27f274b175848d621d5d826a0ea57ea0aa441f85b2fd151cadbef8cac22ac",
         "alpha": false
       }
     },
@@ -749,10 +749,10 @@
       "original": {
         "path": "/media/gunnar/rifle-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3968514,
-        "sha256": "5787a0532c84e7ee2cd9ffba6684d8d2b69c87650b3a0c0a6236f4adf844945c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3217344,
+        "sha256": "817a04ae520791908a6bc06996ef6ed1008e6067b634f145bb8d774f24b5af75",
         "alpha": false
       },
       "web": {
@@ -760,8 +760,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1756016,
-        "sha256": "0d1fd361a02647ba6a2aa16b21a07e36757b8c7d318179215e20d2f5115d4409",
+        "bytes": 1798868,
+        "sha256": "03d3a980a5c9e240451378bb3575afcb386f1f55162af40b9ecc7b58e8333f8c",
         "alpha": false
       }
     },
@@ -772,10 +772,10 @@
       "original": {
         "path": "/media/gunnar/rifle-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4040995,
-        "sha256": "d54c16541385b4e0a43e77ca18a1e2ec8989d4ff60581ff2e77470a2523fdb31",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3186586,
+        "sha256": "1161905b8f88025db3faf46b4e7511c08b99240f4cbc783a3c0a8ae933668582",
         "alpha": false
       },
       "web": {
@@ -783,8 +783,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1776204,
-        "sha256": "8cec819932ed1bb189b7021f1c6dd66eac5bfecd98d603d343bc59954c9ee9a8",
+        "bytes": 1741356,
+        "sha256": "a9ca18ce1ac3ea6c9c9f618d9501ad0d1470421215e115fa2daa1855b7146db7",
         "alpha": false
       }
     },
@@ -795,10 +795,10 @@
       "original": {
         "path": "/media/gunnar/rifle-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3311355,
-        "sha256": "f467afeecc7bc1b45a2278e2ff11cd74d48c0bcc08730bd312c2d1a3e6277b00",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2825151,
+        "sha256": "3117e71482f5bdb490ce9ee25d9df5abfad3074e9e7cfec79883878c9ff93f03",
         "alpha": false
       },
       "web": {
@@ -806,8 +806,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1492966,
-        "sha256": "43e1aed09465c596997fbaf96009e57e9d988de5155921fbd2a7d80421e12c43",
+        "bytes": 1520962,
+        "sha256": "535a805c8bc3641c6cfc2078cb258f40dc5020333193ed308807698ec36ec72d",
         "alpha": false
       }
     },
@@ -818,10 +818,10 @@
       "original": {
         "path": "/media/gunnar/rifle-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3333753,
-        "sha256": "5c93bbf49555e295484121069193d55518a9c1fef6486b9300a516c005ba5df3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2915225,
+        "sha256": "5b59a321b9f1b29129e5977c953a4b67a2d3373748f42f8f1bcdb416a1e1c19a",
         "alpha": false
       },
       "web": {
@@ -829,8 +829,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1496026,
-        "sha256": "6c68ab48fc1a673e7cd5fd8a70a7e7989935c6899424dd4b09adf7dbeab50527",
+        "bytes": 1566832,
+        "sha256": "0c110a701229efc63e54fcdb3737a14547bc8f2105e861c3db89ceee14eb637c",
         "alpha": false
       }
     },
@@ -841,19 +841,19 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3772269,
-        "sha256": "2decd558dc1e5ed7755ba9e1801896890b340a08223f198ed6afae5204a1698d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2912476,
+        "sha256": "7aa3859b042968dbe2dab288dd9bb65d089e16c9068ac5de23c9473cebaf9142",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/tactical-rig-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1222022,
-        "sha256": "1fcb179c281e835277ac5b4012140bd9b963f19143f299e4a2c0dd8c1ae40805",
+        "bytes": 1252182,
+        "sha256": "7bccfe5a8e82e0ff49412fc2721a4195757484666170eb95af20c8254acab2d7",
         "alpha": false
       }
     },
@@ -887,19 +887,19 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4083327,
-        "sha256": "51657047ce0372909bd0457137646a0cdf7dba7bf56a69c0410c40c0cc1a8752",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3058926,
+        "sha256": "3a603e9f9f054e4717b6630d452123cb104cc3099d11772444c80490e586b0e8",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/tactical-rig-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1303256,
-        "sha256": "071495998bc6f3d8c9fdf54671fc436f7fbdb09a288ab4964626eb5393101f98",
+        "bytes": 1313444,
+        "sha256": "7996a2b4e83574a435cf1194a3ef2f344c571910310098ee889f87e8d4e4036a",
         "alpha": false
       }
     },
@@ -910,19 +910,19 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3334530,
-        "sha256": "b47b33737b262ccf2c9bcd72211e580955da3c8bc9f0ec5fd60613e19b9a7b1d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2597413,
+        "sha256": "f36ab2fa2839b18b2cf8399d42db5443defbe133af007c679e0b8b403375088b",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/tactical-rig-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1103894,
-        "sha256": "e04b43ba620ed9e30dde414a174cf072940dfd8cf50f626b10f347939acf7ccd",
+        "bytes": 1009628,
+        "sha256": "8eb713b4d1e72c70ff09bf559dc9f4751ae5484d2f75b4c5ba75184e6054a22e",
         "alpha": false
       }
     },
@@ -933,10 +933,10 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3469051,
-        "sha256": "1355300630d8690482a682828a207d98aba1d9acb8912597fe528cf5ae8a0c42",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2721298,
+        "sha256": "cf3fce9fe8e30eb6e6b710af46d6a09001535adc157fa47f92185a18ba5d5f31",
         "alpha": false
       },
       "web": {
@@ -944,8 +944,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1561914,
-        "sha256": "f3e80d105dd883f2ceaf8a4a6367b4f81a0bbcc92d854a6ad22adcbd70f7078c",
+        "bytes": 1690450,
+        "sha256": "b134a08a8769b801c8e69c54615d34fc7ddf6da3658f3f86af0028db3644a59c",
         "alpha": false
       }
     },
@@ -956,10 +956,10 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3705306,
-        "sha256": "f31eda3e53c517d5b4f9a5a3fee8fed335d6c808136cd0ed8fc7091b70bac9aa",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2783320,
+        "sha256": "621eb3e142c6472071a645f2a9dc78756c17ef23e06ab9e2644de889bd941c19",
         "alpha": false
       },
       "web": {
@@ -967,8 +967,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1644878,
-        "sha256": "054856ed009fdb9b8020022178b596535d6b2092debc4eb1e0efdf3654a39ed4",
+        "bytes": 1728536,
+        "sha256": "d9865595482e7d3db9151f84c963d089ca0b4b4908bded8c8a05b189e7e34632",
         "alpha": false
       }
     },
@@ -979,10 +979,10 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3004963,
-        "sha256": "5b6064c1c1cf9013f90efc676d9cb0f085806a723a03016bb9f2e54219dd5481",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2438380,
+        "sha256": "fe327970776005f24151ec3bd72b87d8d0c5da11909ced487118513eb9b6034c",
         "alpha": false
       },
       "web": {
@@ -990,8 +990,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1378614,
-        "sha256": "a643704f47690045215c0d7d9f9a5134d4bc96a3e977e5af040b74d4f3f5bcc1",
+        "bytes": 1223662,
+        "sha256": "e872cdc5935d19ff8d572e61b550804b8b548c8b13348a0ce90217e6a8f6eff9",
         "alpha": false
       }
     },
@@ -1002,10 +1002,10 @@
       "original": {
         "path": "/media/gunnar/tactical-rig-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3144190,
-        "sha256": "50a39bfaffe9a3a3ca1711b0a95604fc49107e0ef76778ab0e42e3a26869884e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2431629,
+        "sha256": "fee99c97443e7d68738bec4da14d245ef2e28029b7f13f635ba5799b9d27a6b9",
         "alpha": false
       },
       "web": {
@@ -1013,8 +1013,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1420756,
-        "sha256": "7c00f2412ddd492422e8cc761bf94a2f5b89b5e2f0f713b04690b152ada625de",
+        "bytes": 1189404,
+        "sha256": "3195b6956ae3f6d47870e5b3c9c85c0a98fe3fde08de86618ba2c642767c56af",
         "alpha": false
       }
     },
@@ -1025,19 +1025,19 @@
       "original": {
         "path": "/media/gunnar/visor-mask-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4071343,
-        "sha256": "2f12ddaaddab0b4213de263272491f7fd7a7b3c19a18d41ae7eb86d4652e3bd0",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3295043,
+        "sha256": "feb760677a2a96d79aacad99de86d755763db6595090a9411ea9781a084ca18c",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/visor-mask-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1298002,
-        "sha256": "689e9b8b08dd98ea79d1708e0783505683c2706d427be64ad6d6417705cbd325",
+        "bytes": 1421070,
+        "sha256": "3e542214c83921dc68d52eede38d79bb577c2afaf6a918eea31af03e6517dd1b",
         "alpha": false
       }
     },
@@ -1071,19 +1071,19 @@
       "original": {
         "path": "/media/gunnar/visor-mask-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4313263,
-        "sha256": "9300637880652bdea8532833913b473866af14a230db2895d7f90832df5e763a",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3348891,
+        "sha256": "6a99f4e33578b75a6a9e044b5732384c9e4f7b86534000173ddb0be989f99331",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/visor-mask-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1355932,
-        "sha256": "cbe42712867d6ddd46c9beaaa8adc644340ab73c484619ff40a3a52675685c0e",
+        "bytes": 1408432,
+        "sha256": "5454b68cc824f6e3129cc88c9b69efdd48a6ac556fd0a018a9a1b7b02e0794d3",
         "alpha": false
       }
     },
@@ -1094,19 +1094,19 @@
       "original": {
         "path": "/media/gunnar/visor-mask-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3456886,
-        "sha256": "4a3fd4b533228267c3ef4bf2fda963fbde7829fb473f6551bbbd64c589c26852",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3034507,
+        "sha256": "b5353d9fff2336b42e86000cb27b0eeaecf976c59eb0c11011a1771706218319",
         "alpha": false
       },
       "web": {
         "path": "/characters/gunnar/visor-mask-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1123960,
-        "sha256": "7d005a2e6a00e0b55f646e1874f6a3d25cadbb08a1f5e3727a65ac0137f8b40e",
+        "bytes": 1145198,
+        "sha256": "910fac370b49e52f9657f3b60925066971be1bd4d01470e382025e2fb1753511",
         "alpha": false
       }
     },
@@ -1117,10 +1117,10 @@
       "original": {
         "path": "/media/gunnar/visor-mask-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3650797,
-        "sha256": "fadedd0314bc8ad6c7b8805a0be06e7815ddb8c6f876f1dba6cd009bd8fe3420",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3049309,
+        "sha256": "475271038c2a9c3a7f929a8843d57f7e92825f6923f6cecd48d75536ad051a53",
         "alpha": false
       },
       "web": {
@@ -1128,8 +1128,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1625740,
-        "sha256": "b172da608393dcc43e98e05ab0223758336c9b700c668a6cb52f4feea100dcc8",
+        "bytes": 1665640,
+        "sha256": "5ea89d98aec6c8b81e198ab05b066756aad17eafaf97d3246e24169d8a1fcffd",
         "alpha": false
       }
     },
@@ -1140,10 +1140,10 @@
       "original": {
         "path": "/media/gunnar/visor-mask-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3866118,
-        "sha256": "5679440c5b1fa14ff56465df7d570eb75f4033627b37042fdb1cb9a13315679e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3045642,
+        "sha256": "e6a1749ad2e36e7db45c993215fa008224d1dea56e8636616be0d19f7d8b3dca",
         "alpha": false
       },
       "web": {
@@ -1151,8 +1151,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1711402,
-        "sha256": "798b83ffd6ea7738a991437afbb4df3e68baccb37c08b8e3f229f178e479ef20",
+        "bytes": 1654170,
+        "sha256": "d14e8ed1ac84e4c077707817e04709f6e2fddc623ac33adf3ee85956c3a85f15",
         "alpha": false
       }
     },
@@ -1163,10 +1163,10 @@
       "original": {
         "path": "/media/gunnar/visor-mask-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3048864,
-        "sha256": "a66f11660507a1fc3be63aa75b94b91865e1779dd544d870e696d82ce5bf6b98",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2665871,
+        "sha256": "be88f10e0a7f82cf6b6e396d0a9cfa7e037073b14d79f9ddc610818c5bb77966",
         "alpha": false
       },
       "web": {
@@ -1174,8 +1174,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1382094,
-        "sha256": "a7dd2744d122a0ac391e73e49b5b3b8a2dc97e80ac6c6a9be466450f1e40170a",
+        "bytes": 1400372,
+        "sha256": "fa4bfdc6e7d6c3d7fff2aafbdd272d12e01ecb9090c6144d019a23c8079f46f3",
         "alpha": false
       }
     },
@@ -1186,10 +1186,10 @@
       "original": {
         "path": "/media/gunnar/visor-mask-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3136741,
-        "sha256": "366c41698a761ae1376fec2de162c222cf52454cb5f9ce273e33500201bbaf41",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2694213,
+        "sha256": "0a2d44b1e56df114fc87ecfd779dd530b91216cf17bff81f3f2bbc9911595a82",
         "alpha": false
       },
       "web": {
@@ -1197,8 +1197,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1420428,
-        "sha256": "4fd02fda856810542642fb571636528b516b5cf85e1ce9dca3c8fa7e66ce83cd",
+        "bytes": 1400500,
+        "sha256": "d2a4881657c8d1a6036825e424c9b0c2abec78e53669766753cfa30017f9c474",
         "alpha": false
       }
     }

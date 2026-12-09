@@ -21,7 +21,7 @@ test('asset index joins manifests, finalized names and thumbnails', () => {
   assert.equal(Object.keys(index).length, 105)
   assert.ok(index['goggles-over-eyes-latest'])
   assert.ok(index['expressions-desires-latest'])
-  assert.equal(index['sun05-scene-latest'].web.width, 1774)
+  assert.equal(index['sun05-scene-latest'].web.width, 2048)
   assert.equal(index['sun05-scene-latest'].thumb.width, 480)
   assert.equal(index['bonnie-original-latest'].collection, 'origins')
   assert.throws(() => assetById(index, 'no-such-id'), /no-such-id/)

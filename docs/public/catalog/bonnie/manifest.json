@@ -13,19 +13,19 @@
       "original": {
         "path": "/media/bonnie/belt-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3489289,
-        "sha256": "d05f287331025cb6b30191528f77d62ce8465698af4ada137cabe52e1f4e5fac",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3845691,
+        "sha256": "f77d469fdca9d34945fa8808ec1cd2e80a1c85dfa8314228c4264dd5ec3b986c",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/belt-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 930704,
-        "sha256": "4f49a9b48d69d721a0ad5f2252cae14d8024a1e663977287867a469aee1c1db2",
+        "bytes": 1295826,
+        "sha256": "6270d6a3df1a4d60bf7031384a0ebf8ef03b4e375b2334a768fd6f18d96764f3",
         "alpha": false
       }
     },
@@ -59,19 +59,19 @@
       "original": {
         "path": "/media/bonnie/belt-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3853747,
-        "sha256": "7245b6c85ace83c714ac97700d941df276e6d34efaecda2c24ff9a8b74840a43",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3991670,
+        "sha256": "75766134b1cfbdfff99dc7811afe104116acfb8b958ea5eb41a0d007b6f15a61",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/belt-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1059564,
-        "sha256": "679d0d02f7db435dec11bbb32225c20f76204ce0ea9ea846ea46f29619dab495",
+        "bytes": 1324924,
+        "sha256": "c1cf21d4fc7d2bb0e64a26f37b99b53e4ce0b89e45244a07fba70ea9db58384e",
         "alpha": false
       }
     },
@@ -82,19 +82,19 @@
       "original": {
         "path": "/media/bonnie/belt-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3778237,
-        "sha256": "3b46ec82115a198864c82c0faeb6c4a8575a49586f677aa93be9eb3c943592d7",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4668577,
+        "sha256": "27aec0bca3538e99b354c01907ed2e077cf9016fc8d72f8371e441ba0864654c",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/belt-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1085106,
-        "sha256": "90d3225198e4847141afc0d4d079e2441f4971dc1eb581cf95a3e62116575a21",
+        "bytes": 1461194,
+        "sha256": "35092c372deb48b9dd6102a0fc8a5e03c635f8037a8fec9ec3745f5d7f8480e7",
         "alpha": false
       }
     },
@@ -105,10 +105,10 @@
       "original": {
         "path": "/media/bonnie/belt-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3268303,
-        "sha256": "8b3564b722d6860b0aad0087eb216f603bea7bbd96afb6282963e88272f21f68",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5839000,
+        "sha256": "e2a314a7de9cd81fa760dfb26b7b0ccadbeea54466fa508882cb101e2c891331",
         "alpha": false
       },
       "web": {
@@ -116,8 +116,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1115382,
-        "sha256": "2d13df639b9ac24d1b08c5794320dcd0a348e98de794516e823ad74d9aba2369",
+        "bytes": 2051428,
+        "sha256": "e6f4d9a5764e7ed7e59e2ef7225c174d963e7051c2e3bf0bfaf319cd215a17de",
         "alpha": false
       }
     },
@@ -128,10 +128,10 @@
       "original": {
         "path": "/media/bonnie/belt-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3627522,
-        "sha256": "4c798490526e38a46f23b01755bef1f747a4d21f153330634eb46fd008870110",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5035480,
+        "sha256": "334ee9527e2e917d158440a51998e82611d2bd8e9d42b1371207806c72868283",
         "alpha": false
       },
       "web": {
@@ -139,8 +139,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1332826,
-        "sha256": "ba92caefe38f52b0167535209a934b94bc34a1dda6943ac03808f98311667f70",
+        "bytes": 1944194,
+        "sha256": "a69d64115cc8f5890ab45e58764eaeda7c3c610489c2199adb3af4021ed1a9a8",
         "alpha": false
       }
     },
@@ -151,10 +151,10 @@
       "original": {
         "path": "/media/bonnie/belt-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3665173,
-        "sha256": "78d2c5d27f66dbc153716838d92adc6641f9e8d678503256ac0e3a36b5f68807",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5382400,
+        "sha256": "e7bae67140a40452c4d53f46e6480ed7be5080f729384476ffa77f1a0181cadf",
         "alpha": false
       },
       "web": {
@@ -162,8 +162,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1409144,
-        "sha256": "010dcb77e8a1ff1317145aa9ce41e089e7aea5fa2fe0eb4b96d8419d1ed917eb",
+        "bytes": 1813746,
+        "sha256": "a5cafcc7d94b6db9dde451f4f967d1e5601996a9dfe9dbffc700584888f25cf8",
         "alpha": false
       }
     },
@@ -174,10 +174,10 @@
       "original": {
         "path": "/media/bonnie/belt-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3664280,
-        "sha256": "b002f95a8965da0d8e2ac3c6fcae9d0cce4a9de3e1f5972ebb45a12d10fd5f18",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5409262,
+        "sha256": "327e16402dfd55c53d27aad8ed957a7a48a7d24686de601becee80cc952d783d",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1414374,
-        "sha256": "2eda13dde6165eb97a4a97ebb36ffb495929b34026ab7f808f1d74adb1977885",
+        "bytes": 1788378,
+        "sha256": "eb984186cf983a565ae3b1f7e0e76297467392932c4822832989ede364347d3f",
         "alpha": false
       }
     },
@@ -197,19 +197,19 @@
       "original": {
         "path": "/media/bonnie/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 6203517,
-        "sha256": "d86075a1372a47f1ad4f857007fabb39fa6fcd49101945e330fc651dece8e1ef",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2514961,
+        "sha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1331132,
-        "sha256": "c05282f0f4263da162ce895b2436cd34361c10e4653a816604711302f3dd1011",
+        "bytes": 1002678,
+        "sha256": "041989706fd85a9814b6c2d1f9a060aadb00f6cf22ca4aec05806ca6710f17af",
         "alpha": false
       }
     },
@@ -220,19 +220,19 @@
       "original": {
         "path": "/media/bonnie/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4935701,
-        "sha256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2410357,
+        "sha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1252302,
-        "sha256": "f2f2c272be02145a75c4f3ef3016614126a3cf62ba4e3890a9f1a1fb4a13dea6",
+        "bytes": 974602,
+        "sha256": "3a3d2cad17c5845c56fb5362fd9055717a1d309c63cfcabf30be01c8b51bdd1f",
         "alpha": false
       }
     },
@@ -243,19 +243,19 @@
       "original": {
         "path": "/media/bonnie/body-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3234330,
-        "sha256": "6e32a08c6353e1abeea307fa7400415dc29567c24f3d1746f76162d505eadeac",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2380805,
+        "sha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/body-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 905108,
-        "sha256": "7988a5c528b634d1c2634c4a5c9f2f400b35cf8940bb7cc1f4e8468e8a5c1eff",
+        "bytes": 1044336,
+        "sha256": "94941a5d8d3126f4441b7bf5d2a054446903024a43ca1e5385ac80d02e73af63",
         "alpha": false
       }
     },
@@ -266,10 +266,10 @@
       "original": {
         "path": "/media/bonnie/body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3668694,
-        "sha256": "a92410a99d5145cfac4670e9f73720663066e8a3e4e4736860e7f1ac90758b70",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2762996,
+        "sha256": "fb612e686fe78cf996d3cb578249bb480ca39f9d3f9e0509f6d883ebdeb5df36",
         "alpha": false
       },
       "web": {
@@ -277,8 +277,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1356152,
-        "sha256": "d8b3881f3228e855a97a95baf3ad0ee550843088f868681503b18fa2e1e0584e",
+        "bytes": 1482800,
+        "sha256": "f0fd8b5964b163c4a572da3d90ea1a4f5c842dc8e2c353b17b4f22bdcd83f1fb",
         "alpha": false
       }
     },
@@ -289,10 +289,10 @@
       "original": {
         "path": "/media/bonnie/body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3571142,
-        "sha256": "8d7e4758486ff3c2ed0ff94afc70ea07094df694fafcd9373567bd6ceea8d2cf",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2644129,
+        "sha256": "9e01303adf1cea44c8445bb43bdedbc84a57dfbc15a89c5397d0d692ed8b98d9",
         "alpha": false
       },
       "web": {
@@ -300,8 +300,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1341160,
-        "sha256": "f161c3e11a940185918b116ca7aabc45e6678dcb7a89d58f2daaca0c62997b7f",
+        "bytes": 1440620,
+        "sha256": "46d4c2c08efcbc7eb75b90ae5096c86b677ca93b379888e6278b52b8908df4b9",
         "alpha": false
       }
     },
@@ -312,10 +312,10 @@
       "original": {
         "path": "/media/bonnie/body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3181151,
-        "sha256": "80088ff93433caa8cdc93782df07f4ab1f8a7f852cdf90e2c864fa0be8bc33c0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2577843,
+        "sha256": "8a61642907e89f120325ccc9b1e9f09e1270a88d5a3feaa0b38adc927e905e52",
         "alpha": false
       },
       "web": {
@@ -323,8 +323,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1098672,
-        "sha256": "a385b84eb1fe6973c3bc344aa69e8556a75d7818e58fd49ea8472125bb7ba764",
+        "bytes": 1336030,
+        "sha256": "dd86f524e08248a976350878aa0f3a5a7e1c9f888a02440525959b32d5b56862",
         "alpha": false
       }
     },
@@ -335,10 +335,10 @@
       "original": {
         "path": "/media/bonnie/body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 6166862,
-        "sha256": "f39c92a514ced9c2145cdb04dd4ca14c846df3d385c3ad63a8416a005271ebda",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2567549,
+        "sha256": "ad96fd5cd0f6591418eb2f81b56233bd227ea7363a72c7e01e0b5047c65b1781",
         "alpha": false
       },
       "web": {
@@ -346,8 +346,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1842458,
-        "sha256": "9a97be22f55c63611c5de60886a75f30ca08003a6bf27ddb60b62df8a210493b",
+        "bytes": 1328452,
+        "sha256": "d7977366dfe93fe4a8244304dedde376197a65a322b11cd78d306d606d2a45b4",
         "alpha": false
       }
     },
@@ -358,19 +358,19 @@
       "original": {
         "path": "/media/bonnie/daggers-armed-expressions-latest.png",
         "mime_type": "image/png",
-        "width": 2160,
-        "height": 720,
-        "bytes": 1771325,
-        "sha256": "8374a4d84be8a9498d57af178c4d8dcba0155bdda9bad72e7478f178973966f1",
+        "width": 2720,
+        "height": 1530,
+        "bytes": 5399033,
+        "sha256": "9c7cd6220d463f97eeaa3467e9e4cfe7a00ea450582ecea7011fe74f9b553aee",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/daggers-armed-expressions-latest.webp",
         "mime_type": "image/webp",
         "width": 2048,
-        "height": 683,
-        "bytes": 1091356,
-        "sha256": "c780cc366a8dcfa35c1289ae913bd1cd6a120eb32deccc11297d6186036860c1",
+        "height": 1152,
+        "bytes": 1714448,
+        "sha256": "1c42d32ba1988ca7b7d5010c36adc6e621fe03b822d40b9e22a672a5ef6c04b7",
         "alpha": false
       }
     },
@@ -381,19 +381,19 @@
       "original": {
         "path": "/media/bonnie/daggers-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3620745,
-        "sha256": "b95b123e79c993530053ffb3feeabd47d1cf4fce850793e81202655702f38483",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4172236,
+        "sha256": "8ea81ca5ddf6dc97f878fdb5aa4d939eb30da9d5660e9ed463fb5983d757a0f2",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/daggers-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 958688,
-        "sha256": "34ff4de37b8455ad0ad80a12d3ad9e36b45fc633ff4efaa7f7eae770ba0b5716",
+        "bytes": 1418188,
+        "sha256": "e7cafc82709d6474e4049233cfe4a10cc51f54ea6e46e3d324484e9e7a37bc41",
         "alpha": false
       }
     },
@@ -427,19 +427,19 @@
       "original": {
         "path": "/media/bonnie/daggers-dual-wield-latest.png",
         "mime_type": "image/png",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1424123,
-        "sha256": "9b8f441dc0ad6e49dac1291e2c664bf00a97809b03820eedbdb0706085d8a369",
+        "width": 2496,
+        "height": 1664,
+        "bytes": 4709486,
+        "sha256": "00358c108b1433da46d291870ddc21822dee107f5f5e9610d1697d875bccd5cf",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/daggers-dual-wield-latest.webp",
         "mime_type": "image/webp",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 790202,
-        "sha256": "66e028755a1af3e266712cea702694e09de6185222e184135a09c16c65d5d031",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 1429788,
+        "sha256": "24b474886de2efce3a197a2a9ef82c2b6f26fc0490f2d0918f24e4296770c263",
         "alpha": false
       }
     },
@@ -450,19 +450,19 @@
       "original": {
         "path": "/media/bonnie/daggers-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3899759,
-        "sha256": "407870ed7490ea97b1e8ad861b044371527b086eb0efb9acda46b83dc88e1938",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4253952,
+        "sha256": "3ee01362b292cf18728376bde2cbd91dcb7fd374f96f740e47e0c63298664a59",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/daggers-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1071476,
-        "sha256": "702a3313361f6d73721773bdc84d57503b6b0e7ef04c6446885d613141262ba5",
+        "bytes": 1400898,
+        "sha256": "e4e1e13320231c72f10e20230fff03a8a56b3e193d7560beb0ef245cd9008f7d",
         "alpha": false
       }
     },
@@ -542,19 +542,19 @@
       "original": {
         "path": "/media/bonnie/daggers-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3809476,
-        "sha256": "0d8ce117be08e28a7c475ce1dd0db793be063210282ac187a02445b176cfcf19",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4874265,
+        "sha256": "3e8de90f9a3c987e4862216d01654cc1005520502d279eba0f79c79ccd6de0cc",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/daggers-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1095908,
-        "sha256": "a31cae3d451c2cc05be7a24744b0b1c720998354b540aa728b115b3f9b0028e3",
+        "bytes": 1514064,
+        "sha256": "3b3d4f41d02f6d8096c589a75f24074145aa55fec6235e0be415348e7557b882",
         "alpha": false
       }
     },
@@ -565,19 +565,19 @@
       "original": {
         "path": "/media/bonnie/daggers-standing-card-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1336965,
-        "sha256": "3de9252e0655ad9a21cddb66590e0c9367cb4517912cebc36f9c7f921493a386",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4271866,
+        "sha256": "3ebf4b39f17f79fe272fcaa75b11ef1977ddd1238bf2c9dca847f1986a999992",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/daggers-standing-card-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 826318,
-        "sha256": "cbd008f70bf03627550d5dfcb41f060ca35f03e1993760c68aae748589b1dad8",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1285574,
+        "sha256": "aca9990375b122440b65b89694e7aa75665dc59a997c804b2736af8f138497ee",
         "alpha": false
       }
     },
@@ -588,10 +588,10 @@
       "original": {
         "path": "/media/bonnie/daggers-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3465675,
-        "sha256": "3969c48b2e3193a6edbe07cc3d498eae3433f8cf269218ccc399fa992363043c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 6160906,
+        "sha256": "fb646696ccd64fb9f388c45eae25883e3812040f1f0524693cba8b041291b218",
         "alpha": false
       },
       "web": {
@@ -599,8 +599,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1188980,
-        "sha256": "02491a460d33a8bd947b7d55e4352d4240c1350ab70876b85c2c0ab9e628f55f",
+        "bytes": 2301048,
+        "sha256": "147de879e21678a1c97d1d5931d6d7dd7bf4fefe19cca2264f59bc2fde4a48ed",
         "alpha": false
       }
     },
@@ -611,10 +611,10 @@
       "original": {
         "path": "/media/bonnie/daggers-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3605296,
-        "sha256": "32500fb4b160fe4ddd10703cc7dcaad2e52c216459473da4a39b969121c68343",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5491294,
+        "sha256": "bb3324c20cec4036f41efc4725bc3338da16edd3ffdc08bd9c7601f4d9155bf4",
         "alpha": false
       },
       "web": {
@@ -622,8 +622,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1246960,
-        "sha256": "87df33dc9dcdaf445b74e63113acd9e6b21ea7df3f4595da110468540575a24d",
+        "bytes": 2051332,
+        "sha256": "16c99db401e1068e28db923eff07538080f947dedce2137374f4b4054a30efc5",
         "alpha": false
       }
     },
@@ -634,10 +634,10 @@
       "original": {
         "path": "/media/bonnie/daggers-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3669229,
-        "sha256": "7bb51d28da81f47e41cd5cde3eaa1d6729511f542854600183442d640595e2b2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5172530,
+        "sha256": "baf50ffcc8f476392071ab7c286d3e8805556659d1da11497802ec0748344a89",
         "alpha": false
       },
       "web": {
@@ -645,8 +645,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1406198,
-        "sha256": "fce179d4441f0b253b7c26d45eb89b9ab3070adf753c7043d4d30f47730df073",
+        "bytes": 1349766,
+        "sha256": "b8661885505deafc786e7c590402586b67d20005cd858c535090e6547f591737",
         "alpha": false
       }
     },
@@ -657,10 +657,10 @@
       "original": {
         "path": "/media/bonnie/daggers-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3678228,
-        "sha256": "b9d876fe5232aae35cfc3232d7050a2ada39cabd9fd89156b4aa24e680fcd67d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5700157,
+        "sha256": "f922773606a124b256d29a19ad01209ff17aa8241bfdc693cded658fb72ee855",
         "alpha": false
       },
       "web": {
@@ -668,8 +668,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1419060,
-        "sha256": "0d902973fe986b8b4a425bc45030f301fa28f399ea59f482d0891ed7ca1e76c0",
+        "bytes": 1930650,
+        "sha256": "90ceb27c529edb917cbd92fe71198d24e9fc097490e1fa0504c3d784f2987ed9",
         "alpha": false
       }
     },
@@ -680,19 +680,19 @@
       "original": {
         "path": "/media/bonnie/expressions-affection-latest.png",
         "mime_type": "image/png",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1309130,
-        "sha256": "c5d2a412366f34d1d92ca73c92662c9b4b5007d7c5987bb168ce1974d9a4a0e7",
+        "width": 2496,
+        "height": 1664,
+        "bytes": 5040469,
+        "sha256": "b59c6284e6b4ce5c1e49ec54db18daca28accd86d1eeed0448589aad57924280",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/expressions-affection-latest.webp",
         "mime_type": "image/webp",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 980952,
-        "sha256": "463b6cf4a9db2b702d05c2be8bd0af43a3aff458063d4a2428879bfdbab3e4a9",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 2575714,
+        "sha256": "43118834fc94e8f56b07ac2d413ac398af9bdefd3049d1e45d034e63edb69fc2",
         "alpha": false
       }
     },
@@ -703,19 +703,19 @@
       "original": {
         "path": "/media/bonnie/expressions-anger-latest.png",
         "mime_type": "image/png",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1551825,
-        "sha256": "6ebbc47ab928daa2e0c6e70b0bdb15c06f388d4db6ddaa6f9b790141c6cc8df1",
+        "width": 2496,
+        "height": 1664,
+        "bytes": 6239661,
+        "sha256": "8480206ae31b0ac298780b625ce26855b9fe7647607484a682ed3700c21579c3",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/expressions-anger-latest.webp",
         "mime_type": "image/webp",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1178958,
-        "sha256": "c365dd29f18eac45b7cb4b01f1e6277ed88e396e1db5d89a89c3060c6b3aaffd",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 2614554,
+        "sha256": "85a439ee5cb4a04b6603949488efbb1c92a696c5d788268bd659334396d0ec22",
         "alpha": false
       }
     },
@@ -749,19 +749,19 @@
       "original": {
         "path": "/media/bonnie/expressions-desires-latest.png",
         "mime_type": "image/png",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1861066,
-        "sha256": "20adb63ce5936a82e708e043bccaa8a929626ddc71ff20665adf0208a9557581",
+        "width": 2496,
+        "height": 1664,
+        "bytes": 7003761,
+        "sha256": "2057bc6bff326ac543280362f0b7bf104c8e54b8835b21deb9566772ec990c62",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/expressions-desires-latest.webp",
         "mime_type": "image/webp",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1426668,
-        "sha256": "f727a853de7f206085f9b130d9243c3cd2b277c4c88095fbee7d4a8139ca448b",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 2936960,
+        "sha256": "5195ddfd03b697668417829be5db7bb0905817d14ed7a43b37ef8cc70a9ff59f",
         "alpha": false
       }
     },
@@ -818,19 +818,19 @@
       "original": {
         "path": "/media/bonnie/expressions-joy-latest.png",
         "mime_type": "image/png",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1621971,
-        "sha256": "3bfa561922fbae80a848aa10b35c6da01bae770915d11a65b2d03ac6cc050bea",
+        "width": 2496,
+        "height": 1664,
+        "bytes": 6473891,
+        "sha256": "49cdceaab4f5fd33735dac1d8cb43715e87d7ba60d43e2eaa29f9d6600b94331",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/expressions-joy-latest.webp",
         "mime_type": "image/webp",
-        "width": 1536,
-        "height": 1024,
-        "bytes": 1235612,
-        "sha256": "3cc1c263ef704aadc4eda5a137c8818aeac641b45ada236d276bbe14d7f79e73",
+        "width": 2048,
+        "height": 1365,
+        "bytes": 2699868,
+        "sha256": "9f2e72f5417fa4fc2af4aa6864d5142e0eab50a222f5421b8634ead94aeb9f25",
         "alpha": false
       }
     },
@@ -841,19 +841,19 @@
       "original": {
         "path": "/media/bonnie/expressions-sheet-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 2477434,
-        "sha256": "c9b45554bbc1bf875a61fff8a479eee7a9033d458ac544a1bec2f14b12b04a7a",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 7439244,
+        "sha256": "bea4839a43ee93427f709ac2fbff3350f5eea4aef2a625c1b7bfc6b006fe3796",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/expressions-sheet-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1870146,
-        "sha256": "504c097d8ccdd55aff1257f877b2f50125eb00a239c8703044135abfdc8b463e",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 3224630,
+        "sha256": "13e8e3b6ae2a454358433c6f57b7ff0b5ae52545e2aebec33307b720f3ad0ef6",
         "alpha": false
       }
     },
@@ -887,19 +887,19 @@
       "original": {
         "path": "/media/bonnie/goggles-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3467048,
-        "sha256": "26ebf82e746434230754d42f8763ee2e9924f60392158078493de5477525a97e",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3632660,
+        "sha256": "2f2f5cb606b1fb37d07f55939744569cc77a68c62a6542dd78ac1c435258dd0c",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/goggles-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 921232,
-        "sha256": "dcd5c7229875df517cbd0431f9b828011875a64b31f0be649b0ceeba6dc7f5d4",
+        "bytes": 1201442,
+        "sha256": "15544ff4368826fc4f4e289ca253cfb09bfc477de6ba9f2d790c0dbb65df655f",
         "alpha": false
       }
     },
@@ -933,19 +933,19 @@
       "original": {
         "path": "/media/bonnie/goggles-closeup-board-latest.png",
         "mime_type": "image/png",
-        "width": 3520,
-        "height": 2352,
-        "bytes": 5601430,
-        "sha256": "cd91b4f4ee8e095e56797bfe6ffd8b9fe65bc61a7ecf98a25f08bd58f5b11bb9",
+        "width": 2496,
+        "height": 1664,
+        "bytes": 4154735,
+        "sha256": "304fbaedd3e64f4dd893c94e7bc01d599e1433152ea13f9fac21f78d229ad709",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/goggles-closeup-board-latest.webp",
         "mime_type": "image/webp",
         "width": 2048,
-        "height": 1368,
-        "bytes": 1571150,
-        "sha256": "0ac2b78c07a8c34d7ff406092600522499f639969c21965acb9e93661fc607c1",
+        "height": 1365,
+        "bytes": 1904322,
+        "sha256": "bfd1ca9b17e6d4ae6918f9d5a20382e9447667afa097486a8923ddf59e4e0099",
         "alpha": false
       }
     },
@@ -956,19 +956,19 @@
       "original": {
         "path": "/media/bonnie/goggles-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3796406,
-        "sha256": "43f671f53a129781fa42fa12715df52d2edde2c7171ae22785ff28a122f7daa3",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3805253,
+        "sha256": "41a2adb8baeaa5baa995edc476ac4deeff1e4de62105e07a93390f9a74c26198",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/goggles-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1039886,
-        "sha256": "8444b50231d1ee1ae2a529427978732a948e6d1691e1e18b2e5dfa9749bf9647",
+        "bytes": 1249746,
+        "sha256": "dd680136f287063dd7ae67423ade6505184d2ecd28bea8d5e2340983e515dc51",
         "alpha": false
       }
     },
@@ -1002,19 +1002,19 @@
       "original": {
         "path": "/media/bonnie/goggles-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3806340,
-        "sha256": "3d594b4148d0cc36854785f2c72f31720ac516fa4b8302ca81e4b64d5f4d97e9",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4495482,
+        "sha256": "0576e0347ba2fa0f2b298518089a884fe14c174fadc73e6a3a3d9acf714ce29b",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/goggles-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1098940,
-        "sha256": "f79855afd791c4e45b4422cec22c5d10fe1499b9ae626192f6f1c345770e9ff2",
+        "bytes": 1433422,
+        "sha256": "6fca8d54a7b40fd441383eac540d56eaa78ec0a43fa6fdab509b0dec940df635",
         "alpha": false
       }
     },
@@ -1025,10 +1025,10 @@
       "original": {
         "path": "/media/bonnie/goggles-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3218424,
-        "sha256": "a5f026e6e4d319f6414ba13dc7e2307b6de3c1da42632d53e4a849c5064c1960",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5570394,
+        "sha256": "d4a251b216cfd22f03160de4bc0f51c9fd134bfed16c3976afdb36f095a5b860",
         "alpha": false
       },
       "web": {
@@ -1036,8 +1036,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1097956,
-        "sha256": "bb330d26eeb62151a4e82c5924e0fd3cd3d6ad337c89b100434a913b5f558656",
+        "bytes": 1974210,
+        "sha256": "9e1297c55ac7167926c862e414f7629ef5964bb4bf8ef7f6c90b6266e29477c3",
         "alpha": false
       }
     },
@@ -1048,10 +1048,10 @@
       "original": {
         "path": "/media/bonnie/goggles-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3756123,
-        "sha256": "fe6d066a192671f8f6eee4b991be79448b977d8b32cbbf4682432c1d0704be59",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4735972,
+        "sha256": "aa96eb5f9cce1eb32ca11808e42352937ac911ac25e4b0be489f57d4e39927bc",
         "alpha": false
       },
       "web": {
@@ -1059,8 +1059,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1395906,
-        "sha256": "d209e31ad34bfbd0fc4ef4a64ebc604ac3e14b0bd1d0227c4d51acb7a614f327",
+        "bytes": 1914036,
+        "sha256": "2bd31e3b39945f924e967939e15e16eac70d2d109d2e5090a464d98b0ff20a56",
         "alpha": false
       }
     },
@@ -1071,10 +1071,10 @@
       "original": {
         "path": "/media/bonnie/goggles-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3676703,
-        "sha256": "4c095958dc8aa0b6e7b1850d3cd66627a8d22d3e9479a213908b8d10c39d3e2c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5085190,
+        "sha256": "c3fa7207633add2bb77262684afb6883453fdaeec9fd567386d5e18cbe5d5abc",
         "alpha": false
       },
       "web": {
@@ -1082,8 +1082,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1411536,
-        "sha256": "bea2c3193ca780672bfa10cbbb9c3a2063f4a1790a5467e272bf25c0bf368e2e",
+        "bytes": 1679740,
+        "sha256": "8c6256a18e3ec12d5ab1e70dc894f5436d64a5860c083da15a321f07b151f48f",
         "alpha": false
       }
     },
@@ -1094,10 +1094,10 @@
       "original": {
         "path": "/media/bonnie/goggles-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3635697,
-        "sha256": "c6c2448067490c2c8e1894f67ad26527dd9ad88e76438e18b9291e901a9f56ef",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5113248,
+        "sha256": "a2c9d48f88c82956972665b769d64315c2104dfc1068faf0d870d5163b777fd3",
         "alpha": false
       },
       "web": {
@@ -1105,8 +1105,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1403636,
-        "sha256": "77230114a9f099bee635af88d07b1e29af4b4889d74062e2a3cbcee7fcff6355",
+        "bytes": 1657954,
+        "sha256": "87e389cac46431a986e29436d0ede52800c7ba1fa160b34ad4ca1821e90e47b5",
         "alpha": false
       }
     },
@@ -1117,19 +1117,19 @@
       "original": {
         "path": "/media/bonnie/hands-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 5507581,
-        "sha256": "de5d950d4e4b6014df273c3adfdec2ac3e31e5b89fea4ee8d7e74445a205defc",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3528810,
+        "sha256": "c7a23e6bc7cc755b016eff687b1c15f9cfb6f53c462859a655ec20a71803c070",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/hands-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1353038,
-        "sha256": "04d9bb71f5472aa8e6d52b82de9fec5f5cc8b4da955143e2d0bacd735ea87023",
+        "bytes": 1493868,
+        "sha256": "dca83f73435c41f2d9e316f82468ae0f53509eaf6d127ec79ee732376d2902c1",
         "alpha": false
       }
     },
@@ -1140,19 +1140,19 @@
       "original": {
         "path": "/media/bonnie/hands-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4031463,
-        "sha256": "0ce81b093b6cbb201f085e0196d1e72add5343b059326936eb6b30eeb599f27b",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3295966,
+        "sha256": "2ea5521166a06756b5f9b4b91752a47d007140fa72be02dbcfdf29b46883a50f",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/hands-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1157342,
-        "sha256": "77fbe449b5f8572db806b2c5e8055453e39c25d92c3fb47fd4a67929912b17de",
+        "bytes": 1225412,
+        "sha256": "fe1b0a83f0e188e7bb7dbfd377600ecaf1e3fb58e6016866d8c7e9300d1818e6",
         "alpha": false
       }
     },
@@ -1186,19 +1186,19 @@
       "original": {
         "path": "/media/bonnie/hands-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3560934,
-        "sha256": "65066a053e777cc1bf9e970e9992cf36bb7ba0e2ba39a290cf4add9d3f8a2e45",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3221367,
+        "sha256": "fdb770ab7ed08ba949a1510a045a8d53c4dbdf88bc941a29957a1b7bdb85c394",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/hands-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1011030,
-        "sha256": "df07b2e05c11ef35813fd8f44615e7fce5f3ff8ab69d6e3877e95df5b051f6bc",
+        "bytes": 1288174,
+        "sha256": "1cbdb9e6107d76cec92619600f92bafdff69e64a30e37fbeebee0e9dabee5f4f",
         "alpha": false
       }
     },
@@ -1209,10 +1209,10 @@
       "original": {
         "path": "/media/bonnie/hands-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5397476,
-        "sha256": "f3045a18c41beaa77001493f18efa2d9c7d2ddc83df9a3296054f633641135a0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4445949,
+        "sha256": "2aaebf79de84a67d31f6790904e1f4ed85d27e897fddec67bd3c9633fe5632dc",
         "alpha": false
       },
       "web": {
@@ -1220,8 +1220,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1845974,
-        "sha256": "0dcf1dfe283a221a7c8c53e4bf0eb34cb1b7db489fc470d56a655529cb261a95",
+        "bytes": 2232448,
+        "sha256": "22d55d3e8cf1d1f79d8513fc06a41fad54b29063c07de39e8bacfc1f055f3683",
         "alpha": false
       }
     },
@@ -1232,10 +1232,10 @@
       "original": {
         "path": "/media/bonnie/hands-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5599764,
-        "sha256": "6114c0bbbf37e60714eccc568550c5c77046fa6378c9937f4aeb7a5919dc3508",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3516885,
+        "sha256": "3f67f527d07e366a2cdf1c95d6d120ca80a7d99ab4b7eb7505bbbb0bee242d5e",
         "alpha": false
       },
       "web": {
@@ -1243,8 +1243,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1936498,
-        "sha256": "bbcc7d8abb3c51601559d180ff5d38d619ca331789a9e3adab75512fec7df008",
+        "bytes": 1558930,
+        "sha256": "8857454f302c84e298d58ac7b1156324a2bcf2d9b0fc1009dd8b1bb9c8230b5b",
         "alpha": false
       }
     },
@@ -1255,10 +1255,10 @@
       "original": {
         "path": "/media/bonnie/hands-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5685666,
-        "sha256": "13e366dce24108866c997987d83100a79bcf02cc1a411147c81c1c880eefa55c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3003966,
+        "sha256": "d619f98534333ca6d13cadf92f7f5dadc41656d33712af4a44df0cb43479e4bc",
         "alpha": false
       },
       "web": {
@@ -1266,8 +1266,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1782370,
-        "sha256": "0cca4e5f185df02b30680217d6f919380cce8976c2026fbb1e79289344383ebc",
+        "bytes": 1320744,
+        "sha256": "1fe345c128e9c33a685b3031ba33dc9cdbca53d454efef48eb33104872d999b2",
         "alpha": false
       }
     },
@@ -1278,10 +1278,10 @@
       "original": {
         "path": "/media/bonnie/hands-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5969933,
-        "sha256": "bb475ee07267dd586769aa069797d68e964b1c8f5717f69d3cd7018e65e81eff",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2992069,
+        "sha256": "ac1077d52a83b140d78e42d2048edb446a463c97928fe41b90c0f72b3fbe303e",
         "alpha": false
       },
       "web": {
@@ -1289,8 +1289,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1867414,
-        "sha256": "37d2235e7d52c6ad86f383f1ebdafe0ae653258c0f5fce0cfca80baa9a7fa14e",
+        "bytes": 1312802,
+        "sha256": "9f7060328e071b6b7f837913617b1e3809ce0b0fd6df9c790349b5f68ed38565",
         "alpha": false
       }
     },
@@ -1347,19 +1347,19 @@
       "original": {
         "path": "/media/bonnie/hosiery-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 6307394,
-        "sha256": "3daddf87ba68b170e95e16faafe573da54b848fb597984d045c9f2491316d7fc",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3004195,
+        "sha256": "ce37a708922b9d3631bcb8228ddbe5392ed0896cc2fbc8983dbfff119e26c4bc",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/hosiery-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1398124,
-        "sha256": "3cb3f40bac7763f9fbe5df1d5e209960d54867b4310678e7b6de68194310d144",
+        "bytes": 1307622,
+        "sha256": "3315fbe89e4827762fb397457c05ba04e9e16896bfe8b4562d13c4ffcb62052e",
         "alpha": false
       }
     },
@@ -1393,19 +1393,19 @@
       "original": {
         "path": "/media/bonnie/hosiery-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 6092835,
-        "sha256": "7a76136acdcade7d466200692c4982479e41f06250107034d5613034632fe532",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2732556,
+        "sha256": "b8ef13ffc06b9a6bce1e856d46454d0d8c0764f6709d176c69488d905afddb72",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/hosiery-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1407820,
-        "sha256": "3124cd4e1b20411b866c9d465d35893fa69c953194e89eed5c8eb81209c3a688",
+        "bytes": 1023206,
+        "sha256": "20b997af465f24b0adad84b9f203e27dddd2943c7be71f023ae30791b460de68",
         "alpha": false
       }
     },
@@ -1416,19 +1416,19 @@
       "original": {
         "path": "/media/bonnie/hosiery-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 5601352,
-        "sha256": "856d17465073c5b7449b759cda42759ce1f312a91037c8be26d53d1991ece1a4",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2711718,
+        "sha256": "7913583e1adb733fc9197890276e7100a8a9c1460c4fff0b5155baade60184f4",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/hosiery-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1262630,
-        "sha256": "46065f4536600b35a1333272d27d9054986b484fe6939ca9ea81746e2dbdb7d9",
+        "bytes": 1105632,
+        "sha256": "1210109504994cd5d183914ef9b3cab560c19165cd26ff8a5cc295fcce28a878",
         "alpha": false
       }
     },
@@ -1439,10 +1439,10 @@
       "original": {
         "path": "/media/bonnie/hosiery-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5637661,
-        "sha256": "54ae6c2d840bb25ef2048717ac58a21fdb3cecd4071fea08675ff9332c0b07ea",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3206502,
+        "sha256": "9edffc4165c3b7226733c689e369a975df31cb9167431592cc70c034a80a9d66",
         "alpha": false
       },
       "web": {
@@ -1450,8 +1450,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1841720,
-        "sha256": "2e18671956250a6cd86015be6988d2301ad8bcd1d0e9960cf5ffd427bd54b821",
+        "bytes": 1718062,
+        "sha256": "fcf3900dcae841fb604846ec04e5716b34f275b1764b41606252cef23231ad1b",
         "alpha": false
       }
     },
@@ -1462,10 +1462,10 @@
       "original": {
         "path": "/media/bonnie/hosiery-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5938984,
-        "sha256": "39427cd50ba599f34a822a454bf316e227f68a75ec9f5e7e874edec0128545b5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2672654,
+        "sha256": "a196c54ea950288cc321a181c1dcf2718f231dec8f9d8f6959f9e59cc7920112",
         "alpha": false
       },
       "web": {
@@ -1473,8 +1473,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1892462,
-        "sha256": "f34e17c7bc4f1da0d679f7786455797e5cffe79bc2062a3e19c898e383112a66",
+        "bytes": 1407512,
+        "sha256": "1f5202c15a3b32ff0918b4865256453b30fe2b0e7d91a4f39568623a7378fc0e",
         "alpha": false
       }
     },
@@ -1485,10 +1485,10 @@
       "original": {
         "path": "/media/bonnie/hosiery-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5454013,
-        "sha256": "9c92e90788de21949b9ad00a54a559980150ed9cd68e1b4e05b844696eab2256",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3068776,
+        "sha256": "ad33ac15b9d23fec432046b880d85ea82c62cb6fa904826cc46ce8db69f11dcb",
         "alpha": false
       },
       "web": {
@@ -1496,8 +1496,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1806884,
-        "sha256": "0037dcffe226b9c15e4f21dfe6bd60d9a960dc0dfd06effc9e73384a36f08627",
+        "bytes": 1684490,
+        "sha256": "39fa35ce06713d1d907906bd21cf3488a4a9874d91f8159619ee118a0532e6e6",
         "alpha": false
       }
     },
@@ -1508,10 +1508,10 @@
       "original": {
         "path": "/media/bonnie/hosiery-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 6441551,
-        "sha256": "fe67839d706bf2a8e6adec7b30edb71cd860e973c436f013e1bb34694b7d0902",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3088779,
+        "sha256": "130d0125b46fa1a7f8d20ba035a72e1cbe9980f3c27da56b90fda9587a9cc1ca",
         "alpha": false
       },
       "web": {
@@ -1519,8 +1519,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1923124,
-        "sha256": "3e07268c8e4b464ecd899327c94eb8792c4af0d2ecb575df3ba71c7062bd55a0",
+        "bytes": 1680414,
+        "sha256": "1d611b8ccd3715d6348e0de6a124046fdcfee0be4bc58f28499ae4e0dad7c36d",
         "alpha": false
       }
     },
@@ -1531,19 +1531,19 @@
       "original": {
         "path": "/media/bonnie/innerwear-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 5930861,
-        "sha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2793948,
+        "sha256": "cd8d71b4357bbc9ffb6f0d99902faa6c7588f82f001f7a43fb5c0269c27ea7c8",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/innerwear-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1377320,
-        "sha256": "5cda1dea806eb8b2af7eff045b71dfccdf0798102622e3beabced75ccca2f78c",
+        "bytes": 1120698,
+        "sha256": "26f81385d6f09c9d86eaf1deaacce2339bf054e17451433d7e8098ee72498f0d",
         "alpha": false
       }
     },
@@ -1554,19 +1554,19 @@
       "original": {
         "path": "/media/bonnie/innerwear-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 5255744,
-        "sha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2623962,
+        "sha256": "8e712db622017e819aa8be4a213cf7ce2a0ee1198ac83c4f9090f672e109b856",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/innerwear-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1329468,
-        "sha256": "07f09ac4231963fb51fdb68a710b8f4d9cd76e098b8e5a1fae6efb42fd478e1e",
+        "bytes": 1202100,
+        "sha256": "53f53657f1fede6d67b81b11874a6a498220888c8d71bcecf5460b4d5fb7d19a",
         "alpha": false
       }
     },
@@ -1600,19 +1600,19 @@
       "original": {
         "path": "/media/bonnie/innerwear-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3529730,
-        "sha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2590600,
+        "sha256": "3ac8f751095a8ae184c35a7acef7140097d68d51ec49a0e3ee89833406b8705f",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/innerwear-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 986384,
-        "sha256": "101fa00a74754a1f0c99bc8e24816cf4847ca88d4b9598b2f2f450e90ee7a94d",
+        "bytes": 1088568,
+        "sha256": "e4be14c5281ab7ba74afe556f17878b7240583e32d2d3d8fdeeed5a6c53857f8",
         "alpha": false
       }
     },
@@ -1646,10 +1646,10 @@
       "original": {
         "path": "/media/bonnie/innerwear-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3672851,
-        "sha256": "19f1995e88a25250cad7e8f90af292b17be8ad19acb7f7708ea036e9bb2f19a5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3010370,
+        "sha256": "443d07d2bf386e356b2c3e416c7b88c23ad7a6fbb9fba93452f9c8aa3d696397",
         "alpha": false
       },
       "web": {
@@ -1657,8 +1657,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1371716,
-        "sha256": "97ab80a494b559efc6a4cecea4baaaf3df725f12aa697f9e11b28ec10dc05bdc",
+        "bytes": 1626964,
+        "sha256": "7943224f1f15f27562571cd32dafd0b408734a70153e7bf3fac746a4c2a365b6",
         "alpha": false
       }
     },
@@ -1669,10 +1669,10 @@
       "original": {
         "path": "/media/bonnie/innerwear-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5949375,
-        "sha256": "f36460fa41aa7c06a01da5c203f724bdb19750875536673d20019f6cc43a9d72",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2545299,
+        "sha256": "d59bc9992b37a4036719a8c170825630e0dd3b21c6e7a3da576563fede0aee4a",
         "alpha": false
       },
       "web": {
@@ -1680,8 +1680,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1906814,
-        "sha256": "c6b3d3f893b9b979b532642f1375ca3de4411941e23b5e3d78f2057503d72206",
+        "bytes": 1382824,
+        "sha256": "e3a51907aeaa3553c9c6b3c5f840b09fb9513fd607ba6366192fad977bedc177",
         "alpha": false
       }
     },
@@ -1692,10 +1692,10 @@
       "original": {
         "path": "/media/bonnie/innerwear-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 6026253,
-        "sha256": "7b15138dac06abd5f448de5b46238c13d9aaa7862ff1bd5887e1b3100ba050ed",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2831705,
+        "sha256": "7d764441a108a8272ff7935a1254b0a7074749c3c298577854d46f1e4700c1aa",
         "alpha": false
       },
       "web": {
@@ -1703,8 +1703,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1829676,
-        "sha256": "ba4a609d86417c076f6c69046d5a4c94a00c38274d54656420f077a22df73cdb",
+        "bytes": 1506802,
+        "sha256": "3f0dffb0de56bcd90e97908f920d012f010dab40033f4fcfc4dc866130935fd1",
         "alpha": false
       }
     },
@@ -1715,10 +1715,10 @@
       "original": {
         "path": "/media/bonnie/innerwear-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4867999,
-        "sha256": "0f638bae3a33b2c9d5713d0dba93d056546b394f959788ba7a64a70d4be73df6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2820567,
+        "sha256": "8c1964500545f62fcccfb63f99124c1bd08dee6b3dc3fe0f68e1ca404d37acdc",
         "alpha": false
       },
       "web": {
@@ -1726,8 +1726,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1550572,
-        "sha256": "48e1d9179b8a79747b87f017eadea9cd3bd9f61c8bfcdaf19d4c1aa7915502aa",
+        "bytes": 1494148,
+        "sha256": "f60bcc139eddb8b5049e77a2e8adaf57ec381c57165037314317cc3ddd1796ec",
         "alpha": false
       }
     },
@@ -1738,19 +1738,19 @@
       "original": {
         "path": "/media/bonnie/jacket-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3545734,
-        "sha256": "ba2409d02fd27e879b6fe5c52ac20d6072892cb59013f5461b1f784c75e23ae5",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3399540,
+        "sha256": "18505d201995390c667dce0d4f3ed2bcfe688c1711993570b56aa6ef530b05c1",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/jacket-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 973578,
-        "sha256": "6f44c73a5e2283f642ff38252bd9449e09cf6c6f6aa599f13cd88270b7609007",
+        "bytes": 1155620,
+        "sha256": "440cd5cda62b3a2bef0d3d108cdbf7f90a2555fd584ed26bb8d4b1cfc27009f0",
         "alpha": false
       }
     },
@@ -1807,19 +1807,19 @@
       "original": {
         "path": "/media/bonnie/jacket-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3808177,
-        "sha256": "c59c7aacb76b7fb66040fd67f9cc8610e4c5d6607d5f4fdca0082d47aece29b2",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3544786,
+        "sha256": "2a97122f5582c081b507c450a054597b110aabf68fe5b8d10ff86b1052abaf05",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/jacket-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1050280,
-        "sha256": "a571d9f13d7e5dfe7554ca41c7a725182499ba35763da1f92d8ef6b62824b63b",
+        "bytes": 1202000,
+        "sha256": "3ae6ed5968438e9e217b10fc5b8bf69c9e792b9d5ad68a996088d79a572a087d",
         "alpha": false
       }
     },
@@ -1830,19 +1830,19 @@
       "original": {
         "path": "/media/bonnie/jacket-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3784257,
-        "sha256": "86d8db69a2c96ad6978caf9de536d9631fd156ed89c63aeff716ac7361d2f11d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3514951,
+        "sha256": "fd58cdd69d26f1fa6fd62ad638ab7edab98dc737cea01beb31b6883d25640584",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/jacket-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1090514,
-        "sha256": "0b0fd7f708c3a22ad05be731905bae4b40b8dfe33552757b8b42cc2952010c66",
+        "bytes": 1347708,
+        "sha256": "5b27a6ca80cbed5d78eee6b4c46b662d70c93ca1378e55da1f39324c9f79f0b0",
         "alpha": false
       }
     },
@@ -1853,10 +1853,10 @@
       "original": {
         "path": "/media/bonnie/jacket-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3292560,
-        "sha256": "42f0e9ac5f39c381201ce723d82239dcd117979042a7ff378c7bc664afe751d3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 5237875,
+        "sha256": "107c611a2b9d54dfd19fcae7da8498a046013a472f0d89c2ba2c62fc3b653f1b",
         "alpha": false
       },
       "web": {
@@ -1864,8 +1864,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1133956,
-        "sha256": "e68b9e60f7876f8fd8a1e2ab97407768df41c621325842aa53d5ab27e478a7ab",
+        "bytes": 1860302,
+        "sha256": "b8f58d212c7702a20e62eb4ad202392edb6634ef7af3c2aacfa67fd4b28b1845",
         "alpha": false
       }
     },
@@ -1876,10 +1876,10 @@
       "original": {
         "path": "/media/bonnie/jacket-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3625056,
-        "sha256": "f00b92cdd7f2671ca3f68d9fa28a2bed956ac6ce38456965d6b86894082b05c0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4295175,
+        "sha256": "52c7ce2c6384c5cb47f29f9f6a53c77bff50675afd0301ebee3afbc390cc90ee",
         "alpha": false
       },
       "web": {
@@ -1887,8 +1887,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1331222,
-        "sha256": "b1446a79bbc39c73285f312b8cee760e1f67a3492e4685751ddfa403ada43d90",
+        "bytes": 1747568,
+        "sha256": "f66f7220dd92c237d688e7aff4d72f8ffed645c1ee528794084f0d98aca2b7cf",
         "alpha": false
       }
     },
@@ -1899,10 +1899,10 @@
       "original": {
         "path": "/media/bonnie/jacket-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3625978,
-        "sha256": "6b292281b786c27e4be3ffb39bd690e8c55c9a07f8b56511cb851857ba2ada4a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4058152,
+        "sha256": "7b06935dd52b1e6e9f985f4d057be89ddc615fa329b5199b63319869e2ef3263",
         "alpha": false
       },
       "web": {
@@ -1910,8 +1910,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1394674,
-        "sha256": "53de4358ae99e56dbe44649621eba3912f729a3dd2f6c4054e3f465ab475ffde",
+        "bytes": 1524944,
+        "sha256": "a57addbdf580ff0476485e938e067c8baf54ae2c7671fff8ffaabe70ae2cae0b",
         "alpha": false
       }
     },
@@ -1922,10 +1922,10 @@
       "original": {
         "path": "/media/bonnie/jacket-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3645465,
-        "sha256": "8e0edfca259922b2d73e507fe5d3764ef0b2d40ac7ba9bf1b81fcd3533f251a7",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4089743,
+        "sha256": "96634fcb153561c4956b600f819783c0c0678f46dba44a566c9cdc39e1f8eb80",
         "alpha": false
       },
       "web": {
@@ -1933,8 +1933,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1407092,
-        "sha256": "15b1848bd824180ba7595e5ece2afdb8d5f6acc282665c765b97f3f559a06b02",
+        "bytes": 1507042,
+        "sha256": "34913f80c41ec21fad1c6244585917e576ddcb0d2f2b851e37403b0dd249e294",
         "alpha": false
       }
     },
@@ -1945,19 +1945,19 @@
       "original": {
         "path": "/media/bonnie/shoes-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 5749013,
-        "sha256": "e749d4dfac41bbf3a5a750eb2372d33d6af5d5bb9d09fd7775b2ed075bbfbb65",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3290615,
+        "sha256": "486f574154884393dc17a46f988394eb4c52133ebf332c77c58ca87f0d67bc63",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/shoes-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1383252,
-        "sha256": "2248dfdb73866cc6d7bbdf2d7bc2299accde1f08254cf017d28292adca2a5c28",
+        "bytes": 1427352,
+        "sha256": "5b0bba36eaa2f4e7ac7ca24ddb737c764ffdd0aad01da690be00b099c43f252b",
         "alpha": false
       }
     },
@@ -1991,19 +1991,19 @@
       "original": {
         "path": "/media/bonnie/shoes-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4848805,
-        "sha256": "09b790b376dda0248f4dfdbc8382b013aac000a0a1b5793dbbfee60c7e828c43",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3043145,
+        "sha256": "de6893d2f7b55262fe59536bebb02022fb2aac5ee69c22d336ba478f6b5a9e5b",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/shoes-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1308498,
-        "sha256": "5434f8857409983c3737865cfb7a70cfddc12f91a8b5b20364e73b495207e166",
+        "bytes": 1141438,
+        "sha256": "1fdc8ce49a856bdb47ea2e7ba91b15b3f2d417175750da648e7c567c544fb9c0",
         "alpha": false
       }
     },
@@ -2014,19 +2014,19 @@
       "original": {
         "path": "/media/bonnie/shoes-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4406540,
-        "sha256": "375b19038c4da1954fda2140fb7e202dfbe968d62ce751238decf4c596aa8835",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2981978,
+        "sha256": "cd3aa1314310dfc3d23cc247e411a58a41e9059807f4c88e73c16053b4db10bb",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/shoes-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1134894,
-        "sha256": "bf9d639cd58e68ef6340f6d87aa4e6f40db15adc941c7693c8d56233dfbf09f9",
+        "bytes": 1216790,
+        "sha256": "9567ef640a463597175a2352f97471bb1b53e0d504672215d4759743073cf3b5",
         "alpha": false
       }
     },
@@ -2037,10 +2037,10 @@
       "original": {
         "path": "/media/bonnie/shoes-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 6115590,
-        "sha256": "1056705cd34c431c3cf18995f5424bfde018ad6d2774c9de100e8d35cfca13a3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3420108,
+        "sha256": "bc7a88eb60589e727741f8d3bc30d2e5a8aab82ca6648bcb07354044f0620d7c",
         "alpha": false
       },
       "web": {
@@ -2048,8 +2048,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1923508,
-        "sha256": "3e4dd3909ba5eaf3cc4136fcb7857ebe0bdd57e0b623f6299aa2b6d4fd1ea477",
+        "bytes": 1815256,
+        "sha256": "cb23bbd4979822a094e83c71e05bf787889df95065dd06035b890e0dd6af20d5",
         "alpha": false
       }
     },
@@ -2060,10 +2060,10 @@
       "original": {
         "path": "/media/bonnie/shoes-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3957215,
-        "sha256": "bbd27395d9e3e572fee881c0fa105c80da94b3c0f922cc5ce2d23c838cdd1423",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2859860,
+        "sha256": "fd20aa06d43def7e08b47ae03276d467c7cd29f84cef8cb978e452e793edd81c",
         "alpha": false
       },
       "web": {
@@ -2071,8 +2071,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1522358,
-        "sha256": "6f01306fa7008a6f50ebdb6b72c47359bd3376f95a5cddeeb1a225db5d47c54d",
+        "bytes": 1534836,
+        "sha256": "19fb23260287c0631faac327b9f3c1ef5b1c347d4f484f579e1f423133013edd",
         "alpha": false
       }
     },
@@ -2083,10 +2083,10 @@
       "original": {
         "path": "/media/bonnie/shoes-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5230020,
-        "sha256": "57dcf6d0022e41a877fdf9c735e883fff32173d204fb3010b598226000bef8f5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3321967,
+        "sha256": "d84c79124fdb6ebefd0689c5a62d95108b2aaa9bf87e9dda2f02cfbd74049be9",
         "alpha": false
       },
       "web": {
@@ -2094,8 +2094,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1755124,
-        "sha256": "40449fd280b85fdf55e1087be2c57c70ca5569ff1a30a51bdf93b86bf7cbd718",
+        "bytes": 1797888,
+        "sha256": "4727930245a9657bc02920fca69578dd026109ca9ef7df284d5d3f8a39b4b69f",
         "alpha": false
       }
     },
@@ -2106,10 +2106,10 @@
       "original": {
         "path": "/media/bonnie/shoes-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 5968787,
-        "sha256": "f941d104be9c2a492dfc25f41181087d33dd12e1b729fa4a896c8b90ee799b6e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3284125,
+        "sha256": "8ad7706468d7db3e3dd6eddc6972f6035828170f803b8e54e9106ef21d49e46b",
         "alpha": false
       },
       "web": {
@@ -2117,8 +2117,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1858740,
-        "sha256": "65a821ef6c1c4e24e1d1c6648e246da7b805fe576dad17605b8279765cbab003",
+        "bytes": 1766020,
+        "sha256": "da32bbd6444853f4df6041558de0914c023e11b24f195cbd7e6c772f5a53dd57",
         "alpha": false
       }
     },
@@ -2129,19 +2129,19 @@
       "original": {
         "path": "/media/bonnie/structure20-lineart-latest.png",
         "mime_type": "image/png",
-        "width": 1774,
-        "height": 887,
-        "bytes": 1436115,
-        "sha256": "5d57cdcffa8d22e1948059d03cc32cb08e9526de3eed0eaaf9e17a3bbdcc5c5f",
+        "width": 2720,
+        "height": 1530,
+        "bytes": 4445914,
+        "sha256": "aa29167b399d7ffba453ed59e84b9d7494576fea49d3f2f286e8ec24edc1f3a1",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/structure20-lineart-latest.webp",
         "mime_type": "image/webp",
-        "width": 1774,
-        "height": 887,
-        "bytes": 99396,
-        "sha256": "e70a14293fa49442fcfdc8b75325890bd50b98278bb42a3ca4307f296f5a99ad",
+        "width": 2048,
+        "height": 1152,
+        "bytes": 930088,
+        "sha256": "a8ebb69d928f3102ac1f1a618cc08a94b99692709172055c4b5ead9464436191",
         "alpha": false
       }
     },
@@ -2175,19 +2175,19 @@
       "original": {
         "path": "/media/bonnie/sun05-scene-latest.png",
         "mime_type": "image/png",
-        "width": 1774,
-        "height": 887,
-        "bytes": 2651366,
-        "sha256": "cfb89d59ec0f9ca6b04d7f987a9371d4be0c5d28e2b83095dbd76dffa65d061a",
+        "width": 2720,
+        "height": 1530,
+        "bytes": 8526666,
+        "sha256": "f92aa6ef3dafbe871327bd4b168821ea727a7af3e651c816acd66daa7c739cbf",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/sun05-scene-latest.webp",
         "mime_type": "image/webp",
-        "width": 1774,
-        "height": 887,
-        "bytes": 381858,
-        "sha256": "ecdcf0420309fee3ed41528b2aa93b1a30245f6346b1bab60e5ab3a06548a746",
+        "width": 2048,
+        "height": 1152,
+        "bytes": 2919876,
+        "sha256": "0499b04ec195283ae18b1eb092b02c371923d34fa9992c989c3df75eb768601c",
         "alpha": false
       }
     },
@@ -2198,19 +2198,19 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3806149,
-        "sha256": "955a28476e74c2fcca93469e2aa7d26087df1c4225b0780cc4c476bb6c76dae4",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3693415,
+        "sha256": "55189e4c41b78024f51567f429d85fd3648bbe70229ee84599ceb6a6a9285f89",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/thigh-gear-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1060942,
-        "sha256": "edd7bbcbabb8939419f96f160c7390498e3a63df40d658f427f2835e53c948c4",
+        "bytes": 1458388,
+        "sha256": "201e7b6113e9229ffa9610afd53402f2ff8cda51097ed4d0c32bf5de5261096e",
         "alpha": false
       }
     },
@@ -2221,19 +2221,19 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4052469,
-        "sha256": "73c2468d35321cdaaa3df6fce21c13ad717be878da32139dc75b4cdbfa993575",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3367585,
+        "sha256": "e09a2a222774526c144731c1226908d4f1052550cf40fbb54919bba76c224e59",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/thigh-gear-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1165484,
-        "sha256": "17a3cb99b0317d315dc95e24de3f85fc01ac28db7e6ea1fdad89a2259cb8f5ad",
+        "bytes": 1126388,
+        "sha256": "7448822be09ee9950e86f5979928401cd1987af16ed96017ab14bb2e241ef3ff",
         "alpha": false
       }
     },
@@ -2267,19 +2267,19 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-side-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3535308,
-        "sha256": "0e04ffadcd7cf9c70c12a44e41085162b320bb48c881b7b9c59f9b278ee173e2",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3475951,
+        "sha256": "ef5a9d6dced895f0554c95cb7bb77f0553335a612c5ce107d57c65046cf999bb",
         "alpha": false
       },
       "web": {
         "path": "/characters/bonnie/thigh-gear-side-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1013466,
-        "sha256": "9d79d08cf73f0d32192d7c6a618117d0024859168a40bd938de672c089d8be9b",
+        "bytes": 1362252,
+        "sha256": "96a347af8b1486e7b7249faffdc9439e5bb7a177a20da44944040874dd3221e5",
         "alpha": false
       }
     },
@@ -2313,10 +2313,10 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3719564,
-        "sha256": "7cfd2edd4b3041423fb9e39c0c2afc808f4b7835bc0abe017dc713acc05195e4",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4721489,
+        "sha256": "43bf0a22463c14d8d56c77df488d1f9384811dda900457973e348271b07fb4f6",
         "alpha": false
       },
       "web": {
@@ -2324,8 +2324,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1399924,
-        "sha256": "3c2b695dcc2e37f14f9dbda6367149ffbbf5905c2e4c187f8a8a9d806f79a657",
+        "bytes": 2308066,
+        "sha256": "5778a505ea386a08bb402914a9e90edc73b24045966ae7b7da5b82e4f1480841",
         "alpha": false
       }
     },
@@ -2336,10 +2336,10 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3971037,
-        "sha256": "6a00daf02b20f09e6c0ffc6f6836da3e71276cc969a5fbaf2adc986dd0b86304",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3890606,
+        "sha256": "3f620824f8eec8d2b35f5461713f71fdf79496f69ff53176c0749b3df8076e59",
         "alpha": false
       },
       "web": {
@@ -2347,8 +2347,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1535816,
-        "sha256": "e9bbee2e1d5727303f8b72d1a621ec65650fa771e8ef4e631cbfd111916c73a2",
+        "bytes": 1655554,
+        "sha256": "9811050e3fd545a98a08a17941f487325282b19e3de4fdac8ec7976d273bcb69",
         "alpha": false
       }
     },
@@ -2359,10 +2359,10 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3631156,
-        "sha256": "e65a1764562825112bf735138b1cf7a8d6d54de9d3317ffd5aa62d992ff4b4dd",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3179352,
+        "sha256": "81a42c1f8ec0a226d984cf16b37f6395a9bd34759a02592c23119935f4bbfbd9",
         "alpha": false
       },
       "web": {
@@ -2370,8 +2370,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1394506,
-        "sha256": "c6655a6b530a15c8b198fbdaa176310e3376858f7d4b948209d35a21a30af4ff",
+        "bytes": 1423678,
+        "sha256": "e46f7f1ca96901346a7640451f40c7c14bbe06ea5a035e8b892231764be61c23",
         "alpha": false
       }
     },
@@ -2382,10 +2382,10 @@
       "original": {
         "path": "/media/bonnie/thigh-gear-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3585189,
-        "sha256": "b4ffd8b44c294bd37a84da35f7fe7f9a57a24fcac7b58d6afaee9ba8deadfeb5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3228833,
+        "sha256": "0ea41bbb02f364a16d0f7a212f29bb908f5d12e5d9be057a938a823c095da21e",
         "alpha": false
       },
       "web": {
@@ -2393,8 +2393,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1379680,
-        "sha256": "bf948056e26adf34251379992b35a6f75ff41ba236389e52823acefa5a4c143a",
+        "bytes": 1398730,
+        "sha256": "fbccb795e955f7e44dc1c14fa883570a9b5e661acf615815476f443d62a12975",
         "alpha": false
       }
     }

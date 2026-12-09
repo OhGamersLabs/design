@@ -13,10 +13,10 @@
       "original": {
         "path": "/media/miu/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3228540,
-        "sha256": "9125262b66e3e898d63cc8e835e704c78535f879897f8b03d7854c9b8f1b2e41",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3364384,
+        "sha256": "353111332f56ebbd3ba024b699ef58a66079ca146b7d7944ec7fcf2c6e98512e",
         "alpha": false
       },
       "web": {
@@ -24,8 +24,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1457014,
-        "sha256": "ec491ccf7b42fe4b2a9becb171cb54ec19002f65db28c00ffeba815af0024672",
+        "bytes": 2694300,
+        "sha256": "3505e55c0be34dc2f457d05c4acbea2f1aed2df2cb429da210f22e2599661802",
         "alpha": false
       }
     },
@@ -36,10 +36,10 @@
       "original": {
         "path": "/media/miu/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3484958,
-        "sha256": "599d93dee70d285c4005ec3f57b2a40a16b7ebed7d4ab0e67aa0afa2b0a87a23",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2633097,
+        "sha256": "51f5a36f698fd608ff884ecc028f07b79ee41270c946beb51b174e2483240998",
         "alpha": false
       },
       "web": {
@@ -47,8 +47,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1579258,
-        "sha256": "169f71b97d96ce2e87c571a77d2dba848629746d5eb5f6dc1c13085083dd1a6b",
+        "bytes": 1816648,
+        "sha256": "b6cca18797257fbc0cfd42c9d8fd953257f11337113983eb4c144a2b67a95ce3",
         "alpha": false
       }
     },
@@ -59,10 +59,10 @@
       "original": {
         "path": "/media/miu/body-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3175247,
-        "sha256": "ed33d9839b3547b5e87ad5b7f7d2e4b7967e41c79e89cb1abd74f5300249f5d0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3241703,
+        "sha256": "bd93d601257b5ce89e352832af8f8a457256ef5633fd199bacc2294559c2ac58",
         "alpha": false
       },
       "web": {
@@ -70,8 +70,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1476420,
-        "sha256": "26ec604b0aeaef6aa6a36a6907043816a23434d5d928376a41594dccc2d59393",
+        "bytes": 2620984,
+        "sha256": "33cea2a4b75be4e5bd657af08011572aa4734b96790d0e9d3116d617a6d594c2",
         "alpha": false
       }
     },
@@ -82,10 +82,10 @@
       "original": {
         "path": "/media/miu/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3192811,
-        "sha256": "a9f72326282294bba994b2bd85834f81543ef11c7ebba8b4a8bbe871b2abbfc0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2362612,
+        "sha256": "08c4ee81d31f154b4681092872d0124996318cb82752d757583dc743570d905b",
         "alpha": false
       },
       "web": {
@@ -93,8 +93,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1476096,
-        "sha256": "48a7a091093a434e8c94738af33e5e0ab6d02d9561dd7d91678c313fa4a021a5",
+        "bytes": 1352864,
+        "sha256": "8b0bad8c31ea5b7af4751804bd3844ac6a91912ffe64b9548d32e88c35b42321",
         "alpha": false
       }
     },
@@ -128,19 +128,19 @@
       "original": {
         "path": "/media/miu/catgirl-body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3043700,
-        "sha256": "d9f23639fbb9bba90882e3c306ec001e8f3e7c4fc8f464bc3d7c5b49a5b5d32d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2280559,
+        "sha256": "37d728e91cd9d4a6605d31c5848c4341faa0efa352f162297d0d1e1d220cb5bb",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1035370,
-        "sha256": "585c1f8fd2f7619f1b5f36db71b6aea770d10d3757fe3dda58512470b6425f5a",
+        "bytes": 957278,
+        "sha256": "18df9fbc31b1608384f2e5a6084ffaace66fa167664d445fceaa3abaa69717f5",
         "alpha": false
       }
     },
@@ -151,19 +151,19 @@
       "original": {
         "path": "/media/miu/catgirl-body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2978465,
-        "sha256": "7454bd505cd68f95c3af994a16995d69f028de922cd785b1fd5173aa8e2fe324",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2309492,
+        "sha256": "41b5c0ecdda26ffe61d93bf5e5de118da3a2ca1a440db0a2614cd58083152ce9",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1025118,
-        "sha256": "0d1dd70ce3ec8b48533887ad830df0f9e24fb946902fa4bc5065f226116380ee",
+        "bytes": 945810,
+        "sha256": "c7026c1f142f057ae5b5599ebf53ce3b2dc12415ad32afbf9180695c0ff96bf4",
         "alpha": false
       }
     },
@@ -174,19 +174,19 @@
       "original": {
         "path": "/media/miu/catgirl-body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2482210,
-        "sha256": "0326f9a76483abd3e3dbde08a12dbb4f7de21390e33b4a68caccb21a32d84dd1",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2172077,
+        "sha256": "b8dadbcd9714ffe77ffffe596efdde0cced8791e375ccbaeefa7f6a3c04e9ffe",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 837870,
-        "sha256": "b9457750be0079ed8b657bdc4da6239d03295d070fc787b805d1e5a6f3d00460",
+        "bytes": 842434,
+        "sha256": "a99ef9ffe6ef5ce482621c497d1715cbc7c98112d7973bc43da6fbd1cceca779",
         "alpha": false
       }
     },
@@ -197,10 +197,10 @@
       "original": {
         "path": "/media/miu/catgirl-body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2756785,
-        "sha256": "529143a58c86353c0eaf252065058f7bf00edebb88226f4d691c5150a3917768",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3206753,
+        "sha256": "ce9c4b9922022ac43cf0551e23c93df9721058c6d1d624049395049e0fdb1776",
         "alpha": false
       },
       "web": {
@@ -208,8 +208,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1299632,
-        "sha256": "a9d2e76bb103f3d3579bde63daa92f9beadc73fb3bf61da7eaf12c56f9730bb5",
+        "bytes": 2606972,
+        "sha256": "efd76b0f140fe9fcd154e038e7f28dbaecaa9936caaf3dcd77f828570d77fb23",
         "alpha": false
       }
     },
@@ -220,10 +220,10 @@
       "original": {
         "path": "/media/miu/catgirl-body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2692676,
-        "sha256": "f1bc6e71b1388d88c5100e67fb7e1e6fa483ef4c64adc2b3988119881ba12261",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2215124,
+        "sha256": "d6bac408a17c2e551bad8aa1dae94d36654277b78322c65361a487e2e4d60aa8",
         "alpha": false
       },
       "web": {
@@ -231,8 +231,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1266324,
-        "sha256": "cb0dd6dd9cb0aba62e7e447309828885c96d8ab4e13189270683d7814250b76a",
+        "bytes": 1372084,
+        "sha256": "5b7828511b88e3eda08546ad57a9f246a0b4794d9b99bd12c1f8431222aadc95",
         "alpha": false
       }
     },
@@ -243,10 +243,10 @@
       "original": {
         "path": "/media/miu/catgirl-body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2346036,
-        "sha256": "91bac62228e0a2432fc1d88d6bc2c50beaae4188af4bec3131611e1afe5855a0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3051084,
+        "sha256": "e17283465d57dc31b0c749a83cf694bb87ce6ae1cb2ac2d79074063c826af650",
         "alpha": false
       },
       "web": {
@@ -254,8 +254,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1093832,
-        "sha256": "882372038e7e8399ff47d3a64c757002a0485c62b921c865063060ec381a85be",
+        "bytes": 2473940,
+        "sha256": "161d58db550d81b342dc1e603022c23bad3e9e363aa5c66ea7edc1641c414bfe",
         "alpha": false
       }
     },
@@ -266,10 +266,10 @@
       "original": {
         "path": "/media/miu/catgirl-body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2357704,
-        "sha256": "7443abb5bc712d960435d0e60d7a67b168d156599bb31f827a66c6fc7c58f311",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2100023,
+        "sha256": "aa96d561db76b8c637b1a47d2bfef20971230aeaefcc552f26498557bbb934b4",
         "alpha": false
       },
       "web": {
@@ -277,8 +277,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1098234,
-        "sha256": "1b26631f188686ee7710507b5115c3152962b02ef5d7f108281f020cebc26020",
+        "bytes": 1000750,
+        "sha256": "88602efa624b6af7b4749aab11f01bdbe5a2720510742bc5715fc326ca684529",
         "alpha": false
       }
     },
@@ -358,19 +358,19 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3357376,
-        "sha256": "c79471564cbacc7cdb738ac3ad3c6a3459f461307e96afada4378ff9e1970e59",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2618996,
+        "sha256": "3aaeb12cee5473ec59579302b6f62cdaf8cc5cbf7d06d1c108621aea9198a99b",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-limbs-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1122828,
-        "sha256": "2d31ca4f16d9621c1b14fc59e6bfef041c1c6a361c142b7bde9909573610379c",
+        "bytes": 1089398,
+        "sha256": "a88eff823ee72533f5b765da89ea05845045fa5d3664366afe603c5dcdc65c40",
         "alpha": false
       }
     },
@@ -404,19 +404,19 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3456456,
-        "sha256": "854186d81086f830a965705eb4a2e68aeb64c1be0cedc40c201c9d15ff0cb71f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2732552,
+        "sha256": "a88eedd9546045c71bde0be7e031ba61556153844a7666fd8b988fe3f9f615cc",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-limbs-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1155736,
-        "sha256": "426a602ca5a155a36753fb63991214e7be7aedcfc717a8b8459291039135ce58",
+        "bytes": 1155562,
+        "sha256": "ebc7e740b9d684842bc458a37bf0b02c054d472453bd1029e7f5b00028f403e7",
         "alpha": false
       }
     },
@@ -427,19 +427,19 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2767739,
-        "sha256": "dc3752988f4bba841b098c52e87205cc5ae2f404fcdd30678b9c771bb5e9a255",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2438249,
+        "sha256": "c3f28d608e88a1a6b8ea21f4d5daf136636787515c9ab2af1c69ccec7bbf111b",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-limbs-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 924366,
-        "sha256": "dd62d48c437aefc34ae98e908584f7dcaa7a848de86d4962faacd4eb27b9f250",
+        "bytes": 970226,
+        "sha256": "4b3646efb0c1c690a18e20671f25918ca4a54d70fe7460ecc94878088d386583",
         "alpha": false
       }
     },
@@ -450,10 +450,10 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2932988,
-        "sha256": "fe584a0df1626e3f40026f9d2a5b0d9370187a7726726d75e52707c92d4fc7de",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3620183,
+        "sha256": "95c74008067cf37f0543479d243c91b53f31afb563e4d6cd295d69be071ba19c",
         "alpha": false
       },
       "web": {
@@ -461,8 +461,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1355046,
-        "sha256": "ffdd4e96e0d9c2c96a76976c934f83afb6ce5825a87f19fd6c5ca85cad075233",
+        "bytes": 2859916,
+        "sha256": "5d2279aed097823e427a0eafa20fb6efd947bf2f329ffb9c55662eb260b1b127",
         "alpha": false
       }
     },
@@ -473,10 +473,10 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3140273,
-        "sha256": "c48ee011c8725a241c5197a4f3fc367dfd51672103b2e16ca3091c6bec3c8b99",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2478407,
+        "sha256": "1bc51e510c4191eefecd46bc5b5b67c9d31980e4da70896a0339fc1724599ee0",
         "alpha": false
       },
       "web": {
@@ -484,8 +484,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1458020,
-        "sha256": "64c2d3ba4816a44a614551735f4609ed413207fa3997c4f83c4bd6ca70ffd0e1",
+        "bytes": 1524362,
+        "sha256": "5980581938eb136c0744dd7acbaeae9a92a64b1642364fdd2f5a67b45fbdac53",
         "alpha": false
       }
     },
@@ -496,10 +496,10 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2561195,
-        "sha256": "2a7a1cf23dd51f6fd82617817bf9d92ab3e493c7548df788c1477e772dbb9b5d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2793818,
+        "sha256": "467ef7da1fcdc5b936f218ad0584dc3b2d4523f9ae0bdef2bf6e5890bfa6f83b",
         "alpha": false
       },
       "web": {
@@ -507,8 +507,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1169264,
-        "sha256": "e95eea8b56a2dffe3804e996f15b5c9cea99b570540efe1658aac8f812f8204c",
+        "bytes": 2043964,
+        "sha256": "e2241fbe9405b122787ff78c2cbee6da320ca1301e1c05d53b01daacbad616b0",
         "alpha": false
       }
     },
@@ -519,10 +519,10 @@
       "original": {
         "path": "/media/miu/catgirl-limbs-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2579091,
-        "sha256": "5264f3e6d73fe6626b7273cb562d28d51e52ac589a1628409d85971e2c90b92e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2281856,
+        "sha256": "fe9f5141071b8dc15bb3410958eb70b2db2520175adfa6494d5bfbf623be6b26",
         "alpha": false
       },
       "web": {
@@ -530,8 +530,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1178094,
-        "sha256": "c7e66c28787ab32c7e38581a9ce205a7d5f7f9abed9fecc34def213504c246d1",
+        "bytes": 1386002,
+        "sha256": "377f6567073f6f2cc27cd359c0984cdbcd4a34a3917db8e267d2dded8d179870",
         "alpha": false
       }
     },
@@ -542,19 +542,19 @@
       "original": {
         "path": "/media/miu/catgirl-pack-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3498616,
-        "sha256": "9920298da9f4845f462d39bef2b485b7d1425bd3d4b50123fdbb608a070837d9",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2809462,
+        "sha256": "123ea07f8e6fd5381101fac8d7914ab51d20988b73ebcafb6f56bf1a45a87c56",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-pack-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1164222,
-        "sha256": "9d574c807e712b376f4c8c3c7ed2cbfdd8107fd764fac4d6018a811e58559185",
+        "bytes": 1175908,
+        "sha256": "8f5b08008175e5035aea3601292b61b383f26e940828ff974d2536a459711f1b",
         "alpha": false
       }
     },
@@ -588,19 +588,19 @@
       "original": {
         "path": "/media/miu/catgirl-pack-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3505597,
-        "sha256": "a931609954a246c654c59215712c93d11addcb30f563ce68179738d7e17836d6",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2695477,
+        "sha256": "ecf664121b9f648ade13b32db019cc9284da7062eaa32ffbd52c47568f566598",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-pack-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1174634,
-        "sha256": "e69e32c4707c6e8a85002bf556b0c530fa677d4214df71ba4f86cd0a040b88be",
+        "bytes": 1139782,
+        "sha256": "f97d317472890c859df0963821554c7dd6bf9fae33276029c7326a698ea79cab",
         "alpha": false
       }
     },
@@ -611,19 +611,19 @@
       "original": {
         "path": "/media/miu/catgirl-pack-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2928379,
-        "sha256": "0204cc1cfe9e9e973f239e7bb235fdfe7fb7d75d38b5b5636639536c3a2ce677",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2587530,
+        "sha256": "b81620c56900742e86dd8e614eb2fe5ccbad5e061d08c014b1b1cc941f984926",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-pack-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 971224,
-        "sha256": "dccef27378d7ed35e9ea91e06a3552aaf1d94beeaaf1eb23f7096a5e92d18cbb",
+        "bytes": 1047644,
+        "sha256": "1358f03c7906110ef5fd7ef2e2464ef82b56ab14c152b836ad619fe28e68aecd",
         "alpha": false
       }
     },
@@ -634,10 +634,10 @@
       "original": {
         "path": "/media/miu/catgirl-pack-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3179069,
-        "sha256": "fd3ae73684e4831c99228e8a705e8285945d37582eae89391e94796e2f2ae086",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3665392,
+        "sha256": "89df405a6e6db67544bf6b1cd6e79532a75c58872f832b96ba89705344aa396d",
         "alpha": false
       },
       "web": {
@@ -645,8 +645,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1471484,
-        "sha256": "db07f8700a9894b5b5a5eb32ae12de2fd1983d5d5836e63c3b129ef752076489",
+        "bytes": 2864744,
+        "sha256": "ffa3765b8d1365c53a4ea855c103ddc57f7ae2fa7081a561a85953eae8e0d57e",
         "alpha": false
       }
     },
@@ -657,10 +657,10 @@
       "original": {
         "path": "/media/miu/catgirl-pack-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3199506,
-        "sha256": "add581d1cef147f05a791d14489ec20dd9341050a4a69f8630be03c293b69b71",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2544836,
+        "sha256": "217553a65ac4700b4566a007f8ab74a06cf75611fc309d01fad69533364a4898",
         "alpha": false
       },
       "web": {
@@ -668,8 +668,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1479716,
-        "sha256": "d12560fab7379da4b4892950ada183609d3f82459340912e04d2582c16110dae",
+        "bytes": 1287238,
+        "sha256": "17f8964cadd5a439c619356be8b22547ee48bc9d508eaa86511d608f35937a53",
         "alpha": false
       }
     },
@@ -680,10 +680,10 @@
       "original": {
         "path": "/media/miu/catgirl-pack-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2694005,
-        "sha256": "3bd054375911ba73262e6fe579ceb74e9d454af86d32f935b49f5a5461c54157",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2992375,
+        "sha256": "6287b31005234bdf6492ea19c828b7edd20ce33e633c10063ac7ac31df13a58f",
         "alpha": false
       },
       "web": {
@@ -691,8 +691,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1245580,
-        "sha256": "d265a57b677b2bd5827c775fecdaf06216a6d87c3db86b1d935a2f5c3ad46db4",
+        "bytes": 2247070,
+        "sha256": "e5d73344408f0ff03809f7f18ba596062b299562616f87015d6a5a604873b2b0",
         "alpha": false
       }
     },
@@ -703,10 +703,10 @@
       "original": {
         "path": "/media/miu/catgirl-pack-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2676645,
-        "sha256": "4646503b41ab00b5350912de87ffd8f69bd565baba207bb11044ae35c93d6002",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2413235,
+        "sha256": "18292fb6905b2902e96a6217e611a048f01641aad0bc2343624c79c11c3564bc",
         "alpha": false
       },
       "web": {
@@ -714,8 +714,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1225870,
-        "sha256": "2563c3c56594843e6297135118acd8b46e46fe3c21ec08b920f25c3948906cee",
+        "bytes": 1489804,
+        "sha256": "8a13bb15958721a4c66e4d2e96394f1d5c3ccc26e87e5f4aca6448d69948306f",
         "alpha": false
       }
     },
@@ -726,19 +726,19 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2999612,
-        "sha256": "285f7c8bfdcee9b77d90cb2a7d0bffbb9fe99b45c7184e523a7d65e9ce7e7f29",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2401177,
+        "sha256": "5b7a2093f133fa9cafcc683b8a4ca3a5c9202b4a01172b605cfc0f43642254dc",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-unitard-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1031988,
-        "sha256": "456b4bf1a3090ca5e633feb5a3553940e9330fd31983df037958758d22805553",
+        "bytes": 1003404,
+        "sha256": "6dd1ebb8615a7ce4e490bd0e295b202882c1b272e0b05ed2a9b19d66501f5160",
         "alpha": false
       }
     },
@@ -772,19 +772,19 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3015158,
-        "sha256": "6e9dfb1e3b79a4d36311146f338a04eeab309ea5a166a820252af208714ec0dc",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2462163,
+        "sha256": "bac36de53106b8739775b4b3c3348e269a28c61516e10867da6e08bf80a99b11",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-unitard-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1032752,
-        "sha256": "c5e4888a5b67f1b0817067a150756aed6dbfb49b3d58549eae33452832cccf03",
+        "bytes": 1040550,
+        "sha256": "c80be79b030a0d4aff5d6331f0ce74bc87bbc6c049602f16ba45582aa5102694",
         "alpha": false
       }
     },
@@ -795,19 +795,19 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2538785,
-        "sha256": "bb2b29a1b97dd512b252d58c0e1339244f72e924dc6390c5ad6fd4931f51825e",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2284320,
+        "sha256": "e3f0af0e9836eccc25657ea5b41c1ffd78510e37e7e2f44cabfbe0dab0a4956a",
         "alpha": false
       },
       "web": {
         "path": "/characters/miu/catgirl-unitard-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 858634,
-        "sha256": "b5945c82b80e16796dd72bab24694faec7431814479231282324cf85e0e895ae",
+        "bytes": 890636,
+        "sha256": "2fe012a565fea787684f49dc67c147cb9e75af25f63995da70d56d46b4bec221",
         "alpha": false
       }
     },
@@ -818,10 +818,10 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2728598,
-        "sha256": "0ea7f69368da3b8088b8c8c88af5140a3cc9f8457b35a2e61d511cd7554f59ee",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3465352,
+        "sha256": "05fdf7af33a8c70c632eb36ee7987f9ef99054270159b9437943846810b11a39",
         "alpha": false
       },
       "web": {
@@ -829,8 +829,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1281738,
-        "sha256": "9f4bb4f6d88002c06630310f44612e0472f8845c63cd59c488d8c49303f874bd",
+        "bytes": 2792848,
+        "sha256": "3ab4d1c20850e6527310fa9bed5dbc369b4c0066a7595df386e6f15ba95c390e",
         "alpha": false
       }
     },
@@ -841,10 +841,10 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2709321,
-        "sha256": "36adfaa67fe8a2c054ef199c56c8182d0d292d785508e7118714e929238982c6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2274196,
+        "sha256": "d6777c95cc713f0039022e42d70fc7b4c23e8bdf4806faf602c419003b5be3ee",
         "alpha": false
       },
       "web": {
@@ -852,8 +852,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1269486,
-        "sha256": "36a7f951aca9025266c0047dec2375acaeab77511d25a8af8495f64b3cb53d16",
+        "bytes": 1399196,
+        "sha256": "9bee5a9dd7195dd8f42f75d71a8c3c41c033b34a7fcd181b305a7c5e7a60f149",
         "alpha": false
       }
     },
@@ -864,10 +864,10 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2424294,
-        "sha256": "9cc94f67fffbb29f46a4ba93ec1e807e24569ca54eff0728fc7e843aae3dcef6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3421916,
+        "sha256": "ff01c0577c154b14e33478bbf520f82941c8bedcd64370695fe962a5f4fcfde4",
         "alpha": false
       },
       "web": {
@@ -875,8 +875,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1125656,
-        "sha256": "3a86de7a07c491372f6b8d0add7e0026b7b6cf3b9da645b26240ee237cdb00ba",
+        "bytes": 2794024,
+        "sha256": "87158e6d917f1ed4ae04b1c94d7a2e1e166dfc11bd3ae932a18da197d275924c",
         "alpha": false
       }
     },
@@ -887,10 +887,10 @@
       "original": {
         "path": "/media/miu/catgirl-unitard-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2448932,
-        "sha256": "7691e526221cd58202516b45e6fa64ee6c34879052f669e350b50a7ee3497674",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2164632,
+        "sha256": "5252c44301c72798fa3b016b1aadf8cc3105d1ea3847f9597e9bfa6e51b04688",
         "alpha": false
       },
       "web": {
@@ -898,8 +898,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1137622,
-        "sha256": "f5f9009c3cf545ce2d936c837752fda8770922634c06654460bbeb18d8307832",
+        "bytes": 1308732,
+        "sha256": "b608aefac0927e2f760dc2d26561c88653cac30bd23e99da13777220275d8bc0",
         "alpha": false
       }
     },
@@ -1002,10 +1002,10 @@
       "original": {
         "path": "/media/miu/pod-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3377767,
-        "sha256": "2d09ab1a49c63c8af53d17aaa46091d4b8c464bfd40f317f62f9f153dab5cbee",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3509331,
+        "sha256": "c4615b3c55fe274c41643a66460f5ae4881414834a6bfb1711addae7ef24010d",
         "alpha": false
       },
       "web": {
@@ -1013,8 +1013,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1499746,
-        "sha256": "6f442f7b4fd2730b8d933f706d5d7178e6a0c69feaaf04b4e0c4be12ea2f3455",
+        "bytes": 2358286,
+        "sha256": "44a892710d4791f8a49c291d0141eea4637059b8a7d7057a0db7d4f0e850c5e2",
         "alpha": false
       }
     },
@@ -1048,10 +1048,10 @@
       "original": {
         "path": "/media/miu/pod-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4011185,
-        "sha256": "d473719bf771a4adc4b9425e2cb0fbf0c2fa350052d10d3134a01f9ee1d9892c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3118212,
+        "sha256": "aa0b2dc01691c886fe5d0ebf560684d2071e7708c264a384b3e477db3932873f",
         "alpha": false
       },
       "web": {
@@ -1059,8 +1059,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1773256,
-        "sha256": "2192a9ce7656ddc0e92d1813ad14fe849422241c5d149ca63e5f84c6da452b13",
+        "bytes": 2015272,
+        "sha256": "1faef46f08e3566db9c09c9686d67aec34e5aef4557ae3a30f351ec07cd3bac5",
         "alpha": false
       }
     },
@@ -1071,10 +1071,10 @@
       "original": {
         "path": "/media/miu/pod-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3522597,
-        "sha256": "eebdcf440802a56ac07ed8a8a4afb113cfe56f43ee80ae5bc287e5758a6784d3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2704942,
+        "sha256": "c8122fc28fb70ff10da9cfed6e0d6b754d7b075dfcbaebbc00be0a56fbb70327",
         "alpha": false
       },
       "web": {
@@ -1082,8 +1082,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1593832,
-        "sha256": "583bedcd7c5b26aed6bc71f62eb9ed3bfa0f32073de2fe18648d0e61beaaabfc",
+        "bytes": 1686462,
+        "sha256": "97eca9bf04f53812a326cfe27cdad757dbe633391afcf5374fa4e3fcd7e8f67b",
         "alpha": false
       }
     },
@@ -1094,10 +1094,10 @@
       "original": {
         "path": "/media/miu/pod-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3612915,
-        "sha256": "70187c4b4236f79673e4b3e8ef03959e595ee3a3a3ae97c7fabb1302f7b83e48",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2744380,
+        "sha256": "03ca1dc7d7e363f928b67ef667e3b261f7cc92b7f975128658493199d2d76d9f",
         "alpha": false
       },
       "web": {
@@ -1105,8 +1105,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1632616,
-        "sha256": "f9605e49fe0bf22d88d13bf81e16a5bbe3878c54bb2f7a39408a93620c3027d8",
+        "bytes": 1741464,
+        "sha256": "446c2d22a32665af726ae2f1c4274e3e5a1a9eee56a455ccb61a7e4a0c5abfb4",
         "alpha": false
       }
     },
@@ -1117,10 +1117,10 @@
       "original": {
         "path": "/media/miu/suit-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3368322,
-        "sha256": "68c704462a8d08e2abbf04787d7937c0597eac3e9c26262113a6526ab264b3be",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3771704,
+        "sha256": "1dacaeb492525fce2a1122c974938ac01bf16fb816fb17ef8c61395d869ee70a",
         "alpha": false
       },
       "web": {
@@ -1128,8 +1128,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1526074,
-        "sha256": "00ff38b193c61a0b3536582f43d8de9c5fdbe5d6875709e4d19c7f75e0499aac",
+        "bytes": 2921340,
+        "sha256": "8dbdc12deeeb125f78e09b27f07603a95b473814e852ee9411ee700433c4969e",
         "alpha": false
       }
     },
@@ -1140,10 +1140,10 @@
       "original": {
         "path": "/media/miu/suit-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3777030,
-        "sha256": "8e875b18b7e30177ccc16371d708c42d5207b4d82a6a8161c95d61bc40f0e3df",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2898741,
+        "sha256": "b78dd0558ecf65d0740860ad475742b484a395b59c67c99ce8ed688191a10f32",
         "alpha": false
       },
       "web": {
@@ -1151,8 +1151,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1693840,
-        "sha256": "73e4723445e7210a4c986d9ef6aea6d962040913fb771f7dde4115a3b2537327",
+        "bytes": 1888248,
+        "sha256": "ceda32cc6bea6ee9b5a0abaf3869b634e6f80afd09bde5cd5fb4b20f3d76f32a",
         "alpha": false
       }
     },
@@ -1163,10 +1163,10 @@
       "original": {
         "path": "/media/miu/suit-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3356830,
-        "sha256": "81edfd13ec3968296c4f6be6393c176aec1581bbd3bf333f3c8e76deace7a161",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2508706,
+        "sha256": "a9ace42d6ff2f2b02d2c7a4d7832a7029cec93ae22f0aa5be50816bda2de2c19",
         "alpha": false
       },
       "web": {
@@ -1174,8 +1174,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1539958,
-        "sha256": "442d3be37debdc209f88465d558bb83428c392e61f01b0a39c358dc39f309d15",
+        "bytes": 1579088,
+        "sha256": "d812ad61373b44a39ed0115fdf7d7f87121418b10e19b405d59e3b77efe42383",
         "alpha": false
       }
     },
@@ -1186,10 +1186,10 @@
       "original": {
         "path": "/media/miu/suit-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3401145,
-        "sha256": "5521928be60106d21f58c9c32225592bc64cf856f3e13be8b7a0689557e63a06",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2556945,
+        "sha256": "c259c73b7b01127d8316dd8e15add8f752120b39e75dfe17864b954ebd53db24",
         "alpha": false
       },
       "web": {
@@ -1197,8 +1197,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1555532,
-        "sha256": "021b3a53080b5f23203d10c6176dbb3ac22ee8cd614ae74c941a5375f89916d4",
+        "bytes": 1625796,
+        "sha256": "4f9257451a65d219c0632a82b274a61e1cdd4424b21320cc7c2293157911d6a5",
         "alpha": false
       }
     }

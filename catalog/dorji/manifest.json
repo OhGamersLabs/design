@@ -13,10 +13,10 @@
       "original": {
         "path": "/media/dorji/beanie-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3244635,
-        "sha256": "f813755b2566b09ae0aa483829b277fcbce321d3485306cdabf5726d36720edc",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2977451,
+        "sha256": "27728b904b24c7027a69a66956cd14e1e8fbb756d3914994666998c5fd5caa76",
         "alpha": false
       },
       "web": {
@@ -24,8 +24,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1462050,
-        "sha256": "c0cb4585c6a4f065cf60442d37622598b0af1220ee9904e8f93d6142fe4c59f7",
+        "bytes": 1747802,
+        "sha256": "b4e2d3cf5d293965c0c0083cd66710edca5bd62e72d24f512d4d04d41cd67282",
         "alpha": false
       }
     },
@@ -59,10 +59,10 @@
       "original": {
         "path": "/media/dorji/beanie-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3582343,
-        "sha256": "230767454b4956f00de9e2f9f91a99868e1f7511de1ff8d5933a9ff0ecb2b4c2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3149642,
+        "sha256": "7c9417e5930bb4f943db4afcda274771890103569df35d0aba348dc243034771",
         "alpha": false
       },
       "web": {
@@ -70,8 +70,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1607164,
-        "sha256": "5381aea93f2ab585b57a0285605941a4a457272659ec088402a47bd18a88f5fc",
+        "bytes": 2072276,
+        "sha256": "b9dc3361f5f32836292710e9fb5cb34e3667e14ddfd08d1c13c4d14a7d1e9c98",
         "alpha": false
       }
     },
@@ -82,10 +82,10 @@
       "original": {
         "path": "/media/dorji/beanie-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3465901,
-        "sha256": "25e82c0dfdc840136bcc6734412624d142c48c6186cf7052ffad91a3f4bc44c1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2896199,
+        "sha256": "422979c0192053734993d1d4ae7aca3cc703c3f28f9cf25142e5c4fb15cba7e2",
         "alpha": false
       },
       "web": {
@@ -93,8 +93,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1561886,
-        "sha256": "7ff2cf94c8706438ba8ccbfee626441a58bebe7395dddd21978e5614196ba8bb",
+        "bytes": 1652432,
+        "sha256": "1bee4ed1699a364283ca0a0c51a1045a659e606c39cee5ead1277c2b58cba162",
         "alpha": false
       }
     },
@@ -105,10 +105,10 @@
       "original": {
         "path": "/media/dorji/beanie-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3439899,
-        "sha256": "1d75e0d2bf78e63614294bd69a9852a1f5af7cd74493a9f518ae0364ef2d61f6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2882624,
+        "sha256": "aa2a9801d4d9564a25e8f6296fbf7c8d34095f69ee761d4c7442d30d8d5248fb",
         "alpha": false
       },
       "web": {
@@ -116,8 +116,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1560536,
-        "sha256": "f91c9dd765c0d7d566f1ff8a4caac179191467c6f93214fbef0b4ab31793917c",
+        "bytes": 1875186,
+        "sha256": "4aba55ebf6626d3b55236010c68a2066e9c94acc1d02750e307dca412551e3df",
         "alpha": false
       }
     },
@@ -128,10 +128,10 @@
       "original": {
         "path": "/media/dorji/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2632566,
-        "sha256": "90eb7586958d429e84acaca81a566425ac73cbcfe63db263d293beaeb71dad6d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2380485,
+        "sha256": "20309703115bb13a01a2b583f13f4ed9d99cc798bc8ebe60ef1fb7239426c8cb",
         "alpha": false
       },
       "web": {
@@ -139,8 +139,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1220610,
-        "sha256": "856342de6d640dc1cc631aab108e235fc6dabde174c7f25e7e199c65ef17e215",
+        "bytes": 1536356,
+        "sha256": "293818c3d48fd2a412f453fa1e10096480c84459f162932aed05239cabd4b6c0",
         "alpha": false
       }
     },
@@ -151,10 +151,10 @@
       "original": {
         "path": "/media/dorji/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3072965,
-        "sha256": "7a4b2e966e3fc219a7a1d27eaa2025f1771243bf0acebfd02f745383e6031926",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2592416,
+        "sha256": "279a5d60ff9c04f5ede1b3c6c3eb2c0bef947e698c42e44def102e712861ddca",
         "alpha": false
       },
       "web": {
@@ -162,8 +162,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1410064,
-        "sha256": "94f4d41a971c346663b1553dc5766d06599ae4616713c1531b4a655814e4aff3",
+        "bytes": 1731926,
+        "sha256": "d134cc41508ee828bca9e9efb42c24f644b7829386c29e770c0e7280498789f1",
         "alpha": false
       }
     },
@@ -174,10 +174,10 @@
       "original": {
         "path": "/media/dorji/body-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2925526,
-        "sha256": "38c48b656a396a11575f948b96356ed9b1901827327a1c601a13acf0fc6eff99",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2426125,
+        "sha256": "86cfcb6bcc0664813c4366372e1a7bb9a806795f532bcc88f713e86be21d6f52",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1354038,
-        "sha256": "68acfaa9d76e530efb4df7df13cb0cbe5a0f46828e35d64a6aba27926efe84a0",
+        "bytes": 1577288,
+        "sha256": "cfb0d5174c0cda50961d7008652f019de9375a18e6ba0ef9ea16172f8c7282fe",
         "alpha": false
       }
     },
@@ -197,10 +197,10 @@
       "original": {
         "path": "/media/dorji/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2970732,
-        "sha256": "64eea9541d2156a0d42dbdf78a6a17d5771d298bee6917aff7bb66d48dc71313",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2420570,
+        "sha256": "51816844465a8a1436ebce433fc23110166cd3a597446f703d58f9de016b6b72",
         "alpha": false
       },
       "web": {
@@ -208,8 +208,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1377002,
-        "sha256": "34bae4032e20cbc87e424d535f65f67d9cef1e3b349d6c0b84793eaf31097bd3",
+        "bytes": 1571736,
+        "sha256": "1d6249f1d053c6554022973db733aef01c457c434d93eb32f301f07adb70e930",
         "alpha": false
       }
     },
@@ -335,10 +335,10 @@
       "original": {
         "path": "/media/dorji/pack-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2909606,
-        "sha256": "41e436598ad854ef9844240f009ceda959eb74c49fb149a0a1aeeb1ae3ff2668",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2636376,
+        "sha256": "4c061b8a22e821398ddff70c547eda85287e74e2ed9ec9d6d00dd53d4c469021",
         "alpha": false
       },
       "web": {
@@ -346,8 +346,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1323352,
-        "sha256": "7d62285fbe909e47d8da9d1214858ea6bb60421cd6858d7f8b16d07c902b62ea",
+        "bytes": 1723910,
+        "sha256": "2510d06e26aad64a253837f4a1130a01a9846d668ce4622b5f434ff9e0a83514",
         "alpha": false
       }
     },
@@ -381,10 +381,10 @@
       "original": {
         "path": "/media/dorji/pack-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3346887,
-        "sha256": "e8691a0abf1fffeab0eb49b3cd10b62068f33240035377fbee7a04da9961535a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2914780,
+        "sha256": "099f08d07924502f1e9c4906542d4fba3bb30c362e883ed8603830478740333f",
         "alpha": false
       },
       "web": {
@@ -392,8 +392,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1519536,
-        "sha256": "57c30a8388baff9a18817f29cd8c465aff6385720c3118654f0afebe6584e3d9",
+        "bytes": 1916774,
+        "sha256": "49778e4b8f285f353908d8dd14b3625c782fe0420fd13fd2bb5245b776b2ceac",
         "alpha": false
       }
     },
@@ -404,10 +404,10 @@
       "original": {
         "path": "/media/dorji/pack-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3392939,
-        "sha256": "1559657ade205dcd76a5139d9c7f6a20760dd96c31d886a62b1a78a046776735",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2699848,
+        "sha256": "0e6f080afa75a6fdb8885727b6cca8f4a2fdb6eeb2bfc339f7e232f688879289",
         "alpha": false
       },
       "web": {
@@ -415,8 +415,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1558498,
-        "sha256": "861a904fff806483d5071fcc18ce48d817101f355519bda4692b8f2c605df341",
+        "bytes": 1747660,
+        "sha256": "eec84bf9baee34364c1c46630688c68be8211dfe928d7aabd7b319ee35aa9391",
         "alpha": false
       }
     },
@@ -427,10 +427,10 @@
       "original": {
         "path": "/media/dorji/pack-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3337931,
-        "sha256": "7f1f3ae07d5ca3e5416fb29f1c58d8257b944bd7b3f050a598c104b812733db1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2631363,
+        "sha256": "137827f751cc1d7d8590702d2118e8d4f396aa26ecb72ef5cadeb2318c350db7",
         "alpha": false
       },
       "web": {
@@ -438,8 +438,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1528474,
-        "sha256": "78c190d1ac2b614e722e63b0a32870b0b5113f83336999fb3d276ab75eb4a1da",
+        "bytes": 1697976,
+        "sha256": "812da24a3251d455cae8df76e6a806a246551e2b68186fd0a51c44858512146b",
         "alpha": false
       }
     },
@@ -450,10 +450,10 @@
       "original": {
         "path": "/media/dorji/suit-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2696871,
-        "sha256": "a25ea12e324d893895e6ed6afa77acb1d91889ffac8b1a68b3c74800da9b8acd",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2567844,
+        "sha256": "1fe6dd9215f91068c21b24debf453aaec41454d2cce849cb0500abfebe290323",
         "alpha": false
       },
       "web": {
@@ -461,8 +461,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1236046,
-        "sha256": "2fc77afc170ffdec877dd0bf758803f3da4210e1efdd09bb8007febfef3ea221",
+        "bytes": 1696556,
+        "sha256": "a3db4b7c93ed9911edce706430627968d1e489f00d9759ab41c8d429965d823f",
         "alpha": false
       }
     },
@@ -496,10 +496,10 @@
       "original": {
         "path": "/media/dorji/suit-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3505848,
-        "sha256": "e4e112de7e0b2fb476485a4b5060c169ac2826f603ec1d01f068a43d1a3ad6a8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2773086,
+        "sha256": "a19f74578f58d7861a004379309eea7fa30e95330f9dbec3f94daf81d598dbcc",
         "alpha": false
       },
       "web": {
@@ -507,8 +507,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1596818,
-        "sha256": "8d6e9f870351f5ad078c4d39d61b1688c9ac80ca15c0ed9b9d33043d78fa6577",
+        "bytes": 1835706,
+        "sha256": "0986ffbadf98335bf832c4722104d2fa55e27124ad89bbd3c9327d02d28f51c2",
         "alpha": false
       }
     },
@@ -519,10 +519,10 @@
       "original": {
         "path": "/media/dorji/suit-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3239613,
-        "sha256": "1a74695c53280eee39cfbac13cb6587847c0aa2d41dfbc33c93ab7740f3b3f2d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2585869,
+        "sha256": "016ea472250fef0a78003b28ee92338fe5860f0acc7e1be2406bf4f73a9eb1bd",
         "alpha": false
       },
       "web": {
@@ -530,8 +530,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1481724,
-        "sha256": "49b92df812649768c30e3cbb5b02ad00d080ff981d788df40480fc97c139da7f",
+        "bytes": 1699742,
+        "sha256": "df5d4f25c5baaafd45acc8cbb42e2000e366d75fe8a2edfb540e54e198344926",
         "alpha": false
       }
     },
@@ -542,10 +542,10 @@
       "original": {
         "path": "/media/dorji/suit-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3120382,
-        "sha256": "4fe42b53fd5a751d776c5b7e44d9ea5fa4431be879ba95b2a7d7937030e796aa",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2572217,
+        "sha256": "9fe023707e2bd2160f0e32fc6d51dd086f777e231dbf10200b3dd6fe552d2be3",
         "alpha": false
       },
       "web": {
@@ -553,8 +553,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1426576,
-        "sha256": "de8fa6beb77fc4e96a0c6b65373143a3f31af002272638f208f98416658eb100",
+        "bytes": 1693238,
+        "sha256": "384196bbbcc29cc049c0760bfe46dbcf325837ef21bb8698ac1f595cebfdea8a",
         "alpha": false
       }
     },
@@ -565,19 +565,19 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3794318,
-        "sha256": "6f4a0969ed43fd1bf69c61034fa990e66cd9ec5bf1754589d20c8ba3bb0674fb",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3072399,
+        "sha256": "ff6564265386af5069b0277870d59e923921c51cb553153fcd8d8610621989cf",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-armor-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1237948,
-        "sha256": "a65d580f33d757621b2efe2ecbd716d65d794e80f494d69372b21d1f3180da2a",
+        "bytes": 1516708,
+        "sha256": "b0b04f01cf24c4bac3de2f2fad95e82a051bbd69f40e836980de0a5b327af4c4",
         "alpha": false
       }
     },
@@ -611,19 +611,19 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4057721,
-        "sha256": "1f03336ce8d0aadb9862d13f0ef12df788507d080ab1d81a069db77440c39136",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3230823,
+        "sha256": "f4b6e97bf756fff9592ad7de95b0857664a56e0654ab0e179f79509beca55ce6",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-armor-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1310634,
-        "sha256": "917fdc3034d3d8ee46751f09c6e5a1b1b9806953a0519a04832dba6a7ffde8df",
+        "bytes": 1417572,
+        "sha256": "b88e5a9013a193606a87abe942786c903e41f99c29a1e036d985a226a2d84224",
         "alpha": false
       }
     },
@@ -634,19 +634,19 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3448048,
-        "sha256": "f7c4f860c2fc5176873682c58915d6bb532467b4ab64aa02175c2081e4af1e5c",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2667748,
+        "sha256": "5da8b4721666819cb087312707e99a5e38ea908756b62ef19b6170c37a8237b1",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-armor-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1140388,
-        "sha256": "7d5bdde745bff15d64e7787a13b4383aa80cf45f4ff12fbf43223c6590e86273",
+        "bytes": 1091810,
+        "sha256": "253c5ebb24f72bb3a4c085a8660306bd24925eed930f86b5c6f7f9687af6e412",
         "alpha": false
       }
     },
@@ -657,10 +657,10 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3482996,
-        "sha256": "8282b8e6a1a9ab7dc785753d8ec5c34311511332f014562a92b706ac0f570821",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2790169,
+        "sha256": "a6a91e47f6672bc2478b691bf81e522cd30d5ec130e7d5ff4cdef4e77ff9a2ce",
         "alpha": false
       },
       "web": {
@@ -668,8 +668,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1577862,
-        "sha256": "e51b501645aaee7474a942c62f6236b1f3cd0a58c3985e982f72433c2bdd3506",
+        "bytes": 1527032,
+        "sha256": "145a61d49c2f618d14404432650afee829f9a991945235720ed032b38ce3a9bc",
         "alpha": false
       }
     },
@@ -680,10 +680,10 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3629211,
-        "sha256": "6e2cc7a409fb0d2d33d5acb7e4fc5ab08c465a8d290c3a95e1ca7af897325879",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2911520,
+        "sha256": "7c4de7359391e0f1ba048eaa2d303e505e3aca45fa10291849e2b2626e61581d",
         "alpha": false
       },
       "web": {
@@ -691,8 +691,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1637006,
-        "sha256": "939122760ccb058514665ef5e98f0091828173a49c056319b68e4d36499fc71a",
+        "bytes": 1593346,
+        "sha256": "d85da53014661b6d94ef560edab902ef2df3beb85285623ff98d670125da941e",
         "alpha": false
       }
     },
@@ -703,10 +703,10 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3138275,
-        "sha256": "3d01f3c7de9876a298418baa57fb5d7ca0ae91717113edbbce2f836f7f3265a0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2442872,
+        "sha256": "3cd7bd7e40e4576b74f11d394b57ae101232b69f57a8bef2a547222734208a27",
         "alpha": false
       },
       "web": {
@@ -714,8 +714,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1440306,
-        "sha256": "ae5003df8256a228a421c5938e706ec345eaa2c9152784e61b02878d0359a788",
+        "bytes": 1495582,
+        "sha256": "ade456cd9c4817cec5432ccaffbd34848e3a67ca010a2c03548cde66d3c40800",
         "alpha": false
       }
     },
@@ -726,10 +726,10 @@
       "original": {
         "path": "/media/dorji/vanguard-armor-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3092240,
-        "sha256": "320d46e6326cebb11ea4056a29aaa0f3294a3784fc76264ffa71a78ecc75f5e0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2526783,
+        "sha256": "67b0f6922291b3c38969112c58a94a312f593447d441465139f8bfc680b743e7",
         "alpha": false
       },
       "web": {
@@ -737,8 +737,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1422038,
-        "sha256": "7a301ddcb5269e7f0c8113dce622814e53c1e02fb216e14a4dd72aee3dce4841",
+        "bytes": 1317948,
+        "sha256": "898a27a50d65f2edd5af439db6f21cde16964ecd8f3eb5b9819af8a06929f50b",
         "alpha": false
       }
     },
@@ -749,19 +749,19 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3910828,
-        "sha256": "d933f3b7928e46b0c1c885f929f34929d056de53287fbdfef6960b90822041d4",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3239414,
+        "sha256": "4034ea856cfe656aea80bc3d18aa63c79b7d26ec801d147f49bfb72eff2ce1e2",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-beanie-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1274946,
-        "sha256": "10039953aa118969fc7ab6beb33055eed2b34aded9512a7a5e993ce2e17381a3",
+        "bytes": 1449868,
+        "sha256": "c61ffccd0d0072138372dd32bfc55e03ba57a4c4aa5d87c04fd7336f714a365e",
         "alpha": false
       }
     },
@@ -795,19 +795,19 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4139683,
-        "sha256": "aaa35305113a5cc327fa62021cd304a0454d053570b91712410bc37ecda3d52a",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3373552,
+        "sha256": "75feac006cfe34793b203a2d3aadea000abb9e6eb294a02e412d822132fad7ef",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-beanie-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1326364,
-        "sha256": "ec80a9f611f01de02f76c268c80161254c6bbf934d1e8c921a09fd869d442297",
+        "bytes": 1472190,
+        "sha256": "e96e5296e898e2ec86c9f94a7402508a4d42d77f58d79206f3c2edfb694aad91",
         "alpha": false
       }
     },
@@ -818,19 +818,19 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3513211,
-        "sha256": "1c2731ac1040b6098302009a1283189f63040bff377e8f015908b803e4693fbe",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2655896,
+        "sha256": "440408e5478a5aabd63413496e5e22c948d802fee4a97747cf735f3f63d7e8d3",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-beanie-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1160454,
-        "sha256": "2e3b297409b1c22787b4366792c8669f1565033b70154cb96f7425b790feea93",
+        "bytes": 1062466,
+        "sha256": "e30ac752d00ca1cd39016d15ff0a7e04ebfb7626d901c477af1d9eb4173a0aed",
         "alpha": false
       }
     },
@@ -841,10 +841,10 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3524838,
-        "sha256": "53620690024fd631ee072ce14fd11e533de5623f12cb98d5796c257e3bf0a22c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2915354,
+        "sha256": "59360e8438b3b615af18309105878a31d35b8c5cd9f33ccd9277222ef2754721",
         "alpha": false
       },
       "web": {
@@ -852,8 +852,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1596442,
-        "sha256": "444940cb980b41a7ef07e2a3ce802383d177080c1d90ddfa06b5eb54737f09bb",
+        "bytes": 1860876,
+        "sha256": "a9ab27f07ccb89e95cba54ac686e86b802156844797298c937028b0fbee2e71d",
         "alpha": false
       }
     },
@@ -864,10 +864,10 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3676296,
-        "sha256": "8b8e1232af606f21470f4d4ba48e23d4a2eb8479238d7194ab103ddeed261cdd",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3078227,
+        "sha256": "3bb39fc125b6f4eade4a8a5af5a8e1f2a6c8d75be4e7448657fa78a91bb002f9",
         "alpha": false
       },
       "web": {
@@ -875,8 +875,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1647698,
-        "sha256": "d3ec9bcc4b64948b01008e924e56018936f68c6751fa8572f2d3566bfd2c7e46",
+        "bytes": 1744254,
+        "sha256": "9bbef00eefedf263c109249e56236e67e41fb36d736a1a408ae28249c724e9c2",
         "alpha": false
       }
     },
@@ -887,10 +887,10 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3250284,
-        "sha256": "a0d0cb7267cd3593831a42b6fd3f08cff7d536aa9e702c9c2121c7f030398d57",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2586475,
+        "sha256": "d344d5024bac0295a9c335257927a34d06ed1079c0db9ce096072a87eb5da202",
         "alpha": false
       },
       "web": {
@@ -898,8 +898,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1481132,
-        "sha256": "3d58abccb5c7c20e02beea8c2f98f35add80ffe3544f359ac1ca8ac496ca10a4",
+        "bytes": 1608384,
+        "sha256": "92096488b3239500a3ef26c04e8b271436cae36a73682d223e313e0bb8a92f33",
         "alpha": false
       }
     },
@@ -910,10 +910,10 @@
       "original": {
         "path": "/media/dorji/vanguard-beanie-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3180596,
-        "sha256": "01af6993ffb9807ec55c106a50b9434cdf383066cd49e40527244e28591bcc36",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2665389,
+        "sha256": "476e81ee287bab83450805372b522b8aea46c45e501942c08cfb210797f8e99a",
         "alpha": false
       },
       "web": {
@@ -921,8 +921,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1457396,
-        "sha256": "cf58a4d8e055d04c6cd98f6df41949ae07e37d70761a6801e00d1d380b06cea1",
+        "bytes": 1439020,
+        "sha256": "5bab0ff79c91c09023db3632ad309535c508dda0c44b8ac80e73eb7666148c36",
         "alpha": false
       }
     },
@@ -933,19 +933,19 @@
       "original": {
         "path": "/media/dorji/vanguard-body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3305498,
-        "sha256": "a0783b8fb90c8e32a43c3cb21d3150b173c3a65cba40fef9597b500fc670e32f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2547716,
+        "sha256": "873f9d51f35f12325a9a1fb472da1dce173dda36db63074759f1073027bb274d",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1117374,
-        "sha256": "99125099cd950026201b49f1c729c41c5813dddf5d1e20b9b17fb7f42f222903",
+        "bytes": 1186492,
+        "sha256": "f7fb23fcd9082ac0e35a2452f2a9bdbf9c122b9f53d443cd7cc501565d53f4c7",
         "alpha": false
       }
     },
@@ -956,19 +956,19 @@
       "original": {
         "path": "/media/dorji/vanguard-body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3534606,
-        "sha256": "ba5e0b722c217ac7be92c68b95e93ee76864369e4c24f505ca612663e576b00f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2697318,
+        "sha256": "1f928a99d805a138bea2afcda5cdc7dc466e0c67019a5e410bbebe964eda10cc",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1184546,
-        "sha256": "10dc3d61156b84dfe4371c5a1ce38f7f9bf6fbf5fab29f6a3f624dd8eb1edad9",
+        "bytes": 1269304,
+        "sha256": "484a3503fd068ceeed2eab662611dc93248bcea16bee6e206a3046bf704481cd",
         "alpha": false
       }
     },
@@ -979,19 +979,19 @@
       "original": {
         "path": "/media/dorji/vanguard-body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3160533,
-        "sha256": "5bdd9650c8c4aed8f8534430a6dec5d81401c93f5ec58ca0e92d960ecc73b455",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2317033,
+        "sha256": "0809ba157083310a65fd8e4bbaa0582c68e8c020a483ca2fd3a15e2eb6a6d370",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1084756,
-        "sha256": "4ad1a053bcc0237402a5abda85ba2de2134a76f7488daa23bf7d4977f78293d2",
+        "bytes": 1109114,
+        "sha256": "97ec947fd6072265bc8e2a061c7a5bd8b7a7e0b7d78633ba10b0b04282b47e38",
         "alpha": false
       }
     },
@@ -1002,10 +1002,10 @@
       "original": {
         "path": "/media/dorji/vanguard-body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3099503,
-        "sha256": "3643c15148356bf110d0ceeae7b0c687dbdf577a19ae82505597e62bd09b0f88",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2402577,
+        "sha256": "9a0ad97b3f30e0d69b3f73d4069551789b887859664233758e9681fce332811c",
         "alpha": false
       },
       "web": {
@@ -1013,8 +1013,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1452754,
-        "sha256": "bda3e4b00cc2234651b42f446287251f79120c01f113f41b6c87e695346d4170",
+        "bytes": 1511006,
+        "sha256": "a6edcfec38a2fcd03a8621bfe033072e594540a00176a860498460e5f1524ba0",
         "alpha": false
       }
     },
@@ -1025,10 +1025,10 @@
       "original": {
         "path": "/media/dorji/vanguard-body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3216744,
-        "sha256": "1c974cbf57033a8f425ddb7e059206b171ea1d98821fe5c607ba137e64348abb",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2473971,
+        "sha256": "fe27ef28c2991edd99692caa23aacaa557aef1cd8d51cb304474c46a93db4438",
         "alpha": false
       },
       "web": {
@@ -1036,8 +1036,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1503472,
-        "sha256": "c6134bbb3f32913d4498f4525fa1ba5c76465a0b0f82ddcc76efec464df3042d",
+        "bytes": 1567096,
+        "sha256": "3d94c3b08bc15ea19c96f785bd3a02c1fe779a80081727d128b14118a1c59187",
         "alpha": false
       }
     },
@@ -1048,10 +1048,10 @@
       "original": {
         "path": "/media/dorji/vanguard-body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2964894,
-        "sha256": "bded1791e5927b53a92ec5260593e2aaa25bfee2effdc17627aed368cf5e96c3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2186429,
+        "sha256": "d4023b14afaccc45e1ee69317da41140b36670b95593841c0b8d330c1477f387",
         "alpha": false
       },
       "web": {
@@ -1059,8 +1059,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1406526,
-        "sha256": "f5629cc7edfd5d697dc68d079a30d33f333f902c2113cb0838cd3d9780ce0386",
+        "bytes": 1319364,
+        "sha256": "88d7ac9534e3f132e0fd1a57aad67f9c50ad85436fa0245f5168224608b037d7",
         "alpha": false
       }
     },
@@ -1071,10 +1071,10 @@
       "original": {
         "path": "/media/dorji/vanguard-body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2938146,
-        "sha256": "aa35e60dae41aba1d7c20303788d56cf26ea1b93c75d21afa5ab085647b0fda1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2183536,
+        "sha256": "435e7032621e37bb863700ef95bcf0fa86d25f4b719906861e6e69317ceff67f",
         "alpha": false
       },
       "web": {
@@ -1082,8 +1082,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1384098,
-        "sha256": "641898f38cbb0ac4d958f8b315ccd5f3be29739617c80c74eaf2068e213734b2",
+        "bytes": 1314678,
+        "sha256": "609d4aa5fc87c374e5faf6583bfc3d820c319556e3297c2a4999d209a3d7b220",
         "alpha": false
       }
     },
@@ -1163,19 +1163,19 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3544098,
-        "sha256": "d1af5916517984bb56490c9ad0174575afbcefdd291e6dae94fa7c1275c25117",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2809806,
+        "sha256": "e1d49f79981f2823590de9552ff3edd4ceceb7ffb77b54e6fca56f080aab569c",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-suit-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1173964,
-        "sha256": "9b72565e7546bec10d35cc4f9b9dd42f04fb54f682a660202b291884157bcfac",
+        "bytes": 1270638,
+        "sha256": "5f6b19caf4124b05392ef903d21b271e79ad3eede0ab102378e7eae40792388c",
         "alpha": false
       }
     },
@@ -1209,19 +1209,19 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3830584,
-        "sha256": "c2efff930195c95c69a69a5861bde0b7f6ad975ef40e5892997bcb3b44b96702",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2976211,
+        "sha256": "3de26bd0537cbc7b2035bf0e1c998b308c1a7915a7bf6a894f227762b61c094c",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-suit-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1257716,
-        "sha256": "333accf4b31c5a01c5d5622a26e512b46995e26db9c4bb3c9076ef8361414a50",
+        "bytes": 1347986,
+        "sha256": "7c2296b5d6cc11ef6400b5633c313d800b83aa7d9d6e80526804b86fc2d86997",
         "alpha": false
       }
     },
@@ -1232,19 +1232,19 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3247638,
-        "sha256": "714ebf3431b9cf9e67b1497d63d6d4953cdbc67f332b36f18e4c8c177df0ebc5",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2486784,
+        "sha256": "ae1fbd83da4611ba6c10810ebc266d423a1dfd8a67aae6c7acbb0d3eb7300780",
         "alpha": false
       },
       "web": {
         "path": "/characters/dorji/vanguard-suit-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1089094,
-        "sha256": "eadbe06f42986e4139ea1273eaea73c99269f35ced9d5d44fab3c2791680c3eb",
+        "bytes": 1196000,
+        "sha256": "4c1d50ff460f05646b560fe6fe106d726028680d1fe483e9df04df6d974a4072",
         "alpha": false
       }
     },
@@ -1255,10 +1255,10 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3260143,
-        "sha256": "2cc1ae10ba4ef037a4fa95aaa6dd1718c6a58c5fa69cfe51b62293560ff7968b",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2539588,
+        "sha256": "4a2b2ad9a718f4e0f6e728592b63aaffe7db2e97586a99fff7190d7c2546e5e4",
         "alpha": false
       },
       "web": {
@@ -1266,8 +1266,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1502350,
-        "sha256": "8268aed808eca6baba202d9905f38433e5545b34ce51a6d1d9dec87fdd34c344",
+        "bytes": 1619090,
+        "sha256": "24d98b41d266e15dab002d4639e74466ba007f86fcf4054a97915952a477b54c",
         "alpha": false
       }
     },
@@ -1278,10 +1278,10 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3468444,
-        "sha256": "07cc904a1a5e6266629ce3c3e1a24b0014b799b792359138007cc71a71af12ac",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2633658,
+        "sha256": "edebc4b5fcd4827ad1d2af8e336fdae08aa7237c020e7c4b33a56e619cf664bf",
         "alpha": false
       },
       "web": {
@@ -1289,8 +1289,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1580742,
-        "sha256": "c1cb692f187b86c0a0d0405aa1726072fd5fe4c10f404f773947cd19a5c353dc",
+        "bytes": 1673942,
+        "sha256": "e1e11196ffabf42deeb84f7e01293039f276ee598bb35484dbb8c0ad30e84ffc",
         "alpha": false
       }
     },
@@ -1301,10 +1301,10 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3083129,
-        "sha256": "df750bde5f95242e8aec424808e44ce258f40a8552f6f93a22589cb3d45f2c1a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2315491,
+        "sha256": "ad77d3c7d2b443ebe99102ef26b15771c8ef2e5234227204bfeea3cc9feb8f04",
         "alpha": false
       },
       "web": {
@@ -1312,8 +1312,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1425300,
-        "sha256": "ee84f1c49690624245356971f3d12d9bd491b4d4633678eec6062881e406ad9f",
+        "bytes": 1149776,
+        "sha256": "6a824bfb2f0a59e1734e010aef34bbd8d63562be8c373f9f89b6a83c0ca1f94c",
         "alpha": false
       }
     },
@@ -1324,10 +1324,10 @@
       "original": {
         "path": "/media/dorji/vanguard-suit-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3039484,
-        "sha256": "296373f5881ea4c2c1113ad06b8621744b08c6d39f92de5405782b617acb84ca",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2363778,
+        "sha256": "17508a5b8e95e183937d50089a8e75ccac39602a9938bcc2db23177ad9c93cb0",
         "alpha": false
       },
       "web": {
@@ -1335,8 +1335,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1417630,
-        "sha256": "65265daa48bba7d6f0f30fb68579ac6c1ae101c43d09c6330e08b9107b174834",
+        "bytes": 1179946,
+        "sha256": "64839b450dfe6c6e498e779533c088685ff8c877e7150ee224745a33c293d075",
         "alpha": false
       }
     }

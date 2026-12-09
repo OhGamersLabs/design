@@ -13,19 +13,19 @@
       "original": {
         "path": "/media/wylin/arcane-coat-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3795422,
-        "sha256": "f682d82b7c4e80c88868009f2b94b9f0fd9c83765d5a4ef4a255bbcdc5ca992f",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2780584,
+        "sha256": "1838b63a2fbc177b01fe52beb4ec96c9abc343ed636efe8ec6231d52b9ae50aa",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/arcane-coat-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1276864,
-        "sha256": "27d3ac6bb21fa82714432df4f07b8b8e853bda6b486c56bff47138218155b44a",
+        "bytes": 1270826,
+        "sha256": "bfda6e2c4a26e3f524aef929676683b25e1fbf76e25667ac54f61369e4be166a",
         "alpha": false
       }
     },
@@ -59,19 +59,19 @@
       "original": {
         "path": "/media/wylin/arcane-coat-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4042486,
-        "sha256": "2a20d3baaf20d08cc1900edabedd937cbb164044172f5e8b808cc3ff817efe89",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2940186,
+        "sha256": "10c9276866f3cf7b34de0453f288d80b2f84572b536aa2f172cd0719381a49a4",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/arcane-coat-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1368956,
-        "sha256": "e58f92543d09d1475a68ec589a5033e95173b6dd1dedb5bbb3183000ebf1508a",
+        "bytes": 1312182,
+        "sha256": "d379f06309ab9f3d5de5fb3b37aea136aafa5158693895feed47bda05b941898",
         "alpha": false
       }
     },
@@ -82,19 +82,19 @@
       "original": {
         "path": "/media/wylin/arcane-coat-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3391145,
-        "sha256": "3793bf6b3ec2fd611c81f05239d420ecf0222da04d31c6b2501cc5839477f479",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2596256,
+        "sha256": "5f3f646fef39b9a6db49479abd8d6bc4e275236c53cb31a00aec4383145c8321",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/arcane-coat-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1143246,
-        "sha256": "759288ac0fea3baf0dbf7627ec407c171064f0aeee1764be69dfde5182cbbe39",
+        "bytes": 1065442,
+        "sha256": "b7b024d0a26402f3da582c4546e60e223afce9576f977700e1452886b43ed712",
         "alpha": false
       }
     },
@@ -105,10 +105,10 @@
       "original": {
         "path": "/media/wylin/arcane-coat-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3385568,
-        "sha256": "a6624edc53e6cead9fe759d2ee5f2479800ad35bfb2a0273d5648924ed1ebbb4",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2708745,
+        "sha256": "a2cc6ff402bf05dce342cd9570525c92f232681cb03e8e49680e1389f8c61065",
         "alpha": false
       },
       "web": {
@@ -116,8 +116,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1582314,
-        "sha256": "34cf3e35d0f38829b52203f02f053b1f205dd1f4cdab1d2fd49733078dd9a4b8",
+        "bytes": 1452822,
+        "sha256": "3464a094c2eab88c7ed37cb4987ed5fd390f07c2813c4adc14767bb391f5f604",
         "alpha": false
       }
     },
@@ -128,10 +128,10 @@
       "original": {
         "path": "/media/wylin/arcane-coat-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3704046,
-        "sha256": "97ff5398b0e336b3fcfe881fdf42658d1f6fca173854dc83918acbe78e7506d3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2790090,
+        "sha256": "d60ac6e15e585c3ae2b93478695803cfeac9fc89acec160e9207e48ef3e6a8e7",
         "alpha": false
       },
       "web": {
@@ -139,8 +139,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1717280,
-        "sha256": "473b3d4997298f9a4110073799f9cd570cef8d020a754065f9818be11f749dcd",
+        "bytes": 1818520,
+        "sha256": "a4ffa5bca44018ea77f9e1e30be94d1b6f73621f61332870d5647687b8a7ab66",
         "alpha": false
       }
     },
@@ -151,10 +151,10 @@
       "original": {
         "path": "/media/wylin/arcane-coat-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3077416,
-        "sha256": "9151a12f524348533f6f3e54acde634e7b9a73dad47728f8253a9660c0dbc35e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2529524,
+        "sha256": "9aec2a5cee2cb4e7589d97bde7b7dca0e8a16f6db51334be162b94cbcd1a5dd3",
         "alpha": false
       },
       "web": {
@@ -162,8 +162,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1417480,
-        "sha256": "b47900d60e96e0e4c5e3b3304570186bf51765661a8514ff57a06ee5b0a049c6",
+        "bytes": 1399202,
+        "sha256": "d1b4812f3a3d4a96584edaa174de38d3210841692ba0ca49d3423a81c9076266",
         "alpha": false
       }
     },
@@ -174,10 +174,10 @@
       "original": {
         "path": "/media/wylin/arcane-coat-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3153840,
-        "sha256": "e304fa934ef92ce69b6bee9cb425260b511fc3ddf64ce34ec8661b1b18a1981f",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3544722,
+        "sha256": "66c7eeb5c653061fba1a57d6309f61763aae419b3771be2cf19b17cfec245caf",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1460614,
-        "sha256": "b7bbf3cc3ebfa972c8e89cc98c978661f74ef1df748526828e9d6f6168f57c79",
+        "bytes": 2855242,
+        "sha256": "582ecdcb4a11497bea0bd4343bb0d4425950519b8b90da98b6c6e96b99cf4440",
         "alpha": false
       }
     },
@@ -197,19 +197,19 @@
       "original": {
         "path": "/media/wylin/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3529766,
-        "sha256": "04b6ae5d27f5afbf411eb902530933997e147bfff67dda8a8d6e7694592ecda7",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2604079,
+        "sha256": "2629f494d1801d7515ad3ba95564bd6de66688860468e6f53403462fecbab23a",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1176616,
-        "sha256": "25c3d6f530e7d08a38cf2766ee522e9f92bb4a0f2d1f01d53ca0967c9f4db0c5",
+        "bytes": 1121994,
+        "sha256": "28c9ac750f6c02432dfc5260bf3fe435486cf3436d17c6251a4133b1f4b6a550",
         "alpha": false
       }
     },
@@ -220,19 +220,19 @@
       "original": {
         "path": "/media/wylin/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3423358,
-        "sha256": "8fe07d8f0d03d6a39987b11c2e6c6f9013d837d4b6c35604ddd0d63c7326c1cc",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2591119,
+        "sha256": "1a8c0da6f9cdf65d3a7fe429b3edd01cf60a6ea8501edd33cdb6ca2b7ebea901",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1131494,
-        "sha256": "e75cb089cd5ecce64ba3435ab867459bd11c1ff7c891edd7efe2a9ae333f6df5",
+        "bytes": 1099364,
+        "sha256": "cd811a2a7144c7a9db1e631bc4ca5d82c029e2d6752a1244ebb813e0794e89f0",
         "alpha": false
       }
     },
@@ -243,19 +243,19 @@
       "original": {
         "path": "/media/wylin/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2778742,
-        "sha256": "c1a48000be0d564d93d8ba3a1d1fdfb3da5b52aa639aee89689f04a956d438c7",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2362201,
+        "sha256": "48890738f0be7126d00ae08956992f1246f9d266c8fe429c0f9ef4b5bbaaed07",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 916418,
-        "sha256": "774e2b49562888b1272bcddfa64cfd97a983dba8c15993ebef33097d19a56efe",
+        "bytes": 937972,
+        "sha256": "901ccc581c9c78d6cd51efdb014e00eb18ad6e725eb9c9c7a2a8d9411a66c11d",
         "alpha": false
       }
     },
@@ -266,10 +266,10 @@
       "original": {
         "path": "/media/wylin/body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3127608,
-        "sha256": "639ec9bccadee25a00fab7515f5cae813541acbc5bbb1784a3236b59ffcb3c17",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3334271,
+        "sha256": "688c5c57da5e6a0c5efbb6b01a6d3cd11c3efd2dd3b55ad043f61eed4cbbefef",
         "alpha": false
       },
       "web": {
@@ -277,8 +277,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1442458,
-        "sha256": "d546b79ade5c80eb3710c6aab500e1b67cb27cf1424e5b2d3c79d95d1afa4ab3",
+        "bytes": 2705786,
+        "sha256": "e694217265ccd68fde689d667c5fcae5631970d0af6eaf5ea4bc71681da2591b",
         "alpha": false
       }
     },
@@ -289,10 +289,10 @@
       "original": {
         "path": "/media/wylin/body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3115866,
-        "sha256": "1a0fb92f2f310208d3c7e560fafe34359f1d953ee701a1f4222c1fefa32aa2d2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2467235,
+        "sha256": "ba2f92fc199f5fbd97f9e01b1e2fb873c2425100ce2bf1c84505d0b9ab122f50",
         "alpha": false
       },
       "web": {
@@ -300,8 +300,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1433284,
-        "sha256": "a93800c88a299ba2ca85ae046de9bc2156e9a586cd35a17f439522cf40a48699",
+        "bytes": 1559158,
+        "sha256": "70256ea76367a869816cc4288f09dca86a8d529eecd329b352ec0767b2cf89b9",
         "alpha": false
       }
     },
@@ -312,10 +312,10 @@
       "original": {
         "path": "/media/wylin/body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2811925,
-        "sha256": "6ab551eb64b4f6c8b6ec8b3c7b8e86e6895104d7c819db72655ccc564ebfd220",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2242978,
+        "sha256": "a2285cc926d70d5275c1b9202ed86af37bbd7cb5f4222e634099d97f30d2e769",
         "alpha": false
       },
       "web": {
@@ -323,8 +323,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1293020,
-        "sha256": "a9f2c9c8b4f416e05ef4a30cdeb71a46ba5d7e3493e2e9bc05a9ebea9e6ee26f",
+        "bytes": 1111476,
+        "sha256": "856a8c4ea31924f5c12ee3073a4bf8379c9ee3864be8ce7c02fe1902c27ff712",
         "alpha": false
       }
     },
@@ -335,10 +335,10 @@
       "original": {
         "path": "/media/wylin/body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2781586,
-        "sha256": "870988b3c666f9b9b0c81f5a966a9f4511a0751b0edb4f8423e52ed3ece47204",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3240650,
+        "sha256": "ad3d25e6ba48c36a5249a68b25eeb8fc9b784b044c93de9b478f7d95cb8f1cd7",
         "alpha": false
       },
       "web": {
@@ -346,8 +346,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1275360,
-        "sha256": "fde6ca1b036d78e4cd8697233abb8448f7aa29684242b89683a1c06eea220ae2",
+        "bytes": 2655912,
+        "sha256": "cb3a07b0e8245982c7e1409ea360d57b16c609ad7453facbb4ab902405095d45",
         "alpha": false
       }
     },
@@ -404,19 +404,19 @@
       "original": {
         "path": "/media/wylin/combat-rig-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3594423,
-        "sha256": "023d873ced6b147188611ca1072b6de6e6eb29c68165cfa40901af0d4eff13d4",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2731421,
+        "sha256": "8e024e9339aa9ccf03945e59f460e2e6a4080844bc0293b986f72e0845e57096",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/combat-rig-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1199120,
-        "sha256": "63c2523cc05010d250695e1c7c6e0222e4ab4c31d896c5da08780c4213fbfb8c",
+        "bytes": 1178194,
+        "sha256": "076d1a04d70f820007aaa5ce031302ebef2772e724ec19f4980a00c5ffc0ba2d",
         "alpha": false
       }
     },
@@ -450,19 +450,19 @@
       "original": {
         "path": "/media/wylin/combat-rig-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3508491,
-        "sha256": "02cc912a7a008b7b6af51d14d7e3b842470fa071ad578fc9833621a7cf9b4ac1",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2710428,
+        "sha256": "ac34080ab609a56cd61e33ba503b25f2a9431fb763f00e42485ea302fc1ac824",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/combat-rig-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1167758,
-        "sha256": "fa30ebaefc3c7e63243bccba75f6c3e8dfc95eb3c625dcd31ef201f84d0b5d2f",
+        "bytes": 1141970,
+        "sha256": "d51de5a1fae8b96e5bf0c8e750355eaa8100138fd9fefa5a931ca7a88d443326",
         "alpha": false
       }
     },
@@ -473,19 +473,19 @@
       "original": {
         "path": "/media/wylin/combat-rig-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3007998,
-        "sha256": "6377e2d8fed1078c79a0388fbad12bbc2f4e252110b0b77539811c547d3961b7",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2442393,
+        "sha256": "1ef1cb82343480114115362c9e9ae6151a5db324fae13643766aa2e87118b773",
         "alpha": false
       },
       "web": {
         "path": "/characters/wylin/combat-rig-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1005352,
-        "sha256": "87271a0cdbdb91070485a71d5c7869c34e7a1bb53b378201d826e661be211235",
+        "bytes": 962474,
+        "sha256": "9c89ad17102b95ceba5bb7a07da31cf4aa896078a293e5486a350e1978509187",
         "alpha": false
       }
     },
@@ -496,10 +496,10 @@
       "original": {
         "path": "/media/wylin/combat-rig-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3184694,
-        "sha256": "e4860e15c9d6418333d455631469f3e6225ad9fe4f55c9dc7c0547b1c820fea9",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2494972,
+        "sha256": "fcbe1631753f4f561e7973bbce3cd01c5d547a4531270aee43f63fe73334b4b0",
         "alpha": false
       },
       "web": {
@@ -507,8 +507,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1483002,
-        "sha256": "e0c7446484bc4125f11fa4a4eeb09a19e1d8abfc82d9f8ea78a28db450172db4",
+        "bytes": 1577030,
+        "sha256": "3742f1f8673fa35940ef6f19ff874d98eaf659e08b382e10592b24c4773bd634",
         "alpha": false
       }
     },
@@ -519,10 +519,10 @@
       "original": {
         "path": "/media/wylin/combat-rig-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3271832,
-        "sha256": "d699e7dd8c7ec8863a7693eaf7f721bf295db3de317ae818bdf48f234eafe2cf",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2573923,
+        "sha256": "b7784f0e9e9a3e30421b737010a597cc305b4392079ba65438508c10a118f4e7",
         "alpha": false
       },
       "web": {
@@ -530,8 +530,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1504484,
-        "sha256": "803009879eae113c9e63b2bbe5f54816490dd259edac7f870f67dc3089b80d2d",
+        "bytes": 1635486,
+        "sha256": "dbfa20ec39650febba85d5d35742dbb4139a4307649428515d44a7ca1e00e366",
         "alpha": false
       }
     },
@@ -542,10 +542,10 @@
       "original": {
         "path": "/media/wylin/combat-rig-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2772564,
-        "sha256": "a6c0cf4a4c4c926530577edeeecb5e0cf9b2f3ee63ddd9b6843505f83e3af3e0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2356766,
+        "sha256": "1442aa0180b2fcda115c3c44527f343ad2ebf96ee287e5c00e12746f996e9a7d",
         "alpha": false
       },
       "web": {
@@ -553,8 +553,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1256594,
-        "sha256": "1fd67d8e8c232006642c806f00a7e2efae36b5fb5090b755aea422e5e61d70d8",
+        "bytes": 1491710,
+        "sha256": "3f69e8167a3b7ec16de3ba4f096aa44b3d5b2a340c816f92841c4dfa7c2ac071",
         "alpha": false
       }
     },
@@ -565,10 +565,10 @@
       "original": {
         "path": "/media/wylin/combat-rig-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2825928,
-        "sha256": "168273ae1ba0ccf08e1a5af21205322869f339b19f8b0de4ee7b135f63d802ac",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3488299,
+        "sha256": "58e866fc226932eb7b1d736e500c1dd21676d8b6b0942f2f2d1313ca9151da0c",
         "alpha": false
       },
       "web": {
@@ -576,8 +576,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1294930,
-        "sha256": "3b47d0654a01ab907a3d5803daac8eceeb63111baab57ee11202d7e33090d18a",
+        "bytes": 2828856,
+        "sha256": "5e0bcf056c169e2a1e3f2132a34f380374ebe2f4ccb3c5a16cd7943c8cbd5ff9",
         "alpha": false
       }
     },

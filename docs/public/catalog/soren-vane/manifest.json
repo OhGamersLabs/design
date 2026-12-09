@@ -13,19 +13,19 @@
       "original": {
         "path": "/media/soren-vane/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 881871,
-        "sha256": "4d266a496ff45e6f9c1a4e96872888de524ae9c8380e8ab682be3281b474bda7",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2409347,
+        "sha256": "b86a0d1fd677810c95bad5d209328da7336a741930fc462dad58f15e497ff93a",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 679166,
-        "sha256": "b33f34a93f703b8336f4e52ed5b03e3b638ff30ed31850dc00e652cd1fb78ab0",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1032544,
+        "sha256": "6f44b4ff17ada741f7522ad3a65d1b42b47bd911c1506c947fa849ef08a852e5",
         "alpha": false
       }
     },
@@ -36,19 +36,19 @@
       "original": {
         "path": "/media/soren-vane/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 902158,
-        "sha256": "81a27ebc2d1138ff26cefa1ff5c9a8f0aa4a084d2de78411470b55b3660cae95",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2437962,
+        "sha256": "84e9eda4cc8582e02c59227dc70cb3df914749dd3ca44a12e2d121cb96be68d9",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 703498,
-        "sha256": "b762b0126421bf08d5d9a09a7fdcc985a45a891e5f27a9f79cd70b81da0650e9",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1044992,
+        "sha256": "703fead8827e6b9dfa41e776e23863e537f774db8149af375f68927eb1177883",
         "alpha": false
       }
     },
@@ -59,19 +59,19 @@
       "original": {
         "path": "/media/soren-vane/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 727493,
-        "sha256": "b90b7d7bba8d3ca69d576852ae1373b81206fcefeaada60be9a7cbd941efa839",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2220697,
+        "sha256": "578769b1e74789e6076ba2a96e4ed297919ce306f7219b8a1706aaa872eef6cf",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 563902,
-        "sha256": "6c73cd066d7a17c6942fbf423c563385c1eb815c8061b9243688b069e1d857e2",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 843598,
+        "sha256": "faff3032f3671a4baf5b28e056f0d8b40db72b02eb1116164d9ae23f69da7332",
         "alpha": false
       }
     },
@@ -82,19 +82,19 @@
       "original": {
         "path": "/media/soren-vane/body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 564761,
-        "sha256": "d33afe4c28c443204f464a93d7d146deec935c8e795fd03800f44075d89e385b",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2296289,
+        "sha256": "e14cf703e71456acf34f315040a1c898a08d45bed3dbc5110dddcf4cd1e85cc6",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-tpose-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 425616,
-        "sha256": "ce3864b6ee65d18f5a7e63d5b3501ffc84a85358942afba7d962a98858dc5851",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1451922,
+        "sha256": "1ae09b23ca6f6293851e58499ec3cfcf5133c5dc39bbdb411f391435706534d5",
         "alpha": false
       }
     },
@@ -105,19 +105,19 @@
       "original": {
         "path": "/media/soren-vane/body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 560293,
-        "sha256": "b13404323ba56a0d11da55e44821e897f22a83c7a94443bedca1f6b0927bd830",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2322201,
+        "sha256": "e33e091f389e3ad9891e16e00e1b4e0b072c90843687fb3576e2b047f282908c",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-tpose-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 388244,
-        "sha256": "c0f44cde7b2ac0af9c30d9943d066dca4c06091291f839f71d1958210a303205",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1177430,
+        "sha256": "65c87db38aee8adc531b407e76a4e9fc15aa0a7ffa557b3ebe7e2da5e070ce74",
         "alpha": false
       }
     },
@@ -128,19 +128,19 @@
       "original": {
         "path": "/media/soren-vane/body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 450023,
-        "sha256": "8e760fc6bc4acde5bade534f6c5c080ee6fb987d45468ba336d666e1a0bf971f",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2143502,
+        "sha256": "b3d7a87734d4ccb4b51997a82f15e1122d81828cd612b01074b710cd46b3b3d1",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-tpose-left-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 334058,
-        "sha256": "ae4fecf69ebcac7f1936797fc0b6e2c9ed2346c10b37d27e49716fb99e10bb77",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1318504,
+        "sha256": "04012899c2595dbb45a20d765078287bbe3b3bcd3d4ce021350539e7d9c25194",
         "alpha": false
       }
     },
@@ -151,19 +151,19 @@
       "original": {
         "path": "/media/soren-vane/body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 471764,
-        "sha256": "5dddcf8f7cdaa5e79c78068717cd164ade93fe4892866cc06c0cfe545c0356cb",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2162685,
+        "sha256": "4c5de140b3a36cb3780961e1ae317b2f6d884238eb56c353bab2d5aa0764138f",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/body-tpose-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 316422,
-        "sha256": "08be8c849a70a30fb0e19e59d12ab363085a0f368624b17af87b4f8616fe08f0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1054100,
+        "sha256": "104b542c0b8fd1301512250d8fa859981909e968835eb6f416c46bd253d01f11",
         "alpha": false
       }
     },
@@ -381,19 +381,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1008132,
-        "sha256": "da95e7cc5fc7fe533b055dc4ea0801aeb0d0e157d449c839f5e0cc965e54bb20",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2652880,
+        "sha256": "2764975af2029e7a6d5c17136906746e85b0b0fec1e1bd647bb061bc9af4d5e0",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 735400,
-        "sha256": "a45c317b096ba889b30cfb5be21ef991df6a6e0af55e6c85da8d8be7fa0bd7fe",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1114678,
+        "sha256": "8850ce84c7a4ab2e2624be6cb12efeb7526c80dc51d77a66592c68e5198d3249",
         "alpha": false
       }
     },
@@ -427,19 +427,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1011872,
-        "sha256": "11bf2528b4e4921139232c9ceb2a521e7825ff915fa6907d53a80ba2557ce010",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2658521,
+        "sha256": "17f935b4f7d77c1fb96f47a08052b3225c8fa62ec1923fe9a5ebd054dc70d8b8",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 734368,
-        "sha256": "cb3aee07489d892c3a10bbeeb55dac0b9eb521ad199ac807b5e9b2afb88c05d7",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1124636,
+        "sha256": "6a264a6e0b4c95831c89ecc8e18a527ba4c762bc193bbb76d4ceb23546d1e7f4",
         "alpha": false
       }
     },
@@ -450,19 +450,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 831286,
-        "sha256": "d0ee6baeaa8e043ccb4658efdfbc1680b35cc67024e392c297f42e9cefc88211",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2393506,
+        "sha256": "0409363fa3022b9a6d485379911031d9fbdfd4f265adedf62c7eb667e3e47c53",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 610938,
-        "sha256": "c4cbce6e407440455cdd4c6c8d28ffd43e5f80b899b01a0ee66125e5b8dd4334",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 909430,
+        "sha256": "7a877c77456654f8d40e0f1a66bd8b16e41c76cc7afabf0eda24f6d8c01b2e85",
         "alpha": false
       }
     },
@@ -473,19 +473,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 618137,
-        "sha256": "1b6df9b175c047450f0edccd8d9a9e0ce51141717a7d81f43298ae94011c0e40",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2485464,
+        "sha256": "10092f6e931f5a06a2363f70e15139057c909e03cb45b96171d3687ff5a0d293",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-tpose-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 446884,
-        "sha256": "0b1c6f645a50401adb3e0c2ee2a8bad86d01e26dac894c6e8abc097091d69e22",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1544240,
+        "sha256": "85084aa6a2fb7bf566e33df54ffbd21c437f663b566c71e17f56315f9eb1b945",
         "alpha": false
       }
     },
@@ -496,19 +496,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 616773,
-        "sha256": "b7d546e0e4c8de90a9e2edc6c6aed73bf589af1303179e77f0366c5028bf7d79",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2478800,
+        "sha256": "567559b4ab9a262f6b29de3cb449fc1537537e24c9226f1d45f303c2cca5d8bd",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-tpose-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 441514,
-        "sha256": "a2512145192eb11df453a36f5ff833e07a295d4d3efaba55abc6d0f4de85aed2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1528544,
+        "sha256": "969212ba7da02b71397f689cb0fc75d331a8952aeb75d60d4354315b453f7d61",
         "alpha": false
       }
     },
@@ -519,19 +519,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 529935,
-        "sha256": "4054c0364bd0be7fc1a93e2c227c0bc1c30781bc280f4fc0a154ff099e99c385",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2275510,
+        "sha256": "cf7b9659a8afdb4bce1b4b6373fb80066bf4f901048b13711e333e24dd927a3f",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-tpose-left-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 344394,
-        "sha256": "b9b7a57828c679bd38642587fe9b9af9727f7315bd94ebddbbde8475e409fbf8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1379984,
+        "sha256": "40502a5c594a1748754d6482f7e495b4fae0d67d860dcdd384a43e847c3299fa",
         "alpha": false
       }
     },
@@ -542,19 +542,19 @@
       "original": {
         "path": "/media/soren-vane/inner-shirt-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 542673,
-        "sha256": "3cff8fa0c89e4915f87a5e6ed32bcf448b7de68b71b95d1fe72410f8ed6d8367",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2329971,
+        "sha256": "31b6bce6e9bb91609c1b7e412cbc08adaf1097978a8fa926ff6ceb3b1ae6026d",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/inner-shirt-tpose-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 393534,
-        "sha256": "e3922e6f0ef6a8f298c2da3a37364a3bb94666b5d5670857277e06dd2608ef0c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1167656,
+        "sha256": "1b30784655c1d4f787c472711c8287dbbbc8fdfe25720d081664e271b340686c",
         "alpha": false
       }
     },
@@ -565,19 +565,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 970995,
-        "sha256": "eb81f1cea2de8f863216d9a123b3e392d4d4378726b633310266a2fd9a20722d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2786144,
+        "sha256": "50decb8dc4ecbb2aff5deadc0f0f517880aa62217239df133e103e25021bfae6",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 730094,
-        "sha256": "6a5804ead6eebe8ac1ca0fe98ce6f26d8f7fe63d671af6febd4e56970ffdc009",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1179522,
+        "sha256": "0e96b2d03295899aa0c0ad7a12123aa6ffa41de2ec151d66859d5c4849ffc1ba",
         "alpha": false
       }
     },
@@ -611,19 +611,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1004619,
-        "sha256": "049c6417f442ae195a112c618df53d5a45e3cfbac7aee908375b4478b743b6e5",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2960168,
+        "sha256": "2afeb611312595ba5db8c13339d51bd7b9b55329fa761a7b0cf2feaeab795219",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 746214,
-        "sha256": "7b5db1c12de5216cd60486caed64fa7f821e35f95ac2fccc4eb635b0d73eb00a",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1256414,
+        "sha256": "b9c42006f4f5acef507242e9b1e2898895617cb3fb425a1087e8a01e17585e77",
         "alpha": false
       }
     },
@@ -634,19 +634,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 819942,
-        "sha256": "d1891201369f07527175e09e34beee76840258903473d9ff381b04cfceef503b",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2544074,
+        "sha256": "aa74de74e4893bd9466599c8fb7c0a3bab3b2de702ddb9fe1158b00f6492508d",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 628842,
-        "sha256": "40cccb3a9bed08b406a8c3ebdc16f4614e8dc34eb848323789497dc8cd06e5fa",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 971056,
+        "sha256": "35805630bbea16ef99120ee194792cea1c2cf7b4dcbeee797937bfaf90003379",
         "alpha": false
       }
     },
@@ -657,19 +657,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 606470,
-        "sha256": "c0a0782e8113c4ff2f2240290dd8b9c312841074341ec6df2bf6785325cf22ac",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2749956,
+        "sha256": "e593e2897af576746fb406a15946824337abb2b372e5b2b38599386b5c8d1d5a",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-tpose-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 448266,
-        "sha256": "2bba24c410e63c7047069ee2b7fd1008e17742326abd1e4d3a2cb5ff09947122",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1513578,
+        "sha256": "29354e12fcfd819be693fb5198f624ce96146a14d8a48f8fc5a6f1cb26398376",
         "alpha": false
       }
     },
@@ -680,19 +680,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 636213,
-        "sha256": "730ebad06ef77e9b14934f806f9133c591f6118e5d5ea249d51d076b3e548b47",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2786584,
+        "sha256": "df7c792a8633bc5da7d0fe193b673e1850e5898deb1bd7ee96d0ea129ea482ae",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-tpose-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 465314,
-        "sha256": "ebc62e605d29eb0ab0c80ac04727b1a9d4fbab7ed4d99ea7a03f0c22ba7a8078",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1520480,
+        "sha256": "230e5b0dc52bd05b74694931327001ff398905faf0a981cc2eb99ee50d37fa94",
         "alpha": false
       }
     },
@@ -703,19 +703,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 516098,
-        "sha256": "fa15e34791aaf8a8eecdd6ba0f6ff59aa02da78604d4e2d2bdf067bc85babdd3",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2508239,
+        "sha256": "0c675be5bccf95bb475432ad60ae69b58fee602f68c3ca9334734af323851662",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-tpose-left-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 369732,
-        "sha256": "bde7163f200f84e832d8c5d7c4550c5e27ae09ca8c08d756d53a9fbe640ace78",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1267198,
+        "sha256": "5297e1c3323eaae934261d107bcfe1c15f3de23986de053f951484aad05e1681",
         "alpha": false
       }
     },
@@ -726,19 +726,19 @@
       "original": {
         "path": "/media/soren-vane/magistrate-coat-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 516402,
-        "sha256": "c3c1acc30f0b4bf14ded00cd0be19ecc0816d00e7d95c40b0700866f4f3fb3a5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2560508,
+        "sha256": "d3abc0944f1ad10bfb750f4452a7ae4c035d8ae5c660a1efe6bc208a724099dd",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/magistrate-coat-tpose-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 375100,
-        "sha256": "78f61fc7c2037bd885c4ca9f52f3a59cd89eb6275b2314adf77dce0291575c2a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1404748,
+        "sha256": "985d06d392a330862b4c3a41167c31ed55f87213c9c26b11aca237db8b178b69",
         "alpha": false
       }
     },
@@ -749,19 +749,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1022681,
-        "sha256": "f55e0f107c74752feff905de577528f6de761ed3391c19b5f2b5ca8e10751b44",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2724590,
+        "sha256": "49f49d28ac7cde6b1412537ac8b73ea789d5ce7e39a6dc08ad942ff201942bb9",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 736918,
-        "sha256": "70b031355180d1840499dab9b00282260c14497b2519c423949aa5623aec2809",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1139532,
+        "sha256": "d83a12189c828c4212782f67e0813aaf8617507dc2ccd9338fbe89c947982e1f",
         "alpha": false
       }
     },
@@ -795,19 +795,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 1030820,
-        "sha256": "6cbf6e2237a17960b66c7ed9c83318b9ec8d11ec72cd0ff5baaf5a427404be13",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2734007,
+        "sha256": "523a0bf2482062997ebf7667984e746225d2f3e0fbec318140fbfac8398c4160",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 746678,
-        "sha256": "4f13b7e866a1afe6bdf61937df1a01ae6390eb31be9cf48a1fa499deaf7dfed6",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 1312080,
+        "sha256": "73d27f9c58c0453921072a5e9c71d50ffcc4674f72757f5a950054a652660220",
         "alpha": false
       }
     },
@@ -818,19 +818,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 827245,
-        "sha256": "41488d314256e8c1df2cc18b7fbaef3f036f5cd72e709ac133df56dd0ee09507",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2437831,
+        "sha256": "e7ecfbabe10958ce532459a71c822eb296468fc9a5c2799e2338af88f805b004",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1536,
-        "bytes": 617032,
-        "sha256": "df950bd7da43bd7c875819db7e8655ad9381e77e0a8214c9edb0a1561dfd4be1",
+        "width": 1365,
+        "height": 2048,
+        "bytes": 919816,
+        "sha256": "b3d441d232377a8117d746767c570a70ec25f37fe20338e72c0886f93e33fbf7",
         "alpha": false
       }
     },
@@ -841,19 +841,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 627020,
-        "sha256": "f612299ee826874ba75b43cc26f3ce74f25bf8c46a8c1498f8db18f7046576ae",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2556077,
+        "sha256": "61caf5a0bc4e576aae9a766bad4f0c36705a770b6f78015d8b0e5f0f5a72c1f3",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-tpose-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 448080,
-        "sha256": "bb0062257aaf4e1c40c36baa014c1ffc1f18d501daaf8bffea8cbe241219e9b9",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1589410,
+        "sha256": "5d44a20f06d03f8cf807bb57c83a5ed7eef84e4bee5c190cf94bd527c0feb85a",
         "alpha": false
       }
     },
@@ -864,19 +864,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 610831,
-        "sha256": "960804dfc0a4398089f6992fed8f7b4fe70785f8f01f00ca0552e5b6305e2e39",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2559122,
+        "sha256": "6c41fde81a64b74eb6f5c6a9f35c96ec9841bfe8fb89d041f377984e3f6ae252",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-tpose-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 436752,
-        "sha256": "6064cdb9a558c59d2b7ecd8673bea16496986fcf46a1498f580ff78234883bb8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1332540,
+        "sha256": "3a83e75239619443e5bffade8ccd3dccdfef9943768ac123d29487e2de78a7f3",
         "alpha": false
       }
     },
@@ -887,19 +887,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 538412,
-        "sha256": "dc0d4d3b211f087c7925c2eaed8f20643198af85f81848750e9d46ed078cda87",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2327191,
+        "sha256": "571fc56c8abeec7fb67a25d1795f1ed8b9f9a0cee798be3c1baacb862b193568",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-tpose-left-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 381308,
-        "sha256": "87723a7ddcb45eaf4ac4ce73ed9efcc4264e4f83bc9ae57811451d6165d05540",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1407154,
+        "sha256": "76ec116f86c059fe7dd92df463735eed374bb95512af03f61b28cff65cb4d2a3",
         "alpha": false
       }
     },
@@ -910,19 +910,19 @@
       "original": {
         "path": "/media/soren-vane/vest-rig-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 539761,
-        "sha256": "3fbb95472386a446dfaa8aea53569795ec86434ca4eb3fb8e7d2e3cbc42e2596",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2416092,
+        "sha256": "f06a233477f174f76f0659b6fb73b1ff9d2c67f221d713a8441ebef76b59d761",
         "alpha": false
       },
       "web": {
         "path": "/characters/soren-vane/vest-rig-tpose-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1024,
-        "height": 1024,
-        "bytes": 389610,
-        "sha256": "bce7e9a6d9b9aa4555401f5348d83a8e01ae3f154aab7d589b96c3b14d00ce3d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1261176,
+        "sha256": "0820336189f150d01d65f9ab2739d8ed88b62ec2874cb9b8c50c7e3c00fe710e",
         "alpha": false
       }
     },

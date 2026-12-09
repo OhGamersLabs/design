@@ -13,19 +13,19 @@
       "original": {
         "path": "/media/darrow/base-kit-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3402679,
-        "sha256": "f50690ae3729f7f5917e918bd9473b6ec6c64ee565836f01de11b6d325925769",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2534333,
+        "sha256": "95c868a9987d42022f53e997a67c5081e0e49494c34fa43bbdbbe7f345847902",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/base-kit-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1121358,
-        "sha256": "2dd9a6dee64bdf6512e2939eb12d59d6d6ebd47ea12117727a468392c1e51847",
+        "bytes": 1055512,
+        "sha256": "512a55915597dc84d01a89b12ffa561619940686bed3ea1cf7287ea7a8302b96",
         "alpha": false
       }
     },
@@ -59,19 +59,19 @@
       "original": {
         "path": "/media/darrow/base-kit-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3576646,
-        "sha256": "689ce890ef01c9995e0a32e3b737256c8d7c4560e70d2d0d124d1dfe1485b486",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2619766,
+        "sha256": "3473d2136d160188328a3b0645df9c646de90c3b8160ee160ac5adc809456870",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/base-kit-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1172950,
-        "sha256": "7940a4fa89b63ebfe8ae6c9a124b092c56fd56a10bf90b6496a96e137346b1de",
+        "bytes": 1106566,
+        "sha256": "755d855f40775cf420a8c938de13d3c46166230ffd1e9326797c61ad006d7947",
         "alpha": false
       }
     },
@@ -82,19 +82,19 @@
       "original": {
         "path": "/media/darrow/base-kit-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2891587,
-        "sha256": "8490374140caa85e4e92df77a97c960b0214023ef5119c8dd126391ccee192bd",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2431097,
+        "sha256": "09a98b79b69513d2d3a5a5d908b08c2b0b19f01c1ab7b6b30be3b4e402c70113",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/base-kit-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 973560,
-        "sha256": "1138456ee4ccac1b478e44ca4c07f895c1519e21d3362adc92a2a9395d4c192a",
+        "bytes": 935632,
+        "sha256": "592c8a88bb37e0637d98a90b4936e5317b8f56fb3ded8878cb48d5945d4dee42",
         "alpha": false
       }
     },
@@ -105,10 +105,10 @@
       "original": {
         "path": "/media/darrow/base-kit-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3208995,
-        "sha256": "8cbd0dbb9e8e0aaeef3fc209e80f9e3840d1950ace1b976ce472834ff7bf23d5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2578747,
+        "sha256": "0f2dafbafb7203e0fc124a086954d757a926f3e092c280f6423bdc994389f96e",
         "alpha": false
       },
       "web": {
@@ -116,8 +116,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1460292,
-        "sha256": "a99d0a6f69ab57ad76e66ba1f6fb7b4fb2a2a71d5009a4a2b40554fcdfa25940",
+        "bytes": 1335680,
+        "sha256": "100aa709715f2f2529cb6b7bd60691908a2dce6183518373558c35c4717e62e5",
         "alpha": false
       }
     },
@@ -128,10 +128,10 @@
       "original": {
         "path": "/media/darrow/base-kit-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3326207,
-        "sha256": "032bcd01b9681cc6ad9db920d777484428b1dc821959845974501c81eca883af",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2470918,
+        "sha256": "533b19d18a21f8c45ac8a68fa72016199e8065c4028175122edb6e31089d560d",
         "alpha": false
       },
       "web": {
@@ -139,8 +139,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1512470,
-        "sha256": "a3c76f7fd9a37c06ad3738423bd8f933d7abc04031c0524c4b226aa171362f93",
+        "bytes": 1530956,
+        "sha256": "f4cf72aee469d4a2dbe0736056307d21cd8c2ff6b36249cb0c1be71445259b8a",
         "alpha": false
       }
     },
@@ -151,10 +151,10 @@
       "original": {
         "path": "/media/darrow/base-kit-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2919639,
-        "sha256": "1d1c0e304efc30993f4151ca82fccb90f60b5d739643675711d39b5a17ace98c",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2298773,
+        "sha256": "fee418e8d26a6f1a97046f30e9b909b6041fcddc13afdd6c74d781712b6da504",
         "alpha": false
       },
       "web": {
@@ -162,8 +162,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1346322,
-        "sha256": "e69fea4bb8c810bd0eee130bdb8f224692ac675e3937608ea72511c5add38add",
+        "bytes": 1138866,
+        "sha256": "794a8aa57180b84f4c930bd07f497946268ebf4f0c489dfaea27694c6f28534c",
         "alpha": false
       }
     },
@@ -174,10 +174,10 @@
       "original": {
         "path": "/media/darrow/base-kit-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2944864,
-        "sha256": "53e9a3803c4fdf23bccc952d8c2a09ccbb4fddf0c771b3b251e495015441a93b",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2223942,
+        "sha256": "d21d4d12d85ff895f93eedc46074dae0868af9af2fbb66e50447c7f5aa55282a",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1358460,
-        "sha256": "4241b06e49fde08d7f9d7332abf7a9e642b31148bb5b0021cc689ade983a7cd5",
+        "bytes": 1346108,
+        "sha256": "dd20f32f7ca6edc653ab61ae7c69e68ee29f56dfa6537924a6ee641890fcbbc2",
         "alpha": false
       }
     },
@@ -197,19 +197,19 @@
       "original": {
         "path": "/media/darrow/belt-guards-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3422942,
-        "sha256": "5254b93cf8011902d68b9da1b40c6a9b36d90b3bbe390a984adec32fbde4bf88",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2728752,
+        "sha256": "989b56890ad2b0a7e0cb29c591d687cf7f692c36f53d030ca284d954351d83fa",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/belt-guards-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1119052,
-        "sha256": "748c3826d337fa0dc51529298b45565aae75a519a74da88e40a9fc5d75d36a03",
+        "bytes": 1120230,
+        "sha256": "044e7edb87468f23adff115800c84d5c16eafc52ee079ee156d08675cd1ae9f1",
         "alpha": false
       }
     },
@@ -243,19 +243,19 @@
       "original": {
         "path": "/media/darrow/belt-guards-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3720212,
-        "sha256": "9d34c2fc504177e7e847c667c6cd6df046abb902a9b3055fd68911dd217c6932",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2810895,
+        "sha256": "0daf6e2e83b68e2dbc03b5b2199c2b95c093f03d3e86b540cb904fb32991763f",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/belt-guards-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1199552,
-        "sha256": "3baaabc28e1986ad77013252b9c789c63eced6af88839be03c376701c07f2651",
+        "bytes": 1163390,
+        "sha256": "fe08b567bef62bf3224cb61f911136dc49c33e943913c186c7ea6e125d941b2a",
         "alpha": false
       }
     },
@@ -266,19 +266,19 @@
       "original": {
         "path": "/media/darrow/belt-guards-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3071784,
-        "sha256": "7a15f5710ef4070b7b9a12c168908f3b25d9c54c5f7f70cc793b609ba2f91dfa",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2598467,
+        "sha256": "e6e467c849193d0952a8801293f033e391c0a1fe6bf65c28062b650b9dde8636",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/belt-guards-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1019824,
-        "sha256": "ba41bdfdecd6ecd1efd6feb7107d7c521ccbc3cac4e162215701990c5a5ee4f5",
+        "bytes": 959504,
+        "sha256": "f2dc8b89f809ac7b65bba6a21f978dcd4566041f9d920e19d710ccf060b0e040",
         "alpha": false
       }
     },
@@ -289,10 +289,10 @@
       "original": {
         "path": "/media/darrow/belt-guards-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3230600,
-        "sha256": "53d0bacc387d4a893f2b41ac08ca42ff4444ddc593fce2b638c8dd254e51688b",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2813426,
+        "sha256": "90bfd4ff54b27eb787b6678d0dea5baeebb6b9c370b179fc891c4326281f0ada",
         "alpha": false
       },
       "web": {
@@ -300,8 +300,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1467146,
-        "sha256": "57e860e3750f3356dc9da147e521035a9413b01c2c9ba28e5d2b1d56ecfa4379",
+        "bytes": 1428106,
+        "sha256": "c8e17dbe6e3bea54c26eb5e02df4dca973e2513ec68e6282285ca64e5fa71f58",
         "alpha": false
       }
     },
@@ -312,10 +312,10 @@
       "original": {
         "path": "/media/darrow/belt-guards-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3471933,
-        "sha256": "376162a40f67c329a1bf9b0f06ac7b08be6e295374c7d92da552c63834c610d5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2613589,
+        "sha256": "6142e6dd80ce645c78e7c2fe9d26f102a0275cc54207d6f54e25a77040d525c2",
         "alpha": false
       },
       "web": {
@@ -323,8 +323,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1547154,
-        "sha256": "8342eda6b7885d73c17a224c6294fcb9652c222df50b5587e85cbb84172a6f88",
+        "bytes": 1594664,
+        "sha256": "5fd2d4295483a40dcd632066a5602b2706890a89422d7c85f0ec48119eef15f8",
         "alpha": false
       }
     },
@@ -335,10 +335,10 @@
       "original": {
         "path": "/media/darrow/belt-guards-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2958805,
-        "sha256": "335b10e54aeaff384f03d8091b3e6a28e39180f0c8b6274e14823c96e0790218",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2415033,
+        "sha256": "24879d17ac55a7f02dbde5efe80c8c591fa681203ddce651508abdbb69baeca0",
         "alpha": false
       },
       "web": {
@@ -346,8 +346,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1351442,
-        "sha256": "a0025aac7c7591c3074a6069665ad56857ddace43c82c4dc828b3c398112c2e5",
+        "bytes": 1231628,
+        "sha256": "df1a4280c965726a16e3622e26688014b857d8185c7ba489ec71371b6824371e",
         "alpha": false
       }
     },
@@ -358,10 +358,10 @@
       "original": {
         "path": "/media/darrow/belt-guards-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2965459,
-        "sha256": "d72194ea7758fa59025bf3b67d411fd2a6a68db50570a1af8b8162f500fcb260",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2349386,
+        "sha256": "53174ceb0b58b113648716587bbce4c9dbedf5addfe84d06b4a059492a205b16",
         "alpha": false
       },
       "web": {
@@ -369,8 +369,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1360922,
-        "sha256": "069a3f95356ad85d9f0b5e2097cffc3cc769f5321c4457530147e26e534c47ca",
+        "bytes": 1159544,
+        "sha256": "8cb444abaedd6b95933c5e8c04d2e5e0dc0b42619ffa4d6215b0965eb1f8d816",
         "alpha": false
       }
     },
@@ -381,19 +381,19 @@
       "original": {
         "path": "/media/darrow/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3190262,
-        "sha256": "1d7fd7205ba0f3aad860638c3cb91bbdc1b162c7ddbfa6e86a5dd36c4f98e547",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2289132,
+        "sha256": "62ba355b8791ea5830404e0db207161b0e9e767422f4aa4c2eb8e0fd9252163d",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1102686,
-        "sha256": "4625ea6fa7bf261b0620840ac11e7c941d3e1d9e60946adb5aefc2e1450b968b",
+        "bytes": 956166,
+        "sha256": "814e149fb3e7d6700eeca95208a1e58e09ae1d1ec0d98b0b91ef3c552a81777b",
         "alpha": false
       }
     },
@@ -404,19 +404,19 @@
       "original": {
         "path": "/media/darrow/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3238567,
-        "sha256": "f706979c1622949b054f60ee79dd7516c218a0b8e4b0fc9231efdd213c3f4cc6",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2331978,
+        "sha256": "d96f0f83de4c675bb0c3af6b118be90736947cd9b615edcdb88751961d6a98ff",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1116518,
-        "sha256": "954e726f3019187d20a9c2f16afb6e625e0ac79e3aca1e3e3180e22319b73c92",
+        "bytes": 979980,
+        "sha256": "10dd329c143a335d9c09ed2d6dfc7af97815b1e692d671b24a8540d3ed3618fa",
         "alpha": false
       }
     },
@@ -427,19 +427,19 @@
       "original": {
         "path": "/media/darrow/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2728680,
-        "sha256": "3f9e6a30118d0fef4fe9542dd4ed3e7f08ef9feaf5f722c692c1b94208c25456",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3124463,
+        "sha256": "e9f7390e8e74464f57e444f55fb5a6612aacb267241f076962db035f4375c7c5",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 961236,
-        "sha256": "c72688ca24ed963bbc12ddaab00dc8ed9226afbea4af4ac869a2d19f472e0b45",
+        "bytes": 1830194,
+        "sha256": "0349598dff99af7840666d3f069b41b49d078aa170140c69ba2cb05b81c0c9b5",
         "alpha": false
       }
     },
@@ -450,10 +450,10 @@
       "original": {
         "path": "/media/darrow/body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3013765,
-        "sha256": "52dac13cce5f667881d7d065d1d52d209f9e465f32455c9db6538f78ad20d5bf",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2240524,
+        "sha256": "5853bed9bdc7ec77dccd1c101f931a9a38454493f5452e99f5a6f525c523eb71",
         "alpha": false
       },
       "web": {
@@ -461,8 +461,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1430374,
-        "sha256": "c04a87b21bb34c82dd8a2f35d9a8e61b02623c0f5f89af872c565e90f6c68b79",
+        "bytes": 1413976,
+        "sha256": "3640d6b60f93f2397cf6a6f50c292a5582860ab5b5acddfc829d2a3a388a441d",
         "alpha": false
       }
     },
@@ -473,10 +473,10 @@
       "original": {
         "path": "/media/darrow/body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3006579,
-        "sha256": "6620c8115120cccdd0f5e2f3c6780c8a006dde42e05c651b430a96a2cccbc42d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2282733,
+        "sha256": "c31089ade4383390cd70a5390b427068858b327ff1c898bea7f21b7d86940cb4",
         "alpha": false
       },
       "web": {
@@ -484,8 +484,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1407092,
-        "sha256": "d0ffa4be4c47716c1e0bea47e5d72edd237b97f2414c92152354cd925a6c48b3",
+        "bytes": 1442798,
+        "sha256": "c844f3caf5d52f1079362f478c4a910b8ea36c9a8323574021cb95d03cdbed1f",
         "alpha": false
       }
     },
@@ -496,10 +496,10 @@
       "original": {
         "path": "/media/darrow/body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2676737,
-        "sha256": "225ed3b44099c4c20c092c31dd7a0a81312bb54c98b09d52f61a69c465b2f658",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2090662,
+        "sha256": "899a06c8ba7c4b3355f03dacd6a7c56317cfcb5a2059178abb6a6e7450a2e59a",
         "alpha": false
       },
       "web": {
@@ -507,8 +507,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1273286,
-        "sha256": "a0abce999eaacbc41613209b8d829b9e2edc4cd7fe95f160ca2449cf96457af0",
+        "bytes": 1227230,
+        "sha256": "40787fa9b0eb5ed889252162b38db76384431f5b2d1294171065206f2ad48e95",
         "alpha": false
       }
     },
@@ -519,10 +519,10 @@
       "original": {
         "path": "/media/darrow/body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2639127,
-        "sha256": "c099e80402154d17cb1188f98d786f9f23512b968576fcbab78bd62e31c3ba25",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2066562,
+        "sha256": "2bbe5bcd1339ede024a353a7eb1c7122230b31ec121f763c9956457fdec0a1e9",
         "alpha": false
       },
       "web": {
@@ -530,8 +530,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1266190,
-        "sha256": "2cda5712bbb113a843024ad87a93204c5b694424cd616f695e55bd1e5355ac8a",
+        "bytes": 1209910,
+        "sha256": "08be85b88fd6d04e702b1751453d9dd691cb16821a26a15f89be9021fe6d4a50",
         "alpha": false
       }
     },
@@ -726,19 +726,19 @@
       "original": {
         "path": "/media/darrow/duo-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4624706,
-        "sha256": "bbec6a660634cc9017b75354f507d55a1685a216efabe5e8c66bea58bae56384",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3737461,
+        "sha256": "ebde5d29b848a10de683eecb0a9a9f12ebc9d6fbfa8790b5eb0c7e4a1e2403b1",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/duo-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1345708,
-        "sha256": "02ebf0c4e0891aa8017e7d298a147b02998353895a8f1463598cfdba663778e1",
+        "bytes": 1574622,
+        "sha256": "4036bfed06a6bd7db084e09c395a617248126d892fe499dc97ac414af1c3de47",
         "alpha": false
       }
     },
@@ -979,19 +979,19 @@
       "original": {
         "path": "/media/darrow/female-base-kit-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3240073,
-        "sha256": "681d15db2838c56bface996daaa405799671fa7e3e81a47db26fdee320141066",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2386155,
+        "sha256": "bd2fce9e0387e16146e49500e00703f21a2393724f45329f09a62643cef36f3f",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-base-kit-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1100138,
-        "sha256": "18172704392ec55b04bd75502ee972fab2974f2696764d2171ab4120e3508ab5",
+        "bytes": 990236,
+        "sha256": "d6182a63ab49a021ad443eab06adc8b648c6fa5e9799c8331ca9694f08e6abea",
         "alpha": false
       }
     },
@@ -1025,19 +1025,19 @@
       "original": {
         "path": "/media/darrow/female-base-kit-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4195244,
-        "sha256": "afdd0cfd2b166115eae73c6966ab19c3d753f804c7d66b8a2a030754970c19a6",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2495033,
+        "sha256": "7ee63fb31176456cfb89794ea6c1ce03b5e374b215ec805f85f734076e3378e0",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-base-kit-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1273556,
-        "sha256": "bcfe0d85e2c7657b82fcebced8e960f960e7e3222c938924e72aa196656a389f",
+        "bytes": 1050416,
+        "sha256": "976a5424cca4ff73e6f65e11564dd9bc0ce21961b8f3625c12178f1cd10677f9",
         "alpha": false
       }
     },
@@ -1048,19 +1048,19 @@
       "original": {
         "path": "/media/darrow/female-base-kit-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2594209,
-        "sha256": "a25a60527b7be047e667b905482c6e96d9e94d518596d7c2c133e00e8ab28d4d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2259399,
+        "sha256": "970ad5e0c852a30d973717bf9d6e081cb9250be1928b919adcad835644f9e7d2",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-base-kit-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 888920,
-        "sha256": "c0c3461474f5c8b179aab24b0935793cd6131fe7a934b134639837384fedd0a3",
+        "bytes": 877940,
+        "sha256": "269bdf2012d6ffce13eac7314b183e4b8d888298680b3ceab033a550cbc5de2c",
         "alpha": false
       }
     },
@@ -1071,10 +1071,10 @@
       "original": {
         "path": "/media/darrow/female-base-kit-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2952794,
-        "sha256": "0229887b2a0b059aef7387afc0dff3f659b5a67c09004eef801141b12806b41a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3455820,
+        "sha256": "73361cf340e5a7a47cad66b852dc98131363ce81ada89d5c502b8a820b02c80e",
         "alpha": false
       },
       "web": {
@@ -1082,8 +1082,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1386506,
-        "sha256": "a279bf258071a6fc68fb68a381b7097f2805f37212fa7eb6ecc27e99dc3cf357",
+        "bytes": 2775496,
+        "sha256": "352995fd4a500e7510d826a43e8d072ab9a24c9d71cc0b8bb322adcbe316746f",
         "alpha": false
       }
     },
@@ -1094,10 +1094,10 @@
       "original": {
         "path": "/media/darrow/female-base-kit-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3091177,
-        "sha256": "cc552534a2aab22a023bf1a53c462852c19b35e92b22a1bf839531bad406c2ec",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2357781,
+        "sha256": "751d9994628bc4891dc9fd209dee12dadc53cdc772bae741fc1c63847ce4ba19",
         "alpha": false
       },
       "web": {
@@ -1105,8 +1105,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1442338,
-        "sha256": "911dda5e857fc885e29e2fc82d7bb4aa8e53dbbcf3e878bdf548b45c2131f831",
+        "bytes": 1451174,
+        "sha256": "8c3004ba734d10f18f7129151d8d4f3fe86fdb0f02576b039b409f8fcfb8af1c",
         "alpha": false
       }
     },
@@ -1117,10 +1117,10 @@
       "original": {
         "path": "/media/darrow/female-base-kit-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2689703,
-        "sha256": "f37c1b100f872f73c667e255b5024bd4eca055431286ba9a90e110f3f9a9c049",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2274982,
+        "sha256": "3d92b874749be487946bfb2e8dfb75b7513b296ad37c654c0f3df4ecb7230eb5",
         "alpha": false
       },
       "web": {
@@ -1128,8 +1128,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1273098,
-        "sha256": "bfb79c8a17a70475b2f9a6b756142e9f94d391f91f958e8e0ffd8e56d411deaf",
+        "bytes": 1141912,
+        "sha256": "9a5befa746322d8b83d84b6bf9e6fd5f65b0113e64e4ccb52933de3291b33ed6",
         "alpha": false
       }
     },
@@ -1140,10 +1140,10 @@
       "original": {
         "path": "/media/darrow/female-base-kit-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4952471,
-        "sha256": "392e1d3666b37a8e4d76e04aacd0d14167b5acaa300d69982219d3cea702ec11",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2160303,
+        "sha256": "1907291427b0cee5be39b3cd730546414da04f7d7cd6a789a5497622a2b40f3c",
         "alpha": false
       },
       "web": {
@@ -1151,8 +1151,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 2019066,
-        "sha256": "eb6a594fad9af9ab350e6bf385c88953fb6b4bc8beb8b5a0b173b90a25612f76",
+        "bytes": 1260880,
+        "sha256": "8491feed36bc137c107295660a9c763fd986df88b374595ef92155ed5e0fccb8",
         "alpha": false
       }
     },
@@ -1163,19 +1163,19 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4402704,
-        "sha256": "8fdb6b23c9d3848571f72c3224850cf8d0640b34dc7fd0e66234f9bc9510c2f1",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2554554,
+        "sha256": "f09f9a006d6d6dd032876ecffd2cffa2d6d5c1c70ccda5dca51e8d7189e6ea7e",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-belt-guards-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1336416,
-        "sha256": "73c797cc77f1620b78bf8abc3648090b5645d2b22a322d35231aebf0da98d3ac",
+        "bytes": 1035578,
+        "sha256": "1b8bc8a2bd4cd234596d166abd7e8e0ec8d18d7bd8b8caf5c1d3a18b411c318a",
         "alpha": false
       }
     },
@@ -1209,19 +1209,19 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4653920,
-        "sha256": "70bf028d3c338f4e4110e02d7aca57138e9a2b88bceda7bd7230942425107f7d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2688066,
+        "sha256": "06ab91cbb1b490c7cd72447f269546040d89c306401218c15b4c4c36e980a603",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-belt-guards-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1384816,
-        "sha256": "d601d8735b016a968660f00c0d74c9922a2309e2626022911c438637ba7737dd",
+        "bytes": 1105432,
+        "sha256": "7d99ab2829058239f7a39300bf465dbb677e839c773e83655bbc35d45a97f533",
         "alpha": false
       }
     },
@@ -1232,19 +1232,19 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2762498,
-        "sha256": "1b94b93f67a41d93e7a1d55e9fe40b563761d7933cd43d3ecdf9941d64c1ca2d",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2484586,
+        "sha256": "548d9a287831cab86c14446eeda05f39a51c2a52bcaf71f96a05a1ed2a78abc4",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-belt-guards-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 941438,
-        "sha256": "d8d8381743b4d0ff0e9472d08813f7a3ac5b9622ce0c269534ef41edad172aa8",
+        "bytes": 950592,
+        "sha256": "d590737f4c4ae7d6a8e2f1571106655dde40ae135724bf00004563a6e0feeaca",
         "alpha": false
       }
     },
@@ -1255,10 +1255,10 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4519669,
-        "sha256": "1c63aa3f5c5a799d886f621c0dd436eadd5088ecd6ce2a115b95806e7926a225",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3605648,
+        "sha256": "ea56aaa94e6ca70e02338254837db3ade810039b7a25b5ba0f41daa4d03a6aa2",
         "alpha": false
       },
       "web": {
@@ -1266,8 +1266,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1926968,
-        "sha256": "85735ba30663b7ab638727d63d45464f2a8bb5f092ee55870299742cde97d776",
+        "bytes": 2850134,
+        "sha256": "503ee124e517e436d81b2de5fd42d6a18e4b511c4f1fc0be646c8874418b2c1a",
         "alpha": false
       }
     },
@@ -1278,10 +1278,10 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4134432,
-        "sha256": "1f01e0590d149be43a952d0dbdbf4aac85a84e189f58baae897f22a440571c7a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2491115,
+        "sha256": "1d4cacfff2532dfcd650de16f1c19de1028c525faa8964dd8d60d732ef09d64a",
         "alpha": false
       },
       "web": {
@@ -1289,8 +1289,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1758854,
-        "sha256": "3143bdecdad81f592c2b20c702ff197b63ec2e781622ecd3813b207ad2193aa5",
+        "bytes": 1525320,
+        "sha256": "a02858c5704d171704e182175a9249d44b483f8a3c37233357474251a3005e6d",
         "alpha": false
       }
     },
@@ -1301,10 +1301,10 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2869076,
-        "sha256": "6eb9bbd77b55d3a55c6fd8ff7a0d580a4b1a0c2e35230254d7d0837376d821a4",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2375503,
+        "sha256": "a00a27125800da0bf9e235e9848ba332a80475c07243fbdefc5b3252440af905",
         "alpha": false
       },
       "web": {
@@ -1312,8 +1312,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1341264,
-        "sha256": "1f3d25b095699298a8d87282b31f49973b417ecad8448fbeb722e1f92102ae22",
+        "bytes": 1211638,
+        "sha256": "f7eb6b77dcc91a95421049dcfc069e5160fd996880abaf57bda3074b7f86837e",
         "alpha": false
       }
     },
@@ -1324,10 +1324,10 @@
       "original": {
         "path": "/media/darrow/female-belt-guards-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2874415,
-        "sha256": "b9d7ca58148e0565e1cc2bf8ba00ea78aeea90a683f4fca4c885a389f90b5ddb",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2307966,
+        "sha256": "5a1b03bf898900e163e5f71454d59d6c56b3e5c6f1cc7e158b950660ba6d90bc",
         "alpha": false
       },
       "web": {
@@ -1335,8 +1335,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1342860,
-        "sha256": "8774d1dd7688700fa21e5f198b93c352feb5a224e1505e9fa5d75337203eb5ec",
+        "bytes": 1389512,
+        "sha256": "7579bb4da84e7c3e27a8b6dd45a36e6f344fe5c2587f898245c20646f6b5a3a3",
         "alpha": false
       }
     },
@@ -1347,19 +1347,19 @@
       "original": {
         "path": "/media/darrow/female-body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3055976,
-        "sha256": "780c971da4ec78f5082b5c0527f8006a91beaf93ef757fb7e1b23a989cb5a04e",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2248719,
+        "sha256": "bd13f586272e7dc96382c498e7bc4179e751abc77a157e4f8ed24799d4b726f0",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-body-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1067704,
-        "sha256": "c606e5ecd5179e6a834e9d0d530ed40666a06958d9b61e6af82ab52d4c4829c8",
+        "bytes": 925182,
+        "sha256": "e3aa1246b7e61fffe1bdea148fdb97b11c8cef1ba568b075a01c4194fba51b90",
         "alpha": false
       }
     },
@@ -1370,19 +1370,19 @@
       "original": {
         "path": "/media/darrow/female-body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3186670,
-        "sha256": "6139cc27f026c88892c254916781e75449b50839d33dc8fb8b6bfde10dda98d7",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2322994,
+        "sha256": "309a4b935f36fc0df836d9594b51c3de8cd0042ac52c5984e86493e54f4ccc1c",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-body-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1103452,
-        "sha256": "02829cbbffd53e6e486c0702633689dff145be2e12b6832a29c4ea9b3c0d3de1",
+        "bytes": 969574,
+        "sha256": "5e2d732af54aa77ead3a4046ec079a9f1a41dd3f6e5127392633d6620c0b6e90",
         "alpha": false
       }
     },
@@ -1393,19 +1393,19 @@
       "original": {
         "path": "/media/darrow/female-body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2521766,
-        "sha256": "9f93074ee89c80137c33eed5d2e6a20e65be45a0bf4d034e2890e8780a8edd66",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2106709,
+        "sha256": "f8c9b3fdf9f1b66406e51c6855464e3958345553effc6ea36d62ace347e3047b",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-body-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 882648,
-        "sha256": "566dc8edb52952df39cfd0320b5f05277afa141881fe8c9d5684e65c039075f4",
+        "bytes": 778138,
+        "sha256": "e00b6d51e378bfcf2203faab1c059fccb5902abe29ed55e14b38f28c24cbbecb",
         "alpha": false
       }
     },
@@ -1416,10 +1416,10 @@
       "original": {
         "path": "/media/darrow/female-body-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2830424,
-        "sha256": "e611496c7a5e94de4d0a57ba4a24d1c06bb2bac0e17aed66c2fb9a0f5f9c8627",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3178461,
+        "sha256": "f1ef34ece8c2955fbb77fd08134ef6830978a6ededf8231b619ae1e06bdf68f2",
         "alpha": false
       },
       "web": {
@@ -1427,8 +1427,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1349786,
-        "sha256": "7c419681c9ea64f01b41760b2372c3177ff5d447011490f8401bed43278033a4",
+        "bytes": 2600378,
+        "sha256": "ea846c35ca0f3411975f548c0c6c536b341204263033e0bca60a0578e6c435a5",
         "alpha": false
       }
     },
@@ -1439,10 +1439,10 @@
       "original": {
         "path": "/media/darrow/female-body-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2940477,
-        "sha256": "4b4c09e92aa60262163564b14d8be1af7ce66aa73826e1977a45f0a80e0ce0e8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2230281,
+        "sha256": "21f5bbd2dce9fe7c4f900d5515bfca3026a9bb674dc57c2eb84408dd2c2b8193",
         "alpha": false
       },
       "web": {
@@ -1450,8 +1450,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1385650,
-        "sha256": "8617ab7439518f9aebf3a16487d409cea3b74725ace338a79ea9aed04dfa85c7",
+        "bytes": 1399126,
+        "sha256": "b91bc1a92e97b9a45b3b7746a219b889caf47addaf1a99112f3fdb3a3acf7d88",
         "alpha": false
       }
     },
@@ -1462,10 +1462,10 @@
       "original": {
         "path": "/media/darrow/female-body-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2504843,
-        "sha256": "69af2994c02efdceb550545222642083ae852fa933f2693418821e9cceae55d1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2082913,
+        "sha256": "e2321dd8556916e4401ce2281690c25e2ab3bc781c0818627120d0b6e9cdacae",
         "alpha": false
       },
       "web": {
@@ -1473,8 +1473,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1200006,
-        "sha256": "dc935669a92213f51ca524e9907339e2d7bc1b89dd7bcc8d7765ebbd9479a164",
+        "bytes": 1224654,
+        "sha256": "bad9d1cdb7df37bdc26e1c1ad0f9dc4b04696464e4253349eaaff48068d2aa9d",
         "alpha": false
       }
     },
@@ -1485,10 +1485,10 @@
       "original": {
         "path": "/media/darrow/female-body-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2474135,
-        "sha256": "3369a014d48f7d959c04397714295bf504eff603a7f288e03d1bfae648c05fc4",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3032476,
+        "sha256": "ef2bd72fa5723f926e1148d928774c4eda925e1c4355587860fb775f51178b2c",
         "alpha": false
       },
       "web": {
@@ -1496,8 +1496,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1187788,
-        "sha256": "e2f16527c1f326950f5d7c5be841d8ae9466ac4ab8b385139b0d2f6b86f7d90e",
+        "bytes": 2522638,
+        "sha256": "d870582f77fda82a0d8944b0da8c66dadb0fc2dd036fc0160ed26851e4b99a56",
         "alpha": false
       }
     },
@@ -1807,19 +1807,19 @@
       "original": {
         "path": "/media/darrow/female-goggles-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3388840,
-        "sha256": "8398bfc05e56bab1778c2c8563d715c12f80f8fdf590fccf1646979773d1b33e",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2713337,
+        "sha256": "db20746360847105287e948c0ecba7e060e0ca54c64d9dfe1c7eba6c83593198",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-goggles-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1132208,
-        "sha256": "1b173c035e9d621a57ff606c2a87c4c40ceb66bba64b691f57f61cbfca618cc7",
+        "bytes": 1079276,
+        "sha256": "95858cd0ffda9c9ce4280ceeca6d87866aa44d35246daa16c4592db10e74fc00",
         "alpha": false
       }
     },
@@ -1853,19 +1853,19 @@
       "original": {
         "path": "/media/darrow/female-goggles-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4289334,
-        "sha256": "c04a572c4bfc4568627deea1f669b2f33aa17bcb0303076f89e864ab6b0434aa",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2973318,
+        "sha256": "ac00d69925ec21380ad2342e629043cc06c5ed18f909c86eca1ebd53cd0b0a75",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-goggles-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1291166,
-        "sha256": "1143332b45e080b396c4bc9161ecc20c6eb6fd7cf21b8914fe19b5ca8c5d3984",
+        "bytes": 1200096,
+        "sha256": "214375fb077f72f399e642ad77d410c5ab4dd81b7fa58fa5aa1991750f3424e8",
         "alpha": false
       }
     },
@@ -1899,19 +1899,19 @@
       "original": {
         "path": "/media/darrow/female-goggles-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2961938,
-        "sha256": "b9d1acb917c25237b1f8051c94da088c412285ddcfcbde0a0d6c018c8a6013ce",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2905770,
+        "sha256": "61da6de89c5e570df61d75cd385263406313e18bd7adb9f0db0ed4ad19b23fc7",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-goggles-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1001592,
-        "sha256": "65c1cd59ff655e0c19d837089eec28b8dd25e3ad7e13491b379f0a8a88e0beaa",
+        "bytes": 1093462,
+        "sha256": "fa51b61c34cf86d283a92b5a68f4007f460faca36b2b06427283f82ddc24651b",
         "alpha": false
       }
     },
@@ -1922,10 +1922,10 @@
       "original": {
         "path": "/media/darrow/female-goggles-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3127072,
-        "sha256": "cec8f0fda5bbddab73499f61c6fbd4b8ab623385f5bc3fc13b2dcc38ef75cefb",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3180761,
+        "sha256": "d133a9db2da3300c65122ac03552ce33fcc7b7296903db702b88ff3e7f98458c",
         "alpha": false
       },
       "web": {
@@ -1933,8 +1933,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1443236,
-        "sha256": "9c5621a10e8e14288dc90eecb04bcae25ff9f8d69b2dd11e776405e9e096d6a8",
+        "bytes": 1821872,
+        "sha256": "397a32edc5b191e3ef8f002782c9ee5d78e6c908bc633fa747c3764adb3f825e",
         "alpha": false
       }
     },
@@ -1945,10 +1945,10 @@
       "original": {
         "path": "/media/darrow/female-goggles-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4371678,
-        "sha256": "c201e44b89dbcc7c5e48618affba9323de78347ef65180e6e451a28774f83232",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2894687,
+        "sha256": "65808b125cdd3c0d588d3a1d08acd7d85f226999d8a5dc860d196d44873ec6bd",
         "alpha": false
       },
       "web": {
@@ -1956,8 +1956,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1828450,
-        "sha256": "b54b0f45a7ab566ad7d34349ede45f5bf3ff9fd69a39caed6a3ee013916b9095",
+        "bytes": 1546706,
+        "sha256": "daf01f4cefc53805a46024b8c16edc0252c2f28d1880dd5c5509f5988ba0d57a",
         "alpha": false
       }
     },
@@ -1968,10 +1968,10 @@
       "original": {
         "path": "/media/darrow/female-goggles-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2988889,
-        "sha256": "6bdf1b77c348c3738eb27647cf267fc76cf022006a60bc79002e705ab1ed8db6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2668614,
+        "sha256": "b7d6130ed1ff8172b4f800f33cec19f9e3a7d6c12fea4fe0f813dab439229a80",
         "alpha": false
       },
       "web": {
@@ -1979,8 +1979,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1381212,
-        "sha256": "798758de7cc7e0557210f32db645e7d3b645b0b06a635f5d2b236358ccf1d356",
+        "bytes": 1245220,
+        "sha256": "965b27c64b2862d9113afc6bc5a20cec39dc1674f5b19a9fe09f1f581cd3f23f",
         "alpha": false
       }
     },
@@ -1991,10 +1991,10 @@
       "original": {
         "path": "/media/darrow/female-goggles-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3044063,
-        "sha256": "90fa5013acb799ce3d4518e0a27817ca4620973c29a9206f3d5e94ca80999be0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2691660,
+        "sha256": "c20ba992c070fd4da97603bc02c1558880d736f252481ed8d0da2e7d55a14f12",
         "alpha": false
       },
       "web": {
@@ -2002,8 +2002,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1404358,
-        "sha256": "ff0758b2d2f2d9b03a267b28bf374291331ea09b94609c5b5d4f22d97a905086",
+        "bytes": 1531296,
+        "sha256": "50c0ed9d0e34ef8446a042242504dc6abf0798b2dd2aa9103343426167e173ab",
         "alpha": false
       }
     },
@@ -2014,19 +2014,19 @@
       "original": {
         "path": "/media/darrow/female-parka-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3359845,
-        "sha256": "9b32a4b5aa8123e26b8633ce28b421d520fb47b6b6e7d099738a9d4376f466a6",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2715905,
+        "sha256": "24060ad093fda88f7e22373f0d82cebbe043b816d1192e0988b960bb99c6e9d5",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-parka-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1125402,
-        "sha256": "af983faa04d0d8930da0b996d18b5c9492f99e4286fa7ba333b80c07ee86453a",
+        "bytes": 1129518,
+        "sha256": "1190caaed9e81c9603b59be069e45d587ed637a9c3a4b030951d79e294069d2f",
         "alpha": false
       }
     },
@@ -2060,19 +2060,19 @@
       "original": {
         "path": "/media/darrow/female-parka-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3805555,
-        "sha256": "d0b00a7c4f6a99399d0933aea7bb49b18ff051bdf0ecc4da5fa92e003c1a1288",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2876526,
+        "sha256": "a40ab73b492db5d6bb6d964ecf48f3671f5e7718a97b9770bf3a021259987814",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-parka-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1236370,
-        "sha256": "e69aaa490faf060511a3b4a7fc6c07dcd01e971a749efc43bdef4033db534828",
+        "bytes": 1179044,
+        "sha256": "99c011a4a83e76f171d807041889f578df53d1ef18e1d2447fcadf09a6752753",
         "alpha": false
       }
     },
@@ -2083,19 +2083,19 @@
       "original": {
         "path": "/media/darrow/female-parka-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4870917,
-        "sha256": "faac0c93fe9227efa71a627b4409bd2bf09fd5de1fffb882ca0aee21883d0013",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2717930,
+        "sha256": "8bf5fb6c10bfd6020a5f8bd1d3202200ec1e4a42ee366e5ee0700985a657f2d2",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/female-parka-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1422724,
-        "sha256": "e198a74ed512193cf38573e07b22e1d60adea12e42bdb1029c9d39cbc9eb83e8",
+        "bytes": 1038836,
+        "sha256": "a2daf710440deda1167506045dd510c2d150a5eecdfd98ec3f05b497d5747544",
         "alpha": false
       }
     },
@@ -2106,10 +2106,10 @@
       "original": {
         "path": "/media/darrow/female-parka-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2955016,
-        "sha256": "957abc8a3e39ab3f6c5ae4c8e806c88fd6a936cc9acf33b265c5879368764873",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3068453,
+        "sha256": "dee91e3194d82ac0efd5619a317c95d8fed2e416624a2e10cd985e1dedfa86e5",
         "alpha": false
       },
       "web": {
@@ -2117,8 +2117,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1356404,
-        "sha256": "d171c1e6e4cda6d385b9bf1f9a23db548796e70143a6439f1f6eae44655c0ba5",
+        "bytes": 1756558,
+        "sha256": "d636059d2caca88d6dcf2ba3506db8b3c3bc6e68279b21260daeb16cb9083975",
         "alpha": false
       }
     },
@@ -2129,10 +2129,10 @@
       "original": {
         "path": "/media/darrow/female-parka-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3383138,
-        "sha256": "8d258c4eca1193885186727d1fb7a0d831afeb6847b2b210acf930643d32e090",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2768535,
+        "sha256": "276d1db0a4120a95af3d595ecef3bf0f75d1fe6704a79e6b5ec293bcf4ce0450",
         "alpha": false
       },
       "web": {
@@ -2140,8 +2140,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1528722,
-        "sha256": "df6ef7b1f47f5591c800e571868ce426e363b440c682f44b2a71b26efa0f274d",
+        "bytes": 1700000,
+        "sha256": "159422b37ea83fba3884acef08e51a6a09c8ab124a7a7b7303c9f17914a6628c",
         "alpha": false
       }
     },
@@ -2152,10 +2152,10 @@
       "original": {
         "path": "/media/darrow/female-parka-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2839879,
-        "sha256": "53ef4639607c88807fe7f293fc4c683d8add402a72cd427a1ad402fc74d5f470",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2421344,
+        "sha256": "e3c94d039f72fe8f732d2a95cb48b23047b8017e310db649e358a0d9612b5fec",
         "alpha": false
       },
       "web": {
@@ -2163,8 +2163,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1303326,
-        "sha256": "29156ee297c3f1a2eb578720376cb4d55d0050f770368b35fdf77663658c54f8",
+        "bytes": 1155136,
+        "sha256": "e71a71c07ebe3a7a11eab44f098c82ccc4c297f586985dd506759591166e953c",
         "alpha": false
       }
     },
@@ -2175,10 +2175,10 @@
       "original": {
         "path": "/media/darrow/female-parka-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2947190,
-        "sha256": "52a791d915d74befbcd38b6c9279324c81f9cef65cfb4f2725839f2943539dfe",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2468384,
+        "sha256": "7dca73172286b08c4324952cbed03b76a1df95380d034476106217fe39ebe12c",
         "alpha": false
       },
       "web": {
@@ -2186,8 +2186,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1360020,
-        "sha256": "75f0e518972d0e2d947f037ecb86cadb44a7feeefb856be9f09d9af514436e3d",
+        "bytes": 1285272,
+        "sha256": "d3b3a622edf911a94cb3523eb017b3b25380a969dc225e790ac092cea97a5399",
         "alpha": false
       }
     },
@@ -2198,19 +2198,19 @@
       "original": {
         "path": "/media/darrow/goggles-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3760729,
-        "sha256": "dd33f5bba139032b69b23d008aa56c6551d488adda6dd377bdd32e8b11a5ff98",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3227173,
+        "sha256": "0b15ad02cc2684099947c8ba1fcc04a681d71d343d4c4ee8559b7c9ab1a8a9b1",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/goggles-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1215416,
-        "sha256": "249a00453c50c24f34d051b9e89118681fe464ec4d1db5b718d73d5083d73811",
+        "bytes": 1456250,
+        "sha256": "0e1885a2414b1c6a50ae1449d3d099c2736288b0fd5e0713a97b0fe78f93eeb5",
         "alpha": false
       }
     },
@@ -2244,19 +2244,19 @@
       "original": {
         "path": "/media/darrow/goggles-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4139790,
-        "sha256": "1993c003d8e63f841184f4cca9dd682cd7d9f82571683fdc410acb380e8ec391",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3057277,
+        "sha256": "82ffa5f26c2b925ba92d0fa3f1670bfad0af471ae9bd9c8e50d318dd9d13e44f",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/goggles-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1315882,
-        "sha256": "0639dfaa046dd43962285626a21234e95f05d5fb949617ed260e6dbe15da04b7",
+        "bytes": 1257832,
+        "sha256": "2e870997dc2d5d89745831b5a20e04ecd5014991558a319f805d5907eac775e6",
         "alpha": false
       }
     },
@@ -2290,19 +2290,19 @@
       "original": {
         "path": "/media/darrow/goggles-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3178753,
-        "sha256": "e7b4660902530ca46600a899c2a471c10870180899b03f9f4cd5bbc87f1b6a44",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3102594,
+        "sha256": "bc3634c0d2e1205162641bd385275de28498a9f88e4642803966cffb384a3227",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/goggles-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1052078,
-        "sha256": "46c7edcb48bd40fa92510a8075430840f9fb2053310428290832448585b6bc0b",
+        "bytes": 1084062,
+        "sha256": "54ba0106ae1725193c114320f8be85617bed42c63e581c871ef610be4beee507",
         "alpha": false
       }
     },
@@ -2313,10 +2313,10 @@
       "original": {
         "path": "/media/darrow/goggles-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3454775,
-        "sha256": "f308fda046e003c7d43ae756fa4972fbd3e81236af4339d73c730d41dcb6c22d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3652642,
+        "sha256": "2fef8fdf1b686c8419a3c06b3583cbc1d3a3589b9f3651f9e47cad97affe7491",
         "alpha": false
       },
       "web": {
@@ -2324,8 +2324,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1549542,
-        "sha256": "306312728f26cdaf444a6de598f2b6af2dde0f6575fa1c97fdaf752162e9bd1f",
+        "bytes": 1871756,
+        "sha256": "a0713a05dbba89c1c020fde977d581af83d4a94e1174a1955cb3acbcaffe079d",
         "alpha": false
       }
     },
@@ -2336,10 +2336,10 @@
       "original": {
         "path": "/media/darrow/goggles-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3719892,
-        "sha256": "30012c0ccc847f59fcf267e5d1153553b607deeeb1e0a250df6074e10fd7a50d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2951837,
+        "sha256": "77ce6514ed0911f1818398871891c1d39cd29bce8c83e673f5190704af727d15",
         "alpha": false
       },
       "web": {
@@ -2347,8 +2347,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1649126,
-        "sha256": "bca72a4b05f03e2e4dc357a819e3ad9f026335a6c2e5b36fd854a466dbeb7ea0",
+        "bytes": 1583910,
+        "sha256": "876bb6674ceebb0c8d5e602cdd9c0fd312801dcbd146935f13f8049bedd623f2",
         "alpha": false
       }
     },
@@ -2359,10 +2359,10 @@
       "original": {
         "path": "/media/darrow/goggles-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3138156,
-        "sha256": "24fc3f2413855491481b4dff7dd64bb426898e04fdfd7dac93a6ff9ed2068df9",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3373178,
+        "sha256": "fc66a53c0338c3899084085c4194225b5e15e999e0df2b5afa38f257e75dad57",
         "alpha": false
       },
       "web": {
@@ -2370,8 +2370,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1424302,
-        "sha256": "3c0f1795b40fb290164793ccc0badcb432f1cbce2c7c0d668e63f4f3cd2ba7e4",
+        "bytes": 1527068,
+        "sha256": "db31a4d57e942be6fd8c9adc8b969ecf80af86c39351af77b94bc7b6ed788faa",
         "alpha": false
       }
     },
@@ -2382,10 +2382,10 @@
       "original": {
         "path": "/media/darrow/goggles-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3056607,
-        "sha256": "ab8d08b351f2611bf75c6f94e52073ffc04f61b984d1ec88e27f73cd881c5267",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2796432,
+        "sha256": "bb73ec17651f74071fab3283f5d79d388dda6067678e0f0c4f5303d07f433af3",
         "alpha": false
       },
       "web": {
@@ -2393,8 +2393,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1399218,
-        "sha256": "475bc308f46add1acc489fd691768d84b8a214320af74a02c31d5aedfb593149",
+        "bytes": 1421290,
+        "sha256": "233e1f329a6ac53e5f0e4a751dfecd93ab35bc5faba57963c578a16a66fd5d61",
         "alpha": false
       }
     },
@@ -2428,19 +2428,19 @@
       "original": {
         "path": "/media/darrow/parka-back-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3769326,
-        "sha256": "8bbfc761d4007ec4ccf24f29898bd16c99bc6213ebcfe34bf3d7ec5297e5708c",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3049378,
+        "sha256": "b507fb6088422461b4ce1827317c8e81096d4c4a65142e62433f096f013192f4",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/parka-back-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1221374,
-        "sha256": "357a48b0b27cbac0bdb9ba6471b493333868db04d9892bfb2eaff5e48f1ea2e8",
+        "bytes": 1224302,
+        "sha256": "a4be50693a770af5df4028636ee2f681d5d52c3eafb00e7a9dbd6fdaaf050fad",
         "alpha": false
       }
     },
@@ -2474,19 +2474,19 @@
       "original": {
         "path": "/media/darrow/parka-front-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4050896,
-        "sha256": "9b80daee1987ee65e6d413497fda29d4c96175abb8d7070be369fa9c53f6def8",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3115363,
+        "sha256": "557c1db1a516b8a7a6767a867415cd1dc3b6b2ca46a89d397de4451763468d8b",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/parka-front-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1296356,
-        "sha256": "2c4490d512ccdd0e1f7eb195931b252cc39353e04ce12d0a6ecb7765b6f12375",
+        "bytes": 1305118,
+        "sha256": "e0adfb5e47bd4ce61e218d5629f131417cbe03fb447471a99ff060de03f1aa6e",
         "alpha": false
       }
     },
@@ -2497,19 +2497,19 @@
       "original": {
         "path": "/media/darrow/parka-right-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 3242860,
-        "sha256": "44f74c25997d9bfb09b1248972d37fbbd5c2b7a7da604f492b4d760dcea8c702",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 2792389,
+        "sha256": "25783104c1f55563add4587f6fe8b338f69ac6813aaa0867ffe91fc135e91bd9",
         "alpha": false
       },
       "web": {
         "path": "/characters/darrow/parka-right-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1064630,
-        "sha256": "26c00c490d948c51b2dad9f1044f8b1e4749e036ae5f9be30b62f32f4ee455d7",
+        "bytes": 1024992,
+        "sha256": "9ae79ee2540376c8d8a26b2c2a7327c1fdb5ed7e40f649e7a6d67474acfcad40",
         "alpha": false
       }
     },
@@ -2520,10 +2520,10 @@
       "original": {
         "path": "/media/darrow/parka-tpose-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3496803,
-        "sha256": "18dd9e7897829032f07c916821ad00c26d2d7f989316e56f7b8f8a95ef1afcea",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3035577,
+        "sha256": "dc32e59060ace6d2e257d197cbe315f1e52aadbeac8c68df3bc8320aad7948d9",
         "alpha": false
       },
       "web": {
@@ -2531,8 +2531,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1563838,
-        "sha256": "8e3b3b820d920fe10f3788523fa87e410b2504b27a90e65489a622095fc4895f",
+        "bytes": 1552876,
+        "sha256": "e96279b59f7f016d3cd247e4d09dfdc0af5c1e2b61c6beb51d4517d27b6a965c",
         "alpha": false
       }
     },
@@ -2543,10 +2543,10 @@
       "original": {
         "path": "/media/darrow/parka-tpose-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3752521,
-        "sha256": "db09a2437dda271efba1f83225ef482650438b30ba8aa16e3d4b6bf331905ef0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2810724,
+        "sha256": "d3927771d0206b7be5eaf0006ef43f29a6a0152a248ef536b9989b2d786d0e11",
         "alpha": false
       },
       "web": {
@@ -2554,8 +2554,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1661706,
-        "sha256": "012c667c5ce78b358afcb211f99e87e106970be74597157c2a8974aad89b91d9",
+        "bytes": 1725282,
+        "sha256": "19f6ffc5a02e85563e7e93fb18cfeca5ba60594237172770e61083dd178c2cc0",
         "alpha": false
       }
     },
@@ -2566,10 +2566,10 @@
       "original": {
         "path": "/media/darrow/parka-tpose-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3094667,
-        "sha256": "410a1901c655312090652af000df2761c7b9b5e64724b811e65e626d657a85e2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2624386,
+        "sha256": "f0647e9ccc4e2988724edabfaf7bec1e6150a9223262900450da72adb56c9a1b",
         "alpha": false
       },
       "web": {
@@ -2577,8 +2577,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1406022,
-        "sha256": "8f68fa08fd7594f6f220cead338b90abe6ba483ccaacf51970bb2bba679521cf",
+        "bytes": 1395962,
+        "sha256": "09e34f734f1b1013c3e0437369c63b400cebe403eced62f6c6994795a1d86633",
         "alpha": false
       }
     },
@@ -2589,10 +2589,10 @@
       "original": {
         "path": "/media/darrow/parka-tpose-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3055568,
-        "sha256": "a6600aa9fea67c0290a47500c8281f03d2d3eea5a27fc84056b67ee0531cec2b",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2520860,
+        "sha256": "efa8f1bdf7fa5fe71df552a6357d51b10d2f21fbec75c8fec91053f991054869",
         "alpha": false
       },
       "web": {
@@ -2600,8 +2600,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1389554,
-        "sha256": "6ee553b632b9d4f79940b669046d2df23ce45c1b80a9a5213328e56b25ba03dc",
+        "bytes": 1293842,
+        "sha256": "acb3eabb62a367b91de6c514f12f0e92eec7225a5f9a69bd4c395e65a55021e8",
         "alpha": false
       }
     }

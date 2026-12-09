@@ -13,10 +13,10 @@
       "original": {
         "path": "/media/rook/arm-cannons-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3267644,
-        "sha256": "54a5996a08174ac87144828d66e6b1de649c8841aa0e746099d423f5549f5e13",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3943579,
+        "sha256": "bc0f6342c97f0020e395043b4b894f14d8988ffb2ef27156254694260dadb73b",
         "alpha": false
       },
       "web": {
@@ -24,8 +24,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1357924,
-        "sha256": "b983310b98aa15f25ea64906a5848ed348e34de67471891d98b213f95ec5b7da",
+        "bytes": 2600922,
+        "sha256": "75eeb87c09d673ece672561c2ee3dff0f570e9873aae3dd1dbacf734d9179502",
         "alpha": false
       }
     },
@@ -82,10 +82,10 @@
       "original": {
         "path": "/media/rook/arm-cannons-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 3264318,
-        "sha256": "80f274aff1110fbca964d79b924ca4a22f9e039211c84e9085854ff9f43301f0",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3751724,
+        "sha256": "c847a53407079883676120837445e16036e2df030976f926d89859f8b3686fd9",
         "alpha": false
       },
       "web": {
@@ -93,8 +93,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1375876,
-        "sha256": "e556f0b4c476b132ca75d256487fe1240f13b83e3b2cdd9ac7e4379b6e726556",
+        "bytes": 2404366,
+        "sha256": "90641468ecff5370bc41046a9093451eb5fc2123520b4e2fe14c46a32ebd3efe",
         "alpha": false
       }
     },
@@ -105,10 +105,10 @@
       "original": {
         "path": "/media/rook/arm-cannons-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1528433,
-        "sha256": "c8df846bd2e04f84a42e0389d1517aa90aa0111687e10efceaa0910116b0d5ab",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2878649,
+        "sha256": "48df86721d83ce8afba9f3dfab48b7ae7c6c57c226e02fc3d3cec6e98a847973",
         "alpha": false
       },
       "web": {
@@ -116,8 +116,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 607788,
-        "sha256": "e76d451ed4bb607ab46d67eca88746e7b1fb7d5032a5ba703735e75886b5fc2c",
+        "bytes": 1546266,
+        "sha256": "76412ee5a686643e37a9d558524f727ab6c2ad4ad948c6954c42fdd4fb0c45ba",
         "alpha": false
       }
     },
@@ -128,10 +128,10 @@
       "original": {
         "path": "/media/rook/arm-cannons-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1584100,
-        "sha256": "88595c00cf5e726df38d6d96f2e6a4e22eb50878647ef301ea3cb5dd581740fc",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2773305,
+        "sha256": "c42fd54d58dd6bd03a78244dc3d416d50bcfb3f8989cba290ccc7546fbef0fcf",
         "alpha": false
       },
       "web": {
@@ -139,8 +139,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 630370,
-        "sha256": "8a57df0866271ac13d2a5791c80abb1fe17e903bce9781f72bb2bf5211b0e3a6",
+        "bytes": 1411374,
+        "sha256": "c8ea1978882ae2557b034a4dc03525fac4613858a4bb88d82905141d491f2e78",
         "alpha": false
       }
     },
@@ -151,19 +151,19 @@
       "original": {
         "path": "/media/rook/armor-details-3q-left-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 4997040,
-        "sha256": "74591918bae46f3d9842c178f15cea43c19f66c9183f2e81a94c072bcd0a5de8",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 4515231,
+        "sha256": "fd0c358d80920204d8852bc11d7d9a69dafde0cdf20a658cab138e742d139390",
         "alpha": false
       },
       "web": {
         "path": "/characters/rook/armor-details-3q-left-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 1523400,
-        "sha256": "7165483a4516875a580475a54482b610b91105abd3222a47eb21668f24679b0c",
+        "bytes": 2133110,
+        "sha256": "bd7d8cc682635a71998d2a0be51bef35c02f7dc7c44d63766ed74a59982f783b",
         "alpha": false
       }
     },
@@ -174,10 +174,10 @@
       "original": {
         "path": "/media/rook/armor-details-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4334335,
-        "sha256": "13acc1190d300923e47dcb1aa823ef32db9e472d20f4cdc413846b534c3ef1b6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4888314,
+        "sha256": "74ee906dac4f42b6a3657314f94d141bafb3bd034ac8ea61581ef7a68c066b77",
         "alpha": false
       },
       "web": {
@@ -185,8 +185,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1815344,
-        "sha256": "f5937bc6794b1c78472a4a5db5b092286f1a5c63a5ee9fa4aa49563e2c34caa9",
+        "bytes": 2782254,
+        "sha256": "98b63a250ebb04f6e616f116033978604e4ef7112011c9a25dcc97ff2e61edcf",
         "alpha": false
       }
     },
@@ -220,10 +220,10 @@
       "original": {
         "path": "/media/rook/armor-details-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4336559,
-        "sha256": "611fde6742c19d69da250a9bea9a3f47a0687dc4d32124de12289410c3c79f2d",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4322657,
+        "sha256": "25041d41f1bf57027a1ce29eaef0f2347776f7fdf7750f11d116729c0ac82bbe",
         "alpha": false
       },
       "web": {
@@ -231,8 +231,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1810136,
-        "sha256": "d7f562ac865a1e1358e16e3ae89bf16a5c1680b8a47d06731eb718a9aee03feb",
+        "bytes": 2651640,
+        "sha256": "8edfe116b56d6a6a792a4cab32ca614bff6861e32bbe3c92b7bd676cacee8094",
         "alpha": false
       }
     },
@@ -243,10 +243,10 @@
       "original": {
         "path": "/media/rook/armor-details-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2208886,
-        "sha256": "809bef8328fee8e900bde74ddce81247b36d3ae14f0721a08c892acc274cd097",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3339593,
+        "sha256": "c32c857796a01fbc3541f7f0de8d849fc6ced977ea1c72c7bffdf9875114e4f8",
         "alpha": false
       },
       "web": {
@@ -254,8 +254,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 897310,
-        "sha256": "aa91eadf1d38694abee3cec330e9af7720670e9b2a6610ed24991641137a9a05",
+        "bytes": 1939242,
+        "sha256": "c4e775d5f96698ffd462fb8c2937207508a7cbecd412b4d16b599fea9d6e7320",
         "alpha": false
       }
     },
@@ -266,10 +266,10 @@
       "original": {
         "path": "/media/rook/armor-details-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2199874,
-        "sha256": "5864754280409fbc8b2d2257462ca89e58c31691347202c8fc943cd8d40e06f1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3326511,
+        "sha256": "8e0f42791c777399cd0c542085d3013d62d34cf98f0a01ab8cccc93e3a5f0a7d",
         "alpha": false
       },
       "web": {
@@ -277,8 +277,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 899360,
-        "sha256": "eab846ed9d21843efa58a93235e1ec8483bc86cc8ca99405e04439076cede11e",
+        "bytes": 1706518,
+        "sha256": "33fc35729d0496b8c167c9fe30f4f303b152f147a6dff80662f8469910f05f7a",
         "alpha": false
       }
     },
@@ -289,19 +289,19 @@
       "original": {
         "path": "/media/rook/body-3q-left-latest.png",
         "mime_type": "image/png",
-        "width": 2352,
-        "height": 3520,
-        "bytes": 2543641,
-        "sha256": "5ed1e7115f8d4b87954de04841bf4b24397049385e81b8b595ba09eec94ddbce",
+        "width": 1664,
+        "height": 2496,
+        "bytes": 3055432,
+        "sha256": "d4e5a246c1a4f378363645bbf0e21a3b547b5797a677dbb6da16241248e57d88",
         "alpha": false
       },
       "web": {
         "path": "/characters/rook/body-3q-left-latest.webp",
         "mime_type": "image/webp",
-        "width": 1368,
+        "width": 1365,
         "height": 2048,
-        "bytes": 773880,
-        "sha256": "37d8d3edbf8e84931a847331b6e5a7080a7737fb0b1037702ce749b7e1b35661",
+        "bytes": 1379884,
+        "sha256": "533e528026d30b152432950b670ed4a3d72613cbdf16bc09839531dc786cfc3a",
         "alpha": false
       }
     },
@@ -312,10 +312,10 @@
       "original": {
         "path": "/media/rook/body-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1808520,
-        "sha256": "359472a64248b6699677040564c2bc246a5d4f2bad44e5819ee465a7ce1e78b2",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2754933,
+        "sha256": "93aa2bff1480e7673079b5e4a74da3e8e702a4b97644a8a3e5120c62e0bdb693",
         "alpha": false
       },
       "web": {
@@ -323,8 +323,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 752184,
-        "sha256": "f5562800cf83590c62d25171d2223f36c761c52f15719b6776d21da6bc7fe5ce",
+        "bytes": 1798458,
+        "sha256": "7cb8dab5eb2c30c5d6165eb35e61ed7919bedc14c4078ed8537aafd556e4194a",
         "alpha": false
       }
     },
@@ -335,10 +335,10 @@
       "original": {
         "path": "/media/rook/body-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1879002,
-        "sha256": "42570641e4faca2405161b51088fe2a14d92e0d16d720018f472b39d1d1f42f5",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2781244,
+        "sha256": "a2a0fd27d9921d94756ce61c89a00b1482c575979b0a1da74a15ea1f16debd36",
         "alpha": false
       },
       "web": {
@@ -346,8 +346,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 789100,
-        "sha256": "1d7f1a78e82873e907c1e62cd4fce647ff451b48a8f574a9ca48dcddedb7e3b9",
+        "bytes": 1808502,
+        "sha256": "acd9c13da4eb3640a82a299b007cc99c393a637e13626369222bc9b4064c87cd",
         "alpha": false
       }
     },
@@ -358,10 +358,10 @@
       "original": {
         "path": "/media/rook/body-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1031126,
-        "sha256": "8fac833eeba27282561125a3edb5905da44abf65ddef3e047e3ec152b1fdcf2e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2341809,
+        "sha256": "c4c75771a37adabed80e45722b5a1ca827c2074a1aa80d4e51a7aa21b1e095a5",
         "alpha": false
       },
       "web": {
@@ -369,8 +369,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 411578,
-        "sha256": "8e0404d4fcaa2101ac10ae8e00897955e661add97ea3536c28d3286ae67b6327",
+        "bytes": 1458150,
+        "sha256": "296db82de4da3d1106643e7d597b010f5240d7af07568ac6b4783c21ec14787d",
         "alpha": false
       }
     },
@@ -381,10 +381,10 @@
       "original": {
         "path": "/media/rook/body-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1014466,
-        "sha256": "c9f9b6126426bec65e572bc74191dca711e810410be4ccbfcd819652ccb7cdff",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2375121,
+        "sha256": "35acde9965c03f360eef5b51826352691734b3c8bec24da0630775494ee5bb57",
         "alpha": false
       },
       "web": {
@@ -392,8 +392,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 407460,
-        "sha256": "e3c08411b8a861fd0109887f6154d09f747be27a56ebb55f4fd829e637eb8b68",
+        "bytes": 1483012,
+        "sha256": "17f14bf0296662b417f9a124021e4f52c4ca7dfbf3464615432367339a552d06",
         "alpha": false
       }
     },
@@ -542,10 +542,10 @@
       "original": {
         "path": "/media/rook/helmet-sensors-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4231848,
-        "sha256": "9c5b6adc9dac78111752817669fe9e9935a4a623a46a495d8c57952ad61494c1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4783928,
+        "sha256": "25c74b3ae2d0dd7b695260c8c2a272925919b4494813a798cfd3dc6e1b58a3dd",
         "alpha": false
       },
       "web": {
@@ -553,8 +553,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1763694,
-        "sha256": "c575dc225ccd4a77466102c82ece3e2a91f11ba5b9d66aace46231936bd9e991",
+        "bytes": 2775962,
+        "sha256": "9eb10b11b990a820fc5862f01233840efd0aefaf91e1ee7947d08322455718f5",
         "alpha": false
       }
     },
@@ -611,10 +611,10 @@
       "original": {
         "path": "/media/rook/helmet-sensors-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4256416,
-        "sha256": "b4d22be1fe891d635d023c3caf7933aeb51f5b0c9c02fbe7ef98fe3a2ef11f07",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4524381,
+        "sha256": "ba81492197c6792fabbcee2bb60d27204e66e2393712d03e03e9fca6f3b2c025",
         "alpha": false
       },
       "web": {
@@ -622,8 +622,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1795712,
-        "sha256": "83b0e3a18fdb28157571f6258b262036998189fe309bb06c0b9f773a198983e0",
+        "bytes": 2868426,
+        "sha256": "3ce5dbff0157e53ab2218b1a75d6edb6bbf10737e8476a0a31e16364db610756",
         "alpha": false
       }
     },
@@ -634,10 +634,10 @@
       "original": {
         "path": "/media/rook/helmet-sensors-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2142621,
-        "sha256": "1a6e20925f7d29291b313283e5951c5863b35ea3f64a06305ad61dd4ee3192e6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3511296,
+        "sha256": "4cb04a863202a4eb2f3886401cc41a83e01ba5db856acaa17d8ab57ee3c16e8d",
         "alpha": false
       },
       "web": {
@@ -645,8 +645,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 875138,
-        "sha256": "b675121e917d3421517234d80f99063c0adcdca59e368c83baa39f03e435aca1",
+        "bytes": 1972840,
+        "sha256": "c8ffd1dbb161fa4d33d768e8961bda609c55d38d13fa52c6cbb3575b779fe64c",
         "alpha": false
       }
     },
@@ -657,10 +657,10 @@
       "original": {
         "path": "/media/rook/helmet-sensors-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2107877,
-        "sha256": "bac6d04f151ee0ebd69b857754b7d7f3be495505cd30baee5fc30726dada35bd",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3401331,
+        "sha256": "66773995e3bb257df36d5accc7f85e1a189b6d7b2207c07871fadd1eb654b7cc",
         "alpha": false
       },
       "web": {
@@ -668,8 +668,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 858700,
-        "sha256": "48cd6dc0171f15ad7059e8ea949bd3af4e3829d0afdd2e676f171e1d08277af6",
+        "bytes": 1830808,
+        "sha256": "4ebadc2d468534252a67d46fb8f6f1902fdf67eeaf48729edcd22397f74c3b13",
         "alpha": false
       }
     },
@@ -680,10 +680,10 @@
       "original": {
         "path": "/media/rook/leg-armor-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4171369,
-        "sha256": "fbdf92dd1632a71ddc1035fbc63596c4af1cc4f99a0206ca1b2db616d88d7307",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4342810,
+        "sha256": "5b99f1b03c22993e060edd36aea940e68c6c8b2bb5b11c277c4365fb3ecd8e04",
         "alpha": false
       },
       "web": {
@@ -691,8 +691,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1717510,
-        "sha256": "c09bad02c81acb8b3c1b2fe8102023fec4be458361490b965878298a914c08e8",
+        "bytes": 2661504,
+        "sha256": "2841b065e80def7aa0901b86e3468d865d6c84c7310a3978034086bfb83e24a8",
         "alpha": false
       }
     },
@@ -749,10 +749,10 @@
       "original": {
         "path": "/media/rook/leg-armor-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 4110232,
-        "sha256": "03a76678784e8f7c90429e6f31d081c60a038ceec1d579628df98e9850af89c1",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4296700,
+        "sha256": "ec1628b5ae54f12e961e02425324b8277ccff90a0122b0cf88faddc0eed114c3",
         "alpha": false
       },
       "web": {
@@ -760,8 +760,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1740288,
-        "sha256": "724c4ed83a7f188c642fb56fd8e21a8cc3a1b2826e45a19593f729d9b0013844",
+        "bytes": 2756462,
+        "sha256": "7aa337e62283c9eb3064d2758d5e8324c17a29f82c0a2a24cb2cfeb1c2337713",
         "alpha": false
       }
     },
@@ -772,10 +772,10 @@
       "original": {
         "path": "/media/rook/leg-armor-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1996632,
-        "sha256": "fbcd05b3676268920bc71bd06476e5360f061a881fccf772b9703e9138925803",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3234195,
+        "sha256": "37cdefcd13cf1094c06d981dcb3a9ea168ee146b953f55060334d29bc996a2da",
         "alpha": false
       },
       "web": {
@@ -783,8 +783,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 805744,
-        "sha256": "74418ceff980c1899eaf8bb93b73b6550776fd9e7ab64992011c3b053811d79f",
+        "bytes": 1798826,
+        "sha256": "498f2253322487cbacccfda8b5406a32729aba72349b01bf8e58464e47e064dd",
         "alpha": false
       }
     },
@@ -795,10 +795,10 @@
       "original": {
         "path": "/media/rook/leg-armor-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1974994,
-        "sha256": "dd4eab9bd1215b7ffcbd0b2ae257bbe5908000822ca13f2de14c1064a54362a8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3109908,
+        "sha256": "baebd7e67885005fa75ee8af75c905a7c8ab9c555e0681f0636a092c7b9b60a9",
         "alpha": false
       },
       "web": {
@@ -806,8 +806,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 804588,
-        "sha256": "a35e4e0e86318c81d00b5c7835006356541db339fa8c00316b4f7e96ef9f6693",
+        "bytes": 1888510,
+        "sha256": "f9d05f56e3fb7eeb025edcf71febdfefed00b6d00950d8cba59023a89d128916",
         "alpha": false
       }
     },
@@ -818,10 +818,10 @@
       "original": {
         "path": "/media/rook/load-frame-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1931457,
-        "sha256": "bcf4c40504fda05cf4184b9809f873cc9840d9ef5d2d5a8952c6fd1c14c27617",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2869598,
+        "sha256": "f016a36ff9db30eb4f1ac4bc0e5feee4d823bea6f19b27952da3fdae1138fdfd",
         "alpha": false
       },
       "web": {
@@ -829,8 +829,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 796350,
-        "sha256": "86ce7718c519d62d213271345d7fee4a3ba802819d4891f6a6b03856a57fe52c",
+        "bytes": 1833802,
+        "sha256": "503d4b967e9d4e1040225432b6a49c2bfc13ad12339096501ff11410ef1a7695",
         "alpha": false
       }
     },
@@ -864,10 +864,10 @@
       "original": {
         "path": "/media/rook/load-frame-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2079551,
-        "sha256": "40c4b6bd8b58cbe2e2055e38bd16727fe3b2a0e3bbcf2275f9a100f8ab49a331",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3023999,
+        "sha256": "8a561c32e1aa6058d1133424b44f423a6fe5f1d22476efe769fcadbd3cab43c1",
         "alpha": false
       },
       "web": {
@@ -875,8 +875,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 875488,
-        "sha256": "a8cc11375c1973638d8d7e3741aa3ee615148c771ca6d474978a14a49166de20",
+        "bytes": 1911072,
+        "sha256": "869ff0525d6726cf62b1f399611974e73390f719cfdc4d087a3268f039cc67f7",
         "alpha": false
       }
     },
@@ -887,10 +887,10 @@
       "original": {
         "path": "/media/rook/load-frame-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1146339,
-        "sha256": "88b14a777445af0674400925d16bd7c6a5459a85e2165d85dc11d68068665c9e",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2536692,
+        "sha256": "7f56e24236a25b50b5174ddf6ccf99b1d1c7a639ac8107ef991478c63dd78eac",
         "alpha": false
       },
       "web": {
@@ -898,8 +898,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 459536,
-        "sha256": "c9434102bd9cce7a3952aaa9e809b8bcbe59d0523742965b2b96f88c51a4a13d",
+        "bytes": 1525316,
+        "sha256": "aa8982e4791c868cc3771460eb36b6572d76598a2e1ec0b59cc3bab511e9efd9",
         "alpha": false
       }
     },
@@ -910,10 +910,10 @@
       "original": {
         "path": "/media/rook/load-frame-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1133502,
-        "sha256": "ee583aa883319765c809a402513392c944c1afd90f127e490b3be863e6a4314b",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2486808,
+        "sha256": "12edb081c61004938dd7df1d1a45b02277c16607a0eabd0954330ed7c2346d20",
         "alpha": false
       },
       "web": {
@@ -921,8 +921,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 452220,
-        "sha256": "70d41a6e886b1255b15c0286a5d20d6ae792141eac7b77045957d95f76f1ddf9",
+        "bytes": 1524668,
+        "sha256": "2cf74925473620616aeca337c8d72192eaf7f264cca6fa0d6c3680bc62d9b58d",
         "alpha": false
       }
     },
@@ -979,10 +979,10 @@
       "original": {
         "path": "/media/rook/shoulder-pods-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2338890,
-        "sha256": "d7f66284995cd34227f3f4101ec9e533e684b856bf3016eba6122a2669e0aee8",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3250116,
+        "sha256": "ce921faee778629ceb548c074d983a1c018dd484eee6992bc0245da41fe0cacb",
         "alpha": false
       },
       "web": {
@@ -990,8 +990,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 996472,
-        "sha256": "03b729508f527bb4807e8e22c8af658b3e8e68f6af9fa6ab5a4d1b02c9cfab69",
+        "bytes": 2091220,
+        "sha256": "52e317bf5c16a006722096ae3c16f9dacee508f882e3cfc5bd847eba86486bf0",
         "alpha": false
       }
     },
@@ -1025,10 +1025,10 @@
       "original": {
         "path": "/media/rook/shoulder-pods-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2543756,
-        "sha256": "725f7fdbdd10ee39c968601454d454e0bb3324ec5396b35d8a7bb9a97ab2e72a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3346501,
+        "sha256": "2e59572914df0a1e7ada95b02b1e78aae42f40d996c09186eb1b2ca6dd097dba",
         "alpha": false
       },
       "web": {
@@ -1036,8 +1036,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 1094054,
-        "sha256": "40595d75e76ff2fe58c62cebf3c7d450fa610bf7b455eac0748ed3d5a370ce00",
+        "bytes": 2151666,
+        "sha256": "744d6d0ea92c781ddbbf767ed37e640c64b65806351e314ec4444eb94a46344d",
         "alpha": false
       }
     },
@@ -1048,10 +1048,10 @@
       "original": {
         "path": "/media/rook/shoulder-pods-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1306344,
-        "sha256": "af31af62ab862b364bb3caec047d1866d86b1152446075f6acd951ad808947b7",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2686193,
+        "sha256": "27c091d617543efb6c096c748a944f95443e5c4f2fdb4422efc00f993655e912",
         "alpha": false
       },
       "web": {
@@ -1059,8 +1059,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 526850,
-        "sha256": "43be8bd4007648bb77826ec8bf5d46a5bd88efdbbb50a7227d5e76afbe044def",
+        "bytes": 1686116,
+        "sha256": "04aed1da0a5fb618cbe56c063cebcded2eb851fc0bae1a38302252ab9fd1958f",
         "alpha": false
       }
     },
@@ -1071,10 +1071,10 @@
       "original": {
         "path": "/media/rook/shoulder-pods-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1283025,
-        "sha256": "8ffd885cea7d4e3ae32edf6a5c32e8144fab168d62335a5b253b69560660e543",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2711503,
+        "sha256": "07a6478d2b9e3ce69cf9a303b8fcd899377a8194b4c934c82ad627026e9a3066",
         "alpha": false
       },
       "web": {
@@ -1082,8 +1082,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 521382,
-        "sha256": "c4f573cfe8111a03c23f135d1023b8ef69c798841be1893d195ac01b6886b76f",
+        "bytes": 1710784,
+        "sha256": "40c6eb042bdd8542b82a33b523882e4f91f537c8b460edf4b95505ac963bc07c",
         "alpha": false
       }
     },
@@ -1094,10 +1094,10 @@
       "original": {
         "path": "/media/rook/torso-armor-back-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1999773,
-        "sha256": "b50bbf2e966beb2cf0c8ccc73de8d867723245f0a3badf2c8ecfc046ce192ad6",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2945229,
+        "sha256": "4c68a2b9e32ec7480dd7634c6b651cc59a8e4bf8a901461bdb10bcdd97eb51f9",
         "alpha": false
       },
       "web": {
@@ -1105,8 +1105,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 833622,
-        "sha256": "06623d97957818a5c96fb12fa0818185c37ebeae8a2eff5b3c53858934e8ca34",
+        "bytes": 1874040,
+        "sha256": "052ca5c399a46f2a12b697fd1ec2ca4384ce765a83cdfe20ec7a8f91a47a3420",
         "alpha": false
       }
     },
@@ -1140,10 +1140,10 @@
       "original": {
         "path": "/media/rook/torso-armor-front-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 2241031,
-        "sha256": "86c6f36c0b3d7c5d74fe89a6ef78478ee96a61c68543d6046a10e24d98e7f590",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3050677,
+        "sha256": "7c289102163dc9d97eef11f0a00bba71c693ff28348617a337fc1c94ddeb6a08",
         "alpha": false
       },
       "web": {
@@ -1151,8 +1151,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 945984,
-        "sha256": "294b254ab8c24dcd119fb3a2b7e96bb32a1770b533a6b5c5436bb2513a68e20f",
+        "bytes": 1953612,
+        "sha256": "0a6f9e58da6ea4d3658c3c8a98a68da9c5a8269c693b8e5a38327d8160df1cf6",
         "alpha": false
       }
     },
@@ -1163,10 +1163,10 @@
       "original": {
         "path": "/media/rook/torso-armor-left-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1330340,
-        "sha256": "92f03d3c23ced5b8947c63ba4ee79e77f578e88ad987ff85afc30b8fc248302a",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2558565,
+        "sha256": "a677a9d559d0147bbe865c1de4d841eedf48d027ccf12011c44c3381d48562b1",
         "alpha": false
       },
       "web": {
@@ -1174,8 +1174,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 539472,
-        "sha256": "6bf06a05d4cf97fbc53523b325c211b1b71537c195c6b5edca1c8184edeff92a",
+        "bytes": 1592520,
+        "sha256": "7528d0161d4625584c6105ab4b3e3642aac86911cb7171e350a1e5cb038f5af1",
         "alpha": false
       }
     },
@@ -1186,10 +1186,10 @@
       "original": {
         "path": "/media/rook/torso-armor-right-latest.png",
         "mime_type": "image/png",
-        "width": 2880,
-        "height": 2880,
-        "bytes": 1331015,
-        "sha256": "83f3f9d2fbcd45a7834c5c84d652dc47af5cfa1199c034a2d79493aeb41e27ed",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 2654578,
+        "sha256": "3adeba3fc38ce1d94a48a5b9e4dce4c91262befe554ce7b3a1e792783aea24cc",
         "alpha": false
       },
       "web": {
@@ -1197,8 +1197,8 @@
         "mime_type": "image/webp",
         "width": 2048,
         "height": 2048,
-        "bytes": 546350,
-        "sha256": "9b2403ef17c6fccebde53b2538c74a6c848eaddf0ef2d45005a21d40494e3cdd",
+        "bytes": 1641234,
+        "sha256": "0d0ba2221c58bf0003156b737e00fcd1b25fa17b3f71c807c4c8c1ab6b9483e4",
         "alpha": false
       }
     },
