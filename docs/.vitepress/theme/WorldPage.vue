@@ -97,6 +97,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
       </div>
       <nav class="bunny-reference-card__contents" aria-label="白塔三地图鉴目录">
         <a href="#starport-macro">宏观星海与外围节点（L0–L3）</a>
+        <a v-if="world.starport.macroPlates.some(plate => plate.id === 'wt-space-zero-gate-activation-latest')" href="#wt-space-zero-gate-activation-latest">零号母门与归航号通航</a>
         <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">三大据点史诗全景</a>
         <a href="#starport-scales">八级工程比例尺（L0–L7）</a>
         <a href="#starport-pillars">外环六井与六角标准模块（L5）</a>
@@ -434,7 +435,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
             <p>自五大种族深空星域、人类母域六星与宜居主星（Ø 12,700 km）起，串联三号船坞工业卫星、Ø 40 km 内环局域跃迁门、40 光年外零号边疆要塞与纷争圈矿带双星，逐级落焦至白塔星城 12 km 六扇区双层圆盘总平面、动线路由与跨海大剖面。</p>
           </div>
           <div class="world-starport-plates">
-            <article v-for="plate in world.starport.macroPlates" :key="plate.id" class="world-relic-card world-starport-plate">
+            <article v-for="plate in world.starport.macroPlates" :key="plate.id" :id="plate.id" class="world-relic-card world-starport-plate">
               <div class="world-relic-card__head">
                 <span class="world-pillar-card__code">{{ plate.level }}</span>
                 <h3>{{ plate.caption }}</h3>
