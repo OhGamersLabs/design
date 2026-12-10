@@ -1611,9 +1611,9 @@
     "path": "/site/thumbs/cruz/back-rig-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "b756ceba90e8d3fd9a00f878cab51645c73723d9a98afe946b82a7b664bac3b1",
+    "sha256": "ec51b2a8408e19146a3e640dd1c91686f1b00cd7828b52f995265f67918fa8db",
     "sourcePath": "/characters/cruz/back-rig-back-latest.webp",
-    "sourceSha256": "95556b6a1b0eca498abcbd869841f7bbaf179dea4f9931bb7c71e731464cdd11"
+    "sourceSha256": "70214fdfea99516500a3b6c353899e8b9e18746bae35cb5381687bc241af6e77"
   },
   "cruz/back-rig-board-latest": {
     "path": "/site/thumbs/cruz/back-rig-board-latest.webp",
@@ -1627,57 +1627,57 @@
     "path": "/site/thumbs/cruz/back-rig-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "eea2a855c91c4cb1f545543f51c01a640ffa383bf6967bc10bbfd124f885685b",
+    "sha256": "50536d656a2b9c7e99075aa31efdf84e02a75f7158ba66180c7213fd65a37b8c",
     "sourcePath": "/characters/cruz/back-rig-front-latest.webp",
-    "sourceSha256": "4b8a928b49dab0772b0d5061aab3e91c3216ed19c664b8a73cd46da7b846cbc3"
+    "sourceSha256": "a5ff44f2a43a1fd7c7580db5cd06ac1bbe762c63e1848447710df08419311c21"
   },
   "cruz/back-rig-right-latest": {
     "path": "/site/thumbs/cruz/back-rig-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "ac68cd6a569f825d89d8220bd363c8df2a60f8250fb3245d8ee024becc64717b",
+    "sha256": "2f3834af2b20d7215d8da0bd2dfe47aa22e6561d8d2e1b66b27ec0e86aec67d1",
     "sourcePath": "/characters/cruz/back-rig-right-latest.webp",
-    "sourceSha256": "65a3056b76fd80c24b50d01dfafd96c325c2015b418e17ccd4d52d279515c606"
+    "sourceSha256": "2442ce6d002cf08ee95a369af0493f2959067b5efdbc8886531250d3b0b362d9"
   },
   "cruz/back-rig-tpose-back-latest": {
     "path": "/site/thumbs/cruz/back-rig-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "8a7159f4a4c4f063496892803e6e2e61795ed07e3df1dd8880f03f87fe695e0a",
+    "sha256": "a17b48ded04d797ec2e99974cc207aa3f5f576695e8a4c509f3a2118a9360ff0",
     "sourcePath": "/characters/cruz/back-rig-tpose-back-latest.webp",
-    "sourceSha256": "021510de1a60076ae41aebe1886e541ddbe46bc3f419c7e43946bbc1986063f9"
+    "sourceSha256": "32ee20ab1a42dc471e4dc8de151223abcf42340bc27c7ba0a6316b6d0c7a13fa"
   },
   "cruz/back-rig-tpose-front-latest": {
     "path": "/site/thumbs/cruz/back-rig-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "b7d4dda1209919f604829cde596f9f5cf2aa866e1c0d4af94850bea7d872f6c9",
+    "sha256": "b93734e065308f5f2032fdc199bb7fed6010f8169af1bb88a7e7dcb1ee661afc",
     "sourcePath": "/characters/cruz/back-rig-tpose-front-latest.webp",
-    "sourceSha256": "876754171ef2917f94740d24e7b5c957ba59f5b64878697dcb53c45c3c2143aa"
+    "sourceSha256": "c0a6dcf3add0597a1cd85ff2f2b9dca947bcc9397ff10fb3aac2b843e4b9268d"
   },
   "cruz/back-rig-tpose-left-latest": {
     "path": "/site/thumbs/cruz/back-rig-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "750880affd9cb0a8fd6b877e4e7c637f9ce1404d960bcae889fc76ab383321e7",
+    "sha256": "39ed78b85ff5c707a7f47e383bb77d8a54421e25b872cee560acf37a482b6d05",
     "sourcePath": "/characters/cruz/back-rig-tpose-left-latest.webp",
-    "sourceSha256": "21d54e25d60284dea15f5c604a907b0a898f6bfd55b8b202384fe7aab4d7d620"
+    "sourceSha256": "7fcd5d1cd851f960ea734f8d6d03923f642c37e99d5a9ca2f6f6965658712a81"
   },
   "cruz/back-rig-tpose-right-latest": {
     "path": "/site/thumbs/cruz/back-rig-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "e9c72268842300f54dc28afcec554eb0d64dff220e35c5322cfb06a1c8473f75",
+    "sha256": "d3bbdb77814795f6ba94e8adef7432f3211bb6436ada541f95225456aab7ecfb",
     "sourcePath": "/characters/cruz/back-rig-tpose-right-latest.webp",
-    "sourceSha256": "bf581bb51504b4ab713324926ad3f9ad6b058ebcc0aa01d5351b7c8849ad1a60"
+    "sourceSha256": "fd7eeffd775b827d0e44f87371856729778a642448bab38b1a0bf6d4af96253c"
   },
   "cruz/belt-holster-back-latest": {
     "path": "/site/thumbs/cruz/belt-holster-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "0a45c4d10ebc37bcbc5760331c969e9f64913c70fc4381bd383cb44f6010117f",
+    "sha256": "9e4620dc10a3a3ec7f12a9f76e3f91b9cd22ab1c12a2c876dd90335e38a22ac8",
     "sourcePath": "/characters/cruz/belt-holster-back-latest.webp",
-    "sourceSha256": "718b77fdf736c3465015faa4b1c1255137e6f6e936bd898b662140162961d5bf"
+    "sourceSha256": "ba661493190d757fc5c96fd914c0790a78ab6582a5d09bf1bba194c4972e9364"
   },
   "cruz/belt-holster-board-latest": {
     "path": "/site/thumbs/cruz/belt-holster-board-latest.webp",
@@ -1691,113 +1691,113 @@
     "path": "/site/thumbs/cruz/belt-holster-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "259458bc8400c685b3a26dbb6e1e842a84634e100661511b91d70cf77bee8ab5",
+    "sha256": "12e54deaa2fac7d256063eb5417d3ec953e5322093db346d49ff667eb55f183a",
     "sourcePath": "/characters/cruz/belt-holster-front-latest.webp",
-    "sourceSha256": "b80d90d1212da4996d478a1170fc2bad9ac80dff6b73c5166da216286eb2b1c1"
+    "sourceSha256": "4060ad798662db1826eb8140f03ff8b97afe082d0f93f4ceb65656a8f886433f"
   },
   "cruz/belt-holster-right-latest": {
     "path": "/site/thumbs/cruz/belt-holster-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "61dbfa3ca169efd704d7331bd5c80ee76780d10ffc783e5314cafe59b31d626c",
+    "sha256": "fef06f967004bf79c1958605ab45ee23a2ba286c7d247cca527727d327bc1a3b",
     "sourcePath": "/characters/cruz/belt-holster-right-latest.webp",
-    "sourceSha256": "3e30aace0f9f618e849ea9fbdccee177fec2146d107e425f13b6b417f38a08d7"
+    "sourceSha256": "55233c027df38a159ef77a683f9816419f36a5dc06332435e1a547f1442953b7"
   },
   "cruz/belt-holster-tpose-back-latest": {
     "path": "/site/thumbs/cruz/belt-holster-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "e8854e2500c2d3e2318e4f073cb19f7f43a87a124e79edbc7f7ee971ed363a98",
+    "sha256": "530057bfe07040c628e9d0329b3d3c97cb1a967e09169e5cfa3bea555ccdea25",
     "sourcePath": "/characters/cruz/belt-holster-tpose-back-latest.webp",
-    "sourceSha256": "aeee07170eeac9e14ea82d551e925dc6f85cb77b28948edbb5f9cf84b80653a1"
+    "sourceSha256": "be5ed8898b47eef47164f1f0e2bca8968fac4177e0e303a017c091b7c682a226"
   },
   "cruz/belt-holster-tpose-front-latest": {
     "path": "/site/thumbs/cruz/belt-holster-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "276e40f133aec0afca00d6e375709d15016aa5cef8d52f6f5d524f1c127a176f",
+    "sha256": "d185d8123036abd40153b100528936554d4dcbebed04ae5a5810a78cde21eaf1",
     "sourcePath": "/characters/cruz/belt-holster-tpose-front-latest.webp",
-    "sourceSha256": "cc4441600913090f12ce4f04f724a44840abb3fc256231bf76e7d8782afebae1"
+    "sourceSha256": "b806c9b8437858367142596d7437b4637574125613c2ff9142a8a78a1555b344"
   },
   "cruz/belt-holster-tpose-left-latest": {
     "path": "/site/thumbs/cruz/belt-holster-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "4016f94356f2b3fd8641a851421b1f5efbdf7ec1abbe8591fac619499076ba73",
+    "sha256": "9275b6f4352573633efb665fadf9d7edb5390d2bbc214b397d0082d1586fd832",
     "sourcePath": "/characters/cruz/belt-holster-tpose-left-latest.webp",
-    "sourceSha256": "2f8bcebb9ec0d0ad69082f714a1c9a87e2b989134a795597f7c870927bf5125e"
+    "sourceSha256": "0fe21f71b9f1cfae72620576163a4633c57954954b67865e2a54b26ce45b0ef0"
   },
   "cruz/belt-holster-tpose-right-latest": {
     "path": "/site/thumbs/cruz/belt-holster-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "165563b6b31a2979aa90df6cc81edd9ab2d9f1394a2db8c88e7bf131aef0b420",
+    "sha256": "95725deee3de78a9fa35d08fdf5d653df962321722f294f26ea407543f4081a6",
     "sourcePath": "/characters/cruz/belt-holster-tpose-right-latest.webp",
-    "sourceSha256": "9a695c43fa3b919974a82bc20b50caf9540c4393bf49b2fc28dc7d513e99732f"
+    "sourceSha256": "2ed0bea8cdf092755309f6c7ce3e413fe23fac35ddcb2862c870b77558a61037"
   },
   "cruz/body-back-latest": {
     "path": "/site/thumbs/cruz/body-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "eb03dafc8665be44dfe3ff6478d85b7c71318ee17700b8613d5a331fe0320197",
+    "sha256": "a9ca1788969eccaa5212e12a9fc03984c9efed4a485bf97f8533d3e11c975a95",
     "sourcePath": "/characters/cruz/body-back-latest.webp",
-    "sourceSha256": "b372f2a3b623dcb80f459e1262a0642ace1ebcf89af7d4dd17e767b023d6868c"
+    "sourceSha256": "ff7ec0772a146f3a4c4a379a3798e606cb8d344e989f270c535bc5cf18e13148"
   },
   "cruz/body-front-latest": {
     "path": "/site/thumbs/cruz/body-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "258514fad3f818c8a7503fde089d7c5e6e5934a7c4c9f68feb8e204d6c78b946",
+    "sha256": "6113041364786a3301681e2db6f3806d94dfca1debf5918780441f1d3356e499",
     "sourcePath": "/characters/cruz/body-front-latest.webp",
-    "sourceSha256": "d8df57c3da6a10c95b511ff266be0452449b87ad5c68537e2e2df86b20212417"
+    "sourceSha256": "32d63721d7ea31cae2e5e9e0486aede0604d82d0a65a31f303d7cb42d85305b8"
   },
   "cruz/body-right-latest": {
     "path": "/site/thumbs/cruz/body-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "d36792adecbb85dde040ff5ca5ea85ebab8069d667e85cc2b3d2b68c4dd4e149",
+    "sha256": "04cb7fd76758bcb6b860005c05501980facc9ecd1486a85933c6722b589d06ef",
     "sourcePath": "/characters/cruz/body-right-latest.webp",
-    "sourceSha256": "023935c0cce2ed8154f28c63c20226d3cd918f0b6719916fd1f5bcd825578a82"
+    "sourceSha256": "5564abd7c086ca6782f8725f542649be51a5d8d579a739cdc37320673e52d5c5"
   },
   "cruz/body-tpose-back-latest": {
     "path": "/site/thumbs/cruz/body-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "30fea7c7f6551322dae29efd0cb340d12d13b765d188d5b0cea4b70d8f594197",
+    "sha256": "9cf391292c18a4993e59bf36302fb8a66dc4830813a43037193182cac33bd972",
     "sourcePath": "/characters/cruz/body-tpose-back-latest.webp",
-    "sourceSha256": "af3b99786adac2a3eeb79504879bd8706fd017768232fb62c0056c3a21b7c8d4"
+    "sourceSha256": "f50bc8074fb6fb7e17f965d8b3d6c46518c201300c71918288ef57765897cbea"
   },
   "cruz/body-tpose-front-latest": {
     "path": "/site/thumbs/cruz/body-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "bacf816e03446dadb07caf52fa34683856643b68d10e0a8610e9ac459f897dc1",
+    "sha256": "3b864dabd3a324994d93a144775479a008801846877b32293ac5f688d4895576",
     "sourcePath": "/characters/cruz/body-tpose-front-latest.webp",
-    "sourceSha256": "e757c3911fa859c4d757e56a0459c8cb682339a9e576d123c418f91c14b61089"
+    "sourceSha256": "2493f9cf00784cd2e1957e899ac1d23eeadab937b8e1a52dc07bafdc57d102d8"
   },
   "cruz/body-tpose-left-latest": {
     "path": "/site/thumbs/cruz/body-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "62fb37eb30d8e3cad450b01628bc0c284bfa561b6ed778baea9e5081ac4445e9",
+    "sha256": "cb616c12373afe1e466b6ee9abbd08274473f53780c4d5a7cd94bb0d4e43cdfc",
     "sourcePath": "/characters/cruz/body-tpose-left-latest.webp",
-    "sourceSha256": "115f7dad4590ef5a86329ce1153bae2546f58b203baee4c613cb9ea824ef8d4a"
+    "sourceSha256": "7e4f9f96101dc4df81c8d3367b2fbe1d8f5db47f31df769e8893b97ec35d442a"
   },
   "cruz/body-tpose-right-latest": {
     "path": "/site/thumbs/cruz/body-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "c6b94ca8be04428d84e42c3f26479f58f9a5b467b86c3c70d69e0c51201bcf19",
+    "sha256": "c135066620f8646be522acb3dad9ae870dc6f45aea697eeee4e31b229b81a592",
     "sourcePath": "/characters/cruz/body-tpose-right-latest.webp",
-    "sourceSha256": "d2ca69498259b2868a38df90e6e38ff85de1cbe41a2461ffd2a885a33033ea2d"
+    "sourceSha256": "f17c50fbdf26f3484e5ced5269c72655ec603e2f4892564219467c42c74bf033"
   },
   "cruz/boots-gloves-back-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "cec8bbba77cf844c299a02769ca004a94ab50ed9c32668f0429754dcade8316a",
+    "sha256": "09d466a34a6470ebb4582bf0c840a864577a036dd4e68ec3240ade470ab08900",
     "sourcePath": "/characters/cruz/boots-gloves-back-latest.webp",
-    "sourceSha256": "2ad75c61f9203fd060128af2f95e85e4f251799de189ab3df5fb8108440b9859"
+    "sourceSha256": "a4a8fd3e699a3a4aaa5c40d7b055d3c408c4a8dd1ba93f6e47936fa1298816ad"
   },
   "cruz/boots-gloves-board-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-board-latest.webp",
@@ -1811,49 +1811,49 @@
     "path": "/site/thumbs/cruz/boots-gloves-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "dd17e05c34e29129ff47720586236393551b236587deb4e8caf7bdb829b551ac",
+    "sha256": "2fad78bcdfdbdd92b4dafabcbc450c24933837f205382759e50e3a4a077b825c",
     "sourcePath": "/characters/cruz/boots-gloves-front-latest.webp",
-    "sourceSha256": "7c74889cddc1b1c350d229b3a0ac79d62f68bf7a66787b0d82f9421a8a5598e4"
+    "sourceSha256": "fc388b3b4b557bfad3a3c712e6205fd4e8f376b4cddfa190b1d7e3322fd0a7b1"
   },
   "cruz/boots-gloves-right-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "e8afe184ea129c24c54a06bba2c4e4b602457e34103ea0b15666b727d6ba8baf",
+    "sha256": "650e6a9b748f33525f7d79f2b82168ee44a136de17537e80b0ac9096aefaf710",
     "sourcePath": "/characters/cruz/boots-gloves-right-latest.webp",
-    "sourceSha256": "8ba1c5bd5bac6e2aa962587dbf70d3217f617786029c5f9c0381840161d905bd"
+    "sourceSha256": "0af24577b7109a8944ea3baf8da3acca0961f8d3135ead755e2b379fb6c16e71"
   },
   "cruz/boots-gloves-tpose-back-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "1d36186ea42f97d68d881d93be2c97f350d46a449d4a799502eb7aa143e42bd1",
+    "sha256": "22f39072612c7c82e667f55ea2df17ba866be05b1e2a66761ddb6e0cfa31b2e9",
     "sourcePath": "/characters/cruz/boots-gloves-tpose-back-latest.webp",
-    "sourceSha256": "ff5787cf5b074e601df1a36b99ad2bafdba475ce62b3a83070fd30a620c9df28"
+    "sourceSha256": "48ce32251fc1c9de2aeadccb9f333212a6703338f9903ee7f82373a3485ec6ee"
   },
   "cruz/boots-gloves-tpose-front-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "35793eabc1822f0c6814ba145d2fd523131b7ad864363aec3345c9fbb817fbd4",
+    "sha256": "b815f4beed28833938053c318137838b418717ff23b564d0d0d10de5f4ebe45e",
     "sourcePath": "/characters/cruz/boots-gloves-tpose-front-latest.webp",
-    "sourceSha256": "0caa20b2d0421080b39fdf7a48cf9a7d23b5eb7df74d3b087118452312e57ccc"
+    "sourceSha256": "749dcbd645c2d0c8b19b0c538e061c160ff34200f131aa0d018f4b1f37b7296a"
   },
   "cruz/boots-gloves-tpose-left-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "a58ca493dbf76bd422e7b57ce517821934aa4d0c148d8d222cd01df674f469e0",
+    "sha256": "181c89f9da34e1757d005ab24022d9f4bc406453f71eb97f8862858d5ca4844b",
     "sourcePath": "/characters/cruz/boots-gloves-tpose-left-latest.webp",
-    "sourceSha256": "fa9dda2ec7f934e0accdada1807b930850a5ba211c0ee4dee21b65410ae8783b"
+    "sourceSha256": "f88b6bfa06b84d6a35e41abc86fef9239503a6f25abfcc00f9c249d01ffb3469"
   },
   "cruz/boots-gloves-tpose-right-latest": {
     "path": "/site/thumbs/cruz/boots-gloves-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "4206f9d542c5c5412c3be235e67f89089522b77e2a3c5f120ac3c2832fd728ac",
+    "sha256": "aa2214f4df3fb26095ea3d6b4f0b8445c06a09f52fb726033787e8aa61d3ec54",
     "sourcePath": "/characters/cruz/boots-gloves-tpose-right-latest.webp",
-    "sourceSha256": "e2bb2f9fe3b05c9bf5d5dfadea8b4b3b7935edd86f1ac13ae4e79275e5134026"
+    "sourceSha256": "ff01ac6335b82c08aa44214ac1083332b5962a5604fdee5692856dcdb5de965a"
   },
   "cruz/breakdown-sheet-latest": {
     "path": "/site/thumbs/cruz/breakdown-sheet-latest.webp",
@@ -1891,9 +1891,9 @@
     "path": "/site/thumbs/cruz/jacket-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "fc02900830381ff88eabc7ac9352115690d041f90a37b511a583e5e274d65eb4",
+    "sha256": "c5adad86ed30d573b971d069cfa4a2e0f939ada5360f9f9f1ffa03f9e521cd83",
     "sourcePath": "/characters/cruz/jacket-back-latest.webp",
-    "sourceSha256": "1cc1517191307b9408fef3d66df5348cd47d31d16a0f26b07b79dcbc0796b2ad"
+    "sourceSha256": "d205b34b122642bef29f15fdce05d38a07fa29d84f64a8b0eae634fc62067c32"
   },
   "cruz/jacket-board-latest": {
     "path": "/site/thumbs/cruz/jacket-board-latest.webp",
@@ -1907,57 +1907,57 @@
     "path": "/site/thumbs/cruz/jacket-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "a4fde9f6d29ddbdeea54f2ed6bd09f90c67accb994b683fb66e8c40f7f9da848",
+    "sha256": "fe91d82ef93ad1480488703a4aa13e771854041e229dae9a15673f74cbb9b9f5",
     "sourcePath": "/characters/cruz/jacket-front-latest.webp",
-    "sourceSha256": "44a747c8325988ca328071cdad59e0e2e198d03e08ab17e6ff5f18b4c372c562"
+    "sourceSha256": "9903c74bcd26b1505ef7aa260965646dce9acdc9e627cbc2590405b83c306070"
   },
   "cruz/jacket-right-latest": {
     "path": "/site/thumbs/cruz/jacket-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "b57d3e86aa538c55ed7bf7cd2c75ce525fb5fc6e8cb6055871683b252eb216e2",
+    "sha256": "0339ff4bbe5f03b201dff2f7d89a25df2c926970bbc996f5c1c226258d179831",
     "sourcePath": "/characters/cruz/jacket-right-latest.webp",
-    "sourceSha256": "41f38567e091605d2d607590d398bedad6deb0d889d8fb196ecfae0a7a7d7df8"
+    "sourceSha256": "ec1620d49155958d00d1b84c8ac998995cb0aa33b6ffbd84485dc534704a8ecb"
   },
   "cruz/jacket-tpose-back-latest": {
     "path": "/site/thumbs/cruz/jacket-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "8a94c1924feacfc1217c35e250cff7f1f1962eb47c8c287163f8f1cda676f218",
+    "sha256": "916f5f019c8bc835ba29009b51a5a705291a2bb8bf5ec30d4ec73a799203fa0a",
     "sourcePath": "/characters/cruz/jacket-tpose-back-latest.webp",
-    "sourceSha256": "fc77321c210f9b06148bfb4886cceea5dfc9f63127288c2b77f0449f63b46517"
+    "sourceSha256": "7acae443a8db36e7ebe94c313192b6bb1d7eeff455d99a086a91200afcc2c4ca"
   },
   "cruz/jacket-tpose-front-latest": {
     "path": "/site/thumbs/cruz/jacket-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "de7644e74add811527ad1ed8f0bc48cf1a97ff149f617c83ad6b214b1a7917cb",
+    "sha256": "cd3a8a3dd46572908ab5c00e208dd6321f4469dc0f24eaf57ede12e971b81d8b",
     "sourcePath": "/characters/cruz/jacket-tpose-front-latest.webp",
-    "sourceSha256": "b5adeddf763579f36467cc781b2a7e2ec9dad157d0cbcb57c648bcb21be8b2bb"
+    "sourceSha256": "30c2c179e3814ca1d402f78d52151ced3e97815eb3ff317a0e241e82ece9614f"
   },
   "cruz/jacket-tpose-left-latest": {
     "path": "/site/thumbs/cruz/jacket-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "a03995f99deceb284b2c73a3f5e46d5b5ec4bca3ee32471400b54c1995ffec83",
+    "sha256": "3decf3a20e8721c1eecbefb6c409d567927c0b8aea43240e49fc498802c227b4",
     "sourcePath": "/characters/cruz/jacket-tpose-left-latest.webp",
-    "sourceSha256": "09f678b72d5b9b50f40ba82a8427c8d55ad7728f419228a27ed139e95bf30038"
+    "sourceSha256": "59a5f9950d58262170b5e5e0a00f28d2b1796c1bdc875628068e650df4b905ec"
   },
   "cruz/jacket-tpose-right-latest": {
     "path": "/site/thumbs/cruz/jacket-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "fd887bdd303f32aab19b1475e7044601b57bf3a9e95695ab4039897a8e29a560",
+    "sha256": "7fd8efbd427a3352791280bf3ad03c7f5ca2a5600871aba515b035cede8abac7",
     "sourcePath": "/characters/cruz/jacket-tpose-right-latest.webp",
-    "sourceSha256": "233fed2b532645ec3ed8a8993bcb070ce35a44210583b751a45f4b4e7a033a2f"
+    "sourceSha256": "c64a8fb5d0324d1aded044ef9dbc5c374b8527ce9627d2e7fabd379d9ae590f8"
   },
   "cruz/jumpsuit-back-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "c3b5067afdcb81563726b0f41874b2afd1de4dbc6d311f24b3a567d658b9962c",
+    "sha256": "a6c2933725500a74f3138b604aec663b0dc23c4cacb0263ad0599bb4623becf1",
     "sourcePath": "/characters/cruz/jumpsuit-back-latest.webp",
-    "sourceSha256": "30d29969bd9317d3fddac364a8740818b782df3904a76f4f53c14c6a79d31453"
+    "sourceSha256": "3eb2cfabcad98ae5bad2e876f758ebc8663b48b447173f08eb63d80283da674e"
   },
   "cruz/jumpsuit-board-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-board-latest.webp",
@@ -1971,49 +1971,49 @@
     "path": "/site/thumbs/cruz/jumpsuit-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "d840a6c5a4491a9a2942a802328bfc7639b8d2e13ae91e760016ac18d8b3f40a",
+    "sha256": "b2f8258c716258fbdc902ad05f060e5f3e08df6c67fbae57e8679bb56b479d07",
     "sourcePath": "/characters/cruz/jumpsuit-front-latest.webp",
-    "sourceSha256": "e6dceac2e790edf78be3be25709b591b0394a0c9ac1ea28456a31424d114e058"
+    "sourceSha256": "0839fb72e98342d3533292d17f0c2a9d19441c22c723b313ae036f762382dcf1"
   },
   "cruz/jumpsuit-right-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "c17d65a75238d5ba2c263c5d8ce2249ee18cf320be0a04112283fad94199d3f3",
+    "sha256": "6c7dee74c3bac5bcb70f4af8819f73a8b28992c4cd9f9137aebd492b022384d9",
     "sourcePath": "/characters/cruz/jumpsuit-right-latest.webp",
-    "sourceSha256": "581dbfb87ca7d83e5b426261ec87199aaec47f9299b29cc47d1a63a85899af20"
+    "sourceSha256": "374bbc8b2627ae6a99b447541113089b0a84cbde096f0394174e90c10d45bed3"
   },
   "cruz/jumpsuit-tpose-back-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "44f89f6b3ae7622e6736f0e166c262bf8d6727addbcfd0e14927a0b93307c8f0",
+    "sha256": "c5ed27360ae583e471da5fc06f13fada7408166e2ae8983a6f6204889a3b90c7",
     "sourcePath": "/characters/cruz/jumpsuit-tpose-back-latest.webp",
-    "sourceSha256": "5c81464dd03f5cb93f2d3c547bc9e2bfb26fa16126e88028f4f8508b1dd4de78"
+    "sourceSha256": "8558762bd46116388246e0f290bd7593662fde0a7168b15de089a67fbb0d53aa"
   },
   "cruz/jumpsuit-tpose-front-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "cf951be9fe668cd45561e38f6030a9d8c1f4e32f8fbf3dbbc88f6f65ad5e147f",
+    "sha256": "66a56d2268ae79bc6d27297192eb54db502dfa7fc9ba4c4fcb16241d11703f39",
     "sourcePath": "/characters/cruz/jumpsuit-tpose-front-latest.webp",
-    "sourceSha256": "c3929dad852719368fb55626fec7507b8d10eef72d2e16229a349e48582fda7b"
+    "sourceSha256": "94a3b14231be0ed1543d8230e7ca601dae69890bd9d1068fa1e43886ba39aa0d"
   },
   "cruz/jumpsuit-tpose-left-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "6bce7f2a5177899c834125d3ae9db27072e9204a9aaa32bc88945e9b1bb9c0cc",
+    "sha256": "d411de5a0b9c24b9a559314751e16907521589d67042257b7420c04797d5d4b2",
     "sourcePath": "/characters/cruz/jumpsuit-tpose-left-latest.webp",
-    "sourceSha256": "a49ba7d3a3534c307b72892a5b43025f07fa0a23b1c658aab13ae6e1630bd37e"
+    "sourceSha256": "9a8a38507f9fafd6d43af5c0981d2c7ff2e2a27c43fc958ba5427d11b07be343"
   },
   "cruz/jumpsuit-tpose-right-latest": {
     "path": "/site/thumbs/cruz/jumpsuit-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "f9bf360b08f7917c3bf56b43e7d886d2e763addafcfcd08bc2d1d1d633f09b1b",
+    "sha256": "b8026761ec4e69ea456b05b728bdf3879a7f1a10c0dd649cdc42c029f9d39404",
     "sourcePath": "/characters/cruz/jumpsuit-tpose-right-latest.webp",
-    "sourceSha256": "eae7e484441da99ef2633e88fd9eea45af8043025f1a6a3c512df8e392737c48"
+    "sourceSha256": "1d8c7ff5901c395879bb88421501d5c2c9ff828a2d1f8b54ffcb3a5bc6718679"
   },
   "darrow/base-kit-back-latest": {
     "path": "/site/thumbs/darrow/base-kit-back-latest.webp",
