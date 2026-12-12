@@ -771,9 +771,9 @@
     "path": "/site/thumbs/bonnie/belt-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "97f99d09934e102db8c18a1e58b448002bb409e9a36f098cd018f7e06ac0581f",
+    "sha256": "a2b24d065fa94264cdf28a49a28bcea08a05aaa7039bd2cee4516095adb44c8b",
     "sourcePath": "/characters/bonnie/belt-back-latest.webp",
-    "sourceSha256": "6270d6a3df1a4d60bf7031384a0ebf8ef03b4e375b2334a768fd6f18d96764f3"
+    "sourceSha256": "f7e744da8591fb46e88ee025ba3270ae37f7ba1f6a2dee5fa12c406de273efd2"
   },
   "bonnie/belt-board-latest": {
     "path": "/site/thumbs/bonnie/belt-board-latest.webp",
@@ -787,49 +787,49 @@
     "path": "/site/thumbs/bonnie/belt-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "1b75d93f1f5a6430bc13de8d86e9e6b2b068b29fe049491cb0402cdbe0e6199c",
+    "sha256": "8510d761311b57f72bfb49e80ee3150c021fbe3e689a414109e81186baa1b12a",
     "sourcePath": "/characters/bonnie/belt-front-latest.webp",
-    "sourceSha256": "c1cf21d4fc7d2bb0e64a26f37b99b53e4ce0b89e45244a07fba70ea9db58384e"
+    "sourceSha256": "3568374e79d44663a9af6e6a3b29d21b06ab32454144417cbd920d5cbbb3f44e"
   },
   "bonnie/belt-side-latest": {
     "path": "/site/thumbs/bonnie/belt-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "577f49f372ba0de2d28f371a52d0fa713a80172c6620a8d89d2e72f534ae9394",
+    "sha256": "c537c344c98e16e4d03afcc9f8fff8d2ba6fd1d168821a73f3ee15447c4d7408",
     "sourcePath": "/characters/bonnie/belt-side-latest.webp",
-    "sourceSha256": "35092c372deb48b9dd6102a0fc8a5e03c635f8037a8fec9ec3745f5d7f8480e7"
+    "sourceSha256": "e9379f359071f8433072aeaa07536240a71db2b325165b301e62def9f938fce0"
   },
   "bonnie/belt-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/belt-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "d6582c8252197ee54af78d14ff6773775e9b5d181a7378140339358e7f198770",
+    "sha256": "0dc5dc717cdd5fee86fa136e9cf9bcebcabd99a81203d784878485a1bc57fa4f",
     "sourcePath": "/characters/bonnie/belt-tpose-back-latest.webp",
-    "sourceSha256": "e6f4d9a5764e7ed7e59e2ef7225c174d963e7051c2e3bf0bfaf319cd215a17de"
+    "sourceSha256": "4863329aac4b071a29e09c6f9ba20b9f4a8db0ba8ac67cd368b23bf2acf8b2c4"
   },
   "bonnie/belt-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/belt-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "a37622d45cfdfeba5f5fa866deec83c9acfedafd507879efdedc3b8b99702340",
+    "sha256": "007c756b7c9d2349e3c6974de9d5ea5ad5bd025e4f6c4a084eabacc3567dc033",
     "sourcePath": "/characters/bonnie/belt-tpose-front-latest.webp",
-    "sourceSha256": "a69d64115cc8f5890ab45e58764eaeda7c3c610489c2199adb3af4021ed1a9a8"
+    "sourceSha256": "d048609f7d2c88c845f5511b9390f44fc1ed7d16ed83aa0b6b9c7206e8d6f5e7"
   },
   "bonnie/belt-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/belt-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "940079ba9b31a8083588e4f75e4ef118d63a21840db22725a99d721251ef632a",
+    "sha256": "248cb222c1d293bba83695cf2f7c8a1a998962351dc37720e1a5d74e5be013fc",
     "sourcePath": "/characters/bonnie/belt-tpose-left-latest.webp",
-    "sourceSha256": "a5cafcc7d94b6db9dde451f4f967d1e5601996a9dfe9dbffc700584888f25cf8"
+    "sourceSha256": "6fbffe9891e3e4170c862a20304f01795ca793638682fbb79aa1c441925d5f84"
   },
   "bonnie/belt-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/belt-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "69fc9887b016f08f7292baad76cd2cefae09cb203af901329a9ea4037beedfc3",
+    "sha256": "d86f75a5edbdfcaf45ae075ee41dfa96300e9c17fa7b1838544a0af9e4af658b",
     "sourcePath": "/characters/bonnie/belt-tpose-right-latest.webp",
-    "sourceSha256": "eb984186cf983a565ae3b1f7e0e76297467392932c4822832989ede364347d3f"
+    "sourceSha256": "e353d69a610d80fa4e21a6a25c65a8769d732bb5b467a582ca1f5972304a7a03"
   },
   "bonnie/body-back-latest": {
     "path": "/site/thumbs/bonnie/body-back-latest.webp",
@@ -859,33 +859,33 @@
     "path": "/site/thumbs/bonnie/body-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "fab208df259bc0d376f1913300eb77a82dd55425e6131af868da0731fd03cb88",
+    "sha256": "02acaeb02b3e5f6ffc6d08a1bb36c8193172f064b36c99fb563c76c3cf689571",
     "sourcePath": "/characters/bonnie/body-tpose-back-latest.webp",
-    "sourceSha256": "f0fd8b5964b163c4a572da3d90ea1a4f5c842dc8e2c353b17b4f22bdcd83f1fb"
+    "sourceSha256": "fb2f3c694cf122b19fcd36601293160cfa31ce180e01234bf017e1653b82ce4c"
   },
   "bonnie/body-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/body-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "80dcf9eb787bca56a1a89f03af9c931122456a57ff4cea0c4d63ed2c6d446876",
+    "sha256": "d368da403d62a89018325973e05e65a26bb43c952eb165c3cfe35a98c716d5f1",
     "sourcePath": "/characters/bonnie/body-tpose-front-latest.webp",
-    "sourceSha256": "46d4c2c08efcbc7eb75b90ae5096c86b677ca93b379888e6278b52b8908df4b9"
+    "sourceSha256": "6a8e95859c794746a2cb77db5c4781a8e4c9b88311a1c1f3e99bc32f1a3eac1e"
   },
   "bonnie/body-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/body-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "4f868c5c2291973dbf288a650a101bfe6d2b7a1c8166267967ae41838689999a",
+    "sha256": "49125a908f7e1ac49ee12858b835a74a78799d8ebf78bbdf557e984ddeec6d6d",
     "sourcePath": "/characters/bonnie/body-tpose-left-latest.webp",
-    "sourceSha256": "dd86f524e08248a976350878aa0f3a5a7e1c9f888a02440525959b32d5b56862"
+    "sourceSha256": "9ca47dbcfa153889a6e9509c63e62bb6681673f101aa89799aa6585745bb4d82"
   },
   "bonnie/body-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/body-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "04f841b07519cf6752032cfbf706da9b0695c8fc3614b5cda2297fd0192fa85d",
+    "sha256": "c1d9b6dc62639a919bc90644a5da62083a7a4640ef2a3b65375931b394de4f25",
     "sourcePath": "/characters/bonnie/body-tpose-right-latest.webp",
-    "sourceSha256": "d7977366dfe93fe4a8244304dedde376197a65a322b11cd78d306d606d2a45b4"
+    "sourceSha256": "c37f6fd79260cd9e334fee632b2263c2d1eb83a80539a52caa2d5d5bc868c2fc"
   },
   "bonnie/daggers-armed-expressions-latest": {
     "path": "/site/thumbs/bonnie/daggers-armed-expressions-latest.webp",
@@ -899,105 +899,105 @@
     "path": "/site/thumbs/bonnie/daggers-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "a194eb63784d031e998c7930da6b45234c9c5bcdb19ca86739e1bf5666a32434",
+    "sha256": "bc0f91e570f7cc5321ba014df59b2811f1711e70dc4949393575f1c3d3df6e59",
     "sourcePath": "/characters/bonnie/daggers-back-latest.webp",
-    "sourceSha256": "e7cafc82709d6474e4049233cfe4a10cc51f54ea6e46e3d324484e9e7a37bc41"
+    "sourceSha256": "f9b3ddc3f1f66b8b57f718830c7f8da7d8135fb87bcbcf49449c2c894cb2d181"
   },
   "bonnie/daggers-dark-board-latest": {
     "path": "/site/thumbs/bonnie/daggers-dark-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "434e565e9bd3b0c9625813ee1b42331a7b51cdb0e54cd528f891a97b53aff23d",
+    "sha256": "7c53f4df536da4e8ca536b2b71082eff106212bea8959489323608478094463f",
     "sourcePath": "/characters/bonnie/daggers-dark-board-latest.webp",
-    "sourceSha256": "f1bd6c7bd6085d17686ca0cd3b7945d650a83ef2fdf4f0d21157e19d64937e65"
+    "sourceSha256": "3fc67640504ec2e6e04fb654bbb91be714c5f03a0871c764425f7f28e91677b6"
   },
   "bonnie/daggers-dual-wield-latest": {
     "path": "/site/thumbs/bonnie/daggers-dual-wield-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "22c50ee386acdfe4297ea2133eb363d306864b1bb3bcc7e1b43f7e330965fecd",
+    "sha256": "a9b0616d0298985f3defa8f1321361d7ab9f28e7086a46f6beba1e946585610e",
     "sourcePath": "/characters/bonnie/daggers-dual-wield-latest.webp",
-    "sourceSha256": "24b474886de2efce3a197a2a9ef82c2b6f26fc0490f2d0918f24e4296770c263"
+    "sourceSha256": "333a77381ac6e17f6f2e36a8c44417574236a0418ed389b91b6c3718eb1b9710"
   },
   "bonnie/daggers-front-latest": {
     "path": "/site/thumbs/bonnie/daggers-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "3b76a004d244c45de361f45f876760217e4700c98fef17f257bcacfd17406b10",
+    "sha256": "3b2091ccfa9993f59b7fefc6654758df3e91251fdebbeea6edcc7531574cd8a7",
     "sourcePath": "/characters/bonnie/daggers-front-latest.webp",
-    "sourceSha256": "e4e1e13320231c72f10e20230fff03a8a56b3e193d7560beb0ef245cd9008f7d"
+    "sourceSha256": "b4eb39afb1e8ffc100627d9a10c4baf828a5fc57fcec042ba2aa9212b3cf2983"
   },
   "bonnie/daggers-ivory-board-latest": {
     "path": "/site/thumbs/bonnie/daggers-ivory-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "834f169106d19e367eae763aad79ed32b7192ba15dd0b6cacab1c5c5c7ef87fa",
+    "sha256": "a8f5f2ad5b9a8482ddd4c2cbb98802237afab4212103371ddb3ef256abc66ebb",
     "sourcePath": "/characters/bonnie/daggers-ivory-board-latest.webp",
-    "sourceSha256": "6c4a7608bf6c2df02f56efe54c5343d4abf8c8f0790880f6465150886b161abc"
+    "sourceSha256": "83bcf92576c5ae232ceba9697599af39bf83a0446138661953e4fe089e879a29"
   },
   "bonnie/daggers-mount-board-latest": {
     "path": "/site/thumbs/bonnie/daggers-mount-board-latest.webp",
     "width": 480,
-    "height": 321,
-    "sha256": "d9c05e6e9c712b313ffd55d1940023f384b0611e8752df5f8f10931a1d25680b",
+    "height": 320,
+    "sha256": "2bc7a5d17890b221b1e8c620bd3c1a753749960c71dbc116ba2a54e33ea5c014",
     "sourcePath": "/characters/bonnie/daggers-mount-board-latest.webp",
-    "sourceSha256": "7809223da98e57786c8a3c01ff9e04ff9faa3cea59320a0bd9a25d2de4cb1a8e"
+    "sourceSha256": "8e9b7ff75d51ea2f0dc4f9c0cd4136a01fa7f9f72f2024231ab66c57f6c7e97e"
   },
   "bonnie/daggers-scale-board-latest": {
     "path": "/site/thumbs/bonnie/daggers-scale-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "81da1e011096f50dfdb1fdee0c424e159d0b72b2e96852b87030203ea8289711",
+    "sha256": "7ab628f8cf84f1061fc18da08746db322d8f5fc2fcb27194286535551bf7c600",
     "sourcePath": "/characters/bonnie/daggers-scale-board-latest.webp",
-    "sourceSha256": "7eaaec7e4a8609452348ba6d94a70ce6cc5a9eb56a2ff1b6b31b8078209c00bb"
+    "sourceSha256": "6a4005c0af7a1c349752498e76ac9c0c3605eee09e683d7200aebbbab1c00cdb"
   },
   "bonnie/daggers-side-latest": {
     "path": "/site/thumbs/bonnie/daggers-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "8ebeac08d6f7627e1bbe83b0eef2d37f0074b51176b8328bdfc490da6e2ed79b",
+    "sha256": "bfdcd685aa0d27e3dee368e123f98b3b1240535a7e5a19cb4487606eb1fc306b",
     "sourcePath": "/characters/bonnie/daggers-side-latest.webp",
-    "sourceSha256": "3b3d4f41d02f6d8096c589a75f24074145aa55fec6235e0be415348e7557b882"
+    "sourceSha256": "73b97852baf079f2cd11dc258d20d66634f134af255f490229e438f2ca73b8fe"
   },
   "bonnie/daggers-standing-card-latest": {
     "path": "/site/thumbs/bonnie/daggers-standing-card-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "a31ea8c781193ffcfef1151057af2390cffefd8cd4d18d42761f6abaf9fcebc4",
+    "sha256": "405da35c5c60280ed31014e9c9ff7ce94f8efcf103b26498c074004e6b8fd612",
     "sourcePath": "/characters/bonnie/daggers-standing-card-latest.webp",
-    "sourceSha256": "aca9990375b122440b65b89694e7aa75665dc59a997c804b2736af8f138497ee"
+    "sourceSha256": "34b38fd05d2ea5dce97f4a0735eb09b4c84a295a0e8b82830e5520fc4cea8400"
   },
   "bonnie/daggers-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/daggers-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "ed7ade5ac347cb520be6bdf269ce34147ef0b5ea07a27afd01243a47c52f44e5",
+    "sha256": "4253030917ffee64d4d7311ba7f19249421dacc45f9f45d46aca2bc327b9acd7",
     "sourcePath": "/characters/bonnie/daggers-tpose-back-latest.webp",
-    "sourceSha256": "147de879e21678a1c97d1d5931d6d7dd7bf4fefe19cca2264f59bc2fde4a48ed"
+    "sourceSha256": "8227601922970dc5365f5ac1fcb18ddaac70afdc534d052b82029bf620dbb36e"
   },
   "bonnie/daggers-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/daggers-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "466d073733d171bdfb9436e7a5afe2ba1508e10efa7ffa8a8b08bd662d77568f",
+    "sha256": "5d032f568e25f702dd99ba44a89ef91611c76cc8b9615f96276a1676211d402f",
     "sourcePath": "/characters/bonnie/daggers-tpose-front-latest.webp",
-    "sourceSha256": "16c99db401e1068e28db923eff07538080f947dedce2137374f4b4054a30efc5"
+    "sourceSha256": "90046aaa9085afa770c5e12afc792067a99788f20e017923d38ab8025d765d2b"
   },
   "bonnie/daggers-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/daggers-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "7b2e3c8af521d7a31c3344592cd9636d92e2861198640c8692b07b18c6f91ce3",
+    "sha256": "664f1d992deb73a0588ff29ae9251376ac97e4c383a292d28c60e7f084026153",
     "sourcePath": "/characters/bonnie/daggers-tpose-left-latest.webp",
-    "sourceSha256": "b8661885505deafc786e7c590402586b67d20005cd858c535090e6547f591737"
+    "sourceSha256": "17ddd369397c08135418683c53d03c2dfcccbdf3766529d0a5af8329003a1442"
   },
   "bonnie/daggers-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/daggers-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "4af3fa1dffa2aed9ede39e31b07a310490869c1d09da945f7ced964c4426d0b2",
+    "sha256": "43d6c9405d79780450f3ec9f7de9076e7264d42a2627837c98351828532ef2e5",
     "sourcePath": "/characters/bonnie/daggers-tpose-right-latest.webp",
-    "sourceSha256": "90ceb27c529edb917cbd92fe71198d24e9fc097490e1fa0504c3d784f2987ed9"
+    "sourceSha256": "511354ee815f8373af19ce42f3a9c0401b3a7a943a814536988972939a8eb129"
   },
   "bonnie/expressions-affection-latest": {
     "path": "/site/thumbs/bonnie/expressions-affection-latest.webp",
@@ -1075,9 +1075,9 @@
     "path": "/site/thumbs/bonnie/goggles-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "c6cc614198f38564b3b54d41f1cbe84450cafc830808a89ad6625a46a30a5c6e",
+    "sha256": "d358d76253dec72c01fb9084295db26e281827b9f630068696df448e50633b79",
     "sourcePath": "/characters/bonnie/goggles-back-latest.webp",
-    "sourceSha256": "15544ff4368826fc4f4e289ca253cfb09bfc477de6ba9f2d790c0dbb65df655f"
+    "sourceSha256": "30e0c5b7bec011ef1e92467787604f9ecb955cd9ae3f323976f2ec29beab0ef1"
   },
   "bonnie/goggles-board-latest": {
     "path": "/site/thumbs/bonnie/goggles-board-latest.webp",
@@ -1099,9 +1099,9 @@
     "path": "/site/thumbs/bonnie/goggles-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "4794afebffc2b9bc3fe6f29043c0db472f942022c3c0a61f24a746224d8bdf9c",
+    "sha256": "eb963bd22dc9a8a0cc22e463fb460b73549493e9fb1f4ce5f0ec3efbdafc6dea",
     "sourcePath": "/characters/bonnie/goggles-front-latest.webp",
-    "sourceSha256": "dd680136f287063dd7ae67423ade6505184d2ecd28bea8d5e2340983e515dc51"
+    "sourceSha256": "24e22d33740b788dd09dc2af90cca3c19ec46052983b81163173076273cdcaf7"
   },
   "bonnie/goggles-over-eyes-latest": {
     "path": "/site/thumbs/bonnie/goggles-over-eyes-latest.webp",
@@ -1115,57 +1115,57 @@
     "path": "/site/thumbs/bonnie/goggles-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "7f61f9eeaed8f0ee9a96af93a2d51bbc8a065985ad3c77c4a3fbc7de4de8c3fe",
+    "sha256": "a8d3fd93e1cea7dab7e4f8d8c77b65f560ac8c2dd3699e3651b09c0ab56dd9d5",
     "sourcePath": "/characters/bonnie/goggles-side-latest.webp",
-    "sourceSha256": "6fca8d54a7b40fd441383eac540d56eaa78ec0a43fa6fdab509b0dec940df635"
+    "sourceSha256": "1d1328847b2179e1c69ed85b484ba205765f374c6b6c51d8525997005dd628f0"
   },
   "bonnie/goggles-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/goggles-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "668218e0d8794d453de257dc186f5dd7da620c5eb104a072e71e8f0c917ef2d7",
+    "sha256": "a3c8031b343dc28b8d4e35930570157277b6e9db1290aa975f091c62924bfb41",
     "sourcePath": "/characters/bonnie/goggles-tpose-back-latest.webp",
-    "sourceSha256": "9e1297c55ac7167926c862e414f7629ef5964bb4bf8ef7f6c90b6266e29477c3"
+    "sourceSha256": "26fd6c61fb0defd154b62417fa855718763307b7ec5653f88cd21b45ed10c754"
   },
   "bonnie/goggles-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/goggles-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "eef0ab0aee85fb8e0163f9d4bcf370b3e3536c30e62327e20fba7b4ba11b2b50",
+    "sha256": "f9a2d891cb7434ec323bf74e3609399e237600856a0d77652245625ec45e690b",
     "sourcePath": "/characters/bonnie/goggles-tpose-front-latest.webp",
-    "sourceSha256": "2bd31e3b39945f924e967939e15e16eac70d2d109d2e5090a464d98b0ff20a56"
+    "sourceSha256": "033821e90fc5d9d77fdb9b8f736928be954ccd6329fb7a0af1feff33c6a7e426"
   },
   "bonnie/goggles-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/goggles-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "8c88a3f2f9f2ca24dfaeca8f5361fbe0e70a004c060dcbe978b5a30c48046a3f",
+    "sha256": "dc53e67a5992688d0ca27d542ca339ebc922ef856b97a6c4eca465ade7b73ea3",
     "sourcePath": "/characters/bonnie/goggles-tpose-left-latest.webp",
-    "sourceSha256": "8c6256a18e3ec12d5ab1e70dc894f5436d64a5860c083da15a321f07b151f48f"
+    "sourceSha256": "f8d0c1766bca683942df015b4df0e9cfe434dbd9be3ee45780b56d587af3f64e"
   },
   "bonnie/goggles-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/goggles-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "ff463023346543b134f04d3077bfa96124895626cca104791efb0cd17a5cc72f",
+    "sha256": "7626f2e9bec763a9878f31bef026d62736b32b55196a627c560304387ac113c8",
     "sourcePath": "/characters/bonnie/goggles-tpose-right-latest.webp",
-    "sourceSha256": "87e389cac46431a986e29436d0ede52800c7ba1fa160b34ad4ca1821e90e47b5"
+    "sourceSha256": "f7778a83bd164c41adb4071091cf0c52b33e6794aa37088fca51db9bc64eb978"
   },
   "bonnie/hands-back-latest": {
     "path": "/site/thumbs/bonnie/hands-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "34aa57622f5a3a57f368ed7f800522a227c09d2ed8d65333fecf02686a247a62",
+    "sha256": "f42558cee1ea459ccee38535f18a3695237a68cae196860631cdc8fc1b4d149e",
     "sourcePath": "/characters/bonnie/hands-back-latest.webp",
-    "sourceSha256": "dca83f73435c41f2d9e316f82468ae0f53509eaf6d127ec79ee732376d2902c1"
+    "sourceSha256": "f2b6d0a929e18584ceadd22d0eec9049876b66b58d825d395b25a2cc6f57b88e"
   },
   "bonnie/hands-front-latest": {
     "path": "/site/thumbs/bonnie/hands-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "9dce464eaa79497962375204deb34bcb2162eea29352d54f7ca95f072b37fd14",
+    "sha256": "32972c83b9ff4da897542cf4cd2b10c00d085bd1d0a6a8b7b1bf2bd79ce9682a",
     "sourcePath": "/characters/bonnie/hands-front-latest.webp",
-    "sourceSha256": "fe1b0a83f0e188e7bb7dbfd377600ecaf1e3fb58e6016866d8c7e9300d1818e6"
+    "sourceSha256": "e3729db60f41fccdc09c416c1e9a40ed7b0d1f34b0c0639026a272728d6ac80c"
   },
   "bonnie/hands-gloves-board-latest": {
     "path": "/site/thumbs/bonnie/hands-gloves-board-latest.webp",
@@ -1179,41 +1179,41 @@
     "path": "/site/thumbs/bonnie/hands-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "9b05b5301c6a85c5441babacbae46a85f2ec94796ffb92c984e376a3eb1c12c4",
+    "sha256": "f0078b91799269e42568bd4a4998b4ee8ffa842fb13a313c565fdfd6699fec74",
     "sourcePath": "/characters/bonnie/hands-side-latest.webp",
-    "sourceSha256": "1cbdb9e6107d76cec92619600f92bafdff69e64a30e37fbeebee0e9dabee5f4f"
+    "sourceSha256": "637001f0801889bfd1a9a969dc6fab2caac8277ad6123d83833e52908fa34b72"
   },
   "bonnie/hands-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/hands-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "ce050ac5023c0681fc994aa21ce4400ee61e4cec0b47c2d0d0749368ff2be053",
+    "sha256": "fb289979e773269273d76950449de8cbc555fa7a91273095e0fd3431c83bc6ef",
     "sourcePath": "/characters/bonnie/hands-tpose-back-latest.webp",
-    "sourceSha256": "22d55d3e8cf1d1f79d8513fc06a41fad54b29063c07de39e8bacfc1f055f3683"
+    "sourceSha256": "07ecde8ca35176324958bf227d7b6ca9dcbc2c2c4ca8cd5c56fbabf94527c290"
   },
   "bonnie/hands-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/hands-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "d06a2aaea41d2dc4e4d454c0238060030bf3a6056cbbd72b8768e2c0a1f7a4a1",
+    "sha256": "16741c0d5495bf41866780758865dbe429c35e848282ca44164ed08730adb051",
     "sourcePath": "/characters/bonnie/hands-tpose-front-latest.webp",
-    "sourceSha256": "8857454f302c84e298d58ac7b1156324a2bcf2d9b0fc1009dd8b1bb9c8230b5b"
+    "sourceSha256": "dff6971da6e53696ddced974f5545d867b461a27968ef16772838f29795ac776"
   },
   "bonnie/hands-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/hands-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "d50beed11f8d089ea97b13ab8b4616f98eca7a5c8a0cf871a7ede301a78f557f",
+    "sha256": "04b0d39331a0b5c154aa26404f606242dc1db6f4dff8678b755ccc5ae1145e77",
     "sourcePath": "/characters/bonnie/hands-tpose-left-latest.webp",
-    "sourceSha256": "1fe345c128e9c33a685b3031ba33dc9cdbca53d454efef48eb33104872d999b2"
+    "sourceSha256": "a174af61e7fb653371350113ceca8ec43cec053d00c1e0256a72ee8b06db9b8c"
   },
   "bonnie/hands-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/hands-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "b8b3d68ca8cf58f2beb93302b20a76480001d579673424aff18c8a1961bfba31",
+    "sha256": "e551a1d2a0c956b3392604f35d5b7d1fdada8ba7c99fb182bc2316da539d8699",
     "sourcePath": "/characters/bonnie/hands-tpose-right-latest.webp",
-    "sourceSha256": "9f7060328e071b6b7f837913617b1e3809ce0b0fd6df9c790349b5f68ed38565"
+    "sourceSha256": "3b129a840c0c9b6d4eaab489ca1d3605717cc87dbf82bfb2c1852a1f342f9559"
   },
   "bonnie/hands-wrist-board-latest": {
     "path": "/site/thumbs/bonnie/hands-wrist-board-latest.webp",
@@ -1235,9 +1235,9 @@
     "path": "/site/thumbs/bonnie/hosiery-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "ea843a28eb8528851de3c66a8ca45f5ef3f7c82f0c9df28d5bffa89d27f87b6b",
+    "sha256": "c48ddc502484b6d249fd52619d2d1672f4f34ef7e79f184a8f6202d7aa83e2e2",
     "sourcePath": "/characters/bonnie/hosiery-back-latest.webp",
-    "sourceSha256": "3315fbe89e4827762fb397457c05ba04e9e16896bfe8b4562d13c4ffcb62052e"
+    "sourceSha256": "a5abfc18810bd64055ce89194ea52f67d77baa915e900fb6935a417eb2b8897b"
   },
   "bonnie/hosiery-board-latest": {
     "path": "/site/thumbs/bonnie/hosiery-board-latest.webp",
@@ -1251,65 +1251,65 @@
     "path": "/site/thumbs/bonnie/hosiery-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "32ead7874f4dafaabecbbc382354f2239d7ce63a05292bdef62c51d7f9c15324",
+    "sha256": "0e22ff463909a61828aaee694111c44d5f5efa650e005cf20a778e7b588ae366",
     "sourcePath": "/characters/bonnie/hosiery-front-latest.webp",
-    "sourceSha256": "20b997af465f24b0adad84b9f203e27dddd2943c7be71f023ae30791b460de68"
+    "sourceSha256": "defdfa7edc482e0c0ef0e1359a30ee1ffbbb665e161c797a1e174d8d92514524"
   },
   "bonnie/hosiery-side-latest": {
     "path": "/site/thumbs/bonnie/hosiery-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "655681686a7b0f2eb8870b70b549f7f8cacecd7130bef09bb609c08fe862687d",
+    "sha256": "6d07cdbfa756b0d09efa7ebe82c100d766d93e36e193718d3aa391ed3f477f01",
     "sourcePath": "/characters/bonnie/hosiery-side-latest.webp",
-    "sourceSha256": "1210109504994cd5d183914ef9b3cab560c19165cd26ff8a5cc295fcce28a878"
+    "sourceSha256": "30b0badf9710c3f98c81aed372af7ef191aff2e3867338135bd28f82fd6b1b06"
   },
   "bonnie/hosiery-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/hosiery-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "1ec53e37592d29c7ef78a7716009cdc18ae06f7728c8b0e3f5b074f19d17f8fb",
+    "sha256": "05a31e824d071685086e38d03dbcbcdff612365c4836ae761e47b3f7774d6fe3",
     "sourcePath": "/characters/bonnie/hosiery-tpose-back-latest.webp",
-    "sourceSha256": "fcf3900dcae841fb604846ec04e5716b34f275b1764b41606252cef23231ad1b"
+    "sourceSha256": "b8f0488a6d54c7b907f9dfd3fe9b91de70e60598d648ec9339ced4d7f93b3bc4"
   },
   "bonnie/hosiery-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/hosiery-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "424615999c96fc6c3fc963f0956756d253cae2f5306cf5211ba06ef74b29472e",
+    "sha256": "6c63aa806c69997c827b0d531a8fa1a5db9f667571946e0583d63febf6e2ca71",
     "sourcePath": "/characters/bonnie/hosiery-tpose-front-latest.webp",
-    "sourceSha256": "1f5202c15a3b32ff0918b4865256453b30fe2b0e7d91a4f39568623a7378fc0e"
+    "sourceSha256": "413c086617171abb526803a536978a89a1c2a8c1666d8eb10b3b6bea531c2111"
   },
   "bonnie/hosiery-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/hosiery-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "9b9f352b13db1e015dacb5262409b9aa3ad743c03ac86ae14bbe41997db32018",
+    "sha256": "6d0835c86fc226380e971c4254a094fa41a53c7ad453286dc2493a456be62f0a",
     "sourcePath": "/characters/bonnie/hosiery-tpose-left-latest.webp",
-    "sourceSha256": "39fa35ce06713d1d907906bd21cf3488a4a9874d91f8159619ee118a0532e6e6"
+    "sourceSha256": "9a8a3882af04c6a875f10c3392da03d416d8abef507d6b70b08217fdf2f8f4f5"
   },
   "bonnie/hosiery-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/hosiery-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "e89984514cfbc0aba6ea8fed8f91e43c3b5c7cf8b52e2c2a8a88708476948608",
+    "sha256": "6b382373a6ad426712092e56089a40957afc383bd9d9caa6c77d707ff8ad919e",
     "sourcePath": "/characters/bonnie/hosiery-tpose-right-latest.webp",
-    "sourceSha256": "1d611b8ccd3715d6348e0de6a124046fdcfee0be4bc58f28499ae4e0dad7c36d"
+    "sourceSha256": "be3118986d72e7618355150fc3b5d85fceeffaf8eb345172a03a8106cfcf0cb1"
   },
   "bonnie/innerwear-back-latest": {
     "path": "/site/thumbs/bonnie/innerwear-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "447c954c72fda068b3c2dcabf3f656620e0534ffe1010a93c63d053ba9ca97ad",
+    "sha256": "0bb8a8bbde520f9fa7672fb7056d89d10287d5cb5a2b55c9b4805f6f22c4a58d",
     "sourcePath": "/characters/bonnie/innerwear-back-latest.webp",
-    "sourceSha256": "26f81385d6f09c9d86eaf1deaacce2339bf054e17451433d7e8098ee72498f0d"
+    "sourceSha256": "f936fc0bafb6ed1382371f22bb418822c5c7db8b393cb7e510cb4767c3ddd512"
   },
   "bonnie/innerwear-front-latest": {
     "path": "/site/thumbs/bonnie/innerwear-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "a3b14f9677ce61789386d12db1b8eec600cc8e98a6686ca97ddd001367395e62",
+    "sha256": "09e2b1973cf680028295343c19924b4614abf9d243eaebf3d4650e2c6f42a2d0",
     "sourcePath": "/characters/bonnie/innerwear-front-latest.webp",
-    "sourceSha256": "53f53657f1fede6d67b81b11874a6a498220888c8d71bcecf5460b4d5fb7d19a"
+    "sourceSha256": "39dda44463564fee89d903ae2e690b50081e8a0205d49a774cdf329821ac210a"
   },
   "bonnie/innerwear-shorts-board-latest": {
     "path": "/site/thumbs/bonnie/innerwear-shorts-board-latest.webp",
@@ -1323,9 +1323,9 @@
     "path": "/site/thumbs/bonnie/innerwear-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "0d54ad07a398cef8a2314e0e0f49095851dac42d20e787397df22621194a9925",
+    "sha256": "2af4cbc213e45f22f1ffb49e1aaa85e23b5c1220783db2fd4643f347ec339160",
     "sourcePath": "/characters/bonnie/innerwear-side-latest.webp",
-    "sourceSha256": "e4be14c5281ab7ba74afe556f17878b7240583e32d2d3d8fdeeed5a6c53857f8"
+    "sourceSha256": "bab85f16f83e1d70a709a81e0e2036773001f3aa10549fe4ccf94cd2a2e97bbc"
   },
   "bonnie/innerwear-top-board-latest": {
     "path": "/site/thumbs/bonnie/innerwear-top-board-latest.webp",
@@ -1339,41 +1339,41 @@
     "path": "/site/thumbs/bonnie/innerwear-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "a949805001bd58ba853852808d8aab69c3c3f52763f00c8f0f7dd3f2754c189d",
+    "sha256": "f7843d8ff4ce531540feabfd3062f05d22c92754426d2bd18cfc0016f2476cd7",
     "sourcePath": "/characters/bonnie/innerwear-tpose-back-latest.webp",
-    "sourceSha256": "7943224f1f15f27562571cd32dafd0b408734a70153e7bf3fac746a4c2a365b6"
+    "sourceSha256": "58782509d8188b4509ce3cca1136a9321326b528c219b2029b90fe1d93141989"
   },
   "bonnie/innerwear-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/innerwear-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "44a75ef855eab9ee227b9399d8b42589de4518161df977e4b8e1c512a27a90aa",
+    "sha256": "3d262d4d54acfa6beb3eb3d482f089e78af1013ac94faa7597dc7eb5d20a739d",
     "sourcePath": "/characters/bonnie/innerwear-tpose-front-latest.webp",
-    "sourceSha256": "e3a51907aeaa3553c9c6b3c5f840b09fb9513fd607ba6366192fad977bedc177"
+    "sourceSha256": "3856c74b68a9d4a14d7ee9bae2ddcc7e265904057b342b2bbfae5ccd39456832"
   },
   "bonnie/innerwear-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/innerwear-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "450ba52f7b53a46508eae2845d17eeff7c1887abed7a812f1d4d4c12529e30c1",
+    "sha256": "c802b50443681f81128ddbc88e00370389f2ed3d64e414b9e65ad886159233b7",
     "sourcePath": "/characters/bonnie/innerwear-tpose-left-latest.webp",
-    "sourceSha256": "3f0dffb0de56bcd90e97908f920d012f010dab40033f4fcfc4dc866130935fd1"
+    "sourceSha256": "398584d8ac288f0266e6f4619c70a194794d1c8de90236d5e9b954ede2ee242a"
   },
   "bonnie/innerwear-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/innerwear-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "009561fce832969d8f6398cae4f1183f04ecf7d9bb756fcb07c13aebe7767f53",
+    "sha256": "574b8d698a0af748c1e4cec958913b59e0955b6e2a281148220562214385cb7d",
     "sourcePath": "/characters/bonnie/innerwear-tpose-right-latest.webp",
-    "sourceSha256": "f60bcc139eddb8b5049e77a2e8adaf57ec381c57165037314317cc3ddd1796ec"
+    "sourceSha256": "8ec0162023975b7689957e245b21b02b14a27c270e470062761e57459b42dac6"
   },
   "bonnie/jacket-back-latest": {
     "path": "/site/thumbs/bonnie/jacket-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "b19048883a60a4a848acdd52271b3b519ef49c394da8e55fa3d2a1b11baf9d97",
+    "sha256": "6bc680371a5a5de73d37da4516b7a8f0551bde35cd9708748c1d54855c8dcf0c",
     "sourcePath": "/characters/bonnie/jacket-back-latest.webp",
-    "sourceSha256": "440cd5cda62b3a2bef0d3d108cdbf7f90a2555fd584ed26bb8d4b1cfc27009f0"
+    "sourceSha256": "c9faf87591f2050e50c800a62fb9f7e95fde25642c1da83d8dc9e781b97947bc"
   },
   "bonnie/jacket-board-latest": {
     "path": "/site/thumbs/bonnie/jacket-board-latest.webp",
@@ -1395,57 +1395,57 @@
     "path": "/site/thumbs/bonnie/jacket-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "53f755b2e3fefc815ad7712bdcc6d87dcab08885f71051423ea9b80d55603944",
+    "sha256": "341f7bad2d6568f82e5f6ebe06bc44f4313fbe8ae8bbaf86545c8f652c06e853",
     "sourcePath": "/characters/bonnie/jacket-front-latest.webp",
-    "sourceSha256": "3ae6ed5968438e9e217b10fc5b8bf69c9e792b9d5ad68a996088d79a572a087d"
+    "sourceSha256": "1098efc48cc744308344f83300c18241435c0e91e4d299133b1b10b3de88789b"
   },
   "bonnie/jacket-side-latest": {
     "path": "/site/thumbs/bonnie/jacket-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "cb744e8f896bc89eb6b9e2d6cedc62edc1a527d7fe3b2fe9304927c1f98fb973",
+    "sha256": "6b3decc56ae727952e34f5f55695b5041e61e2ce2297be632fb4bd60713aa423",
     "sourcePath": "/characters/bonnie/jacket-side-latest.webp",
-    "sourceSha256": "5b27a6ca80cbed5d78eee6b4c46b662d70c93ca1378e55da1f39324c9f79f0b0"
+    "sourceSha256": "c0bf42d2aaf980735501fef8f3ed2127060257ec2651196a990d9bed03dfd120"
   },
   "bonnie/jacket-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/jacket-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "f7af6a518d886cb139ad0c092cebe1f97a044554a8d36a3307f61a044c9cf5ed",
+    "sha256": "c1ef0f741446c2a2f27648e3358a121126be783c0d8aabe914dc5402ef8e375d",
     "sourcePath": "/characters/bonnie/jacket-tpose-back-latest.webp",
-    "sourceSha256": "b8f58d212c7702a20e62eb4ad202392edb6634ef7af3c2aacfa67fd4b28b1845"
+    "sourceSha256": "c64be0dd76c3d73fa52dcce7538712974134da9efafe186a9cadd678be4c3677"
   },
   "bonnie/jacket-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/jacket-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "17a823d41886bf8ed53c19d52c33e3320802324a0a271f56f4ac1d9edf0f811f",
+    "sha256": "6adee88d4bc7184fab3c222693c8b6cf2b4c4b042c73e624cd4e25fd56ef5823",
     "sourcePath": "/characters/bonnie/jacket-tpose-front-latest.webp",
-    "sourceSha256": "f66f7220dd92c237d688e7aff4d72f8ffed645c1ee528794084f0d98aca2b7cf"
+    "sourceSha256": "d6da0817760dc1898f5b06dceae2271a8f48df2282b7e779b492b0aae34f5b74"
   },
   "bonnie/jacket-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/jacket-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "e08330228e88be75bb60dae500bbcd352ad51c2b022cf3eb86018bb711607d25",
+    "sha256": "53465b0eaa49e73f87f65b315742061837fed9b0518026cccc26e4ca017fb8ab",
     "sourcePath": "/characters/bonnie/jacket-tpose-left-latest.webp",
-    "sourceSha256": "a57addbdf580ff0476485e938e067c8baf54ae2c7671fff8ffaabe70ae2cae0b"
+    "sourceSha256": "c9f7444de571da56978829e562b555d474d866af39f19618bee1fbfe9f1bd09b"
   },
   "bonnie/jacket-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/jacket-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "19c01869cbca5ab23e2cd18dbd78700ab43f2c7fcc2a3409bbae0a6722caa3e3",
+    "sha256": "bfd74085a65de8d3218f68a6ce779890e1147c3f179e50f9f3433c756d4124ad",
     "sourcePath": "/characters/bonnie/jacket-tpose-right-latest.webp",
-    "sourceSha256": "34913f80c41ec21fad1c6244585917e576ddcb0d2f2b851e37403b0dd249e294"
+    "sourceSha256": "48a57e6436480d4f0baa46704831f15f84010030efec353b7db138daf16490cc"
   },
   "bonnie/shoes-back-latest": {
     "path": "/site/thumbs/bonnie/shoes-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "affe8d950c9d4395d478defef16ce2186fd86ac498aeafcf59e0004d2b57bfaf",
+    "sha256": "0d8d62afbb48d9740e8030c7055d34c0e67ecd7b2e0a753916de89d52db8c494",
     "sourcePath": "/characters/bonnie/shoes-back-latest.webp",
-    "sourceSha256": "5b0bba36eaa2f4e7ac7ca24ddb737c764ffdd0aad01da690be00b099c43f252b"
+    "sourceSha256": "d1748d8e2bc53cd2e872388cf301b2e49da51e02bb22540acf3eed03f6b512f8"
   },
   "bonnie/shoes-board-latest": {
     "path": "/site/thumbs/bonnie/shoes-board-latest.webp",
@@ -1459,49 +1459,49 @@
     "path": "/site/thumbs/bonnie/shoes-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "aee163a4f3703e6b2797ed8c249580c1105486758ae161da86df1dd97b446576",
+    "sha256": "b41dbd194bed4d26f13398c933d5b29bafa50f9a1cb10b05e240f5551d8ba576",
     "sourcePath": "/characters/bonnie/shoes-front-latest.webp",
-    "sourceSha256": "1fdc8ce49a856bdb47ea2e7ba91b15b3f2d417175750da648e7c567c544fb9c0"
+    "sourceSha256": "445c80afe16e759e2614c8743906bee907e2ea738087a04888a0f458d5789c95"
   },
   "bonnie/shoes-side-latest": {
     "path": "/site/thumbs/bonnie/shoes-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "09f8c34d6800192352e4587781e41e5321fd75409d06c194c29db67f771b9158",
+    "sha256": "c250c3c5a65d8ee8abaaa79c9c03918fd2e4541e4eee2725cf19fd9c751d4db0",
     "sourcePath": "/characters/bonnie/shoes-side-latest.webp",
-    "sourceSha256": "9567ef640a463597175a2352f97471bb1b53e0d504672215d4759743073cf3b5"
+    "sourceSha256": "54057aac520a44f6fe6254fd2c71b2b1799286c78efd1edcf2e910a0db1548af"
   },
   "bonnie/shoes-tpose-back-latest": {
     "path": "/site/thumbs/bonnie/shoes-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "736fdc3f9b610912f906922a4075e17e0af898a5884961401e378251f2779b0d",
+    "sha256": "fc01ff8c39e6d1cca815f1a14f7391883648f69c8ef1844a1b15687acdb904e3",
     "sourcePath": "/characters/bonnie/shoes-tpose-back-latest.webp",
-    "sourceSha256": "cb23bbd4979822a094e83c71e05bf787889df95065dd06035b890e0dd6af20d5"
+    "sourceSha256": "ffaa2dbc2ae8c9b02f5dbf05645f8cd5333a7b60e06beadf8b902bffdbad67fa"
   },
   "bonnie/shoes-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/shoes-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "00d472518bf1ade5f40a366fd29c98cc283fba030ad4b252545788b6e9a3cce0",
+    "sha256": "5145024b782ab1d5ce6bf548850d3ad6531f5d19dfdbf2b42484a491dd366643",
     "sourcePath": "/characters/bonnie/shoes-tpose-front-latest.webp",
-    "sourceSha256": "19fb23260287c0631faac327b9f3c1ef5b1c347d4f484f579e1f423133013edd"
+    "sourceSha256": "edf74bb89c641013cb9f1ba783bf4cb0f461c5dd7be386894f2ebe8f269f73c8"
   },
   "bonnie/shoes-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/shoes-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "dd49b34bb6ee5a1f67fda2f62b5820ce38a14a3bb49d96af9865a4c195797915",
+    "sha256": "04b0d39331a0b5c154aa26404f606242dc1db6f4dff8678b755ccc5ae1145e77",
     "sourcePath": "/characters/bonnie/shoes-tpose-left-latest.webp",
-    "sourceSha256": "4727930245a9657bc02920fca69578dd026109ca9ef7df284d5d3f8a39b4b69f"
+    "sourceSha256": "a174af61e7fb653371350113ceca8ec43cec053d00c1e0256a72ee8b06db9b8c"
   },
   "bonnie/shoes-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/shoes-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "32904304b12322b1795124df30c678fbb79c32618a62657268437bd308e0b16a",
+    "sha256": "e551a1d2a0c956b3392604f35d5b7d1fdada8ba7c99fb182bc2316da539d8699",
     "sourcePath": "/characters/bonnie/shoes-tpose-right-latest.webp",
-    "sourceSha256": "da32bbd6444853f4df6041558de0914c023e11b24f195cbd7e6c772f5a53dd57"
+    "sourceSha256": "3b129a840c0c9b6d4eaab489ca1d3605717cc87dbf82bfb2c1852a1f342f9559"
   },
   "bonnie/structure20-lineart-latest": {
     "path": "/site/thumbs/bonnie/structure20-lineart-latest.webp",
@@ -1531,17 +1531,17 @@
     "path": "/site/thumbs/bonnie/thigh-gear-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "37157dbf79aecd23e51abd14446d65c6b626d058a18c6d6ccef9c6becda61837",
+    "sha256": "fd647490f188e645061e9e802c42b331cfde39523629a821c296213843a931ab",
     "sourcePath": "/characters/bonnie/thigh-gear-back-latest.webp",
-    "sourceSha256": "201e7b6113e9229ffa9610afd53402f2ff8cda51097ed4d0c32bf5de5261096e"
+    "sourceSha256": "c4f71604a48fc8704c19a14dc9a7a4a5c6f70a897e2897d786f7c096e16d1e3a"
   },
   "bonnie/thigh-gear-front-latest": {
     "path": "/site/thumbs/bonnie/thigh-gear-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "ef382422909ead76e581c0bc819978bdeac9e7614429719abb161c04d71ce764",
+    "sha256": "5da9bf023a91010b4cecb9085d9eeaaff25cc067abca4618ac110072dbb8685d",
     "sourcePath": "/characters/bonnie/thigh-gear-front-latest.webp",
-    "sourceSha256": "7448822be09ee9950e86f5979928401cd1987af16ed96017ab14bb2e241ef3ff"
+    "sourceSha256": "a985e63440df67db44c9c9174b8ff34487f84476087baa318562e455e1bb2e3a"
   },
   "bonnie/thigh-gear-pouch-board-latest": {
     "path": "/site/thumbs/bonnie/thigh-gear-pouch-board-latest.webp",
@@ -1555,9 +1555,9 @@
     "path": "/site/thumbs/bonnie/thigh-gear-side-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "91b4a1a0102329c24fa9e93b0c61bdbb0ac078aff3f3eb36563e15563e02cc9b",
+    "sha256": "9ddc6e6007659d08a461c9421443b63ebedae38506b43115610949c6fdb2baf1",
     "sourcePath": "/characters/bonnie/thigh-gear-side-latest.webp",
-    "sourceSha256": "96a347af8b1486e7b7249faffdc9439e5bb7a177a20da44944040874dd3221e5"
+    "sourceSha256": "4fa1f36bf751501ec97f5c9d5088cec66820d4f510889d03186f53bc1f5a2491"
   },
   "bonnie/thigh-gear-terminal-board-latest": {
     "path": "/site/thumbs/bonnie/thigh-gear-terminal-board-latest.webp",
@@ -1571,33 +1571,33 @@
     "path": "/site/thumbs/bonnie/thigh-gear-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "de92cf9b7998890bb1bc16b39dd3dfe2734baf1256e36d17d878d0cd684ae8e3",
+    "sha256": "b2a56694d07ca40346b19487c44905895f378dee1977c32db75d169e6a7438a9",
     "sourcePath": "/characters/bonnie/thigh-gear-tpose-back-latest.webp",
-    "sourceSha256": "5778a505ea386a08bb402914a9e90edc73b24045966ae7b7da5b82e4f1480841"
+    "sourceSha256": "1c74da238a3278dfe24c330b8f197b9369357764b5c1677164156b68413c1c88"
   },
   "bonnie/thigh-gear-tpose-front-latest": {
     "path": "/site/thumbs/bonnie/thigh-gear-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "24cac115a28cfa74b849ad25273d6307ab44f2d5959cb2bad62cb4c17d5361f2",
+    "sha256": "8f0c2a2cca57cba815f7f3ed74a20620742d424f8895347912370f8157c88912",
     "sourcePath": "/characters/bonnie/thigh-gear-tpose-front-latest.webp",
-    "sourceSha256": "9811050e3fd545a98a08a17941f487325282b19e3de4fdac8ec7976d273bcb69"
+    "sourceSha256": "26ec3a1b73aeb1286defcca5f2fe1f45928861d84ae88b4676dd21b7ac9c5905"
   },
   "bonnie/thigh-gear-tpose-left-latest": {
     "path": "/site/thumbs/bonnie/thigh-gear-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "80c207ee674c9e42a796e31a62182737e39cda6971b555189a7620aa7f483cc7",
+    "sha256": "3e402661a0546de34d6a0bdce1366efce9bed6b923248740d1848dc9268c4ad0",
     "sourcePath": "/characters/bonnie/thigh-gear-tpose-left-latest.webp",
-    "sourceSha256": "e46f7f1ca96901346a7640451f40c7c14bbe06ea5a035e8b892231764be61c23"
+    "sourceSha256": "7b108bbe31e5ab3254d325521bf115bfcf63a844d0c587a0a7f5521a7ab512f0"
   },
   "bonnie/thigh-gear-tpose-right-latest": {
     "path": "/site/thumbs/bonnie/thigh-gear-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "7a6cbbc118259ce39e5b114c0cd9402529f7eccf260d0b3a24ee0ff9fef2fe85",
+    "sha256": "c24d4b860e228c101aa49264ba183d3e565c4249b28cf52cfeeb4593df31c119",
     "sourcePath": "/characters/bonnie/thigh-gear-tpose-right-latest.webp",
-    "sourceSha256": "fbccb795e955f7e44dc1c14fa883570a9b5e661acf615815476f443d62a12975"
+    "sourceSha256": "6533467c728336ef76679a99647da8ade9130fefcd3cdb3b188908a0b10fbc61"
   },
   "cruz/anchor-card-latest": {
     "path": "/site/thumbs/cruz/anchor-card-latest.webp",

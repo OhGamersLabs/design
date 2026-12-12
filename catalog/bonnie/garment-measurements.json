@@ -373,7 +373,7 @@
       "label": "首层白衣红裤 · 正面",
       "source": {
         "path": ".release/bonnie/innerwear-front-latest.png",
-        "sha256": "8e712db622017e819aa8be4a213cf7ce2a0ee1198ac83c4f9090f672e109b856",
+        "sha256": "1fa6209b06cfbef7e868db8c9d6e2d717b84ee5d884c2d5b8145c9ac526234ee",
         "width": 1664,
         "height": 2496,
         "bytes": 2623962
@@ -951,7 +951,7 @@
       "label": "首层白衣红裤 · 侧面",
       "source": {
         "path": ".release/bonnie/innerwear-side-latest.png",
-        "sha256": "3ac8f751095a8ae184c35a7acef7140097d68d51ec49a0e3ee89833406b8705f",
+        "sha256": "494f0f6f6d44f881b5b7c1014090b66b3e62afb5d490b6bdcc8c8f1c761f5967",
         "width": 1664,
         "height": 2496,
         "bytes": 2590600
@@ -1285,7 +1285,7 @@
       "label": "首层白衣红裤 · 背面",
       "source": {
         "path": ".release/bonnie/innerwear-back-latest.png",
-        "sha256": "cd8d71b4357bbc9ffb6f0d99902faa6c7588f82f001f7a43fb5c0269c27ea7c8",
+        "sha256": "343e94fc68ff008bb744bf6cc594f3ea20ea87d957d62b90d1063b9e4e3aabf5",
         "width": 1664,
         "height": 2496
       },
@@ -1703,7 +1703,7 @@
       "label": "袜装层 · 正面",
       "source": {
         "path": ".release/bonnie/hosiery-front-latest.png",
-        "sha256": "b8ef13ffc06b9a6bce1e856d46454d0d8c0764f6709d176c69488d905afddb72",
+        "sha256": "2562a45b8cb846b1eed4ed2682c11eb4f665c991efedad3862be30dc3d831ed3",
         "width": 1664,
         "height": 2496
       },
@@ -1894,7 +1894,7 @@
       "label": "袜装层 · 侧面",
       "source": {
         "path": ".release/bonnie/hosiery-side-latest.png",
-        "sha256": "7913583e1adb733fc9197890276e7100a8a9c1460c4fff0b5155baade60184f4",
+        "sha256": "a0c8d0c988e9c3b3001e9e32ca1e10df5ae6a4d5f909d03135743acbc4d9d830",
         "width": 1664,
         "height": 2496
       },
@@ -2027,7 +2027,7 @@
       "label": "鞋靴层 · 正面",
       "source": {
         "path": ".release/bonnie/shoes-front-latest.png",
-        "sha256": "de6893d2f7b55262fe59536bebb02022fb2aac5ee69c22d336ba478f6b5a9e5b",
+        "sha256": "a702261275ebadc9cacfd1093b56e93185c0a80b6dd50261f6ea3e3d9cd00bb8",
         "width": 1664,
         "height": 2496
       },
@@ -2219,7 +2219,7 @@
       "label": "鞋靴层 · 右侧面",
       "source": {
         "path": ".release/bonnie/shoes-side-latest.png",
-        "sha256": "cd3aa1314310dfc3d23cc247e411a58a41e9059807f4c88e73c16053b4db10bb",
+        "sha256": "e925f90def0bc3551c844d74145b4a5ecec52177949c1f717b2030c98e199abf",
         "width": 1664,
         "height": 2496
       },
@@ -2353,7 +2353,7 @@
       "label": "鞋靴层 · 背面",
       "source": {
         "path": ".release/bonnie/shoes-back-latest.png",
-        "sha256": "486f574154884393dc17a46f988394eb4c52133ebf332c77c58ca87f0d67bc63",
+        "sha256": "689cac45e6b3b8ba5e57c33cf316aa9d17fcf5db69e443df7093662bcfd0938b",
         "width": 1664,
         "height": 2496
       },
@@ -2524,7 +2524,7 @@
       "label": "手部装备层 · 正面",
       "source": {
         "path": ".release/bonnie/hands-front-latest.png",
-        "sha256": "2ea5521166a06756b5f9b4b91752a47d007140fa72be02dbcfdf29b46883a50f",
+        "sha256": "e3066fe29405526913a2e8c88e4725971c07b1b9a98bf6084a7dd1c61c47d4b3",
         "width": 1664,
         "height": 2496
       },
@@ -2716,7 +2716,7 @@
       "label": "手部装备层 · 右侧面",
       "source": {
         "path": ".release/bonnie/hands-side-latest.png",
-        "sha256": "fdb770ab7ed08ba949a1510a045a8d53c4dbdf88bc941a29957a1b7bdb85c394",
+        "sha256": "955728053f53ce8b98a70008fa9289878c2dd246d8a986ea480e20ad37a78d13",
         "width": 1664,
         "height": 2496
       },
@@ -2850,7 +2850,7 @@
       "label": "手部装备层 · 背面",
       "source": {
         "path": ".release/bonnie/hands-back-latest.png",
-        "sha256": "c7a23e6bc7cc755b016eff687b1c15f9cfb6f53c462859a655ec20a71803c070",
+        "sha256": "fd1bf6f0827a317f12b9265f8fba5bc76a27ddc16df955b6390d11a3ef9ced0a",
         "width": 1664,
         "height": 2496
       },
@@ -3021,7 +3021,7 @@
       "label": "腿部装备层 · 正面",
       "source": {
         "path": ".release/bonnie/thigh-gear-front-latest.png",
-        "sha256": "e09a2a222774526c144731c1226908d4f1052550cf40fbb54919bba76c224e59",
+        "sha256": "130f206ada8025390a7d956991e3ccd12fb4dab71b65ef8e38967b28a8f8460d",
         "width": 1664,
         "height": 2496
       },
@@ -3213,7 +3213,7 @@
       "label": "腿部装备层 · 右侧面",
       "source": {
         "path": ".release/bonnie/thigh-gear-side-latest.png",
-        "sha256": "ef5a9d6dced895f0554c95cb7bb77f0553335a612c5ce107d57c65046cf999bb",
+        "sha256": "e2c06eb701d15473b594bbb2904265b96118e928a107a260abd5686566a76256",
         "width": 1664,
         "height": 2496
       },
@@ -3347,7 +3347,7 @@
       "label": "腿部装备层 · 背面",
       "source": {
         "path": ".release/bonnie/thigh-gear-back-latest.png",
-        "sha256": "55189e4c41b78024f51567f429d85fd3648bbe70229ee84599ceb6a6a9285f89",
+        "sha256": "27298eef10247dfd33c719291660a3a9302b6deff9d599bdd46cbf07881dadcf",
         "width": 1664,
         "height": 2496
       },
@@ -3518,7 +3518,7 @@
       "label": "前长后短夹克 · 正面",
       "source": {
         "path": ".release/bonnie/jacket-front-latest.png",
-        "sha256": "2a97122f5582c081b507c450a054597b110aabf68fe5b8d10ff86b1052abaf05",
+        "sha256": "bd4d245623ff7abdfdcd149679137fbceeb22bd559586711250a9f1d6e0c2f38",
         "width": 1664,
         "height": 2496
       },
@@ -3861,7 +3861,7 @@
       "label": "前长后短夹克 · 右侧面",
       "source": {
         "path": ".release/bonnie/jacket-side-latest.png",
-        "sha256": "fd58cdd69d26f1fa6fd62ad638ab7edab98dc737cea01beb31b6883d25640584",
+        "sha256": "2ef631445ecd1a0fcfd9c83adf5cdfd7de59132fdc324fae9db08e0bc76459d3",
         "width": 1664,
         "height": 2496
       },
@@ -4040,7 +4040,7 @@
       "label": "前长后短夹克 · 背面",
       "source": {
         "path": ".release/bonnie/jacket-back-latest.png",
-        "sha256": "18505d201995390c667dce0d4f3ed2bcfe688c1711993570b56aa6ef530b05c1",
+        "sha256": "46ae440cdbcedb9bbd2fb57fadf8448a1993a93113ad73639f43ef9d6d01c4f7",
         "width": 1664,
         "height": 2496
       },
@@ -4250,7 +4250,7 @@
       "label": "袜装层 · 背面",
       "source": {
         "path": ".release/bonnie/hosiery-back-latest.png",
-        "sha256": "ce37a708922b9d3631bcb8228ddbe5392ed0896cc2fbc8983dbfff119e26c4bc",
+        "sha256": "a340b687373aaddba17d7a06dd5537d1b43cc68a3b0fd42fcf2a53ace0d828b0",
         "width": 1664,
         "height": 2496
       },

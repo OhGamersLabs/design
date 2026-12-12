@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "status": "final4k-native-projection-observations; fixed design targets unchanged",
   "designUnit": {
-    "H0Px": 3097,
-    "h0Px": 470,
+    "H0Px": 2199,
+    "h0Px": 337,
     "definition": "当前正面身体基准的可见发冠至赤脚地面；含发量，不含护目镜和鞋底。",
     "bodyMeasurementRecord": {
       "path": "catalog/bonnie/body-measurements.json",
-      "sha256": "c073a8d324546e887aa533d698555471d2796341cdd00d1e7f084d079d72f177"
+      "sha256": "05abea4c00a1ba91ef4a95765af6063426269db7023e862b226c46b7ef0e7794"
     },
     "bodyOriginal": "/media/bonnie/body-front-latest.png",
-    "bodySourceSHA256": "69a04fa0bf7091b1524346d47041e41bf39576ce9648a6d24f7058670af254ab",
+    "bodySourceSHA256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
     "centimetres": null
   },
   "definitions": {
@@ -30,16 +30,16 @@
       "dark": {
         "characterSide": "right",
         "total_H0": 0.2246,
-        "totalReferencePx": 695.5862,
+        "totalReferencePx": 493.8954,
         "partsAndWidths_H0": {
-          "blade_axial": 0.161244832,
-          "guard_center_band": 0.010989678,
-          "red_collar": 0.00462676,
-          "visible_grip": 0.032099831999999995,
-          "pommel_axial": 0.015638898,
-          "blade_max_front_width": 0.022713824251481034,
-          "grip_max_front_width": 0.01977701473021295,
-          "guard_transverse_envelope": 0.038377807279713946
+          "blade_axial": 0.12804476351351352,
+          "guard_center_band": 0.012140540540540541,
+          "red_collar": 0.003793918918918919,
+          "visible_grip": 0.058236655405405395,
+          "pommel_axial": 0.02238412162162162,
+          "blade_max_front_width": 0.02390168918918919,
+          "grip_max_front_width": 0.022573817567567565,
+          "guard_transverse_envelope": 0.03661131756756757
         },
         "blade_max_edge_thickness": null,
         "grip_max_edge_depth": null
@@ -47,16 +47,16 @@
       "ivory": {
         "characterSide": "left",
         "total_H0": 0.2633,
-        "totalReferencePx": 815.4400999999999,
+        "totalReferencePx": 578.9966999999999,
         "partsAndWidths_H0": {
-          "blade_axial": 0.195089502,
-          "guard_center_band": 0.011471981,
-          "red_collar": 0.004960571999999999,
-          "visible_grip": 0.035034698,
-          "pommel_axial": 0.016743246999999996,
-          "blade_max_front_width": 0.027419208411718413,
-          "grip_max_front_width": 0.02272804489032669,
-          "guard_transverse_envelope": 0.04220599050071499
+          "blade_axial": 0.1570137614678899,
+          "guard_center_band": 0.01731177370030581,
+          "red_collar": 0.0040259938837920485,
+          "visible_grip": 0.05495481651376146,
+          "pommel_axial": 0.029993654434250762,
+          "blade_max_front_width": 0.024759862385321102,
+          "grip_max_front_width": 0.023753363914373087,
+          "guard_transverse_envelope": 0.040259938837920485
         },
         "blade_max_edge_thickness": null,
         "grip_max_edge_depth": null
@@ -70,11 +70,13 @@
       "status": "accepted-current-front-master",
       "source": {
         "path": ".release/bonnie/daggers-scale-board-latest.png",
-        "sha256": "d48aced552fd745c2574a316507df2c44a5c42282ec2e45e29c77e9cf079e790",
+        "sha256": "f387c7b82231627f01e957e4fb422e9b06a6c81414bdda41ccb8d09da28c869d",
         "dimensions": [
           1536,
           1024
-        ]
+        ],
+        "width": 2496,
+        "height": 1664
       },
       "resources": {
         "original": "/media/bonnie/daggers-scale-board-latest.png",
@@ -104,7 +106,7 @@
             227,
             976
           ],
-          "length_px": 774.3280958353506,
+          "length_px": 1184.0,
           "axis_unit": [
             0.07748653358015065,
             0.9969933987312716
@@ -146,23 +148,28 @@
           "segments": {
             "blade": {
               "px": 555.91,
-              "fraction_of_L": 0.71792
+              "fraction_of_L": 0.5701013513513513,
+              "length_px": 675.0
             },
             "guard_center_band": {
               "px": 37.89,
-              "fraction_of_L": 0.04893
+              "fraction_of_L": 0.05405405405405406,
+              "length_px": 64.0
             },
             "red_collar": {
               "px": 15.95,
-              "fraction_of_L": 0.0206
+              "fraction_of_L": 0.016891891891891893,
+              "length_px": 20.0
             },
             "visible_grip": {
               "px": 110.67,
-              "fraction_of_L": 0.14292
+              "fraction_of_L": 0.2592905405405405,
+              "length_px": 307.0
             },
             "pommel": {
               "px": 53.92,
-              "fraction_of_L": 0.06963
+              "fraction_of_L": 0.09966216216216216,
+              "length_px": 118.0
             }
           },
           "widths": {
@@ -190,8 +197,8 @@
                   ]
                 },
                 "210": {
-                  "width_px": 78,
-                  "fraction_of_L": 0.10113011688103755,
+                  "width_px": 126.0,
+                  "fraction_of_L": 0.10641891891891891,
                   "axis_station_px": 456,
                   "endpoints": [
                     [
@@ -245,8 +252,8 @@
                   ]
                 },
                 "210": {
-                  "width_px": 68,
-                  "fraction_of_L": 0.08805438437316541,
+                  "width_px": 119.0,
+                  "fraction_of_L": 0.10050675675675676,
                   "axis_station_px": 635,
                   "endpoints": [
                     [
@@ -289,7 +296,8 @@
               ]
             ],
             "normal_span_px": 132.3108389725599,
-            "fraction_of_L": 0.17087180445108613
+            "fraction_of_L": 0.16300675675675674,
+            "width_px": 193.0
           }
         },
         {
@@ -302,7 +310,7 @@
             701,
             976
           ],
-          "length_px": 842.0843188184898,
+          "length_px": 1308.0,
           "axis_unit": [
             -0.12944071937230173,
             0.9915871621639628
@@ -344,23 +352,28 @@
           "segments": {
             "blade": {
               "px": 623.94,
-              "fraction_of_L": 0.74094
+              "fraction_of_L": 0.5963302752293578,
+              "length_px": 780.0
             },
             "guard_center_band": {
               "px": 36.69,
-              "fraction_of_L": 0.04357
+              "fraction_of_L": 0.06574923547400612,
+              "length_px": 86.0
             },
             "red_collar": {
               "px": 15.87,
-              "fraction_of_L": 0.01884
+              "fraction_of_L": 0.01529051987767584,
+              "length_px": 20.0
             },
             "visible_grip": {
               "px": 112.05,
-              "fraction_of_L": 0.13306
+              "fraction_of_L": 0.20871559633027523,
+              "length_px": 273.0
             },
             "pommel": {
               "px": 53.55,
-              "fraction_of_L": 0.06359
+              "fraction_of_L": 0.11391437308868502,
+              "length_px": 149.0
             }
           },
           "widths": {
@@ -388,8 +401,8 @@
                   ]
                 },
                 "210": {
-                  "width_px": 88,
-                  "fraction_of_L": 0.1041367581151478,
+                  "width_px": 123.0,
+                  "fraction_of_L": 0.09403669724770643,
                   "axis_station_px": 286,
                   "endpoints": [
                     [
@@ -443,8 +456,8 @@
                   ]
                 },
                 "210": {
-                  "width_px": 73,
-                  "fraction_of_L": 0.08631995780602618,
+                  "width_px": 118.0,
+                  "fraction_of_L": 0.09021406727828746,
                   "axis_station_px": 726,
                   "endpoints": [
                     [
@@ -487,7 +500,8 @@
               ]
             ],
             "normal_span_px": 134.9829197146002,
-            "fraction_of_L": 0.16029620395258257
+            "fraction_of_L": 0.1529051987767584,
+            "width_px": 200.0
           }
         }
       ]
@@ -502,12 +516,12 @@
     "meaning": "照片投影仅启发尺寸方向；Bunny 的整长设计目标为墨黑 0.2246 H0、骨白 0.2633 H0，不是原作武器真实长度。"
   },
   "carryingDesign": {
-    "status": "final4k-artwork-native-observations",
-    "mode": "rear-trouser-belt-leather-tabs-with-blade-slits-and-snap-straps",
+    "status": "staggered-hard-sheath-rig-observations",
+    "mode": "rear-trouser-belt-staggered-quick-draw-hard-sheaths",
     "right": "dark dagger",
     "left": "ivory dagger",
-    "definition": "设计要求：挂片上沿翻过皮带，在皮带下沿缝死；片上开一条与刀身垂直的窄口，长度正好等于刀身宽度，限制刀转动，使刀尖至柄尾端点的直线停在相对水平向外上方 28°；握柄方向另行读取，角度更陡。刀身从正面穿过窄口，到挂片后面贴着短裤，全部露在外面；护手卡在窄口，刀的重量压在护手上；按扣带压住刀柄根部，防止跑跳时刀向上脱出；取刀时先打开按扣，再沿握柄方向向外上方抽出。",
-    "visibleAppearance": "图面可见：两把匕首不带鞘，挂在背后的裤腰皮带上；后中裤袢两侧各有一片黑色皮挂片，每把握柄在红领上方各绕一条黑短带，各有一颗圆形银按扣。两把刀柄朝上、朝外，墨黑匕首在角色右侧，柄尾朝角色右上方；骨白匕首在角色左侧，柄尾朝角色左上方；裸露刀身向对侧延伸，在后腰浅交叉成 X，交叉处骨白在外。",
+    "definition": "设计要求：后腰皮带正中红色裤袢两侧各固定一只哑黑铆接皮带卡扣，承托前后错层的一体式流线哑黑硬壳双短鞘；两把短鞘在臀后呈浅 X 交叉，刀尖至柄尾连线相对水平的设计目标为 28°，内层收纳墨黑闭环微链刃、外层收纳骨白高频弯刃，中置隔垫防止双鞘互磨；鞘口配橙色拇指快拔锁扣锁定不对称护手，拔刀时拇指下压解锁并沿握柄方向向外上方抽出。",
+    "visibleAppearance": "图面可见：两把匕首收纳于背后裤腰皮带上的错层哑黑硬壳双短鞘中，双铆接卡扣分居后中红色裤袢两侧，鞘口可见橙色快拔锁扣；硬壳外壳开设几何视窗，外层骨白鞘隐约露出骨白刃脊与斜红导能线，内层墨黑鞘露出微链细节与橙色驱动推钮。两把加长四指握柄朝外上方伸出，墨黑切面橙点柄尾朝角色右上方，骨白白嵌条握柄与紧凑六角战术尾环朝角色左上方；双鞘尖端完整收束于红短裤臀宽轮廓内，侧面呈贴合臀线的超薄叠层侧投影。",
     "newMountMeasurements": {
       "record": {
         "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9n-daggers-back-native-observations-corrected.json",
@@ -637,7 +651,7 @@
       "meaning": "Native back-image observations: the 28 degree target uses the tip-to-pommel-end chord above horizontal. Orange pommel mark to red collar defines a separate, steeper observed grip direction; construction grip angles are not owner-decided values."
     },
     "dynamicClearanceValidated": false,
-    "note": "正面腰旁露出两把柄尾，画面左侧臀旁露出骨白刀尖，中段被身体遮挡，不测完整刀长。角色右侧面在袖缘后可见黑色握柄块、红领和银色圆扣，上方露出骨白柄尾尖端与橙标；腰后可见窄刀身投影。遮挡和叠合不支持重建整刀长度或侧厚。T姿正面可见腰两侧柄尾与画面左侧骨白尖端；背面可见骨白在外的浅 X 交叉及挂片、按扣带；两侧面可见柄尾、固定带与窄刃投影。T姿仅记录可见性，不据此推整刀数值。人物背面两刀端点均可见，所列长度和角度是该图的二维估读，不是3D尺寸验收。",
+    "note": "后腰错层硬壳双短鞘与右侧三维厚度投影由挂法板与人物三视共同说明；各段比例与握柄规格以正面母版为准。",
     "crossingAngleDegrees": 60.71775657025974,
     "mountPositions": {
       "ivory": {
@@ -1159,50 +1173,50 @@
     "values": {
       "dark": {
         "total_H0": 0.2246,
-        "sourceLengthPx": 774.3280958353506,
-        "H0PerSourcePixel": 0.00029005792403503054,
+        "sourceLengthPx": 1184.0,
+        "H0PerSourcePixel": 0.00018969594594594593,
         "partsAndWidths_H0": {
-          "blade_axial": 0.161244832,
-          "guard_center_band": 0.010989678,
-          "red_collar": 0.00462676,
-          "visible_grip": 0.032099831999999995,
-          "pommel_axial": 0.015638898,
-          "blade_max_front_width": 0.022713824251481034,
-          "grip_max_front_width": 0.01977701473021295,
-          "guard_transverse_envelope": 0.038377807279713946
+          "blade_axial": 0.12804476351351352,
+          "guard_center_band": 0.012140540540540541,
+          "red_collar": 0.003793918918918919,
+          "visible_grip": 0.058236655405405395,
+          "pommel_axial": 0.02238412162162162,
+          "blade_max_front_width": 0.02390168918918919,
+          "grip_max_front_width": 0.022573817567567565,
+          "guard_transverse_envelope": 0.03661131756756757
         },
         "conservativeIntervals_H0": {
           "blade_axial": [
-            0.158108883205512,
-            0.16441589847849838
+            0.125045,
+            0.131045
           ],
           "guard_center_band": [
-            0.008625275171128021,
-            0.013379875478672646
+            0.009141,
+            0.015141
           ],
           "red_collar": [
-            0.002294109655753354,
-            0.006982959636395944
+            0.001,
+            0.006794
           ],
           "visible_grip": [
-            0.02962719979323231,
-            0.03459990897916938
+            0.055237,
+            0.061237
           ],
           "pommel_axial": [
-            0.013251008225433212,
-            0.01805364762779277
+            0.019384,
+            0.025384
           ],
           "blade_max_front_width": [
-            0.021642543922201458,
-            0.023616690210775428
+            0.020902,
+            0.026902
           ],
           "grip_max_front_width": [
-            0.01875687139924126,
-            0.02070104944401303
+            0.019574,
+            0.025574
           ],
           "guard_transverse_envelope": [
-            0.037314873494404634,
-            0.0394517798293218
+            0.033611,
+            0.039611
           ]
         },
         "blade_max_edge_thickness": null,
@@ -1211,50 +1225,50 @@
       },
       "ivory": {
         "total_H0": 0.2633,
-        "sourceLengthPx": 842.0843188184898,
-        "H0PerSourcePixel": 0.0003126765267039178,
+        "sourceLengthPx": 1308.0,
+        "H0PerSourcePixel": 0.00020129969418960242,
         "partsAndWidths_H0": {
-          "blade_axial": 0.195089502,
-          "guard_center_band": 0.011471981,
-          "red_collar": 0.004960571999999999,
-          "visible_grip": 0.035034698,
-          "pommel_axial": 0.016743246999999996,
-          "blade_max_front_width": 0.027419208411718413,
-          "grip_max_front_width": 0.02272804489032669,
-          "guard_transverse_envelope": 0.04220599050071499
+          "blade_axial": 0.1570137614678899,
+          "guard_center_band": 0.01731177370030581,
+          "red_collar": 0.0040259938837920485,
+          "visible_grip": 0.05495481651376146,
+          "pommel_axial": 0.029993654434250762,
+          "blade_max_front_width": 0.024759862385321102,
+          "grip_max_front_width": 0.023753363914373087,
+          "guard_transverse_envelope": 0.040259938837920485
         },
         "conservativeIntervals_H0": {
           "blade_axial": [
-            0.1916794796840949,
-            0.19853587313812548
+            0.154014,
+            0.160014
           ],
           "guard_center_band": [
-            0.008928279170270939,
-            0.014040206618575855
+            0.014312,
+            0.020312
           ],
           "red_collar": [
-            0.00244913060543856,
-            0.007499210829836779
+            0.001026,
+            0.007026
           ],
           "visible_grip": [
-            0.032380182909260764,
-            0.03771597235533747
+            0.051955,
+            0.057955
           ],
           "pommel_axial": [
-            0.014175082474933471,
-            0.019337093698217588
+            0.026994,
+            0.032994
           ],
           "blade_max_front_width": [
-            0.02645185533192854,
-            0.028589366799964263
+            0.02176,
+            0.02776
           ],
           "grip_max_front_width": [
-            0.021783880861588212,
-            0.023876833810959168
+            0.020753,
+            0.026753
           ],
           "guard_transverse_envelope": [
-            0.041072859983248756,
-            0.04334993740495303
+            0.03726,
+            0.04326
           ]
         },
         "blade_max_edge_thickness": null,
@@ -1273,9 +1287,9 @@
       "status": "final4k-artwork-native-projection-observations; not dimensional acceptance",
       "source": {
         "path": ".release/bonnie/daggers-back-latest.png",
-        "sha256": "b95b123e79c993530053ffb3feeabd47d1cf4fce850793e81202655702f38483",
-        "width": 2352,
-        "height": 3520
+        "sha256": "c351aee1c34ce328a2b591e94a5bb81312dac563251b51f687244f849e2794d4",
+        "width": 1664,
+        "height": 2496
       },
       "resources": {
         "original": "/media/bonnie/daggers-back-latest.png",
@@ -2023,10 +2037,10 @@
           "resampling": false
         }
       ],
-      "meaning": "人物背面整刀弦长约墨黑 0.237 H0、骨白 0.260 H0；端点各约 ±4 px，身体配准与端点合并估读范围约为 0.227–0.246 H0／0.250–0.270 H0。刀尖至柄尾直线相对水平约 30.7°／30.1°，28° 目标按此直线定义；柄尾橙标中心至红领中心另读约 33.4°／36.4°，各中心约 ±3 px。柄方向更陡，属于图面观察，不是所有者另定的角度。曲刃局部轴、整刀弦与柄方向分别记录；二维投影不验收3D尺寸。"
+      "meaning": "人物携行视图说明后腰错层硬壳双鞘的可见连接、正面遮挡与侧面贴臀薄壳厚度关系。"
     }
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-12-12",
   "auditNotes": {
     "definitionProcessCommentary": {
       "thickness": "当前母版只有两把匕首的正面，没有窄侧视；刀身侧厚和握柄侧深尚未测定，当前值为null，不作为已验收尺寸。",

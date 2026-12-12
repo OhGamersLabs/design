@@ -134,7 +134,7 @@ releaseReady: false
     <div class="bunny-blade bunny-blade--dark"><div class="bunny-blade__label"><b>墨黑微链刃</b><span>角色右手，总长设计目标约 0.225 H0</span></div><div class="bunny-blade__bar"><span></span></div></div>
     <div class="bunny-blade bunny-blade--ivory"><div class="bunny-blade__label"><b>骨白高频弯刃</b><span>角色左手，总长设计目标约 0.263 H0</span></div><div class="bunny-blade__bar"><span></span></div></div>
     <dl class="bunny-home-facts">
-      <div><dt>收纳</dt><dd>挂在背后裤腰皮带上；刀尖至柄尾连线相对水平的设计目标为 28°，柄尾朝上朝外；握柄方向另读且更陡，骨白在外浅 X 交叉</dd></div>
+      <div><dt>收纳</dt><dd>收纳于背后裤腰皮带的前后错层哑黑硬壳双短鞘中（双铆接皮带卡扣、鞘口橙色快拔锁扣）；刀尖至柄尾连线相对水平的设计目标为 28°，骨白在外浅 X 交叉，双鞘尖端完整收束于红短裤臀宽内</dd></div>
       <div><dt>握法</dt><dd>站姿立绘为角色右手垂握、角色左手反手后腰握柄；SUN-05 中两手同为正握</dd></div>
     </dl>
   </div>
@@ -143,7 +143,7 @@ releaseReady: false
 <div class="bunny-parts-grid">
   <AssetImage id="daggers-dark-board-latest" group="weapon" use-thumb />
   <AssetImage id="daggers-ivory-board-latest" group="weapon" use-thumb />
-  <AssetImage id="daggers-mount-board-latest" group="weapon" caption="后腰挂片近景 · 两片黑挂片与握柄按扣带，骨白在外" use-thumb />
+  <AssetImage id="daggers-mount-board-latest" group="weapon" caption="后腰错层快拔双鞘挂法 · 背面结构与角色右侧面三维厚度" use-thumb />
 </div>
 
 <p class="bunny-section-links"><a href="/characters/bonnie/weapon">双匕首</a></p>

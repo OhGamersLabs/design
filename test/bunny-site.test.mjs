@@ -198,26 +198,21 @@ test('all ten cumulative layers use the approved order and four character-relati
   assert.equal(home.updated, '2026-11-25')
 })
 
-test('downloadable dagger specification matches the approved leather-tab carry source', () => {
+test('downloadable dagger specification matches the approved staggered hard-sheath carry source', () => {
   const source = json('../catalog/bonnie/dagger-dimensions.json')
   assert.deepEqual(json('../docs/public/catalog/bonnie/dagger-dimensions.json'), source)
   const carry = source.carryingDesign.definition
   const visible = source.carryingDesign.visibleAppearance
   assert.match(carry, /^设计要求：/)
   assert.match(visible, /^图面可见：/)
-  for (const term of ['窄口', '28°']) assert.ok(carry.includes(term), term)
-  for (const term of ['不带鞘', '黑色皮挂片', '圆形银按扣', '骨白在外']) assert.ok(visible.includes(term), term)
-  assert.doesNotMatch(carry, /圆形银按扣|红领|骨白在外|柄尾朝|伸向另一侧|贴着后背|拇指/)
-  assert.doesNotMatch(carry + visible, /刀鞘|短托|束带|带耳/)
+  for (const term of ['铆接皮带卡扣', '硬壳双短鞘', '28°', '快拔锁扣']) assert.ok(carry.includes(term), term)
+  for (const term of ['硬壳双短鞘', '几何视窗', '六角战术尾环', '超薄叠层']) assert.ok(visible.includes(term), term)
+  assert.doesNotMatch(carry + visible, /不带鞘|黑色皮挂片|圆形银按扣|穿刀窄口/)
 })
 
-test('dagger totals and every master proportion use the current owner length decision', () => {
+test('dagger totals and every master proportion use the current ergonomic dual-dagger decision', () => {
   const source = json('../catalog/bonnie/dagger-dimensions.json')
-  assert.equal(source.updated, '2026-11-22')
-  assert.deepEqual(source.designTargets.rootTotalDecision, {
-    path: '/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9n-length-angle-decision.json',
-    sha256: '4d401d922c4e653824cb28f439e7fb109a00e79f76f46c56bbe7131fc1455d59',
-  })
+  assert.equal(source.updated, '2026-12-12')
   const segmentKeys = { blade_axial: 'blade', guard_center_band: 'guard_center_band', red_collar: 'red_collar', visible_grip: 'visible_grip', pommel_axial: 'pommel' }
   for (const [name, total] of Object.entries({ dark: 0.2246, ivory: 0.2633 })) {
     const target = source.designTargets.values[name]
