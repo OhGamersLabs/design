@@ -5,6 +5,7 @@ import { useData, withBase } from 'vitepress'
 import { data as world } from '../data/world.data.mjs'
 import { data as site } from '../data/site.data.mjs'
 import { readingNeighbors } from './character-site.mjs'
+import WorldDiscStreets from './components/WorldDiscStreets.vue'
 import WorldOriginFactions from './components/WorldOriginFactions.vue'
 import WorldCoreStructure from './components/WorldCoreStructure.vue'
 import WorldRelicMeasurements from './components/WorldRelicMeasurements.vue'
@@ -632,6 +633,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           <section v-if="archive" id="starport-archive" class="disc-archive">
             <h2>圆盘方案存档</h2>
             <p>这里收录双层圆盘时期的中枢、六扇区、构件图和归航号造型研究，方便查找早期图号。山城布局与尺寸以页首的平面图册为准。</p>
+            <WorldDiscStreets />
             <button type="button" :aria-expanded="archiveOpen" aria-controls="disc-studies" @click="toggleArchive">
               {{ archiveOpen ? '收起详注，返回图板索引' : '展开分区详注与原图' }}
             </button>
