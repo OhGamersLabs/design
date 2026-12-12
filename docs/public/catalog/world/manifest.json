@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "星环纪元核心信物设定",
   "status": "local-review",
-  "asset_count": 151,
+  "asset_count": 153,
   "assets": [
     {
       "id": "acting-cross-d01-appetite-latest",
@@ -3158,6 +3158,29 @@
       }
     },
     {
+      "id": "wt-ship-guihang-gate-transit-latest",
+      "character": "world",
+      "title": "wt-ship-guihang-gate-transit-latest",
+      "original": {
+        "path": "/media/world/wt-ship-guihang-gate-transit-latest.png",
+        "mime_type": "image/png",
+        "width": 3000,
+        "height": 2012,
+        "bytes": 1742837,
+        "sha256": "2d3f89870ff33656a217ebf7050ad43fd4ecb990586fb9c3a20724b631cde68b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-ship-guihang-gate-transit-latest.webp",
+        "mime_type": "image/webp",
+        "width": 2048,
+        "height": 1374,
+        "bytes": 903774,
+        "sha256": "ff2c57b9f0275a0f47f23a96262e9ea842e0bfaf82eb3ef800fce18a2e7cd13e",
+        "alpha": false
+      }
+    },
+    {
       "id": "wt-ship-orbital-shuttle-latest",
       "character": "world",
       "title": "wt-ship-orbital-shuttle-latest",
@@ -3292,6 +3315,29 @@
         "height": 1024,
         "bytes": 1637634,
         "sha256": "84489fcf2e508f385fb80dbeaf0bed3b349c1440f5f9181602f3b1d88066d405",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-space-zero-gate-activation-latest",
+      "character": "world",
+      "title": "wt-space-zero-gate-activation-latest",
+      "original": {
+        "path": "/media/world/wt-space-zero-gate-activation-latest.png",
+        "mime_type": "image/png",
+        "width": 3000,
+        "height": 2792,
+        "bytes": 2938226,
+        "sha256": "b602e0339a7a36d3bd0c9c0a367c53555b84ec09cdfbb4502da1a7231561e713",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-space-zero-gate-activation-latest.webp",
+        "mime_type": "image/webp",
+        "width": 2048,
+        "height": 1906,
+        "bytes": 1284446,
+        "sha256": "4e1c1938afbdaea6a3bdc92726de02903f068900399f0c561b343127781d7235",
         "alpha": false
       }
     },

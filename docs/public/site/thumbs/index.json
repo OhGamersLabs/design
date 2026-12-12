@@ -6871,6 +6871,14 @@
     "sourcePath": "/characters/world/wt-ship-guihang-ark-latest.webp",
     "sourceSha256": "6132e191482e5a117d4da18c1bcb07247dc0eca2949be5eed1b0fd6a9d2cce4e"
   },
+  "world/wt-ship-guihang-gate-transit-latest": {
+    "path": "/site/thumbs/world/wt-ship-guihang-gate-transit-latest.webp",
+    "width": 480,
+    "height": 322,
+    "sha256": "a626565c7641cb3f5680846fa9a5aee9d43e1abd57ec6b0f169c53dcb91ddacf",
+    "sourcePath": "/characters/world/wt-ship-guihang-gate-transit-latest.webp",
+    "sourceSha256": "ff2c57b9f0275a0f47f23a96262e9ea842e0bfaf82eb3ef800fce18a2e7cd13e"
+  },
   "world/wt-ship-orbital-shuttle-latest": {
     "path": "/site/thumbs/world/wt-ship-orbital-shuttle-latest.webp",
     "width": 480,
@@ -6918,6 +6926,14 @@
     "sha256": "0644a7a4bc60260c27cc0edb94890eae273044985fee889a848e55149dd72de9",
     "sourcePath": "/characters/world/wt-space-shipyard-sat3-latest.webp",
     "sourceSha256": "84489fcf2e508f385fb80dbeaf0bed3b349c1440f5f9181602f3b1d88066d405"
+  },
+  "world/wt-space-zero-gate-activation-latest": {
+    "path": "/site/thumbs/world/wt-space-zero-gate-activation-latest.webp",
+    "width": 480,
+    "height": 447,
+    "sha256": "b9f1101c872c8d00cc2c86b580fb817ffa3944031ca7df0e0658e2a0fbea99e6",
+    "sourcePath": "/characters/world/wt-space-zero-gate-activation-latest.webp",
+    "sourceSha256": "4e1c1938afbdaea6a3bdc92726de02903f068900399f0c561b343127781d7235"
   },
   "world/wt-space-zero-gate-fortress-latest": {
     "path": "/site/thumbs/world/wt-space-zero-gate-fortress-latest.webp",

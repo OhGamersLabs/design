@@ -5158,6 +5158,12 @@
     },
     {
       "character": "world",
+      "path": "/media/world/wt-ship-guihang-gate-transit-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-ship-guihang-gate-transit-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
       "path": "/media/world/wt-ship-orbital-shuttle-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-ship-orbital-shuttle-latest.png",
       "contentType": "image/png"
@@ -5190,6 +5196,12 @@
       "character": "world",
       "path": "/media/world/wt-space-shipyard-sat3-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-space-shipyard-sat3-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-space-zero-gate-activation-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-space-zero-gate-activation-latest.png",
       "contentType": "image/png"
     },
     {
