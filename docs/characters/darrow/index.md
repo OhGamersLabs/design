@@ -27,7 +27,7 @@ releaseReady: false
       <div><dt>正式全名</dt><dd>罗伊·达罗（Roy Darrow）&amp; 罗娅·达罗（Roya Darrow）</dd></div>
       <div><dt>所属种族</dt><dd><a href="/world/races#terran">碳基人族 · 星港开拓</a></dd></div>
       <div><dt>职业定位</dt><dd>赏金猎人 · 双主角</dd></div>
-      <div><dt>素体基准</dt><dd><a href="/standards/male-standard">标准青年男素体（1.08×，约 7.42 头身）</a> / <a href="/standards/female-standard">女性标准素体（1.00×，约 6.50 头身）</a></dd></div>
+      <div><dt>素体基准</dt><dd><a href="/standards/male-standard">标准青年男素体基准（1.08×，少年化约 6.4 头身）</a> / <a href="/standards/female-standard">女性标准素体（1.00×，约 6.50 头身）</a></dd></div>
     </dl>
     <p>全套采用日系二次元深棕手绘线稿与硬边赛璐璐平涂上色，画面左上方主光；双方角色右大臂均 100% 素净无袖章（OG 徽章专属留于压纹金币），角色左大臂嵌竖向黑橙拉链袖袋。</p>
     <OriginNote />
