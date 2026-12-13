@@ -470,6 +470,7 @@ class SiteCheckTests(unittest.TestCase):
             'streetAtlas':{'center':[{'key':'court','corner':{'site':'C00'}}],'streets':[]},
             'botany':{'areas':[{'id':'court','excursions':[{'site':'U10'}]}],'specimens':[{'code':'pearl'}]},
             'walkways':{},'transit':{},
+            'sky':{'hours':[{'id':'day'},{'id':'night'}],'looks':[{'key':'window-night'}]},
         })
         self.json(world+'walkways.json',[{'site':'U09','routes':[{
             'key':'bT3','site':'T3','stops':[{'n':1}],'workers':[{'duty':'night'}],
@@ -478,6 +479,7 @@ class SiteCheckTests(unittest.TestCase):
         for group,names in {
             'lanes':['U09-area','U09-street','U09-sky','bT3','bT3-1','T3-night'],
             'transit':['local9','local9-window','local9-cabin'],
+            'skies':['U05-day','U05-night','window-night'],
             'gardens':['C00','leaves/pearl','pearl','outing-U10'],
         }.items():
             for name in names:
@@ -486,7 +488,8 @@ class SiteCheckTests(unittest.TestCase):
         for folder in ('docs/public','dist'):self.write(folder+'/site/botany/folio.svg','<svg/>')
         self.page('/site/botany/','<img src="./folio.svg">')
         self.page('/world/starport','<img src="/site/lanes/U09-area.webp"><img src="/site/transit/local9.webp">'
-            '<img src="/site/gardens/C00.webp"><img src="/site/gardens/leaves/pearl.webp">')
+            '<img src="/site/gardens/C00.webp"><img src="/site/gardens/leaves/pearl.webp">'
+            '<img src="/site/skies/U05-night.webp"><img src="/site/skies/window-night.webp">')
         self.good('R7')
 
     def test_r7_tower_plates_are_page_specific(self):
@@ -503,6 +506,15 @@ class SiteCheckTests(unittest.TestCase):
         errors=self.check('R7')
         self.assertEqual(len(errors),2)
         for name in ('T3-night','local9-window'):
+            self.assertTrue(any(name in error.message for error in errors))
+
+    def test_r7_tower_checks_sky_hours_and_excludes_unlisted_views(self):
+        self.tower_fixture()
+        self.write('dist/site/skies/U05-day.webp',self.image_bytes('WEBP',color=(38,70,128)))
+        self.append('/world/starport','<img src="/site/skies/extra.webp">')
+        errors=self.check('R7')
+        self.assertEqual(len(errors),2)
+        for name in ('U05-day','extra'):
             self.assertTrue(any(name in error.message for error in errors))
 
     def test_r7_rejects_undeclared_tower_assets_and_bad_names(self):

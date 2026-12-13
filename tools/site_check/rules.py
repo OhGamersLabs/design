@@ -298,6 +298,9 @@ def tower_plates(c,page,errors):
     if page=='/site/botany/':
         if 'botany' in starport:paths.add('site/botany/folio.svg')
     elif page=='/world/starport':
+        if 'sky' in starport:
+            for hour in starport['sky']['hours']:plate('skies','U05-'+hour['id'])
+            for look in starport['sky']['looks']:plate('skies',look['key'])
         if 'walkways' in starport:
             for ward in c.read(folder/'walkways.json'):
                 for layer in ('area','street','sky'):plate('lanes',ward['site']+'-'+layer)

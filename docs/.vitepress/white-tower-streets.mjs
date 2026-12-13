@@ -131,5 +131,15 @@ export function loadStreetArchive(root = defaultRoot) {
   const botany = parseBotany(raw.botany, streetAtlas, zones)
   const walkways = parseWalkways(raw.walkways, read('walkways'), streetAtlas)
   const transit = parseTransit(raw.transit, read('transit'), walkways)
-  return { zones, streetAtlas, botany, walkways, transit }
+  const sky = {
+    status: text(raw.sky.status),
+    scope: text(raw.sky.scope),
+    hours: list(raw.sky.hours).map(h => ({
+      key: 'U05-' + text(h.id), label: text(h.label), time: text(h.time), note: text(h.note),
+    })),
+    looks: list(raw.sky.looks).map(v => ({
+      key: text(v.key), label: text(v.label), site: text(v.site), note: text(v.note),
+    })),
+  }
+  return { zones, streetAtlas, botany, walkways, transit, sky }
 }

@@ -4,6 +4,7 @@ import WorldStreetAtlas from './WorldStreetAtlas.vue'
 import WorldWalkways from './WorldWalkways.vue'
 import WorldTransit from './WorldTransit.vue'
 import WorldBotany from './WorldBotany.vue'
+import WorldSky from './WorldSky.vue'
 
 const shelf = ref<HTMLDetailsElement>()
 function reveal() {
@@ -35,11 +36,13 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', reveal))
       <a href="#starport-walkways">步行范围</a>
       <a href="#starport-transit">交通换乘</a>
       <a href="#starport-botany">花木志</a>
+      <a href="#starport-sky">五时与星空</a>
     </nav>
     <WorldStreetAtlas />
     <WorldWalkways />
     <WorldTransit />
     <WorldBotany />
+    <WorldSky />
   </details>
 </template>
 
