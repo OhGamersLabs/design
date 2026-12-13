@@ -138,7 +138,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
   <section id="starport-walkways" class="walkways" aria-labelledby="walk-heading">
     <div class="bunny-section-heading">
       <h2 id="walk-heading">十二街区步行图</h2>
-      <p>从白塔向外看，选一个街口，沿着图上的金线走。点日班和夜班，可以看看同一个地方由谁照看。</p>
+      <p>全区图用绿色标出活动街坊和主要通道，红色斜纹标出以景观为主的街坊。选一个街口，步行图上的绿色就是从入口能走到的地面。沿金线看沿途实景，切换日班和夜班可查看街坊的工作位置。</p>
     </div>
     <div class="totals">
       <span v-for="[n, unit] in totals" :key="unit"><b>{{ n }}</b>{{ unit }}</span>
@@ -170,7 +170,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
       <div class="leaves">
         <div class="map-block">
           <div class="chart" :class="{ area: wide }" role="group" :aria-label="wide ? ward.name + '全区图' : route.title + '步行图'">
-            <img :src="map" loading="lazy" :alt="wide ? '白塔位于图底，外缘朝上' : '街口周边的建筑、水域与可步行空间'" width="1200" height="1200">
+            <img :src="map" loading="lazy" :alt="wide ? '白塔在下，绿为活动街坊及通道，红色斜纹为景观街坊' : '从入口可步行到达的路面标绿色，建筑、设施和隔开的景观标红色斜纹'" width="1200" height="1200">
             <svg viewBox="0 0 600 600" aria-hidden="true">
               <g v-if="!wide" fill="none" stroke-linecap="round" stroke-linejoin="round">
                 <polyline :points="route.path" stroke="#102437" stroke-width="12" opacity=".8" />
@@ -210,9 +210,9 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
                 @click="choose(route.key, 'walk', String(p.n))">{{ p.n }}</button>
             </template>
           </div>
-          <div class="key" aria-hidden="true">
-            <span>{{ wide ? '街区' : '可步行' }}</span><span>建筑设施</span>
-            <span>{{ wide ? '水域' : '水面或落差' }}</span><span>{{ wide ? '公共垂运井' : '步行路线' }}</span><span v-if="transport">候乘口</span>
+          <div class="key" aria-label="地图图例">
+            <span>活动范围</span><span>景观范围</span>
+            <span>{{ wide ? '水域' : '水面或落差' }}</span><span>{{ wide ? '街口' : '步行路线' }}</span><span v-if="transport">候乘口</span>
           </div>
         </div>
         <div ref="panel" class="pictures">
@@ -328,11 +328,11 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
 .north svg { display: block; width: 100%; }
 .area .north { top: 76%; left: 8%; }
 .key { gap: 3.2%; padding-top: 9px; font-size: clamp(10px,1.45cqw,13px); color: var(--bunny-ink-2); flex-wrap: wrap; }
-.key span::before { content: ''; display: inline-block; width: 9px; height: 9px; margin-right: 4px; background: #527d83; }
-.key span:nth-child(2)::before { background: #273b54; }
+.key span::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 4px; background: #3cb080; border-radius: 2px; }
+.key span:nth-child(2)::before { background: repeating-linear-gradient(-45deg,#b55761,#b55761 3px,#e09898 3px,#e09898 4px); }
 .key span:nth-child(3)::before { background: #194e75; }
 .key span:nth-child(4)::before { background: #e5aa53; border-radius: 100%; }
-.area + .key span:nth-child(4)::before { background: #9edfdf; border: 1px solid #165169; }
+.area + .key span:nth-child(4)::before { background: #ffe4a7; border: 1px solid #165169; }
 .pictures { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-width: 0; scroll-margin-block: 80px 30px; }
 .pictures :deep(.release-image), .pictures :deep(.release-image__trigger) { display: block; margin: 0; width: 100%; }
 .pictures :deep(.release-image__trigger img) { width: 100%; height: auto; aspect-ratio: 16/9; display: block; object-fit: cover; }
