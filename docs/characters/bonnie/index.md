@@ -2,6 +2,7 @@
 title: 邦妮·弗林
 layout: CharacterPage
 pageType: home
+pageClass: bonnie-profile
 sidebar: false
 aside: false
 releaseReady: false
@@ -9,9 +10,15 @@ releaseReady: false
 
 # 邦妮·弗林 {#bunny .bunny-sr-only}
 
+<BonnieSkyBanner />
+<ChapterBar />
+
+<div id="design" class="bonnie-design">
+
 <CharacterHero />
 <LatestList />
-<ChapterBar />
+
+</div>
 
 <div class="bunny-section-heading">
 
@@ -177,3 +184,55 @@ releaseReady: false
     <p>肩线、躯干与屈伸腿势用于对照张臂前冲，手中的占位杆只表示握持方向。</p>
   </div>
 </div>
+
+<script setup>
+import BonnieSkyBanner from '../../.vitepress/theme/components/BonnieSkyBanner.vue'
+</script>
+
+<style>
+.bonnie-profile .bunny-page .bunny-chapters {
+  margin: 0 0 var(--bunny-gap);
+  padding: 0;
+  justify-content: space-between;
+  gap: 4px;
+}
+.bonnie-profile .bunny-chapters a {
+  padding-block: 16px 13px;
+}
+.bonnie-profile .bunny-chapters a[aria-current],
+.bonnie-profile .bunny-chapters:not(:has([aria-current])) a:first-child {
+  color: var(--bunny-ink);
+  border-color: var(--bunny-orange);
+}
+.bonnie-design { scroll-margin-top: calc(var(--vp-nav-height) + 74px); }
+.bonnie-design .bunny-latest ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* Keep the navigation and reference views usable at narrow widths. */
+@media (max-width: 920px) {
+  .bonnie-profile .bunny-chapters {
+    mask-image: linear-gradient(90deg, black calc(100% - 28px), transparent);
+    scrollbar-width: none;
+  }
+  .bonnie-profile .bunny-chapters a:last-child { margin-right: 22px; }
+}
+@media (max-width: 760px) {
+  .bonnie-design .bunny-hero__panel--three { aspect-ratio: 2; }
+}
+@media (max-width: 440px) {
+  .bonnie-profile .VPNavBar .wrapper { padding-left: 16px; }
+  .bonnie-profile .VPNavBarTitle .title { font-size: clamp(13px, 3.85vw, 16px); gap: 6px; }
+  .bonnie-profile .VPNavBarTitle .title::before { display: none; }
+  .bonnie-profile .og-site-nav-mark { margin: 0; }
+  .bonnie-design .bunny-hero__tabs { width: 100%; justify-content: space-between; }
+  .bonnie-design .bunny-hero__tabs button { padding-inline: 4px; }
+  .bonnie-design .bunny-latest ol { gap: 10px; }
+  .bonnie-design .bunny-latest time { font-size: 11px; }
+  .bonnie-design .bunny-latest p { font-size: 13px; }
+  .bonnie-profile .bunny-page .bunny-chapters { margin-bottom: 16px; }
+  .bonnie-profile .bunny-chapters a { padding: 11px 8px 9px; }
+}
+@media (min-width: 768px) and (max-width: 900px) {
+  .bonnie-profile .DocSearch-Button :is(.DocSearch-Button-Keys, .DocSearch-Button-Placeholder) { display: none; }
+  .bonnie-profile .VPNavBarSearch { padding-left: 12px; }
+}
+</style>

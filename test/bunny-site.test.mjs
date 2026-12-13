@@ -168,9 +168,24 @@ test('only current measurement sources remain and resolve to stable assets', () 
 
 test('home highlights reference current image identities without change history', () => {
   const home = json('../docs/.vitepress/data/bonnie/home.json')
-  assert.equal(home.highlights.length, 4)
+  assert.equal(home.highlights.length, 3)
   for (const entry of home.highlights) assert.ok(assets[entry.asset])
   assert.ok(home.chapters.every(({ id }) => id !== 'downloads'))
+})
+
+test('Bonnie opens on the three views and omits the standing card from both galleries', () => {
+  const { tabs, highlights } = json('../docs/.vitepress/data/bonnie/home.json')
+  assert.deepEqual(tabs.map(tab => tab.key), ['three', 'tpose', 'line', 'scene'])
+  const displayed = [...tabs.flatMap(tab => tab.assets), ...highlights.map(item => item.asset)]
+  assert.ok(!displayed.includes('daggers-standing-card-latest'))
+})
+
+test('Bonnie’s sky illustration animates without scripts or external images and supports reduced motion', () => {
+  const svg = readFileSync(new URL('../docs/public/characters/bonnie/cloud-breeze-latest.svg', import.meta.url), 'utf8')
+  assert.match(svg, /@keyframes sunlitCumulus/)
+  assert.match(svg, /@keyframes shinSwing/)
+  assert.match(svg, /prefers-reduced-motion:\s*reduce/)
+  assert.doesNotMatch(svg, /<script\b|\bhref=["'](?!#|data:image\/)/i)
 })
 
 
