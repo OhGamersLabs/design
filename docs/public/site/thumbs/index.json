@@ -1,219 +1,211 @@
 {
-  "ange/angel-wings-back-latest": {
-    "path": "/site/thumbs/ange/angel-wings-back-latest.webp",
-    "width": 480,
-    "height": 720,
-    "sha256": "df3ca1ec25649c36be87b0813e05b50126c594c04a2300cc897df8ca1d4cf875",
-    "sourcePath": "/characters/ange/angel-wings-back-latest.webp",
-    "sourceSha256": "583ffd92c7b2858d11e4fc3645bd727aaade99fab9e6ed075eb826b7a4ea0cca"
-  },
   "ange/angel-wings-board-latest": {
     "path": "/site/thumbs/ange/angel-wings-board-latest.webp",
     "width": 480,
     "height": 252,
-    "sha256": "a57239cd436b2babc039cc8f48e089821eb527985c708a0526ce0066d2f713bf",
+    "sha256": "7a7b2e60df01fafd7b45faaecb07938c6644a41f3dc8ab6fce84c3bbd8ef420d",
     "sourcePath": "/characters/ange/angel-wings-board-latest.webp",
-    "sourceSha256": "6580097eb795f08b36cbcbeee226e7c168ce91887277b225f00f511a9c79b486"
-  },
-  "ange/angel-wings-fit-overlay-latest": {
-    "path": "/site/thumbs/ange/angel-wings-fit-overlay-latest.webp",
-    "width": 480,
-    "height": 293,
-    "sha256": "56928abf95db1502492980744dbb23e4bd34c63d579ac9d0f7936760a4d1fbfd",
-    "sourcePath": "/characters/ange/angel-wings-fit-overlay-latest.webp",
-    "sourceSha256": "e85e9df2fdfd29b3b70f4d725c551a54c23d0d9bfdee7139092d8c12978c845c"
-  },
-  "ange/angel-wings-front-latest": {
-    "path": "/site/thumbs/ange/angel-wings-front-latest.webp",
-    "width": 480,
-    "height": 720,
-    "sha256": "ca8981b96e795ccaefa4f6edaafa77ca24700f8420efeee63941a7404e009a32",
-    "sourcePath": "/characters/ange/angel-wings-front-latest.webp",
-    "sourceSha256": "26374d49961dffdb1425ec033ad36edb3bba66c912b35d6f11015751224078e2"
-  },
-  "ange/angel-wings-right-latest": {
-    "path": "/site/thumbs/ange/angel-wings-right-latest.webp",
-    "width": 480,
-    "height": 720,
-    "sha256": "6fee1f3e5caf67007398bb3c00a2eb2535665edf6832a28ede3dcdfc8b400594",
-    "sourcePath": "/characters/ange/angel-wings-right-latest.webp",
-    "sourceSha256": "d43b3acf25300c64afe5bad1a1ffb726484d1c809123b7987fd8a816491901fc"
-  },
-  "ange/angel-wings-tpose-back-latest": {
-    "path": "/site/thumbs/ange/angel-wings-tpose-back-latest.webp",
-    "width": 480,
-    "height": 480,
-    "sha256": "72736e5b23d794a966297d565b66c75d724e6f5a3c3f420523efd32b31af3e69",
-    "sourcePath": "/characters/ange/angel-wings-tpose-back-latest.webp",
-    "sourceSha256": "10ed74d3127041920a61a0f3864877e14df5f4e615d1d6e03f248eef5c28d310"
-  },
-  "ange/angel-wings-tpose-front-latest": {
-    "path": "/site/thumbs/ange/angel-wings-tpose-front-latest.webp",
-    "width": 480,
-    "height": 480,
-    "sha256": "b31143851d1aeefbe7ea65f8b454082d4b1ab417bb6feb32a69ba06c73ce5065",
-    "sourcePath": "/characters/ange/angel-wings-tpose-front-latest.webp",
-    "sourceSha256": "84b54d6cd59db7b88df1e6143897de132c766e4d45b27bea654e2317585de0ec"
-  },
-  "ange/angel-wings-tpose-left-latest": {
-    "path": "/site/thumbs/ange/angel-wings-tpose-left-latest.webp",
-    "width": 480,
-    "height": 480,
-    "sha256": "490872113be7aef3b179fdf0ecf577f41ad8a619e41a368019959ba21fd76871",
-    "sourcePath": "/characters/ange/angel-wings-tpose-left-latest.webp",
-    "sourceSha256": "1555e42acd708d4e1778ecc37ae990aa1015e184e10f3113acfcb0b46a4ae7e6"
-  },
-  "ange/angel-wings-tpose-right-latest": {
-    "path": "/site/thumbs/ange/angel-wings-tpose-right-latest.webp",
-    "width": 480,
-    "height": 480,
-    "sha256": "ec92236eaf4afe943374530771565461734dc56249166f25199fe2b88147ef75",
-    "sourcePath": "/characters/ange/angel-wings-tpose-right-latest.webp",
-    "sourceSha256": "b3ce598659d6e873d88086d8ca31a41f9c2171e24df80f46f30b46cd0aa34e6f"
+    "sourceSha256": "63ad9b57441049f881c4543c540fa5dbb1c23c5bab06b9cf52684911c3cc8263"
   },
   "ange/arm-sleeves-back-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "241de4ea6b266ffce11786ea7c29ceebd616b9130b3c2ba793b76384973d083f",
+    "sha256": "762aca61938a331ef5147b02d34672d7e1b927bbc8c7b2c7f225f4ca1899df6d",
     "sourcePath": "/characters/ange/arm-sleeves-back-latest.webp",
-    "sourceSha256": "5b8cb78ed1963d3309011b1028e26e3d25c21d9486e1a7fc41cae2dee1ac8e9a"
+    "sourceSha256": "c6de806ae8261fd0d3f919db293b4f078fbe98c389edef9c0e8b5b461cd04f10"
   },
   "ange/arm-sleeves-board-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-board-latest.webp",
     "width": 480,
     "height": 320,
-    "sha256": "08c21a913a1da4618d16db00b7a2d23556861c721062ab70c8a7452dca44df84",
+    "sha256": "8500fe1a07653a1b8c929b66772a9305d605f005a6a530b18a9aa18178002652",
     "sourcePath": "/characters/ange/arm-sleeves-board-latest.webp",
-    "sourceSha256": "9afce92393438ef7824497c43e6ee1f302f10c18a2779bcb3c1a95ef0da689d4"
+    "sourceSha256": "cb80a4f4016c5efb3a68e2e0047f1a022f02689127426878862ccd2f77275c93"
   },
   "ange/arm-sleeves-fit-overlay-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-fit-overlay-latest.webp",
     "width": 480,
     "height": 293,
-    "sha256": "cb965f0892fceb99e3a06e36244f88213e392fc11bdc84614d33efa25bdbddb1",
+    "sha256": "df855535ec3735ec98af65c9104d7e1a57c4762f2090cf39d707aba0e2b4d13f",
     "sourcePath": "/characters/ange/arm-sleeves-fit-overlay-latest.webp",
-    "sourceSha256": "fd99553863d9542d3dbea06bbe2ae54f40b79277fd32baef01fc962658a26e9a"
+    "sourceSha256": "594eadba53136707273fbad40da0c05fccc8e1bcc6574e4e48d3202f1bccca7e"
   },
   "ange/arm-sleeves-front-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "329819ef5562e92b51955533748c5f7152caff3ddca34737bf909f79aed626b9",
+    "sha256": "43859fcb944144c8b9713fb96fe4320920b07059974657cac4c11ae58809d1b8",
     "sourcePath": "/characters/ange/arm-sleeves-front-latest.webp",
-    "sourceSha256": "f58a2058b014e80594a64f02a10f772576722461705a43e2bb61e2500b48db40"
+    "sourceSha256": "5fa6a85b5028b2e0768d2bd6bb584a6df5363943aa7c41967e6f7bba818000c9"
   },
   "ange/arm-sleeves-right-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "9ee94633560174eb8dd100e022a7a4b2cb546e74711b43cf5d2d053f95e1f419",
+    "sha256": "77f0a263b3bf2b5a8016d4b0761c6f6672c765741b18a8d53dd616df3bf227b1",
     "sourcePath": "/characters/ange/arm-sleeves-right-latest.webp",
-    "sourceSha256": "107fa2f573a68992c3a5b16a846738d6323f40e4c7a9fa2ac4346d5f63ce2c5a"
+    "sourceSha256": "22dea94d700921555600378632256d9f3bceeecab64f8415aeade9fc2a4475db"
   },
   "ange/arm-sleeves-tpose-back-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "d485a162148725b97e53182b49246672981573f7fa24d79056988e9b45089e86",
+    "sha256": "818b66cc37b4e45638d96b1a7d3da29f293f16b5cb36cf4deb67f269b073266a",
     "sourcePath": "/characters/ange/arm-sleeves-tpose-back-latest.webp",
-    "sourceSha256": "fc1fc12d6085aaa76421ceeffaa04b7cce5663de83b7f13309f15358522a6c03"
+    "sourceSha256": "1a70c3941f0061e5874a507215764025c472e882895b0aa4f83ed0abe1ed9da6"
   },
   "ange/arm-sleeves-tpose-front-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "b652ec8cc53a1719b2575473538a55541e920b379fbea3cfd2243504a04e2a96",
+    "sha256": "7c83774edd26ac60b768cb28344f7e66ed92f90403a30ad73e53e1b077e07895",
     "sourcePath": "/characters/ange/arm-sleeves-tpose-front-latest.webp",
-    "sourceSha256": "ccfd6e656dd90c15a6ea4530a87ba18dd305202f42de78dda3f0cb5bfe881c0c"
+    "sourceSha256": "75d5e68a3c6f354f0871bd190c959e357de19393679d20f907f84922c0805648"
   },
   "ange/arm-sleeves-tpose-left-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "df5b23b12f242df64844314b873429e864326e7e3b60da2426c8d07ff44f4649",
+    "sha256": "508015a7581bb66cb26aeab34ae4ba6e4af20255d7a484764f08e2230e22b6d3",
     "sourcePath": "/characters/ange/arm-sleeves-tpose-left-latest.webp",
-    "sourceSha256": "116568a9c0aedb84caf0e4016f117ce93d66d173e4a967c9b315aa06e2cacfa0"
+    "sourceSha256": "49ecfc2d861c139e8902aa17ec2415400bf0aa168a4f8ba4e4d1eb23afeb58b1"
   },
   "ange/arm-sleeves-tpose-right-latest": {
     "path": "/site/thumbs/ange/arm-sleeves-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "148b93fabfd5a37b57e25f6a0f043be1f3726f065664b89f0458b0660cc0e69a",
+    "sha256": "7b2b4cd83ba34f5318fe5d459744a385259433e1ca45db40c6d57418d1480aa1",
     "sourcePath": "/characters/ange/arm-sleeves-tpose-right-latest.webp",
-    "sourceSha256": "0d7dab43411d52bef93cec8b294c3c93867a64c2812014a74b562c10bbb74f68"
+    "sourceSha256": "b74b73993b840e1e985e2c12c0c8e1023e921c4b8271fb2a27a6c6859fe38045"
+  },
+  "ange/body-back-latest": {
+    "path": "/site/thumbs/ange/body-back-latest.webp",
+    "width": 480,
+    "height": 720,
+    "sha256": "172f4ccb1e6d7aa957c43e23ae1e500e3ece190a0c5a446f69f33f6a7f7574e1",
+    "sourcePath": "/characters/ange/body-back-latest.webp",
+    "sourceSha256": "dc58b18abba3d10666e07e8b28cee7582e2766b909f0a29c5865ec46cbb15fa5"
+  },
+  "ange/body-front-latest": {
+    "path": "/site/thumbs/ange/body-front-latest.webp",
+    "width": 480,
+    "height": 720,
+    "sha256": "1c3f37833e450aae3db4ba448a1588d2c31ef1f9a52a5815e2e3322d1e591d69",
+    "sourcePath": "/characters/ange/body-front-latest.webp",
+    "sourceSha256": "733d2914be8ae2d91e1062e66b2580a25baa189f3848a39346f0547f338f56c2"
+  },
+  "ange/body-right-latest": {
+    "path": "/site/thumbs/ange/body-right-latest.webp",
+    "width": 480,
+    "height": 720,
+    "sha256": "68ee12c4b89934744c6e213a12466fa795f923d7e464d2166bbcaf506bb06ec3",
+    "sourcePath": "/characters/ange/body-right-latest.webp",
+    "sourceSha256": "6b0d81c070b26f444f1b3e3bb7d2c77d16be12403decfc3f795f108d41445436"
+  },
+  "ange/body-tpose-back-latest": {
+    "path": "/site/thumbs/ange/body-tpose-back-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "32125faaad517ceac83592090bc8514d75714420a633bf46817430a05c0643cc",
+    "sourcePath": "/characters/ange/body-tpose-back-latest.webp",
+    "sourceSha256": "b6a2868ff2e89d7e84dd2eb4dcf8f0d4ab86f3206d7b7ec13c1e04b199b4d582"
+  },
+  "ange/body-tpose-front-latest": {
+    "path": "/site/thumbs/ange/body-tpose-front-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "fa533de30fabc128f1f2c4e9c10a04650c7d72d35049b8db8abf640db4c9d537",
+    "sourcePath": "/characters/ange/body-tpose-front-latest.webp",
+    "sourceSha256": "fa0209d7f070ac0c38eb71f4602aa328be7fa2efd637dea9ae43df0d6bf3d23e"
+  },
+  "ange/body-tpose-left-latest": {
+    "path": "/site/thumbs/ange/body-tpose-left-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "d2d92538fcc134cdc7e903d1debc87c8974b8545fdeee5f89ea265f28efdf7b5",
+    "sourcePath": "/characters/ange/body-tpose-left-latest.webp",
+    "sourceSha256": "760a9cd701837ec32c75f4ad4574de800fcafad5d89519838684e1574f203fb4"
+  },
+  "ange/body-tpose-right-latest": {
+    "path": "/site/thumbs/ange/body-tpose-right-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "a3361e80f48849a1fc9629d57afe076f5490623956e771a181efc364d9d263d9",
+    "sourcePath": "/characters/ange/body-tpose-right-latest.webp",
+    "sourceSha256": "647ca69a58e6a68165db8578939a87d6c7e55a0e33525fff960a5abc7824d6fe"
   },
   "ange/bodysuit-back-latest": {
     "path": "/site/thumbs/ange/bodysuit-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "782d57599bad276a311db3561ac7cfab00fe0beea565256aeebd2627da18634f",
+    "sha256": "ce7a172b381bdbdc2aba91f87d6a6c9f5ce82dd618e1c7af80ed15d2f56fcc12",
     "sourcePath": "/characters/ange/bodysuit-back-latest.webp",
-    "sourceSha256": "d473fb31628b43ac4196c3952dda70c8125ca43e0e07fe2645fb0db5f496d532"
+    "sourceSha256": "76b43ba972808b3b242cc4501f076af4a8f9c69e0da6ae633cab58954c46cebe"
   },
   "ange/bodysuit-board-latest": {
     "path": "/site/thumbs/ange/bodysuit-board-latest.webp",
     "width": 480,
     "height": 396,
-    "sha256": "10fc73278628c6961b43c8b8aaef45ffa06a48a81d14772c43c39838fc2b5f60",
+    "sha256": "f8f7b693458aa1ec902b57d551b7b70306ea4f2f3281fec4d138c418b8277a77",
     "sourcePath": "/characters/ange/bodysuit-board-latest.webp",
-    "sourceSha256": "eb918588bb7000941f75cec8e0caa042c3ed1cb189c705f90ef2a0457bfe1d23"
+    "sourceSha256": "ed64bd3bd8426584f939a6128380276548a5e2a2871fb41aa356b89da5b93a39"
   },
   "ange/bodysuit-fit-overlay-latest": {
     "path": "/site/thumbs/ange/bodysuit-fit-overlay-latest.webp",
     "width": 480,
     "height": 293,
-    "sha256": "28e79b207d03eda8a5d15ee5c1b295ce1e800b014ac72e6a4af5ec5113ad1710",
+    "sha256": "09f8d69117d3499da8d3b986b1e2cff3272f2fdc0bf1e648376f70ad77bb88cb",
     "sourcePath": "/characters/ange/bodysuit-fit-overlay-latest.webp",
-    "sourceSha256": "8401cbaef1d232969973dbaf92ef987c388adaf7da5b44a8500b0f0ffd6cdfb5"
+    "sourceSha256": "9e7bbc2e400acbb39ff21cfed1c08b988dd391dd73b1165344392fd692a90eeb"
   },
   "ange/bodysuit-front-latest": {
     "path": "/site/thumbs/ange/bodysuit-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "9e79091dd62ad4d3a2a2b996738154357330b1b93feef6e719db852c7cef676b",
+    "sha256": "1672e371e2f04e2e454de9ed20a36f4503139a51eca7f279aecbbb7ac329db80",
     "sourcePath": "/characters/ange/bodysuit-front-latest.webp",
-    "sourceSha256": "55548b7632d6d9d02c2e8f0b133ba00c408048cc86af5aa7c3ca24f73884d7aa"
+    "sourceSha256": "4a15bac41f7a79f7ff47443d3277080019f103230e136a91e051c308c14df0b5"
   },
   "ange/bodysuit-right-latest": {
     "path": "/site/thumbs/ange/bodysuit-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "e9ee72316e920cde274b41b1e55e2be4ddd97b28499370c2eb3d821f9c95c76d",
+    "sha256": "b96529da59c932cfe52c3354a0c2a81e37be7e55fef81e9dd853c1fab44456de",
     "sourcePath": "/characters/ange/bodysuit-right-latest.webp",
-    "sourceSha256": "2c96728f17b610cb978257d6d5419d391694aa784713f85b6353f5cd29317634"
+    "sourceSha256": "7220bc466ec2a5545805dda7cb243a5aed41b1c02dcd82784d1f3d57cb0426ee"
   },
   "ange/bodysuit-tpose-back-latest": {
     "path": "/site/thumbs/ange/bodysuit-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "0b6fd4cd4dc1565ed7fbd95de15666f4e38fddd3fbed81b9c29d1faa17a3b1ae",
+    "sha256": "b2b355d82d31e7ce4c864057c772fb235733cdacf0d7a3dfe79a021e5d2b2027",
     "sourcePath": "/characters/ange/bodysuit-tpose-back-latest.webp",
-    "sourceSha256": "9c8636dbc02d636e0869cf651934a836236ba016eb556848d9906a6b70222852"
+    "sourceSha256": "f46b9783cbedab2d5e1a37c7282b42beaf46ae83fe314f546fabb1ac1dff3a27"
   },
   "ange/bodysuit-tpose-front-latest": {
     "path": "/site/thumbs/ange/bodysuit-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "37884df97d78c21de4453ac1e7bf07effd833b8ddd8cf16bd1fff6799ec31ae3",
+    "sha256": "bfc5d836f68e76eead4ba0ff9b9890d5d1ebf2b07c6d00a46b9085fdbd3d5c76",
     "sourcePath": "/characters/ange/bodysuit-tpose-front-latest.webp",
-    "sourceSha256": "626ee88d8b301aa84889534b703430a12c7eb0ee1402dbcecbf80c387612f9cc"
+    "sourceSha256": "e2eba8044f80f930200bdba63d8222ef57136fba0b27cdda70cab759a4972104"
   },
   "ange/bodysuit-tpose-left-latest": {
     "path": "/site/thumbs/ange/bodysuit-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "248ff1c58a653bc6f2c700e81d5c595a912b242e8972e8805298d53aeeee5af8",
+    "sha256": "8f52e9f23a84a4370fea1afea44416fcfd6ebfb7e5f7e5a9466e01fe1c1e3466",
     "sourcePath": "/characters/ange/bodysuit-tpose-left-latest.webp",
-    "sourceSha256": "fafa45ef86a3fb9683cf84cf997430246a648271f7a13ef3995e2f50878f4338"
+    "sourceSha256": "81dd548df6275ba5c5f6556bbc43b4195d774f202360327e2ec7110c314354fe"
   },
   "ange/bodysuit-tpose-right-latest": {
     "path": "/site/thumbs/ange/bodysuit-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "cf93759aff64ed25765e4cac325f254f8c5673351edf4210e6c1ffe341c37f36",
+    "sha256": "3bd3f64518bb247e993828066ded45e6ad142b5603b1fd85a856e419ac690410",
     "sourcePath": "/characters/ange/bodysuit-tpose-right-latest.webp",
-    "sourceSha256": "3653d9c8176747ac83751fe407835b4a43045b3417b230ca0839b4005d134d84"
+    "sourceSha256": "6c0544d107664f4341a71e6d083b5c53788043cfcd8f0ad8b09e55841760260c"
   },
   "ange/boot-sole-latest": {
     "path": "/site/thumbs/ange/boot-sole-latest.webp",
@@ -227,9 +219,9 @@
     "path": "/site/thumbs/ange/boots-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "025f279531c09862df95c09cf64aa56d0e9ab958ca4c821de9ec142753c97e0a",
+    "sha256": "bdca9a5dfeeab516ba138670954c64a9022b5e81d41fec7d628d8cf7a6f9571b",
     "sourcePath": "/characters/ange/boots-back-latest.webp",
-    "sourceSha256": "6edce436aa6ffed3cdc89d946be700baf1cd46e6b3e1765a64442960c2978512"
+    "sourceSha256": "48148f0dbd38f538579815849ddf6ba6dae37d7b90aa6822d360e11b83d48ded"
   },
   "ange/boots-board-latest": {
     "path": "/site/thumbs/ange/boots-board-latest.webp",
@@ -243,217 +235,217 @@
     "path": "/site/thumbs/ange/boots-fit-overlay-latest.webp",
     "width": 480,
     "height": 293,
-    "sha256": "4c319c3a505c1e717790f645cb5e035cee7cc97c6e0aae5b4a4e76456415087f",
+    "sha256": "111d71c6ecb9f1edff8be3a5cd1f56935b23fc950b891fd21cc1081ea1523b4f",
     "sourcePath": "/characters/ange/boots-fit-overlay-latest.webp",
-    "sourceSha256": "efec975f532b6bd9d04ed552d3384f634f1c3338c3ca84b5002d81ffc02f99ec"
+    "sourceSha256": "2586ee401147c3cfb85ccf71347843a6ca860cfd639051540b3cefce0b06e849"
   },
   "ange/boots-front-latest": {
     "path": "/site/thumbs/ange/boots-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "de50fb9ae52f8bc3d8d085a8b1c1efc3a2e12877c1813ba17062c5150df552fd",
+    "sha256": "d98c86490747fdf681cd776c58cd0cd6d08966f0b313c5af86b579cf0eb33917",
     "sourcePath": "/characters/ange/boots-front-latest.webp",
-    "sourceSha256": "2b488949229e77d9ea379e9d23f9009095ed65f702b0b6c76698f53f69531703"
+    "sourceSha256": "efe00fa40eaec0f2410f479de7b8ce20d7a6ee930637a545aa4d733422a1f101"
   },
   "ange/boots-right-latest": {
     "path": "/site/thumbs/ange/boots-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "848bcdfe47efabeab97ca80e2d9c485853b970e33922a925f15120222b3aef77",
+    "sha256": "3508db6b130d90328cf59c6601d590bef43f4d248700d5ca9bcb91e9e9eebd3e",
     "sourcePath": "/characters/ange/boots-right-latest.webp",
-    "sourceSha256": "da9c8e001ab60295f858a0594b7499a7e5d1d2f8bc5e4485b799ba0a284a8ed0"
+    "sourceSha256": "8b8373ab59ca147cd144f6282eae0295ee66c1b75b3b4fc8211a6ac143eba56b"
   },
   "ange/boots-tpose-back-latest": {
     "path": "/site/thumbs/ange/boots-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "46a7825137e775cc5f2a154c32607992196d4ce91d2584a3f26f82b8759e8307",
+    "sha256": "074a38ac69b94510ac9195dc41bc603c6f186f07b9dbfc647a862b6ca10ab24e",
     "sourcePath": "/characters/ange/boots-tpose-back-latest.webp",
-    "sourceSha256": "4068366215e6456831b80d437f2aa0dd169e7a60514222f3a33408c036c98008"
+    "sourceSha256": "9a44cee11f8ef83af8f29d06d1bf45022d01a69f5f2fc0daf54ea49cb61f7659"
   },
   "ange/boots-tpose-front-latest": {
     "path": "/site/thumbs/ange/boots-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "7d286d7378489d8017816977d6c18db1b57854fda1e1146329b64a743a283cd1",
+    "sha256": "42f4cc8d1f16846ef3202857d2a08b64bb92d16c181c1c79b3597ad09897c204",
     "sourcePath": "/characters/ange/boots-tpose-front-latest.webp",
-    "sourceSha256": "e4c150e4d359e6f5046e792717d6158cded664a0718eb80d7381a2172f037071"
+    "sourceSha256": "dc2f97fdfe891edbf93ee0699223bc78b417cd902a5a391d425e6b9c9f957ae6"
   },
   "ange/boots-tpose-left-latest": {
     "path": "/site/thumbs/ange/boots-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "919402b534077eb5c7ac6ef2258c078cee2baac910ce905d279beec309728fd3",
+    "sha256": "17da4b4b1294661381c71c03cd5f66e54d84a8fe4d0db9cc7bb035d2762c8f62",
     "sourcePath": "/characters/ange/boots-tpose-left-latest.webp",
-    "sourceSha256": "752fadefbb950cbc3f40c9db6506d5c28a8bfd08a91d74c0fdcf828f3abeb7e8"
+    "sourceSha256": "6ece8f2d8ba619005906fe058d8286eb2d95af7cba729ae8288584fa254a9b83"
   },
   "ange/boots-tpose-right-latest": {
     "path": "/site/thumbs/ange/boots-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "f7c07604b75458b1d7b44ab52724e051e754dc46ec45aeb226be034917a01c21",
+    "sha256": "8983aa7bd27ec4b099efa8b05e36ec8ac85ffa6ae6e353f19fa5eea6e48c6871",
     "sourcePath": "/characters/ange/boots-tpose-right-latest.webp",
-    "sourceSha256": "4776d9457efe53b472b335db47eb3e3998fc42c0bc74905f498e78e77d847feb"
+    "sourceSha256": "9b6c07a2072baaf11b8542c8dd3ad081e345a51932a6ce892b017d8396616ced"
   },
   "ange/character-card-latest": {
     "path": "/site/thumbs/ange/character-card-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "4d8b6bbd9556b66ab98aeae80bb58a684f928ea4d0440fb66adce4b182bb2d8c",
+    "sha256": "7cd0dbc9fc72ab5af87a95db632bd6f02cf2862a1e7668aede4932f35d0315b6",
     "sourcePath": "/characters/ange/character-card-latest.webp",
-    "sourceSha256": "258f7f700f97430a57691475db0c44590ed7905d33eb41a6a7d94a0dd57256fd"
+    "sourceSha256": "1e1adedda9aec793fb331b9ff4e8736d706429529938b6210aa7211ff603905d"
   },
   "ange/choker-back-latest": {
     "path": "/site/thumbs/ange/choker-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "498e94355ffded1ca07f264e6ba255b8add0cd4a966d6b186a56c3f77486c958",
+    "sha256": "5b78932838ec36d9eee9f514fa5b3b3d51c66dc326bffb1b0cb6afa02d036fc6",
     "sourcePath": "/characters/ange/choker-back-latest.webp",
-    "sourceSha256": "0c2f3656f05ee58e099b9c582b3389f5b100afa99814b90bc1b23fd78121aff4"
+    "sourceSha256": "11bf1bb8bff952e2f3e1e896959d79f714062dddbeb81abbae8e1db556085f33"
   },
   "ange/choker-board-latest": {
     "path": "/site/thumbs/ange/choker-board-latest.webp",
     "width": 480,
     "height": 310,
-    "sha256": "5b0a2474a71da7d1052731c412f698cf6278d547ffd9deea847363d2f5b5802f",
+    "sha256": "80c97a97b79b55ab9c989aa82e95ef439b7db65497a74281c51861baad0aa257",
     "sourcePath": "/characters/ange/choker-board-latest.webp",
-    "sourceSha256": "2b2c2c72c15d7160f0152a9e7fd843d687e6c2f1c71836c010b485f4f148a5e4"
+    "sourceSha256": "d1ad07ebae967244cb9a9afb79a528ac820cc3e8425749d8530c8d9b5080e51d"
   },
   "ange/choker-fit-overlay-latest": {
     "path": "/site/thumbs/ange/choker-fit-overlay-latest.webp",
     "width": 480,
     "height": 293,
-    "sha256": "685fa4350f95604193199755c64c76164b4ac8612c6793c66dc64b21692180a2",
+    "sha256": "2d8782a2660e5522d656b0ee8fbd9f1b9e5335eb9098954293fadc6bfbbf49b5",
     "sourcePath": "/characters/ange/choker-fit-overlay-latest.webp",
-    "sourceSha256": "dc84cc33ec2e36d844c09e6364232599fa11e3320282702f0a4cf04e304fd7e9"
+    "sourceSha256": "506e9ccac9e48a539e0c4aae17fb4a3f308e6e02ab67dee8105bfe6cb8240674"
   },
   "ange/choker-front-latest": {
     "path": "/site/thumbs/ange/choker-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "49a79892e68c6e7eb706b8dd92d62d3a07306aab2d6c11f0d6ba5e7770c6d728",
+    "sha256": "9c5a3d40a4d4e775527b1b38b5e59ddccca3c163c33a7e63a9c2ec90896ca808",
     "sourcePath": "/characters/ange/choker-front-latest.webp",
-    "sourceSha256": "c78c9cc8ba8cc06ea512d32fda6e6830e41a48dd9d28f106c3f61793127e2172"
+    "sourceSha256": "74a783b2509d9e6be1196518ad64be96d09a0c4721af3eb2e1ed32fe1a24b737"
   },
   "ange/choker-right-latest": {
     "path": "/site/thumbs/ange/choker-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "6175acc53045f2a661bc59272a49a36366677884b77993418dc72eaf866af65b",
+    "sha256": "8cae1673219258806375a357117b0ef09b9a1cf2c1da86d61df948568dcec4ae",
     "sourcePath": "/characters/ange/choker-right-latest.webp",
-    "sourceSha256": "93d22f06ee055ff9deb43da79ff8881e5cf7db08927969ac94a716d07d22d91d"
+    "sourceSha256": "cbeaedffaa39251705f2d332d675f8d3b587c5db39fbba5dcb6a7454e96a4289"
   },
   "ange/choker-tpose-back-latest": {
     "path": "/site/thumbs/ange/choker-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "8c5863ce6985c68242f553d24bb2b867674cb76e5892c6bf373c5c17589cd1e7",
+    "sha256": "ede5b007ffb42e3fdad441c69a9974c9bd8b15d6103d0c529abd7876dab29250",
     "sourcePath": "/characters/ange/choker-tpose-back-latest.webp",
-    "sourceSha256": "16757bb517e5d03a70e6804f64d27d66486b1fe947ba9613e6d79ce7d4b77cf4"
+    "sourceSha256": "2d43b236b3ec01646ff4ce9fd71f524f691594c5d9a43d814be4e8c45f485151"
   },
   "ange/choker-tpose-front-latest": {
     "path": "/site/thumbs/ange/choker-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "8261ae7d35501afdb4e23d755da636677c0d40d7c892f89a98dfc9d38b23d10c",
+    "sha256": "e3f357b472344204ba12b50304cfeb8cb79ef79f2ee0cd78b7da4400d7a68c7e",
     "sourcePath": "/characters/ange/choker-tpose-front-latest.webp",
-    "sourceSha256": "83a39527668e71e21e2e0ab7de9bebc7f076035514f90cb7d025889c9579e715"
+    "sourceSha256": "57571bdf455690c6aeaf32cab481d64bd2563200892e9ed879d66bed65f8949d"
   },
   "ange/choker-tpose-left-latest": {
     "path": "/site/thumbs/ange/choker-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "cff0ac31e18678a8aed20a684344c15b4abcf240839e36fdb741928bbb759809",
+    "sha256": "e0ba97e497bb6786265a1b9185edbad66eeeafc2e6b5c414e9ae5deca27d1b62",
     "sourcePath": "/characters/ange/choker-tpose-left-latest.webp",
-    "sourceSha256": "e1c76564c54b9b2ecefa7dee813c58fe9ee6c5d3031b8f7b92b11eec21bce465"
+    "sourceSha256": "615a80a65cb7db55a275df691c1b6ea69e419b77865f5d47b7f2cf8b95e96dd8"
   },
   "ange/choker-tpose-right-latest": {
     "path": "/site/thumbs/ange/choker-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "0dfa8b49d52f1fe01ee787e2c2011eca1fb38108a29c0a85ec82893ada1580fa",
+    "sha256": "7fc6594d722ada927da9f5dc105b0246c42f5bf614e1069f7af3779ef96c59f1",
     "sourcePath": "/characters/ange/choker-tpose-right-latest.webp",
-    "sourceSha256": "2ee5fa23cbd1896665da83f3a161ffd3f7dadb1cc8c1b1ff78c8b8756fe713ac"
+    "sourceSha256": "18e80ee7fe565044521555bdbed174944cdc3c5c7c864e3fa2d479aeb4f2047f"
   },
   "ange/expressions-sheet-latest": {
     "path": "/site/thumbs/ange/expressions-sheet-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "725cdc5ab2e3f7bfd52917f8c763c0ef54a45b4ebf5ee748dc3d06a39cdacd94",
+    "sha256": "4f3be62efb0e4c9e4006e0ca93656f1d8270d822c4b7fafbd5d8be31fdfa0f60",
     "sourcePath": "/characters/ange/expressions-sheet-latest.webp",
-    "sourceSha256": "7ab8cdf36867043fc669ff09722e35b33c0beeeed7d1336431df8cd435bbe864"
+    "sourceSha256": "81c61a81ccac3341eb929eb375b2b499e0d262c1781615fedff0ec029c47e259"
   },
   "ange/hip-emblem-back-latest": {
     "path": "/site/thumbs/ange/hip-emblem-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "10db8389956a6004f0c6215beb38162e04c0892d1109fbc59eb1cc68e4b6e481",
+    "sha256": "16ce960f19dd706443594e6eaa30796de3786122be7b3527d91e4b70e329426b",
     "sourcePath": "/characters/ange/hip-emblem-back-latest.webp",
-    "sourceSha256": "07c591b7f8405d72b862ec963fdf7435f14c7f5ce9abb3ce5b33586025615a1e"
+    "sourceSha256": "f43d37bcf835a8b001109bf289bcc0a29fcaee9af180e786f0d5fa42564f015d"
   },
   "ange/hip-emblem-board-latest": {
     "path": "/site/thumbs/ange/hip-emblem-board-latest.webp",
     "width": 480,
     "height": 310,
-    "sha256": "453b3523a427e65f9dcf08f25fa59f41093ac655d7bd9dd992bcf3ca72339b15",
+    "sha256": "dafc8a4a1fecdbadfc70afa7d4874e94941a34c61a3ededa689087002b4791c1",
     "sourcePath": "/characters/ange/hip-emblem-board-latest.webp",
-    "sourceSha256": "df236ae0548075ebc190e5419a6713e642959472f8b45590dbd5f181b4015de2"
+    "sourceSha256": "abb249322940adccfe737d6e6b717703b168d4b29deafe410686f26531567362"
   },
   "ange/hip-emblem-fit-overlay-latest": {
     "path": "/site/thumbs/ange/hip-emblem-fit-overlay-latest.webp",
     "width": 480,
     "height": 293,
-    "sha256": "25e14ad795de34925ebc6949530b3031a3bcfe8091dcde9a829b143b5cbbadef",
+    "sha256": "2ce9756adf164320f63c52e4e2231300e583cc9c07f27308845574cba4cf963b",
     "sourcePath": "/characters/ange/hip-emblem-fit-overlay-latest.webp",
-    "sourceSha256": "65bba8d151302923aafd568c5fbe924bb64cb62e766c44f7a56bcf190f972706"
+    "sourceSha256": "511345088edcedd72fb794f596cd73fe27f8c0d27665fcc985561b8d70cf4fc8"
   },
   "ange/hip-emblem-front-latest": {
     "path": "/site/thumbs/ange/hip-emblem-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "768dc0a027d17cb7968f3691a6a2468cdcc31ea60ceecaf914320f9997cbb27a",
+    "sha256": "97b0e2d9693bc0b9c7b6a2e42f8cea5bdb31889740db0fefb4ebda138672974a",
     "sourcePath": "/characters/ange/hip-emblem-front-latest.webp",
-    "sourceSha256": "b6ee52dc252aa67c46b223bd082b7afec1155cffc4d9be77d6727aef845af7e3"
+    "sourceSha256": "c9a2e1f6f825a19f01ca4307f64aaca7a346f2e7b741033dd10cd2164219e9b2"
   },
   "ange/hip-emblem-right-latest": {
     "path": "/site/thumbs/ange/hip-emblem-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "cd257c7dab021ccd3f797a54eeef859b3185528d9c0f15f539c291589586be12",
+    "sha256": "1980c855823939e233d005d8f8b729cfc995dafbd39a61033d5a69fe2d795a54",
     "sourcePath": "/characters/ange/hip-emblem-right-latest.webp",
-    "sourceSha256": "3e8e01bbb738d1b89fd4e7e9947fcbfc38d2cb764027918f80bf4fe9b7d2ee3a"
+    "sourceSha256": "2b33022b36c6862ed65f907f32798b75d0439fc640a32cb32ac3e50de5faaf46"
   },
   "ange/hip-emblem-tpose-back-latest": {
     "path": "/site/thumbs/ange/hip-emblem-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "9a18dbc0e9749749667214424558433a48e1551334704bec1e0f0e748cdd021a",
+    "sha256": "5f41e2ab077a16e6e4b6df23a703c0c7a310b364c96617c1bd68998d509c2812",
     "sourcePath": "/characters/ange/hip-emblem-tpose-back-latest.webp",
-    "sourceSha256": "a08903f18a458ab9a437c529791e8920c38925c2afef93959fd42be5fb1ce45c"
+    "sourceSha256": "91471cdf55d17d5065e41da084a07cd5b85368ed5361890e1eeca2ef604aebb4"
   },
   "ange/hip-emblem-tpose-front-latest": {
     "path": "/site/thumbs/ange/hip-emblem-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "afedb034b6b6008bcecf5bbd73f48ac49465bd3ae9dd669a37c0a4e047916547",
+    "sha256": "cd69e1475127c05187d5a1eff4df77c9fb243b80b9a96efa5eb1f3e8ab9601a0",
     "sourcePath": "/characters/ange/hip-emblem-tpose-front-latest.webp",
-    "sourceSha256": "96a03dabea558cd0b86c5924e373527d0ae75ff31fd908611b1ae491565ef4b5"
+    "sourceSha256": "f0464268cb1b0eb92fba08b52af9c2ee6442ffec0bf75d68d179271b5a79f32a"
   },
   "ange/hip-emblem-tpose-left-latest": {
     "path": "/site/thumbs/ange/hip-emblem-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "a0097dbae4dff051c4fce1cfef44fe9c765fd1376e5ba31197f08006cedb20a6",
+    "sha256": "e0ba97e497bb6786265a1b9185edbad66eeeafc2e6b5c414e9ae5deca27d1b62",
     "sourcePath": "/characters/ange/hip-emblem-tpose-left-latest.webp",
-    "sourceSha256": "0ea4358f4ff7ade902b32332be9f0d05c8c2c51f292cb66d55b3ea74c0c93bb3"
+    "sourceSha256": "615a80a65cb7db55a275df691c1b6ea69e419b77865f5d47b7f2cf8b95e96dd8"
   },
   "ange/hip-emblem-tpose-right-latest": {
     "path": "/site/thumbs/ange/hip-emblem-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "464650837942e69da4c3a42db5853a58b0a159376085f31057a36e37a9f938dd",
+    "sha256": "e19515a8a03fed8b9dc9eb080c342e259a4f0badf8ff01ccb283591f4c8b5af2",
     "sourcePath": "/characters/ange/hip-emblem-tpose-right-latest.webp",
-    "sourceSha256": "e9a0e05403c4c5936772dfa1a15ab54851fc66078d3fc5ca341f761d205d046a"
+    "sourceSha256": "859e1c533cf1f809f2bf02b503324b3599eb11d287bed99735a1d03cedde3f74"
   },
   "ange/neckline-gusset-latest": {
     "path": "/site/thumbs/ange/neckline-gusset-latest.webp",
@@ -467,73 +459,73 @@
     "path": "/site/thumbs/ange/plume-staff-back-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "b12a60b440a6ff063875cd43b9a92a346fb8a31d11a3f446b05acca2c3795b78",
+    "sha256": "cbbf2c0ad3127398a1c677d91cf6c6472750375ad08bd63b298eebf7fd7ec1b3",
     "sourcePath": "/characters/ange/plume-staff-back-latest.webp",
-    "sourceSha256": "5d2a726a35082de81c490ec63e13dabd26f929fb988998a014d7196037c584a5"
+    "sourceSha256": "50b8db08ad9e400cd2f5023235f7b0b9b60a44de5fe371340f2c17b128a2683b"
   },
   "ange/plume-staff-board-latest": {
     "path": "/site/thumbs/ange/plume-staff-board-latest.webp",
     "width": 480,
     "height": 321,
-    "sha256": "85d9fe90ae52a20dc395ef5b0982e85ed9aa5096914047079b6f558971e7c1ae",
+    "sha256": "facaeb27ac610370637e832f388c24cde380053bf916c23cbdd5b03fb6f8924a",
     "sourcePath": "/characters/ange/plume-staff-board-latest.webp",
-    "sourceSha256": "8e42ae1421bcfd36aec8b26687253b2c059d41ca7e0144fcafade75514730bff"
+    "sourceSha256": "a72bdd679aa1cce8e5e72c1b8f7cc23198f3ac55a05c2a60bdf5fe2bbf01c674"
   },
   "ange/plume-staff-fit-overlay-latest": {
     "path": "/site/thumbs/ange/plume-staff-fit-overlay-latest.webp",
     "width": 480,
     "height": 293,
-    "sha256": "f49cf3b672924e9edc4cbc84de0fd1dd925b1b03dd2a48e6dbfa133ca111d85c",
+    "sha256": "a1bb45f95cf6760d94c70a4a75382dccb0cbb259b973a72457657d08bbe7afba",
     "sourcePath": "/characters/ange/plume-staff-fit-overlay-latest.webp",
-    "sourceSha256": "e2c2d12e2f1b90d747ffb3e210388aadfddff96e3a8879d17b20154d82e397a3"
+    "sourceSha256": "298458acdcd0d7768117ba4cdd8a0038846561d04c45d0472561b891c9649679"
   },
   "ange/plume-staff-front-latest": {
     "path": "/site/thumbs/ange/plume-staff-front-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "a824eb0984b50efb16d9b8a3bb17f6ac8ae16b5ee5636213209c5adcbdd24b4d",
+    "sha256": "b9b34dbb85a839362d42777b83a691f3a1d742405d11eeacb9cc69d5dbc9dcea",
     "sourcePath": "/characters/ange/plume-staff-front-latest.webp",
-    "sourceSha256": "c75a78f0a242dc5ee9a77851e4b68bddb251faa87a1f0529bea0ae2ae14e20b2"
+    "sourceSha256": "a87487e792482f7d63fff6c4a49220c2ef91177b66d37e930c5be6b91fd0b752"
   },
   "ange/plume-staff-right-latest": {
     "path": "/site/thumbs/ange/plume-staff-right-latest.webp",
     "width": 480,
     "height": 720,
-    "sha256": "b913c5db264d45b06ab6e74959b54c8b8d6d75720d618ed95bb50833afe3dfce",
+    "sha256": "1980c855823939e233d005d8f8b729cfc995dafbd39a61033d5a69fe2d795a54",
     "sourcePath": "/characters/ange/plume-staff-right-latest.webp",
-    "sourceSha256": "ed499fe73c75e7b5f074bb0fdbd5cae0eb40f615372fb1013def43e0f69c974a"
+    "sourceSha256": "2b33022b36c6862ed65f907f32798b75d0439fc640a32cb32ac3e50de5faaf46"
   },
   "ange/plume-staff-tpose-back-latest": {
     "path": "/site/thumbs/ange/plume-staff-tpose-back-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "46eb1bf565d56319213e95664498acaaedef291448ff6932e2fea81e8e8a4c96",
+    "sha256": "54b11e0b07feb67e44761b9f6db209392b3b5607843f4eb0cf9552ee7a32185c",
     "sourcePath": "/characters/ange/plume-staff-tpose-back-latest.webp",
-    "sourceSha256": "09c13694e7fad2b43c6a463cc7021e20145226823cb00daaa650151b5b6078f2"
+    "sourceSha256": "3c715a1933bd76854845fd508d7a365fb2d7c8c061e9a45c292f274cd029f2c5"
   },
   "ange/plume-staff-tpose-front-latest": {
     "path": "/site/thumbs/ange/plume-staff-tpose-front-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "d967263c4c9c7a5246e2462f030b417f71c93b3a8dabd1e32574bd815476044c",
+    "sha256": "e74571e4054a949e3676dd3c5e043f30a6d4474d77c52ba194b52af96b7235fb",
     "sourcePath": "/characters/ange/plume-staff-tpose-front-latest.webp",
-    "sourceSha256": "4bebe38251f14d5d81d62fd9c22bbe9c6ca461325200a27dc134e4043753603d"
+    "sourceSha256": "e8f788035aa1ec7972b26914912e5f5dc6df419e147a2ffafb30f2ec4858b2fe"
   },
   "ange/plume-staff-tpose-left-latest": {
     "path": "/site/thumbs/ange/plume-staff-tpose-left-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "2e9fc04bff0e7d045a1119b5df6bcddbf2019ef0cd2c5bc091e6dc3bb236b898",
+    "sha256": "4c1a04b874da14230c80d3b3c263e70938365a0c59cbe98b6b8ee36b6a101e9c",
     "sourcePath": "/characters/ange/plume-staff-tpose-left-latest.webp",
-    "sourceSha256": "16cd19f9a00e8d93d199c550a8d7464b9be6195d04f325c4e75dc726a0176bb8"
+    "sourceSha256": "512f55e73ce43bc8a697c97c4259694bd6f60a67fa4723ecf8f4239f346ac8b1"
   },
   "ange/plume-staff-tpose-right-latest": {
     "path": "/site/thumbs/ange/plume-staff-tpose-right-latest.webp",
     "width": 480,
     "height": 480,
-    "sha256": "d66683ebebada9d60ca84b3a1f3849b3a64395b7e4f4b9f5650c4683f88a3806",
+    "sha256": "e19515a8a03fed8b9dc9eb080c342e259a4f0badf8ff01ccb283591f4c8b5af2",
     "sourcePath": "/characters/ange/plume-staff-tpose-right-latest.webp",
-    "sourceSha256": "72ac4b71dbe6255b14488ad9b08df0249ccf44599c56a31f3cd1201cbf98ff6b"
+    "sourceSha256": "859e1c533cf1f809f2bf02b503324b3599eb11d287bed99735a1d03cedde3f74"
   },
   "base-bodies/family-scale-latest": {
     "path": "/site/thumbs/base-bodies/family-scale-latest.webp",

@@ -5,6 +5,10 @@
   "portrait": "plume-staff-front-latest",
   "pages": [
     {
+      "path": "/characters/ange/body",
+      "title": "基础素体"
+    },
+    {
       "path": "/characters/ange/bodysuit",
       "title": "白黑连体衣"
     },
@@ -23,10 +27,6 @@
     {
       "path": "/characters/ange/hip-emblem",
       "title": "胯章与外侧腿带"
-    },
-    {
-      "path": "/characters/ange/angel-wings",
-      "title": "羽耳与蝴蝶骨光翼"
     },
     {
       "path": "/characters/ange/plume-staff",

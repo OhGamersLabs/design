@@ -4,6 +4,32 @@
   "wear": "穿着",
   "items": [
     {
+      "layer": 0,
+      "name": "基础素体",
+      "path": "/characters/ange/body",
+      "front": "body-front-latest",
+      "side": "body-right-latest",
+      "back": "body-back-latest",
+      "tpose": {
+        "front": "body-tpose-front-latest",
+        "right": "body-tpose-right-latest",
+        "back": "body-tpose-back-latest",
+        "left": "body-tpose-left-latest"
+      },
+      "summary": "赤脚素体配哑黑基础打底内衣，原生生具齐冠三色生物柔羽耳与纯生物蝴蝶骨双翼，作为后续全部衣层的统一解剖基准。",
+      "facts": [
+        {
+          "term": "柔羽耳",
+          "value": "两侧颞部原生生具淡紫白绒根与靛蓝至天青柔羽并配银色耳钉，无人类肉耳"
+        },
+        {
+          "term": "蝴蝶骨双翼",
+          "value": "由裸背双侧蝴蝶骨骨脊平滑延伸出纯生物珍珠白覆羽翼腕与天青结晶飞羽，收拢垂至小腿中段"
+        }
+      ],
+      "leftRight": "仅角色右侧额发佩戴 V 形哑光金发夹与深褐直卡，角色左侧额发留素；背面与平举背面后发分束撩向双肩前侧以完整露出脊沟与蝶骨翼根。"
+    },
+    {
       "layer": 1,
       "name": "白黑连体衣",
       "path": "/characters/ange/bodysuit",
@@ -16,18 +42,18 @@
         "back": "bodysuit-tpose-back-latest",
         "left": "bodysuit-tpose-left-latest"
       },
-      "summary": "白色胸背与泡袖连接黑色腰臀，构成一件从领口套穿的连体衣。",
+      "summary": "白色胸背与纯白蓝边泡袖连接黑色腰臀，低方后领完整让开双侧蝴蝶骨原生翼根。",
       "facts": [
         {
           "term": "领口",
-          "value": "前 V 领、低方后领"
+          "value": "前 V 领、低方露背以让开双侧蝴蝶骨翼根"
         },
         {
           "term": "裆底",
           "value": "黑色裆布连续，内侧有裆衬"
         }
       ],
-      "leftRight": "紫色腰片在角色右腰高而宽，在角色左胯低而窄。正面图中角色右侧位于画面左边。"
+      "leftRight": "紫色腰片在角色右腰高而宽，在角色左胯低而窄；正面图中角色右侧位于画面左边，双侧泡袖袖口均为纯白蓝边素面。"
     },
     {
       "layer": 2,
@@ -42,7 +68,7 @@
         "back": "boots-tpose-back-latest",
         "left": "boots-tpose-left-latest"
       },
-      "summary": "在连体衣外穿上过膝长靴，靴口从大腿外侧向内侧降低。",
+      "summary": "在连体衣外穿上过膝细高跟长靴，靴口从大腿外侧向内侧降低。",
       "facts": [
         {
           "term": "靴筒",
@@ -50,10 +76,10 @@
         },
         {
           "term": "鞋底",
-          "value": "鞋跟向脚跟下方落地，前掌有三道浅槽"
+          "value": "细鞋跟向脚跟下方落地，前掌有三道浅槽"
         }
       ],
-      "leftRight": "正面由鞋尖挡住细跟。角色右侧面可见鞋跟相对脚踝的位置。"
+      "leftRight": "正面由鞋尖挡住细跟。角色右侧面与角色左侧面均清晰可见月牙踵轴与细跟落点。"
     },
     {
       "layer": 3,
@@ -79,7 +105,7 @@
           "value": "暖白织条与窄黑边收口，露出手掌"
         }
       ],
-      "leftRight": "两只臂套的纵缝都沿小指侧走，避开肘窝。蓝色标记在角色右臂的白色泡袖上。"
+      "leftRight": "两只臂套的纵缝都沿小指侧走，避开肘窝；双侧白色泡袖袖口均保持素白蓝边。"
     },
     {
       "layer": 4,
@@ -105,7 +131,7 @@
           "value": "外搭片暗钩扣入直眼，内侧软垫舌隔开皮肤"
         }
       ],
-      "leftRight": "正面居中对齐白衣 V 领尖，侧面颈圈主体为素黑，仅前缘微露水滴石边。"
+      "leftRight": "正面居中对齐白衣 V 领尖，角色右侧面与角色左侧面颈圈主体均为素黑，仅前缘微露水滴石边。"
     },
     {
       "layer": 5,
@@ -131,36 +157,10 @@
           "value": "哑黑直带垂贴大腿外侧，底端暗扣直接勾住角色右靴光滑紫边"
         }
       ],
-      "leftRight": "仅角色右侧佩戴鸟首徽章与腿带，角色左侧完全留素；平举背面采用自然垂发保持四视一致。"
+      "leftRight": "仅角色右侧佩戴鸟首徽章与腿带，角色左侧留素；背面与平举背面统一分束露背以完整呈现翼根与腰胯。"
     },
     {
       "layer": 6,
-      "name": "羽耳与蝴蝶骨光翼",
-      "path": "/characters/ange/angel-wings",
-      "front": "angel-wings-front-latest",
-      "side": "angel-wings-right-latest",
-      "back": "angel-wings-back-latest",
-      "tpose": {
-        "front": "angel-wings-tpose-front-latest",
-        "right": "angel-wings-tpose-right-latest",
-        "back": "angel-wings-tpose-back-latest",
-        "left": "angel-wings-tpose-left-latest"
-      },
-      "summary": "两侧颞部原生生出齐冠三色生物柔羽耳并配银色耳钉，背部蝴蝶骨位置平滑长出少女柔美蝴蝶骨光翼，构成完整的天使羽翼形态。",
-      "facts": [
-        {
-          "term": "柔羽耳",
-          "value": "耳根覆盖淡紫白细绒并衔接靛蓝、钴蓝与天青柔羽，耳尖齐平发冠高度"
-        },
-        {
-          "term": "蝴蝶骨光翼",
-          "value": "由裸背蝶骨平滑移行入白绒羽根与涡轮腕袖，展开总翼展约 1.45 H，收拢自然垂至小腿中段"
-        }
-      ],
-      "leftRight": "仅角色右侧额发佩戴 V 形哑光金发夹与深褐直卡，角色左侧额发完全留素；角色左与角色右双侧生物柔羽耳与背部光翼保持对称。"
-    },
-    {
-      "layer": 7,
       "name": "栖羽光轮杖",
       "path": "/characters/ange/plume-staff",
       "front": "plume-staff-front-latest",
@@ -172,7 +172,7 @@
         "back": "plume-staff-tpose-back-latest",
         "left": "plume-staff-tpose-left-latest"
       },
-      "summary": "羽人族治疗师专属武装，在完整六层着装外配置可折叠栖羽光轮杖，收纳为约 0.25 H 紧凑羽蕾短杖磁吸挂载于角色左胯外侧，展开态为约 1.05 H 铅垂羽轴长杖。",
+      "summary": "羽人族治疗师专属武装，在完整贴身着装外配置可折叠栖羽光轮杖，收纳为约 0.25 H 紧凑羽蕾短杖磁吸挂载于角色左胯外侧，展开态为约 1.05 H 铅垂羽轴长杖。",
       "facts": [
         {
           "term": "展开全态",
@@ -183,7 +183,7 @@
           "value": "三节羽轴回缩、鸟首环收拢成约 0.25 H 羽蕾短杖，以内侧哑黑翻折磁吸扣直挂角色左胯黑边"
         }
       ],
-      "leftRight": "收纳态严格仅挂载于角色左胯外侧（正面位于画面右、背面位于画面左、角色左侧面完整露出），与角色右胯第 5 层鸟首徽章在角色左与角色右两侧对称平衡，角色右侧面被身形自然遮挡且与背部双翼零干涉。"
+      "leftRight": "收纳态仅挂载于角色左胯外侧（正面位于画面右、背面位于画面左、角色左侧面完整露出），与角色右胯第 5 层鸟首徽章在角色左与角色右两侧对称平衡，角色右侧面被身形自然遮挡且与背部双翼零干涉。"
     }
   ]
 }
