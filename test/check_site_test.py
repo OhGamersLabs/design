@@ -440,6 +440,30 @@ class SiteCheckTests(unittest.TestCase):
     def test_r4_editorial_claim(self):self.mutate_text('R4','一眼就能认出')
     def test_r6_zero_gate(self):self.good('R6');self.write('docs/characters/bunny/index.md','---\ntitle: Bunny\n---');self.bad('R6')
     def test_r6_duplicate_gate(self):self.good('R6');self.write('docs/characters/bunny/index.md','---\nreleaseReady: false\nreleaseReady: false\n---');self.bad('R6')
+    def street_scene(self):
+        data=self.image_bytes('WEBP')
+        self.write('dist/site/streets/C00-open.webp',data)
+        self.json('docs/.vitepress/data/world/street-plates.json',{'C00-open.webp':hashlib.sha256(data).hexdigest()})
+        ref='<img src="/site/streets/C00-open.webp">'
+        self.page('/world/starport',ref)
+        self.good('R7')
+        return ref
+
+    def test_r7_street_assets_are_page_specific(self):
+        self.append(self.layer,self.street_scene())
+        self.bad('R7')
+
+    def test_r7_rejects_changed_plate(self):
+        self.street_scene()
+        self.write('dist/site/streets/C00-open.webp',self.image_bytes('WEBP',color=(40,40,40)))
+        self.bad('R7')
+
+    def test_r7_unlisted_street_image(self):
+        self.street_scene()
+        self.write('dist/site/streets/extra.webp',self.image_bytes('WEBP'))
+        self.append('/world/starport','<img src="/site/streets/extra.webp">')
+        self.bad('R7')
+
     def test_r7_unknown_image(self):self.good('R7');self.append(self.layer,'<img src="/no-image.webp">');self.bad('R7')
     def allowed_download(self,path):
         self.append(self.layer,f'<a href="{path}">下载</a>');self.good('R7');self.append(self.layer,'<a href="/catalog/no.json">下载</a>');self.bad('R7')

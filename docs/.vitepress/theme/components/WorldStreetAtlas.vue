@@ -2,6 +2,7 @@
 import { computed, onMounted, onBeforeUnmount, ref } from 'vue'
 import { data as archive } from '../../data/white-tower-streets.data.mjs'
 import WorldImage from './WorldImage.vue'
+import StreetProof from './StreetProof.vue'
 
 interface Study {
   zoneId: string
@@ -11,13 +12,19 @@ interface Study {
   parts: string
   light: string
   control: string
+  skyline?: string
+  vessel?: { id: string; quay: string; name: string; form: string; light: string }
+  lift?: { site: string; name: string; to: string; destination: string; roof: string }
+  corner?: { site: string; name: string; action: string; reset: string; setting: string; result: string; reprise?: string }
+  access?: string[]
+  entrances?: { key: string; site: string; name: string; via: string }[]
 }
 type Section = Study & { key: string; label: string; level: string }
 type Ward = Study & { number: number; name: string; id: string; deck: 'upper' | 'lower' }
 const atlas: { status: string; center: Section[]; streets: Ward[] } = archive.streetAtlas
 const lists = (['upper', 'lower'] as const).map(deck =>
   atlas.streets.filter(street => street.deck === deck).sort((a, b) => a.number - b.number))
-const selected = ref('crown')
+const selected = ref('court')
 const paired = ref(false)
 const selectedStreet = computed(() => atlas.streets.find(s => s.id === selected.value))
 const elevation = computed(() => atlas.center.find(s => s.key === selected.value) || atlas.center[0])
@@ -51,10 +58,10 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
   <section id="disc-streets" class="streets" aria-labelledby="street-title">
     <div class="bunny-section-heading">
       <h2 id="street-title">白塔星城 · 十三区街景</h2>
-      <p>从中心白塔出发，沿六个扇区顺时针读城。每列对照同一方位的上城与下城。原图可放大查看。</p>
+      <p>从中心白塔出发，沿六个扇区顺时针读城。每列对照同一方位的上城与下城。在原设下方切换实机画面，点图放大查看。</p>
     </div>
     <div class="directory" role="group" aria-label="选择街区">
-      <button type="button" class="central" :aria-pressed="!selectedStreet" @click="select(elevation.key)">
+      <button type="button" class="central" :aria-pressed="!selectedStreet" @click="select('court')">
         <span>00</span>中心白塔
       </button>
       <template v-for="list in lists" :key="list[0].deck">
@@ -93,12 +100,16 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
             <li v-for="c in scene.paletteHex" :key="c" :title="c" :aria-label="c"><i :style="{ backgroundColor: c }" /></li>
           </ul>
           <dl>
+            <div v-if="scene.skyline"><dt>远看</dt><dd>{{ scene.skyline }}</dd></div>
             <div><dt>近看</dt><dd>{{ scene.parts }}</dd></div>
             <div><dt>光影</dt><dd>{{ scene.light }}</dd></div>
           </dl>
           <p class="mood" v-if="'name' in scene"><strong>原设光色</strong>　{{ scene.control.replace(/#[0-9a-f]{6}/gi, '').replace(/（[ /]+）/g, '').trim() }}</p>
           <a :href="'#' + scene.zoneId">{{ 'name' in scene ? '查阅本扇区原设与构件图' : '查阅白塔轴线与温室剖面' }} ↓</a>
         </div>
+        <StreetProof :key="scene.plate" :elevation="'key' in scene ? scene.key : undefined"
+          :area="'name' in scene ? scene.name : '中心白塔'" :skyline="scene.skyline || ''"
+          :corner="scene.corner" :vessel="scene.vessel" :lift="scene.lift" :access="scene.access || []" :entrances="scene.entrances || []" :dense="views.length > 1" />
       </article>
     </div>
     <div v-if="!selectedStreet" class="axis">

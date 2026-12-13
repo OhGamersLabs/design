@@ -263,6 +263,27 @@ def r6(c):
     return errors
 
 
+def street_plates(c,errors):
+    # The atlas swaps these local stills at runtime. Only the two default
+    # frames have static HTML references, so verify the whole named set.
+    manifest=c.cfg.root/'docs/.vitepress/data/world/street-plates.json'
+    if not manifest.exists():return set()
+    plates=c.read(manifest)
+    if not isinstance(plates,dict):raise DataError('invalid street plate manifest')
+    allowed=set()
+    for name,digest in plates.items():
+        if not re.fullmatch(r'[a-zA-Z0-9-]+\.webp',name):
+            errors.append(fail('R7','/world/starport','invalid street plate name: '+name))
+            continue
+        path='site/streets/'+name
+        image=c.cfg.dist/path
+        if not image.is_file() or hashlib.sha256(image.read_bytes()).hexdigest()!=digest:
+            errors.append(fail('R7','/world/starport','missing or changed street plate: '+name))
+            continue
+        allowed.add('/'+path)
+    return allowed
+
+
 def r7(c):
     assets=c.assets();thumbs=c.read(c.cfg.thumbs_file)
     allowed={a[k]['path'] for a in assets for k in ('web','original') if k in a}
@@ -275,9 +296,10 @@ def r7(c):
     allowed.update('/'+p.relative_to(public).as_posix() for p in (public/'catalog').rglob('*.json'))
     errors=[]
     for p in c.nonstubs():
+        page_assets=allowed|street_plates(c,errors) if p.path=='/world/starport' else allowed
         for node,url in refs(p):
             resolved=resolve_url(url,p.path)
-            if resolved is None or resolved[0] not in allowed:errors.append(fail('R7',p.path,'address is outside asset allowlist: '+url))
+            if resolved is None or resolved[0] not in page_assets:errors.append(fail('R7',p.path,'address is outside asset allowlist: '+url))
     return errors
 
 
