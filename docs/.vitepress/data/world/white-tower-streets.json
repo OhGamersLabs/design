@@ -533,5 +533,438 @@
         }
       }
     ]
+  },
+  "botany": {
+    "status": "美术补充 · 待审",
+    "scope": "绿化比例沿用各区原设。图中的品种、栽植位置和七段游览路线供美术审阅。植物名称用于区分造型，树种与株高以城内实景为准。",
+    "areas": [
+      {
+        "id": "court",
+        "heading": "前庭花台与塔顶温室",
+        "description": "公共前庭在 +2,652.55 m。白花木兰靠水池，攀缘蔷薇沿柱脚上行，远看能分清拱肋的轮廓。",
+        "placement": "108 层的白玫瑰养在 +5,865 m 的加压温室内。穿过气闸才到花廊，外侧塔壁与柱脚风场都不挂花箱。",
+        "caption": "日轮下的拱廊",
+        "examples": [
+          "pearl",
+          "climber",
+          "blanc",
+          "laurel",
+          "fern",
+          "daisy"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "UPPER_S1",
+        "heading": "镜池两端，两种剪法",
+        "description": "池畔的庭柏剪成短椭圆，另一端的列柏细而高。两排树之间留出一段空处，从水面可以望见黑金塔冠。",
+        "placement": "白花压低到池沿，避开宝库门上的天秤标记。路灯、树槽和拱柱共用一个节拍。",
+        "caption": "第一束金光",
+        "examples": [
+          "clock",
+          "spire",
+          "laurel",
+          "silver"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "UPPER_S2",
+        "heading": "迎风的树冠",
+        "description": "迎风柏横向展开，月桂贴着镜池围成小片阴影。帆尖要能从树梢之间露出来。",
+        "placement": "朱粉杜鹃和矢车菊交错栽，向外一圈改用低矮的白花。高台上只设水镜与观海廊，海岸留在下方。",
+        "caption": "帆影和镜池",
+        "examples": [
+          "salt",
+          "bay",
+          "azalea",
+          "blue",
+          "daisy",
+          "wind"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "UPPER_S3",
+        "heading": "梧桐院的两种秋色",
+        "description": "从研究所往图书馆走，梧桐的叶色由朱砂转向金黄。茶室门口两棵树的树冠几乎碰到一起，二楼恰好能看见枝杈。",
+        "placement": "低处用白栀和金黄花盘衬托树干。地上散着同色落叶，楼梯口与转角的视线保持畅通。",
+        "caption": "梧桐下的茶室",
+        "examples": [
+          "plane",
+          "russet",
+          "grass",
+          "gold",
+          "laurel"
+        ],
+        "excursions": [
+          {
+            "site": "U10",
+            "name": "梧桐转角茶室",
+            "route": "沿八角茶亭的窗边找到植物册。翻到一页，可以去实景找同样的树。绕过书架上二楼，坐席和枝梢在同一高度。"
+          }
+        ]
+      },
+      {
+        "id": "UPPER_S4",
+        "heading": "从花台到空中连廊",
+        "description": "蓝绣球沿弧形露台排开，庭荫树集中在楼间的宽街。人从桥下经过时，能看见垂藤越过白瓷栏边。",
+        "placement": "通勤层留给低花台，疗养公园的高树放在透明穹顶内。升降舱、连廊与瞭望台入口避开成排的树冠。",
+        "caption": "桥上有花",
+        "examples": [
+          "garden",
+          "hydrangea",
+          "ivy",
+          "fern",
+          "daisy"
+        ],
+        "excursions": [
+          {
+            "site": "U14",
+            "name": "云阶双塔",
+            "route": "从街面上升 96 m 到达两栋楼之间的连廊。走到双钟下，敲一下钟，换个时段再看两根指针。"
+          },
+          {
+            "site": "U15",
+            "name": "温室疗养公园",
+            "route": "从门厅升高 49.4 m，沿花廊走到透明穹顶下。启动池边的喷泉，从水幕间看对面的树。"
+          },
+          {
+            "site": "U16",
+            "name": "西岭礼台",
+            "route": "从街面升高约 63.7 m，沿栏杆上的刻度寻找三座黄铜望远镜。回望白塔、蓝穹和西侧海天线，桥梁仍会遮住远景的一部分。"
+          }
+        ]
+      },
+      {
+        "id": "UPPER_S5",
+        "heading": "蓝管背后的防风林",
+        "description": "沿检修道间隔种松，让管线从深色针叶前经过。树根旁是一圈浅色的风穗。",
+        "placement": "设备院内留足回转空间。松林到管架前就停，吊装口和冷却塔之间不加行道树。",
+        "caption": "蓝穹上的晚霞",
+        "examples": [
+          "pine",
+          "wind",
+          "rock",
+          "silver"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "UPPER_S6",
+        "heading": "拱券之间，只留静水",
+        "description": "池面完整映出白墙与拱券。沿岸的窄边由石材拼缝划出，不设树池、花箱或盆栽。",
+        "placement": "从相邻街区过来，植物在分界线前收住。远处的天光和近处的水纹承担明暗变化。",
+        "caption": "白瓷长庭",
+        "examples": [],
+        "excursions": []
+      },
+      {
+        "id": "LOWER_S1",
+        "heading": "冷港的库门前",
+        "description": "靠近库门，轨槽里的白霜越来越厚。沿双轨铺开冷光，把行人和货物通道留净。",
+        "placement": "这里没有地栽、藤蔓或窗台花箱。与东海湾相邻的门楼也保持低温库的冷色。",
+        "caption": "低温转运舱",
+        "examples": [],
+        "excursions": []
+      },
+      {
+        "id": "LOWER_S2",
+        "heading": "干坞留松，酒馆留蕨",
+        "description": "纪念干坞用少量崖松框住船身。到了灯船码头，蕨类移到木槽和小吊篮里，垂藤沿檐口生长。",
+        "placement": "码头外缘留给系缆桩。把矮丛收进廊下，甲板和登船坡道之间就能始终留出一条通道。",
+        "caption": "东海湾的第一盏灯",
+        "examples": [
+          "coast",
+          "silver",
+          "fern",
+          "ivy",
+          "rock"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "LOWER_S3",
+        "heading": "灯笼旁的花箱",
+        "description": "木楼二层的花箱里放垂藤。最下面几片叶子刚好压住窗框上缘，灯笼亮时可以看见锯齿状的叶影。",
+        "placement": "窄巷只在檐下留几丛蕨。白天，从上盘折下来的光掠过运河，水面和木桥比枝叶更亮。",
+        "caption": "光落在运河上",
+        "examples": [
+          "ivy",
+          "fern",
+          "daisy"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "LOWER_S4",
+        "heading": "有滴水的地方才有蕨",
+        "description": "钢箍把种植槽固定在岩壁上。匍生柏贴石横长，长蕨沿排水管落脚。坡面的枝叶顺着栈道逐级降低。",
+        "placement": "朝外的一侧只留矮草与崖松。主缆、风旗、滑轮和来往的吊笼从树梢上方穿过。",
+        "caption": "风车与牵索",
+        "examples": [
+          "rock",
+          "fern",
+          "coast",
+          "ivy",
+          "wind"
+        ],
+        "excursions": [
+          {
+            "site": "L15",
+            "name": "主缆绞盘站",
+            "route": "站在护栏外试转双轮绞盘。两组齿轮转速不同，跟着缆绳可以找到高处的滑轮。"
+          },
+          {
+            "site": "L16",
+            "name": "风帆工坊",
+            "route": "在织架旁拉动试帆绳。两片翼面跟着骨架张开，旁边的风旗给出风向。"
+          },
+          {
+            "site": "L17",
+            "name": "峡湾浮台",
+            "route": "街面约在 +95 m，原设中转浮台在 +12 m。沿井壁盘绕而下，或坐吊笼直达海中缆柱。敲响潮钟后，栈道的灯会依次亮起。"
+          }
+        ]
+      },
+      {
+        "id": "LOWER_S5",
+        "heading": "炉膛之外的冷端",
+        "description": "从炉口走到背面的冷凝水沟，才能看见几簇羽状叶。更暗的叶丛缩在管根，浅色的叶尖伸向窄巷。",
+        "placement": "炉前、料斗和轨道净空里都不放植物。这里的绿意只占一小角，主色仍来自砖券、炉膛与六色主管。",
+        "caption": "炉前的夜班",
+        "examples": [
+          "fern",
+          "silver"
+        ],
+        "excursions": []
+      },
+      {
+        "id": "LOWER_S6",
+        "heading": "闸门前的空带",
+        "description": "两道墙面向里倾斜，沿线的地灯把视线引到闸缝。墙脚、闸亭和上方检修道都保持裸露。",
+        "placement": "深色混凝土上只保留雨迹和灯影。越过扇区边界后，排水沟里的蕨类也随之消失。",
+        "caption": "雨中的红线",
+        "examples": [],
+        "excursions": []
+      }
+    ],
+    "specimens": [
+      {
+        "code": "plane",
+        "name": "金羽梧桐 · 金叶",
+        "model": "Oriental Plane",
+        "site": "U10",
+        "title": "门前的金羽梧桐",
+        "note": "茶亭正对梧桐院西口。两株树把八角亭围在中间，叶影越过二楼窗棂，爬上铜檐。"
+      },
+      {
+        "code": "russet",
+        "name": "金羽梧桐 · 赤叶",
+        "model": "American Sycamore",
+        "site": "U09",
+        "title": "朱砂色的树梢",
+        "note": "学苑的树有深浅两种秋色。最红的几簇落在玻璃圆顶两边，地上也能找到同色的叶片。"
+      },
+      {
+        "code": "clock",
+        "name": "修剪庭柏",
+        "model": "English Yew",
+        "site": "U01",
+        "title": "庭柏与水镜",
+        "note": "花匠收紧了庭柏两侧的枝条。从镜池这头看过去，枝梢刚好让出了金色塔尖。"
+      },
+      {
+        "code": "spire",
+        "name": "北轴列柏",
+        "model": "Italian Cypress",
+        "site": "U01",
+        "title": "沿北轴列队",
+        "note": "比檐下的庭柏高出一截，细长的树影压在白石铺地上。转过柱廊还能看见下一排。"
+      },
+      {
+        "code": "salt",
+        "name": "迎风柏",
+        "model": "Monterey Cypress",
+        "site": "U05",
+        "title": "云廊的迎风面",
+        "note": "从指向海湾的高台回头看，扁平的树冠向两侧舒展，航帆从枝间探出来。"
+      },
+      {
+        "code": "bay",
+        "name": "月桂",
+        "model": "Bay Laurel",
+        "site": "U05",
+        "title": "月桂和白帆",
+        "note": "深绿的叶背挡住了日光，向阳的嫩枝却是淡金色的。月桂旁边就是镜池。"
+      },
+      {
+        "code": "garden",
+        "name": "庭荫树",
+        "model": "Japanese Linden",
+        "site": "U13",
+        "title": "瓷阶的庭荫",
+        "note": "高处的连廊通往两头的圆楼。看过桥上的花，再从树下穿到对面的露台。"
+      },
+      {
+        "code": "pearl",
+        "name": "白花木兰",
+        "model": "Southern Magnolia",
+        "site": "C00",
+        "title": "拱廊外的白花",
+        "note": "长廊外侧的常绿树冠上点着几处浅色。这里还在上盘的公共前庭。"
+      },
+      {
+        "code": "pine",
+        "name": "防风松",
+        "model": "Chinese Pine",
+        "site": "U17",
+        "title": "机房背后的防风林",
+        "note": "隔着蓝色的管线和黄漆吊架，一小列深青色的松树挡着穿过厂房的风。"
+      },
+      {
+        "code": "coast",
+        "name": "崖松",
+        "model": "Japanese Black Pine",
+        "site": "L06",
+        "title": "纪念干坞的崖松",
+        "note": "西岸的松树向外伸出长枝。沿石栏往前走，能从树隙里望见归航号。"
+      },
+      {
+        "code": "azalea",
+        "name": "朱粉杜鹃",
+        "model": "Satsuki Azalea",
+        "site": "U05",
+        "title": "白瓷边的一笔朱粉",
+        "note": "低矮的花篱靠着瓷石花台。沿花台慢走，月桂的影子会一点点移到花瓣上。"
+      },
+      {
+        "code": "laurel",
+        "name": "白栀",
+        "model": "Cape Jasmine",
+        "site": "U10",
+        "title": "茶亭门口的花篱",
+        "note": "白色的小花藏在木架两侧的低丛里。再往里走几步，就是放着植物册的茶桌。"
+      },
+      {
+        "code": "hydrangea",
+        "name": "蓝绣球",
+        "model": "Bigleaf Hydrangea",
+        "site": "U15",
+        "title": "疗养亭的蓝花",
+        "note": "下层的绣球贴着青色拱架，在高处的通勤连廊也能看见同样的蓝。"
+      },
+      {
+        "code": "rock",
+        "name": "匍生柏",
+        "model": "Creeping Juniper",
+        "site": "L14",
+        "title": "岩缝里的矮丛",
+        "note": "木屋下的石槽中，矮柏把扇形的枝梢铺开，朝外的一圈接住了灯光。"
+      },
+      {
+        "code": "ivy",
+        "name": "垂藤",
+        "model": "English Ivy",
+        "site": "L10",
+        "title": "临水的垂藤",
+        "note": "抬头看木楼二层。常春藤从三只花箱垂下来，灯笼一亮，藤影便落在窗框上。"
+      },
+      {
+        "code": "climber",
+        "name": "攀缘蔷薇",
+        "model": "Climbing Rose",
+        "site": "C00",
+        "title": "白塔的攀缘花墙",
+        "note": "花枝顺着前庭的细柱一路向上，停在拱肋分岔的地方。抬头就能看见花窗。"
+      },
+      {
+        "code": "blanc",
+        "name": "白玫瑰",
+        "model": "Garden Rose",
+        "site": "roses",
+        "title": "温室里的白玫瑰",
+        "note": "从前庭乘升降舱穿过气闸，白花沿着一百零八层温室的两侧排开。尽头是东翼观景窗。"
+      },
+      {
+        "code": "grass",
+        "name": "细叶风草",
+        "model": "Japanese Forest Grass",
+        "site": "U09",
+        "title": "梧桐脚下",
+        "note": "茎叶弯向花台外侧。梧桐落叶卡在叶丛之间，脚边的石缝里也积了几片。"
+      },
+      {
+        "code": "wind",
+        "name": "风穗",
+        "model": "Fountain Grass",
+        "site": "U17",
+        "title": "风吹过维修道",
+        "note": "风穗紧挨着蓝白相间的矮墙。先看草尖的起伏，再看远处的蒸汽往哪边飘。"
+      },
+      {
+        "code": "daisy",
+        "name": "雏菊",
+        "model": "Oxeye Daisy",
+        "site": "U05",
+        "title": "镜池边的白星",
+        "note": "细小的白色花盘在草尖上晃动。再往后一排，蓝花沿着白石栏杆开出去。"
+      },
+      {
+        "code": "gold",
+        "name": "林下向日葵",
+        "model": "Woodland Sunflower",
+        "site": "U10",
+        "title": "梧桐院的金黄花序",
+        "note": "阳光从茶亭树冠里漏下来，花心和花瓣的颜色在阴影边缘分得最清。"
+      },
+      {
+        "code": "blue",
+        "name": "矢车菊",
+        "model": "Cornflower",
+        "site": "U05",
+        "title": "与海同色",
+        "note": "看近处的低花带，蓝紫花瓣混在浅绿的叶间。隔着镜池，玻璃穹顶也泛着蓝。"
+      },
+      {
+        "code": "fern",
+        "name": "长蕨",
+        "model": "Western Sword Fern",
+        "site": "L14",
+        "title": "风索下的长蕨",
+        "note": "找排水管拐弯的地方。羽状长叶从潮湿的石缝里伸出，旁边就是悬宅的斜撑。"
+      },
+      {
+        "code": "silver",
+        "name": "银羽蕨",
+        "model": "Japanese Painted Fern",
+        "site": "L08",
+        "title": "酒馆廊下的银羽",
+        "note": "码头的花槽里，银白的叶片从深绿的长蕨间探出头。抬头还能看到挂在檐下的小篮子。"
+      }
+    ]
+  },
+  "walkways": {
+    "status": "实机场景补充 · 待审",
+    "scope": "全区图按楼体、岸线和交通设施定位。步行图以街口为起点，标出人物能走到的地面、停靠点和当班位置。两班街坊沿用本区的角色，岗位与闲谈供美术和关卡审阅。",
+    "layers": [
+      {
+        "label": "步行沿线",
+        "body": "主街和支路保留能走近的门面、花槽、路标和交互。是否能进室内，以门厅入口为准。"
+      },
+      {
+        "label": "普通街巷",
+        "body": "玩家可以走到街边。封闭店面的窗内陈设只供观看，背街沿用同区的门窗比例、材料和檐线。"
+      },
+      {
+        "label": "远景",
+        "body": "从高处看屋顶、烟囱、塔体与天际线。这里展示的是取景范围，楼顶不默认开放。"
+      }
+    ]
+  },
+  "transit": {
+    "status": "城市交通 · 玩法提案，待审",
+    "scope": "盘底内外环、垂运井与港湾干线沿用城市总图。区内接驳的车体、停靠次序、公共换乘关系和运营节奏供关卡与美术审阅。图中时间为游戏内乘坐时长，含换乘停留。",
+    "scenery": "区内接驳和双环按里程推进三维沿线场景，区间景物会轮换。快线、跨海磁浮、两条索道和直梯使用城市实景。"
   }
 }

@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 import WorldStreetAtlas from './WorldStreetAtlas.vue'
+import WorldWalkways from './WorldWalkways.vue'
+import WorldTransit from './WorldTransit.vue'
+import WorldBotany from './WorldBotany.vue'
 
 const shelf = ref<HTMLDetailsElement>()
 function reveal() {
@@ -25,12 +28,18 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', reveal))
 
 <template>
   <details id="disc-street-guide" ref="shelf" class="street-guide">
-    <summary>十三区街景 <span>圆盘时期的十三区</span></summary>
+    <summary>街景、步行与换乘 <span>圆盘时期的十三区</span></summary>
     <p>这些图记录早期方案里的白塔中枢和上下十二街区。图中的区号、站点和步行范围只适用于这版圆盘城。查现行路线请看<a href="#starport-plan">山城平面图</a>。</p>
     <nav aria-label="圆盘城街区读图">
       <a href="#disc-streets">十三区街景</a>
+      <a href="#starport-walkways">步行范围</a>
+      <a href="#starport-transit">交通换乘</a>
+      <a href="#starport-botany">花木志</a>
     </nav>
     <WorldStreetAtlas />
+    <WorldWalkways />
+    <WorldTransit />
+    <WorldBotany />
   </details>
 </template>
 

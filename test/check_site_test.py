@@ -464,6 +464,55 @@ class SiteCheckTests(unittest.TestCase):
         self.append('/world/starport','<img src="/site/streets/extra.webp">')
         self.bad('R7')
 
+    def tower_fixture(self):
+        world='docs/.vitepress/data/world/'
+        self.json(world+'white-tower-streets.json',{
+            'streetAtlas':{'center':[{'key':'court','corner':{'site':'C00'}}],'streets':[]},
+            'botany':{'areas':[{'id':'court','excursions':[{'site':'U10'}]}],'specimens':[{'code':'pearl'}]},
+            'walkways':{},'transit':{},
+        })
+        self.json(world+'walkways.json',[{'site':'U09','routes':[{
+            'key':'bT3','site':'T3','stops':[{'n':1}],'workers':[{'duty':'night'}],
+        }]}])
+        self.json(world+'transit.json',{'lines':[{'key':'local9'}]})
+        for group,names in {
+            'lanes':['U09-area','U09-street','U09-sky','bT3','bT3-1','T3-night'],
+            'transit':['local9','local9-window','local9-cabin'],
+            'gardens':['C00','leaves/pearl','pearl','outing-U10'],
+        }.items():
+            for name in names:
+                for folder in ('docs/public','dist'):
+                    self.write(f'{folder}/site/{group}/{name}.webp',self.image_bytes('WEBP'))
+        for folder in ('docs/public','dist'):self.write(folder+'/site/botany/folio.svg','<svg/>')
+        self.page('/site/botany/','<img src="./folio.svg">')
+        self.page('/world/starport','<img src="/site/lanes/U09-area.webp"><img src="/site/transit/local9.webp">'
+            '<img src="/site/gardens/C00.webp"><img src="/site/gardens/leaves/pearl.webp">')
+        self.good('R7')
+
+    def test_r7_tower_plates_are_page_specific(self):
+        self.tower_fixture()
+        self.append(self.layer,'<img src="/site/lanes/U09-area.webp">')
+        self.append('/site/botany/','<img src="/site/gardens/C00.webp">')
+        self.append('/world/starport','<img src="/site/botany/folio.svg">')
+        self.assertEqual({e.page for e in self.check('R7')},{self.layer,'/site/botany/','/world/starport'})
+
+    def test_r7_tower_checks_alternate_views_even_if_not_in_html(self):
+        self.tower_fixture()
+        self.write('dist/site/transit/local9-window.webp',self.image_bytes('WEBP',color=(64,48,88)))
+        (self.dist/'site/lanes/T3-night.webp').unlink()
+        errors=self.check('R7')
+        self.assertEqual(len(errors),2)
+        for name in ('T3-night','local9-window'):
+            self.assertTrue(any(name in error.message for error in errors))
+
+    def test_r7_rejects_undeclared_tower_assets_and_bad_names(self):
+        self.tower_fixture()
+        for folder in ('docs/public','dist'):self.write(folder+'/site/lanes/extra.webp',self.image_bytes('WEBP'))
+        self.append('/world/starport','<img src="/site/lanes/extra.webp">')
+        self.bad('R7')
+        self.json('docs/.vitepress/data/world/transit.json',{'lines':[{'key':'../lanes/extra'}]})
+        self.assertTrue(any('invalid tower plate name' in error.message for error in self.check('R7')))
+
     def test_r7_unknown_image(self):self.good('R7');self.append(self.layer,'<img src="/no-image.webp">');self.bad('R7')
     def allowed_download(self,path):
         self.append(self.layer,f'<a href="{path}">下载</a>');self.good('R7');self.append(self.layer,'<a href="/catalog/no.json">下载</a>');self.bad('R7')

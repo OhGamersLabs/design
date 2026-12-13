@@ -2,6 +2,9 @@ import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { list, readJson, record, text } from './data/character-data.mjs'
 import { loadWorld } from './world.mjs'
+import { parseTransit } from './white-tower-transit.mjs'
+import { parseWalkways } from './white-tower-walkways.mjs'
+import { parseBotany } from './white-tower-botany.mjs'
 
 // The central tower has three elevations on one axis. It is not an extra
 // population sector. Resolve sector palettes and original views by stable ID.
@@ -125,5 +128,8 @@ export function loadStreetArchive(root = defaultRoot) {
   const read = (name) => readJson(resolve(root, 'docs/.vitepress/data/world', name + '.json'))
   const raw = record(read('white-tower-streets'))
   const streetAtlas = parseStreetAtlas(raw.streetAtlas, zones)
-  return { zones, streetAtlas }
+  const botany = parseBotany(raw.botany, streetAtlas, zones)
+  const walkways = parseWalkways(raw.walkways, read('walkways'), streetAtlas)
+  const transit = parseTransit(raw.transit, read('transit'), walkways)
+  return { zones, streetAtlas, botany, walkways, transit }
 }

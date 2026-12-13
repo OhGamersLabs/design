@@ -1,0 +1,161 @@
+:root {
+ --ink:#163d38; --dim:#586d65; --accent:#935f30; --wash:#eeeee4; --edge:#254a4029;
+ --rule:1px solid var(--edge); --serif:"Songti SC","Noto Serif CJK SC",STSong,Georgia,serif;
+ --mono:"SFMono-Regular",Consolas,monospace;
+ color:var(--ink); background:#fbfaf5;
+ font:15px/1.52 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body,h1,h2,p{margin:0}
+h1,h2{font:650 32px/1.25 var(--serif);letter-spacing:.06em}
+button,select,input{font:inherit;color:inherit;background:none;cursor:pointer;border:0;margin:0;padding:0}
+button,a,select{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.35}
+button:hover:enabled,a:hover{color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #bd8353;outline-offset:3px}
+a{color:var(--ink);text-underline-offset:4px}
+header,.brand,header button,.heading,.title,#range,.bar,.line,.query,nav,.heading .number,.meta,.labels,.reference,.label-actions,.pair em{display:flex;align-items:center}
+header,main{width:min(1710px,91vw);margin:auto}
+header{height:86px;border-bottom:1px solid #1a493c65;gap:30px;font-size:14px}
+.brand{gap:12px;font:650 21px/1.13 var(--serif);letter-spacing:.18em}
+.brand small{display:block;font:10px/1.4 Georgia,serif;letter-spacing:.16em;margin-top:4px}
+.back{margin-left:auto;text-decoration:none}
+.carry,.choose{background:#194e45;color:#fffdf1;min-height:41px;padding:9px 18px;gap:11px;border-radius:4px;letter-spacing:.025em}
+.carry:hover:enabled,.choose:hover:enabled{background:#2b6158;color:white}
+.carry b{font:600 12px var(--mono);background:#fff2db25;border-radius:3px;padding:2px 6px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(303px,29%);gap:4%;align-items:start;padding:36px 0 60px}
+.plants{min-width:0}
+.title,.heading,.meta,nav,.reference,.label-actions{justify-content:space-between}
+.title{gap:10px;flex-wrap:wrap}
+#range{border-bottom:var(--rule);gap:22px}
+#range button{font-size:14px;padding:9px 2px;border-bottom:2px solid transparent;color:var(--dim)}
+#range small,.number,#pages{font:12px var(--mono);letter-spacing:.05em}
+#range small{margin-left:4px}
+#range [aria-pressed=true]{font-weight:600;border-color:var(--ink);color:var(--ink)}
+.bar{display:grid;grid-template-columns:minmax(168px,1fr) repeat(3,minmax(92px,.49fr));gap:10px;margin-top:22px}
+.bar select,.query{height:42px;padding:0 13px;border:var(--rule);border-radius:5px;color:var(--ink);font-size:14px;min-width:0;background:#fffef9}
+.query{gap:9px}
+.query input{min-width:0;flex:1;cursor:text;background:none}
+.query input:focus{outline:none}
+.query:focus-within{outline:2px solid #bd8353}
+.query input::placeholder{color:#64736d}
+.bar select{padding:0 7px}
+.line{font-size:13px;gap:16px;color:var(--dim);margin:16px 0 13px;min-height:24px}
+.line select{margin-left:auto}
+#reset{text-decoration:underline;text-underline-offset:3px}
+#grid{--cols:4;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:14px;row-gap:17px}
+#grid .empty{grid-column:1/-1;text-align:center;border:var(--rule);padding:90px 12px;background:var(--wash)}
+.empty button{display:block;text-decoration:underline;margin:16px auto 0}
+.entry{position:relative;display:flex;text-align:left;flex-direction:column;align-items:stretch;min-width:0;gap:8px}
+.art,.plot{display:grid;place-items:center;position:relative;overflow:hidden;background:#efefe6;border:1px solid #e4e5db;border-radius:4px}
+.art{aspect-ratio:1.32}
+.entry:hover .art{background:#e6ebdf}
+.entry[aria-current] .art{border-color:#256151;box-shadow:inset 0 0 0 1px #256151;background:#e2ede0}
+.entry strong,.entry small{display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;min-width:0}
+.entry strong{font:600 16px/1.24 Georgia,"PingFang SC",serif;letter-spacing:.007em}
+.entry small{font-size:12px;color:var(--dim);margin-top:4px}
+.tag,.check{position:absolute;background:var(--ink);color:#fffbe9;font:11px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:.03em;left:6px;top:6px;border-radius:2px;padding:1px 6px}
+.check{right:5px;left:auto;top:auto;bottom:5px;background:#f9fbf0;color:var(--ink);border:1px solid #39625266}
+.form{display:block;width:95%;aspect-ratio:1;position:relative;background-image:var(--tile);background-size:800% 700%;background-position:var(--x) var(--y);background-repeat:no-repeat}
+.art .form{position:absolute;width:75%}
+.entry .form{transition:transform .22s ease}
+.entry:hover .form{transform:scale(1.044)}
+nav{gap:22px;justify-content:center;border-top:var(--rule);margin:28px 0 0;padding-top:14px}
+nav button{width:48px;height:34px;line-height:1;border:var(--rule);border-radius:50px;font-size:18px}
+#label{position:sticky;top:20px;min-width:0}
+.focus,.pair{min-width:0;background:#f2f1e7;padding:22px;border:var(--rule);border-radius:5px}
+.focus .plot,.pair .plot{border:0;background:linear-gradient(90deg,#3558470a 1px,transparent 1px),linear-gradient(0deg,#3558470a 1px,transparent 1px);background-size:26px 26px}
+.meta{font-size:13px;gap:12px;color:var(--dim)}
+.plot{margin:11px 0 15px}
+.plot .form{max-width:min(300px,33vh);filter:drop-shadow(0 7px 4px #392e1b17)}
+.plot::before{content:"";width:47%;height:4%;position:absolute;bottom:5.5%;background:radial-gradient(ellipse,#504d3038,transparent 71%)}
+.focus h2,.pair h3{font:600 27px/1.18 Georgia,"Songti SC","PingFang SC",serif;letter-spacing:0;overflow-wrap:anywhere}
+.focus .latin,.pair p{font:italic 16px/1.38 Georgia,serif;margin:6px 0 0;color:var(--dim);overflow-wrap:anywhere}
+.labels{gap:6px;flex-wrap:wrap;margin:16px 0}
+.labels span{display:inline-block;background:#e6e5d8;border:1px solid #254a4015;border-radius:3px;color:#465d52;padding:3px 7px;font-size:12px}
+.reference{padding:11px 0;gap:14px;font-size:13px;border-top:var(--rule)}
+.reference a,.reference b{color:var(--accent);font-weight:500;text-align:right}
+.label-actions{gap:14px;border-top:var(--rule);padding-top:15px;font-size:14px}
+.remove{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.guide,.license,.pair em{color:var(--dim);font-size:12px;line-height:1.7}
+.guide{padding:12px 2px 0}
+dialog{color:var(--ink);border:var(--rule);background:#fbfaf5;border-radius:8px;padding:25px;max-width:95vw;max-height:92vh;overscroll-behavior:contain}
+dialog::backdrop{background:#152823a1;backdrop-filter:blur(8px)}
+body:has(dialog[open]){overflow:hidden}
+.heading{gap:14px;padding-bottom:18px;border-bottom:var(--rule)}
+.heading button[data-dismiss]{height:33px;width:33px;font-size:26px;border-radius:50%;border:var(--rule);line-height:1}
+.heading h2{font-size:23px}
+#about{width:530px}
+#about p{margin-top:20px;line-height:1.78}
+#desk{width:min(1090px,95vw)}
+#desk>p{margin-top:13px}
+#desk .pairs{display:grid;grid-template-columns:repeat(var(--qty,4),minmax(0,1fr));gap:11px;margin-top:20px}
+.pair{padding:16px}
+.pair em{font-style:normal;justify-content:space-between}
+.pair h3{font-size:19px;margin:8px 0 0}
+.pair p{font-size:13px}
+.pair .plot .form{max-width:min(230px,29vh)}
+.pair .labels{margin:12px 0}
+.pair .choose{margin-top:9px}
+#exam{width:min(500px,95vw);padding:14px}
+#exam .heading{padding-bottom:10px}
+#exam .focus{background:none;border:0;padding:8px}
+#toast{position:fixed;bottom:36px;left:50%;transform:translateX(-50%);border-radius:5px;background:var(--ink);color:white;padding:10px 20px;z-index:4;white-space:nowrap}
+@media(min-width:1570px){#grid{--cols:5}}
+@media(max-width:1279px){
+  header,main{width:94vw}
+  #grid{--cols:3}
+  .bar{gap:7px}
+  .focus{padding:17px}
+  main{gap:3%}
+  #range{gap:14px}
+  h1{font-size:28px}
+}
+@media(max-width:970px){
+  main{grid-template-columns:minmax(0,1fr);display:block}
+  #label{display:none}
+  #grid{--cols:4}
+  .entry[aria-current] .art{box-shadow:none;border-color:#e4e5db;background:#efefe6}
+}
+@media(max-width:730px){
+  .brand{font-size:17px;gap:8px}
+  .brand img{width:37px;height:37px}
+  .brand small{font-size:8px}
+  header{gap:15px;height:65px}
+  header,main{width:92vw}
+  header button,header a{font-size:13px}
+  main{padding-top:21px}
+  #grid{--cols:3;gap:15px 11px}
+  .bar{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:16px}
+  .bar select{font-size:13px}
+  .query{grid-column:1/-1}
+  .query input{font-size:16px}
+  .carry{padding:6px 10px;min-height:36px}
+  .heading h2{font-size:19px}
+  h1{font-size:26px}
+  #desk .pairs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #desk{padding:14px}
+  .pair{padding:10px}
+  .pair h3{font-size:16px}
+  .pair p{font-size:12px}
+  .pair .choose{padding:7px 11px;font-size:12px}
+}
+@media(max-width:535px){
+  #grid{--cols:2}
+  header{display:grid;grid-template-columns:1fr auto auto;gap:4px 13px;height:auto;padding:12px 0}
+  .brand{grid-row:1 / 3}
+  .title{display:block}
+  #range{margin-top:7px;gap:22px}
+  #range button{font-size:13px}
+  .carry{grid-column:3;grid-row:1 / 3;gap:6px}
+  .back,#how{justify-self:end;font-size:12px}
+  .entry strong{font-size:15px}
+  .line{margin:10px 0 12px}
+  .entry small{font-size:11px}
+}
+@media(max-height:728px){
+  .focus .plot .form{max-width:min(220px,29vh)}
+  #label{position:static}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, onBeforeUnmount, ref } from 'vue'
+import { computed, nextTick, onMounted, onBeforeUnmount, ref } from 'vue'
 import { data as archive } from '../../data/white-tower-streets.data.mjs'
 import WorldImage from './WorldImage.vue'
 import StreetProof from './StreetProof.vue'
@@ -40,7 +40,7 @@ function restore() {
   if (!anchors.includes(key)) return
   selected.value = key
   paired.value = false
-  document.getElementById('disc-streets')?.scrollIntoView({ block: 'start' })
+  nextTick(() => requestAnimationFrame(() => document.getElementById('disc-streets')?.scrollIntoView({ block: 'start' })))
 }
 function select(key: string) {
   selected.value = key
@@ -61,11 +61,11 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
       <p>从中心白塔出发，沿六个扇区顺时针读城。每列对照同一方位的上城与下城。在原设下方切换实机画面，点图放大查看。</p>
     </div>
     <div class="directory" role="group" aria-label="选择街区">
-      <button type="button" class="central" :aria-pressed="!selectedStreet" @click="select('court')">
+      <button id="street-court" type="button" class="central" :aria-pressed="!selectedStreet" @click="select('court')">
         <span>00</span>中心白塔
       </button>
       <template v-for="list in lists" :key="list[0].deck">
-        <button v-for="s in list" :key="s.id" type="button" :aria-pressed="selected === s.id"
+        <button v-for="s in list" :key="s.id" :id="'street-' + s.id" type="button" :aria-pressed="selected === s.id"
           :style="{ '--swatch': s.paletteHex[2] }" @click="select(s.id)">
           <span>{{ mark(s) }}</span>{{ s.name }}
         </button>
@@ -105,6 +105,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
             <div><dt>光影</dt><dd>{{ scene.light }}</dd></div>
           </dl>
           <p class="mood" v-if="'name' in scene"><strong>原设光色</strong>　{{ scene.control.replace(/#[0-9a-f]{6}/gi, '').replace(/（[ /]+）/g, '').trim() }}</p>
+          <a v-if="'name' in scene && scene.corner" :href="'#area-' + scene.corner.site">查看全区与步行图 ↓</a>
           <a :href="'#' + scene.zoneId">{{ 'name' in scene ? '查阅本扇区原设与构件图' : '查阅白塔轴线与温室剖面' }} ↓</a>
         </div>
         <StreetProof :key="scene.plate" :elevation="'key' in scene ? scene.key : undefined"

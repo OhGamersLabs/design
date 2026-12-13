@@ -284,6 +284,51 @@ def street_plates(c,errors):
     return allowed
 
 
+def tower_plates(c,page,errors):
+    """Only the pictures selected by this page's atlas data, including non-default views."""
+    folder=c.cfg.root/'docs/.vitepress/data/world'
+    if not (folder/'white-tower-streets.json').is_file():return set()
+    starport=c.read(folder/'white-tower-streets.json')
+    paths=set()
+    def plate(section,stem):
+        if not re.fullmatch(r'[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*',stem):
+            raise DataError('invalid tower plate name: '+stem)
+        paths.add(f'site/{section}/{stem}.webp')
+
+    if page=='/site/botany/':
+        if 'botany' in starport:paths.add('site/botany/folio.svg')
+    elif page=='/world/starport':
+        if 'walkways' in starport:
+            for ward in c.read(folder/'walkways.json'):
+                for layer in ('area','street','sky'):plate('lanes',ward['site']+'-'+layer)
+                for route in ward['routes']:
+                    plate('lanes',route['key'])
+                    for stop in route['stops']:plate('lanes',route['key']+'-'+str(stop['n']))
+                    for worker in route['workers']:plate('lanes',route['site']+'-'+worker['duty'])
+        if 'transit' in starport:
+            for line in c.read(folder/'transit.json')['lines']:
+                for view in ('','-window','-cabin'):plate('transit',line['key']+view)
+        if 'botany' in starport:
+            atlas=starport['streetAtlas']
+            sites={s['id']:s['corner']['site'] for s in atlas['streets']}
+            sites.update({s['key']:s['corner']['site'] for s in atlas['center'] if 'corner' in s})
+            for garden in starport['botany']['areas']:
+                plate('gardens',sites[garden['id']])
+                for trip in garden['excursions']:plate('gardens','outing-'+trip['site'])
+            for plant in starport['botany']['specimens']:
+                plate('gardens',plant['code'])
+                plate('gardens/leaves',plant['code'])
+
+    allowed=set()
+    for path in sorted(paths):
+        source=c.cfg.root/'docs/public'/path
+        built=c.cfg.dist/path
+        if not source.is_file() or not built.is_file() or source.read_bytes()!=built.read_bytes():
+            errors.append(fail('R7',page,'missing or changed tower plate: '+path))
+        else:allowed.add('/'+path)
+    return allowed
+
+
 def r7(c):
     assets=c.assets();thumbs=c.read(c.cfg.thumbs_file)
     allowed={a[k]['path'] for a in assets for k in ('web','original') if k in a}
@@ -297,6 +342,8 @@ def r7(c):
     errors=[]
     for p in c.nonstubs():
         page_assets=allowed|street_plates(c,errors) if p.path=='/world/starport' else allowed
+        if p.path in ('/world/starport','/site/botany/'):
+            page_assets=page_assets|tower_plates(c,p.path,errors)
         for node,url in refs(p):
             resolved=resolve_url(url,p.path)
             if resolved is None or resolved[0] not in page_assets:errors.append(fail('R7',p.path,'address is outside asset allowlist: '+url))

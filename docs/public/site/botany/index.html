@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>植物参考库 · 白塔星城</title>
+  <meta name="theme-color" content="#f8f6ed">
+  <link rel="icon" href="./folio.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="./folio.svg" width="48" height="48" alt=""><div>白塔星城<small>WHITE TOWER</small></div></div>
+  <a class="back" href="../../world/starport#starport-botany">返回星城</a>
+  <button id="how">来源与许可</button>
+  <button id="compare" class="carry">并排对照 <b>0</b></button>
+</header>
+<main>
+  <section class="plants" aria-label="筛选参考植物">
+    <div class="title">
+      <h1>植物参考库</h1>
+      <div id="range" role="group" aria-label="使用范围">
+        <button data-range="all" aria-pressed="true">全部预设 <small>896</small></button>
+        <button data-range="used" aria-pressed="false">城中采用 <small>24</small></button>
+      </div>
+    </div>
+    <div class="bar">
+      <label class="query">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.3"/><path d="M15.1 15.1 21 21"/></svg>
+        <input type="search" id="search" autocomplete="off" placeholder="搜名称、学名或标签" aria-label="搜索植物">
+      </label>
+      <select id="kind" aria-label="类别"><option value="">全部类别</option></select>
+      <select id="habitat" aria-label="环境"><option value="">全部环境</option></select>
+      <select id="trait" aria-label="外观"><option value="">外观特征</option></select>
+    </div>
+    <div class="line">
+      <div id="total" role="status">正在整理图版…</div>
+      <button type="button" id="reset" hidden>清除筛选</button>
+      <select id="sort" aria-label="排序"><option value="base">图版顺序</option><option value="low">由矮到高</option><option value="high">由高到矮</option><option value="alpha">按名称</option></select>
+    </div>
+    <div id="grid" aria-label="参考植物图版"></div>
+    <nav aria-label="图版分页" hidden>
+      <button id="prev" title="上一页" aria-label="上一页">←</button>
+      <span id="pages"></span>
+      <button id="next" title="下一页" aria-label="下一页">→</button>
+    </nav>
+  </section>
+  <aside id="label" aria-label="选中的植物" hidden></aside>
+</main>
+<dialog id="desk" aria-label="并排对照"></dialog>
+<dialog id="about" aria-labelledby="about-heading">
+  <div class="heading"><h2 id="about-heading">这本图册怎么用</h2><button data-dismiss aria-label="关闭">×</button></div>
+  <p>先按生长环境和轮廓初筛，再把最多四种形态放在一起比较。图版统一取景，单株大小请看原预设高度。环境、特征与学名沿用资源库标签，供场景选型参考。</p>
+  <p>「城中采用」列出白塔星城借用的形态。打开「白塔花木志」可以查看调整后的配色、株形和街景。原预设中的种名与树高不写入星城正典。</p>
+  <p>896 张缩略图使用 <a href="https://samg-coder.github.io/ProcThreeTree/" target="_blank" rel="noopener noreferrer">TreeGen Studio</a> 2.6.1 的植物预设在本地渲染。花草中包含交叉面片，少数形态的侧影会比较薄。页面只有在手动打开原预设时才会前往外部编辑器。</p>
+  <p class="license">© 2026 SamG-Coder and contributors<br><a href="TreeGen-LICENSE.txt" target="_blank" rel="noopener">MIT 许可全文</a>　<a href="https://github.com/SamG-Coder/ProcThreeTree/tree/be19d12153765c600ffa72443ca9ba1872bb1e0a" target="_blank" rel="noopener noreferrer">源代码与数据版本 ↗</a></p>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请启用 JavaScript 查看植物参考图版。</noscript>
+<script type="module" src="./index.js"></script>
+</body>
+</html>
