@@ -373,7 +373,7 @@
       "label": "首层白衣红裤 · 正面",
       "source": {
         "path": ".release/bonnie/innerwear-front-latest.png",
-        "sha256": "1fa6209b06cfbef7e868db8c9d6e2d717b84ee5d884c2d5b8145c9ac526234ee",
+        "sha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
         "width": 1664,
         "height": 2496,
         "bytes": 2623962
@@ -385,7 +385,7 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
+        "bodySourceSha256": "1aa6dd321e36cef0c20ccd6937093f099a86f5f85b7ac9ebcaaa7249c1fed855",
         "anchors": [
           {
             "id": "crown",
@@ -951,7 +951,7 @@
       "label": "首层白衣红裤 · 侧面",
       "source": {
         "path": ".release/bonnie/innerwear-side-latest.png",
-        "sha256": "494f0f6f6d44f881b5b7c1014090b66b3e62afb5d490b6bdcc8c8f1c761f5967",
+        "sha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
         "width": 1664,
         "height": 2496,
         "bytes": 2590600
@@ -963,7 +963,7 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
+        "bodySourceSha256": "c2c5525f4c30f5fe9f5a4c116d3c713a543a8aa6c43bad78965523aa24f26092",
         "anchors": [
           {
             "id": "noseTip",
@@ -1285,7 +1285,7 @@
       "label": "首层白衣红裤 · 背面",
       "source": {
         "path": ".release/bonnie/innerwear-back-latest.png",
-        "sha256": "343e94fc68ff008bb744bf6cc594f3ea20ea87d957d62b90d1063b9e4e3aabf5",
+        "sha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
         "width": 1664,
         "height": 2496
       },
@@ -1296,7 +1296,7 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
+        "bodySourceSha256": "3b20a3a7b870cbb68ce50e02236c7afc040819001d62c0801c569a47d3b9cd5a",
         "anchors": [
           {
             "id": "posteriorHairTip",
@@ -1703,7 +1703,7 @@
       "label": "袜装层 · 正面",
       "source": {
         "path": ".release/bonnie/hosiery-front-latest.png",
-        "sha256": "2562a45b8cb846b1eed4ed2682c11eb4f665c991efedad3862be30dc3d831ed3",
+        "sha256": "5ff69a96b7f3280fcf4964b7a92e75aa1d97ea5f2682b1dd00703549dec17dbe",
         "width": 1664,
         "height": 2496
       },
@@ -1713,7 +1713,7 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
+        "bodySourceSha256": "1aa6dd321e36cef0c20ccd6937093f099a86f5f85b7ac9ebcaaa7249c1fed855",
         "anchors": [
           {
             "id": "crown",
@@ -1894,7 +1894,7 @@
       "label": "袜装层 · 侧面",
       "source": {
         "path": ".release/bonnie/hosiery-side-latest.png",
-        "sha256": "a0c8d0c988e9c3b3001e9e32ca1e10df5ae6a4d5f909d03135743acbc4d9d830",
+        "sha256": "94e99e0804b0de5d711abddd08b318196163a358f9c2ff9ea27646e2e44cb74d",
         "width": 1664,
         "height": 2496
       },
@@ -1904,7 +1904,7 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
+        "bodySourceSha256": "c2c5525f4c30f5fe9f5a4c116d3c713a543a8aa6c43bad78965523aa24f26092",
         "anchors": [
           {
             "id": "noseTip",
@@ -2027,7 +2027,7 @@
       "label": "鞋靴层 · 正面",
       "source": {
         "path": ".release/bonnie/shoes-front-latest.png",
-        "sha256": "a702261275ebadc9cacfd1093b56e93185c0a80b6dd50261f6ea3e3d9cd00bb8",
+        "sha256": "ec3c1eed11974756079dd2f82f5c9baf346d3471b3a50d16f251e82c87e77d70",
         "width": 1664,
         "height": 2496
       },
@@ -2037,7 +2037,7 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
+        "bodySourceSha256": "1aa6dd321e36cef0c20ccd6937093f099a86f5f85b7ac9ebcaaa7249c1fed855",
         "anchors": [
           {
             "id": "crown",
@@ -2219,7 +2219,7 @@
       "label": "鞋靴层 · 右侧面",
       "source": {
         "path": ".release/bonnie/shoes-side-latest.png",
-        "sha256": "e925f90def0bc3551c844d74145b4a5ecec52177949c1f717b2030c98e199abf",
+        "sha256": "dd9288401066fe1331bc2373b3b7eb1e734f3712ba2c713ad2838026d516f9db",
         "width": 1664,
         "height": 2496
       },
@@ -2229,7 +2229,7 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
+        "bodySourceSha256": "c2c5525f4c30f5fe9f5a4c116d3c713a543a8aa6c43bad78965523aa24f26092",
         "anchors": [
           {
             "id": "noseTip",
@@ -2353,7 +2353,7 @@
       "label": "鞋靴层 · 背面",
       "source": {
         "path": ".release/bonnie/shoes-back-latest.png",
-        "sha256": "689cac45e6b3b8ba5e57c33cf316aa9d17fcf5db69e443df7093662bcfd0938b",
+        "sha256": "2b08ccc5fa72456d120c89f051345230c242ad015e784b37d88b981256c9c310",
         "width": 1664,
         "height": 2496
       },
@@ -2363,7 +2363,7 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
+        "bodySourceSha256": "3b20a3a7b870cbb68ce50e02236c7afc040819001d62c0801c569a47d3b9cd5a",
         "anchors": [
           {
             "id": "posteriorHairTip",
@@ -2524,7 +2524,7 @@
       "label": "手部装备层 · 正面",
       "source": {
         "path": ".release/bonnie/hands-front-latest.png",
-        "sha256": "e3066fe29405526913a2e8c88e4725971c07b1b9a98bf6084a7dd1c61c47d4b3",
+        "sha256": "a68d3f39b9e4d16096d1363b3c8910a696b015da10757bfe1f19053aeb673cea",
         "width": 1664,
         "height": 2496
       },
@@ -2534,7 +2534,7 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
+        "bodySourceSha256": "1aa6dd321e36cef0c20ccd6937093f099a86f5f85b7ac9ebcaaa7249c1fed855",
         "anchors": [
           {
             "id": "crown",
@@ -2716,7 +2716,7 @@
       "label": "手部装备层 · 右侧面",
       "source": {
         "path": ".release/bonnie/hands-side-latest.png",
-        "sha256": "955728053f53ce8b98a70008fa9289878c2dd246d8a986ea480e20ad37a78d13",
+        "sha256": "6e58e51cda58a30ba2d8082206b8db70b3b13c2e2f53d2f2ed13f83cff83bdd3",
         "width": 1664,
         "height": 2496
       },
@@ -2726,7 +2726,7 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
+        "bodySourceSha256": "c2c5525f4c30f5fe9f5a4c116d3c713a543a8aa6c43bad78965523aa24f26092",
         "anchors": [
           {
             "id": "noseTip",
@@ -2850,7 +2850,7 @@
       "label": "手部装备层 · 背面",
       "source": {
         "path": ".release/bonnie/hands-back-latest.png",
-        "sha256": "fd1bf6f0827a317f12b9265f8fba5bc76a27ddc16df955b6390d11a3ef9ced0a",
+        "sha256": "d7f1c125be014dcb29e236066d55ab6819ff5e00ef4ebb94c2dc0b9d26a87a1b",
         "width": 1664,
         "height": 2496
       },
@@ -2860,7 +2860,7 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
+        "bodySourceSha256": "3b20a3a7b870cbb68ce50e02236c7afc040819001d62c0801c569a47d3b9cd5a",
         "anchors": [
           {
             "id": "posteriorHairTip",
@@ -3021,7 +3021,7 @@
       "label": "腿部装备层 · 正面",
       "source": {
         "path": ".release/bonnie/thigh-gear-front-latest.png",
-        "sha256": "130f206ada8025390a7d956991e3ccd12fb4dab71b65ef8e38967b28a8f8460d",
+        "sha256": "f6cd19b7de18e40fe10d5ca907995bff17d159758bda3f49f9293d847ec4e507",
         "width": 1664,
         "height": 2496
       },
@@ -3031,7 +3031,7 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
+        "bodySourceSha256": "1aa6dd321e36cef0c20ccd6937093f099a86f5f85b7ac9ebcaaa7249c1fed855",
         "anchors": [
           {
             "id": "crown",
@@ -3213,7 +3213,7 @@
       "label": "腿部装备层 · 右侧面",
       "source": {
         "path": ".release/bonnie/thigh-gear-side-latest.png",
-        "sha256": "e2c06eb701d15473b594bbb2904265b96118e928a107a260abd5686566a76256",
+        "sha256": "c11d5419968b8f1a14de4f2c8776f1b47222ba5d0ed5dfed62bcf036b3344b32",
         "width": 1664,
         "height": 2496
       },
@@ -3223,7 +3223,7 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
+        "bodySourceSha256": "c2c5525f4c30f5fe9f5a4c116d3c713a543a8aa6c43bad78965523aa24f26092",
         "anchors": [
           {
             "id": "noseTip",
@@ -3347,7 +3347,7 @@
       "label": "腿部装备层 · 背面",
       "source": {
         "path": ".release/bonnie/thigh-gear-back-latest.png",
-        "sha256": "27298eef10247dfd33c719291660a3a9302b6deff9d599bdd46cbf07881dadcf",
+        "sha256": "feb0d0f0ecb4d686a07292a4a1dc31b545759c71d76eac55b60742842a2d433e",
         "width": 1664,
         "height": 2496
       },
@@ -3357,7 +3357,7 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
+        "bodySourceSha256": "3b20a3a7b870cbb68ce50e02236c7afc040819001d62c0801c569a47d3b9cd5a",
         "anchors": [
           {
             "id": "posteriorHairTip",
@@ -3518,7 +3518,7 @@
       "label": "前长后短夹克 · 正面",
       "source": {
         "path": ".release/bonnie/jacket-front-latest.png",
-        "sha256": "bd4d245623ff7abdfdcd149679137fbceeb22bd559586711250a9f1d6e0c2f38",
+        "sha256": "2dc603a22e2c50f57e3e19ede60e0674d9cf663b490d07e52406761fe9534ae3",
         "width": 1664,
         "height": 2496
       },
@@ -3529,7 +3529,7 @@
       },
       "registration": {
         "bodyView": "front",
-        "bodySourceSha256": "5decdeaeb790feb7fad25b60efea7d96d51d15c68cc0aaa0913a99ed9fcfb858",
+        "bodySourceSha256": "1aa6dd321e36cef0c20ccd6937093f099a86f5f85b7ac9ebcaaa7249c1fed855",
         "anchors": [
           {
             "id": "crown",
@@ -3861,7 +3861,7 @@
       "label": "前长后短夹克 · 右侧面",
       "source": {
         "path": ".release/bonnie/jacket-side-latest.png",
-        "sha256": "2ef631445ecd1a0fcfd9c83adf5cdfd7de59132fdc324fae9db08e0bc76459d3",
+        "sha256": "09c990c7bc8a8195e85697e14d3ad954fc6c774539e0d3c5e57f334fbbed215f",
         "width": 1664,
         "height": 2496
       },
@@ -3872,7 +3872,7 @@
       },
       "registration": {
         "bodyView": "side",
-        "bodySourceSha256": "05756c162d85d584d0734f8361ec02a9cec22cd8fac5d93cc6f14e30ada24018",
+        "bodySourceSha256": "c2c5525f4c30f5fe9f5a4c116d3c713a543a8aa6c43bad78965523aa24f26092",
         "anchors": [
           {
             "id": "noseTip",
@@ -4040,7 +4040,7 @@
       "label": "前长后短夹克 · 背面",
       "source": {
         "path": ".release/bonnie/jacket-back-latest.png",
-        "sha256": "46ae440cdbcedb9bbd2fb57fadf8448a1993a93113ad73639f43ef9d6d01c4f7",
+        "sha256": "200fe3cdc14e270b0ed3b1019a93c7559f15f985e3b3ceeec69a293d8555ab03",
         "width": 1664,
         "height": 2496
       },
@@ -4051,7 +4051,7 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
+        "bodySourceSha256": "3b20a3a7b870cbb68ce50e02236c7afc040819001d62c0801c569a47d3b9cd5a",
         "anchors": [
           {
             "id": "posteriorHairTip",
@@ -4250,7 +4250,7 @@
       "label": "袜装层 · 背面",
       "source": {
         "path": ".release/bonnie/hosiery-back-latest.png",
-        "sha256": "a340b687373aaddba17d7a06dd5537d1b43cc68a3b0fd42fcf2a53ace0d828b0",
+        "sha256": "92d2ba5fd529d4adbe62fef8410ba09bef9669b403b30ef0125a8840d21fd363",
         "width": 1664,
         "height": 2496
       },
@@ -4260,7 +4260,7 @@
       },
       "registration": {
         "bodyView": "back",
-        "bodySourceSha256": "540f28b7b8bc427885de9164e73f72576a89f7ea5575dbcd6af7ac9e6f114e26",
+        "bodySourceSha256": "3b20a3a7b870cbb68ce50e02236c7afc040819001d62c0801c569a47d3b9cd5a",
         "anchors": [
           {
             "id": "posteriorHairTip",
@@ -4884,7 +4884,7 @@
       "sha256": "072d0bfbc9a13ba11fa00bc03c8e88d4e2a56249cddf656c2a9fa7b965d6939f"
     }
   },
-  "bodyMeasurementsSha256": "05abea4c00a1ba91ef4a95765af6063426269db7023e862b226c46b7ef0e7794",
+  "bodyMeasurementsSha256": "bfcf4177536c9529e205c11d91e9d9d5fe23f3c1403b9e283f4b0f96afbe6053",
   "defaultSourceId": "jacket-highlow-base-aligned-front",
   "summaryMetricIds": [
     "topLength",
