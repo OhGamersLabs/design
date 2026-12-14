@@ -18,9 +18,11 @@ const thumbs = json('../docs/public/site/thumbs/index.json')
 
 test('asset index joins manifests, finalized names and thumbnails', () => {
   const index = buildAssetIndex({ character: 'bonnie', manifests, names, thumbs })
-  assert.equal(Object.keys(index).length, 105)
+  assert.equal(Object.keys(index).length, 115)
   assert.ok(index['goggles-over-eyes-latest'])
   assert.ok(index['expressions-desires-latest'])
+  assert.ok(index['chibi-stickers-debug-latest'])
+  assert.ok(index['chibi-sticker-deadpan-latest'])
   assert.equal(index['sun05-scene-latest'].web.width, 2048)
   assert.equal(index['sun05-scene-latest'].thumb.width, 480)
   assert.equal(index['bonnie-original-latest'].collection, 'origins')

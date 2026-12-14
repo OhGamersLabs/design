@@ -122,6 +122,29 @@ releaseReady: false
 
 <div class="bunny-section-heading">
 
+### Q 版表情包 {#chibi-stickers}
+
+<p>两张 2×2 原板与八枚透明底 1:1 单张 Q 版表情，严格锁定银白短乱发、冰蓝瞳、刚性护目镜、角色左袖 OG 袋与双腕不对称装备，用于长文气氛条与日常社区互动。</p>
+</div>
+
+<div class="bunny-expression-grid">
+  <AssetImage id="chibi-stickers-debug-latest" detail="第 1 板 · 翻车与抓 BUG（冷眼无语 / 歪头问号 / 护目镜锁定 / 扶额叹气）" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-stickers-vibes-latest" detail="第 2 板 · 拿捏与日常互动（得意抱胸 / 灵光乍现 / 耸肩摊手 / 鼓腮吃瓜）" group="chibi-stickers" use-thumb />
+</div>
+
+<div class="bunny-parts-grid">
+  <AssetImage id="chibi-sticker-deadpan-latest" detail="01 · 冷眼无语" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-confused-latest" detail="02 · 歪头问号" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-lockon-latest" detail="03 · 护目镜锁定" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-facepalm-latest" detail="04 · 扶额叹气" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-smug-latest" detail="05 · 得意抱胸" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-idea-latest" detail="06 · 灵光乍现" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-shrug-latest" detail="07 · 耸肩摊手" group="chibi-stickers" use-thumb />
+  <AssetImage id="chibi-sticker-munch-latest" detail="08 · 鼓腮吃瓜" group="chibi-stickers" use-thumb />
+</div>
+
+<div class="bunny-section-heading">
+
 ## 武器与携行 {#weapon}
 
 <p>异构双匕首：两把刃形、颜色和长度都不同。</p>

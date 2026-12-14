@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "邦妮·弗林 设计参考",
   "status": "local-review",
-  "asset_count": 104,
+  "asset_count": 114,
   "assets": [
     {
       "id": "belt-back-latest",
@@ -348,6 +348,236 @@
         "height": 2048,
         "bytes": 273632,
         "sha256": "230319ded5f0ab04d5e630269285fd07418088e783ac32144008093c55acf4b3",
+        "alpha": false
+      }
+    },
+    {
+      "id": "chibi-sticker-confused-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-confused-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-confused-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 500160,
+        "sha256": "6ec1c6f67c2595e07a29d3287e2917dfe1de8b04d049baa4528b0ef4f35e8018",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-confused-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 310144,
+        "sha256": "2fcf951e14cf723675632b09b35c8028372b4c004149729fc4084c1fdda37775",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-deadpan-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-deadpan-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-deadpan-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 504078,
+        "sha256": "8862bda8760a638e834a9f2c404df5da9c8bc44cd42fc4630345f8e758531a2b",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-deadpan-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 310412,
+        "sha256": "022eff3bd9e3af6184afbae960ef595d7d8f43ce584ac3e5b621c9e61d753561",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-facepalm-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-facepalm-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-facepalm-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 509543,
+        "sha256": "1514634a003416a53a9ba132ef476ccf4644aed50b6a58cb99e85960792b3631",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-facepalm-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 310686,
+        "sha256": "26fe923f06056b37bf978e901259eb014d972bcd02615e745fe418fba2496f3b",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-idea-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-idea-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-idea-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 499217,
+        "sha256": "c012bdaccacf8a3a0c319b22d03b28190cda3958535ce1a0b65dac32712be2e8",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-idea-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 305930,
+        "sha256": "10171fe9d60b28ae80221beb0762ed230baea424a876a1e60a3e7732b3b3d83f",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-lockon-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-lockon-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-lockon-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 564354,
+        "sha256": "7a9033e14fe61c65de69224e1e055172eaf05c43810c08b3d4d254c62d7a5d1f",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-lockon-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 349566,
+        "sha256": "be36a10fd82997e3e6b531a69007c714ede1233dc8df525d91700387c3c0e810",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-munch-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-munch-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-munch-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 439431,
+        "sha256": "8380304d62e99866cd2048ba2424e96ff645029ee73448e2b3c79485753ee9b4",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-munch-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 267284,
+        "sha256": "9b4051b75e3f7acc96b80931929783822d9dcfc96c19f876bc8a24933f22b8fd",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-shrug-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-shrug-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-shrug-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 479215,
+        "sha256": "4d161a0ee6d4a0fb906951fde078d788f0c83db7736724c89c598462fdd1fe40",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-shrug-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 293190,
+        "sha256": "e0986fb4e08c3a6705f04438a5c57e40d48d2fff49ac10a306a1c22ca87c18f3",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-sticker-smug-latest",
+      "character": "bonnie",
+      "title": "chibi-sticker-smug-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-sticker-smug-latest.png",
+        "mime_type": "image/png",
+        "width": 768,
+        "height": 768,
+        "bytes": 448425,
+        "sha256": "4627b637e03cdb29980729707614f7f15946ed06d35dbaebf0d68e26928a1457",
+        "alpha": true
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-sticker-smug-latest.webp",
+        "mime_type": "image/webp",
+        "width": 768,
+        "height": 768,
+        "bytes": 270582,
+        "sha256": "3233c1dcbdf97a2e3995fb7fd053cb452e2063ac70c7c211da7c100864214519",
+        "alpha": true
+      }
+    },
+    {
+      "id": "chibi-stickers-debug-latest",
+      "character": "bonnie",
+      "title": "chibi-stickers-debug-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-stickers-debug-latest.png",
+        "mime_type": "image/png",
+        "width": 1248,
+        "height": 832,
+        "bytes": 1006261,
+        "sha256": "7c8809c962c2adf0578b79274aaf2d4e12648d7c79ff3cc5dae375c1e180f80a",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-stickers-debug-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1248,
+        "height": 832,
+        "bytes": 650070,
+        "sha256": "3bf21d85f691fd8f93400d1f3f23172e2f5a768ff85f48378fbbe1d83e6bbf54",
+        "alpha": false
+      }
+    },
+    {
+      "id": "chibi-stickers-vibes-latest",
+      "character": "bonnie",
+      "title": "chibi-stickers-vibes-latest",
+      "original": {
+        "path": "/media/bonnie/chibi-stickers-vibes-latest.png",
+        "mime_type": "image/png",
+        "width": 1248,
+        "height": 832,
+        "bytes": 938347,
+        "sha256": "f7f1f4e8b683e799b73ada35e2f712f861b85196ac9ee0fc9c276fb587978f4b",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/bonnie/chibi-stickers-vibes-latest.webp",
+        "mime_type": "image/webp",
+        "width": 1248,
+        "height": 832,
+        "bytes": 603524,
+        "sha256": "fe5ddecb66dbe5b7567ef0a1454d16e1565530340df05cec428672ff3109556b",
         "alpha": false
       }
     },

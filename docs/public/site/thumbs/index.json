@@ -879,6 +879,86 @@
     "sourcePath": "/characters/bonnie/body-tpose-right-latest.webp",
     "sourceSha256": "230319ded5f0ab04d5e630269285fd07418088e783ac32144008093c55acf4b3"
   },
+  "bonnie/chibi-sticker-confused-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-confused-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "a4a2cf3e519feeb3fff998571e680844a574b4f6e46ac86739a7191b45644bc9",
+    "sourcePath": "/characters/bonnie/chibi-sticker-confused-latest.webp",
+    "sourceSha256": "2fcf951e14cf723675632b09b35c8028372b4c004149729fc4084c1fdda37775"
+  },
+  "bonnie/chibi-sticker-deadpan-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-deadpan-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "cb4938a16fbb8f9ce2450a75c7fe2508b4f13d4c25d50145bc09c962c42ba0df",
+    "sourcePath": "/characters/bonnie/chibi-sticker-deadpan-latest.webp",
+    "sourceSha256": "022eff3bd9e3af6184afbae960ef595d7d8f43ce584ac3e5b621c9e61d753561"
+  },
+  "bonnie/chibi-sticker-facepalm-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-facepalm-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "f6d0f9a8330bedd905f0e7185a5316aa70c96da32fc31daa50b939d3df3f64fd",
+    "sourcePath": "/characters/bonnie/chibi-sticker-facepalm-latest.webp",
+    "sourceSha256": "26fe923f06056b37bf978e901259eb014d972bcd02615e745fe418fba2496f3b"
+  },
+  "bonnie/chibi-sticker-idea-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-idea-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "f1233b2b10e1989cefb28052e1df7ce82bb219da6c7ee7f90e89295589b6ef28",
+    "sourcePath": "/characters/bonnie/chibi-sticker-idea-latest.webp",
+    "sourceSha256": "10171fe9d60b28ae80221beb0762ed230baea424a876a1e60a3e7732b3b3d83f"
+  },
+  "bonnie/chibi-sticker-lockon-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-lockon-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "f3aea5cbe6fde9e1ceee301e74c409357e511a4eb3288b3211ca5e91d7e3f821",
+    "sourcePath": "/characters/bonnie/chibi-sticker-lockon-latest.webp",
+    "sourceSha256": "be36a10fd82997e3e6b531a69007c714ede1233dc8df525d91700387c3c0e810"
+  },
+  "bonnie/chibi-sticker-munch-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-munch-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "c239130919243c5fea3d4fa0736bd2915028bf49b55f75cbc8a296d7f9dd8aec",
+    "sourcePath": "/characters/bonnie/chibi-sticker-munch-latest.webp",
+    "sourceSha256": "9b4051b75e3f7acc96b80931929783822d9dcfc96c19f876bc8a24933f22b8fd"
+  },
+  "bonnie/chibi-sticker-shrug-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-shrug-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "70db48cb97e7e764feab065644c907710c17e0f1a5f212dcc5e878b756079888",
+    "sourcePath": "/characters/bonnie/chibi-sticker-shrug-latest.webp",
+    "sourceSha256": "e0986fb4e08c3a6705f04438a5c57e40d48d2fff49ac10a306a1c22ca87c18f3"
+  },
+  "bonnie/chibi-sticker-smug-latest": {
+    "path": "/site/thumbs/bonnie/chibi-sticker-smug-latest.webp",
+    "width": 480,
+    "height": 480,
+    "sha256": "e3dc58c3baf8835fd96c52497d7e68e0197f4900288565e4553a24ef2690ec89",
+    "sourcePath": "/characters/bonnie/chibi-sticker-smug-latest.webp",
+    "sourceSha256": "3233c1dcbdf97a2e3995fb7fd053cb452e2063ac70c7c211da7c100864214519"
+  },
+  "bonnie/chibi-stickers-debug-latest": {
+    "path": "/site/thumbs/bonnie/chibi-stickers-debug-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "4efd7a337de4e94cdf4880f60a7c573f3bb60906496d8c1ed7b2e70cbb827704",
+    "sourcePath": "/characters/bonnie/chibi-stickers-debug-latest.webp",
+    "sourceSha256": "3bf21d85f691fd8f93400d1f3f23172e2f5a768ff85f48378fbbe1d83e6bbf54"
+  },
+  "bonnie/chibi-stickers-vibes-latest": {
+    "path": "/site/thumbs/bonnie/chibi-stickers-vibes-latest.webp",
+    "width": 480,
+    "height": 320,
+    "sha256": "bb736e9481a502fe85837445b3be7f3e99e4ceedd9462580a71de1ba2fe8b3ac",
+    "sourcePath": "/characters/bonnie/chibi-stickers-vibes-latest.webp",
+    "sourceSha256": "fe5ddecb66dbe5b7567ef0a1454d16e1565530340df05cec428672ff3109556b"
+  },
   "bonnie/daggers-armed-expressions-latest": {
     "path": "/site/thumbs/bonnie/daggers-armed-expressions-latest.webp",
     "width": 480,
