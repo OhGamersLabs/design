@@ -122,9 +122,9 @@ releaseReady: false
 
 <div class="bunny-section-heading">
 
-### Q 版表情包 {#chibi-stickers}
+## Q 版表情包 {#chibi-stickers}
 
-<p>两张 2×2 原板与八枚透明底 1:1 单张 Q 版表情，严格锁定银白短乱发、冰蓝瞳、刚性护目镜、角色左袖 OG 袋与双腕不对称装备，用于长文气氛条与日常社区互动。</p>
+<p>两张 2×2 原板与八枚透明底 1:1 单张 Q 版表情，锁定银白短乱发、冰蓝瞳、刚性护目镜、角色左袖 OG 袋与双腕不对称装备，用于长文气氛条与社区互动。</p>
 </div>
 
 <div class="bunny-expression-grid">

@@ -102,7 +102,7 @@
   ],
   "chipNote": "取自定稿图的近似色",
   "status": "本地审阅版，不是生产发布",
-  "updated": "2026-11-25",
+  "updated": "2026-12-14",
   "chapters": [
     {
       "id": "identity",
@@ -129,6 +129,10 @@
       "label": "表情"
     },
     {
+      "id": "chibi-stickers",
+      "label": "Q 版表情包"
+    },
+    {
       "id": "weapon",
       "label": "武器与携行"
     },
@@ -138,6 +142,12 @@
     }
   ],
   "highlights": [
+    {
+      "date": "2026-12-14",
+      "title": "Q 版表情包（两板八表情）",
+      "asset": "chibi-stickers-debug-latest",
+      "caption": "两张 2×2 原板与八枚透明底单张 Q 版表情，锁定刚性护目镜、角色左袖 OG 袋与双腕不对称装备。"
+    },
     {
       "date": "2026-11-25",
       "title": "七情六欲八板三十面孔谱系",
@@ -155,12 +165,6 @@
       "title": "异构工业双匕首比例母版",
       "asset": "daggers-scale-board-latest",
       "caption": "墨黑微链刃与骨白高频弯刃并列正面外观、微链驱动机构与紧凑八角直柄特写。"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "场景图定稿",
-      "asset": "sun05-scene-latest",
-      "caption": "森林树干上的双匕首冲刺场景。"
     }
   ]
 }
