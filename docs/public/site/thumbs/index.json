@@ -6511,6 +6511,14 @@
     "sourcePath": "/characters/world/wt-l2-z00-core-axis-latest.webp",
     "sourceSha256": "692ae37dce0c605a1597149b53a26fa648589fd1824156aa225d3e0cd905455c"
   },
+  "world/wt-l2-z00-double-cantilever-latest": {
+    "path": "/site/thumbs/world/wt-l2-z00-double-cantilever-latest.webp",
+    "width": 480,
+    "height": 292,
+    "sha256": "ec4a0f72dfaaf1a4f61f490be1b10cfee2320e01a36ccf3a44c393689dc4ef55",
+    "sourcePath": "/characters/world/wt-l2-z00-double-cantilever-latest.webp",
+    "sourceSha256": "0a9be99c2d4cfc21b45d3a38e6df7506d9b18f2c26798594f40384e2ccbf087c"
+  },
   "world/wt-l2-z01-libra-sector-latest": {
     "path": "/site/thumbs/world/wt-l2-z01-libra-sector-latest.webp",
     "width": 480,
@@ -6606,6 +6614,14 @@
     "sha256": "cd2fc68778d3173016cc1397c5ce3e247a9e46b61d6cabb9b9d82f34ed041de3",
     "sourcePath": "/characters/world/wt-l4-z00-conservatory-study-latest.webp",
     "sourceSha256": "6b317aff241d94d5bacf20f48d3db15c3f1a81a0eff62211bc6bc263d3297263"
+  },
+  "world/wt-l4-z00-mid-terrace-plan-latest": {
+    "path": "/site/thumbs/world/wt-l4-z00-mid-terrace-plan-latest.webp",
+    "width": 480,
+    "height": 292,
+    "sha256": "4a8c71d6109b5ab3bac39e0b1936ebde9cd0ea737dd760ab7ea7e7c9092c107a",
+    "sourcePath": "/characters/world/wt-l4-z00-mid-terrace-plan-latest.webp",
+    "sourceSha256": "dbbbc9f92fc66aa30725bbee8c1542c7bac44f247fd8111b63edd20572c01672"
   },
   "world/wt-l4-z01-vault-colddock-latest": {
     "path": "/site/thumbs/world/wt-l4-z01-vault-colddock-latest.webp",

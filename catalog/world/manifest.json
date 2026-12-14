@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "星环纪元核心信物设定",
   "status": "local-review",
-  "asset_count": 151,
+  "asset_count": 153,
   "assets": [
     {
       "id": "acting-cross-d01-appetite-latest",
@@ -1916,6 +1916,29 @@
       }
     },
     {
+      "id": "wt-l2-z00-double-cantilever-latest",
+      "character": "world",
+      "title": "wt-l2-z00-double-cantilever-latest",
+      "original": {
+        "path": "/media/world/wt-l2-z00-double-cantilever-latest.png",
+        "mime_type": "image/png",
+        "width": 2400,
+        "height": 1460,
+        "bytes": 2903572,
+        "sha256": "65f1eb08d00285480f01f98304a10c6ab0f3507d52bf12ad4429bb4e1d785866",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l2-z00-double-cantilever-latest.webp",
+        "mime_type": "image/webp",
+        "width": 2048,
+        "height": 1246,
+        "bytes": 1771484,
+        "sha256": "0a9be99c2d4cfc21b45d3a38e6df7506d9b18f2c26798594f40384e2ccbf087c",
+        "alpha": false
+      }
+    },
+    {
       "id": "wt-l2-z01-libra-sector-latest",
       "character": "world",
       "title": "wt-l2-z01-libra-sector-latest",
@@ -2188,6 +2211,29 @@
         "height": 1024,
         "bytes": 362068,
         "sha256": "6b317aff241d94d5bacf20f48d3db15c3f1a81a0eff62211bc6bc263d3297263",
+        "alpha": false
+      }
+    },
+    {
+      "id": "wt-l4-z00-mid-terrace-plan-latest",
+      "character": "world",
+      "title": "wt-l4-z00-mid-terrace-plan-latest",
+      "original": {
+        "path": "/media/world/wt-l4-z00-mid-terrace-plan-latest.png",
+        "mime_type": "image/png",
+        "width": 2400,
+        "height": 1460,
+        "bytes": 2865812,
+        "sha256": "72f0a0b50177daa3b0364b2e51a5185b6d5bb35e43d8a59b8c961703a301c8c8",
+        "alpha": false
+      },
+      "web": {
+        "path": "/characters/world/wt-l4-z00-mid-terrace-plan-latest.webp",
+        "mime_type": "image/webp",
+        "width": 2048,
+        "height": 1246,
+        "bytes": 1834486,
+        "sha256": "dbbbc9f92fc66aa30725bbee8c1542c7bac44f247fd8111b63edd20572c01672",
         "alpha": false
       }
     },

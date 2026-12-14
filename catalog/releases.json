@@ -4888,6 +4888,12 @@
     },
     {
       "character": "world",
+      "path": "/media/world/wt-l2-z00-double-cantilever-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l2-z00-double-cantilever-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
       "path": "/media/world/wt-l2-z01-libra-sector-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-l2-z01-libra-sector-latest.png",
       "contentType": "image/png"
@@ -4956,6 +4962,12 @@
       "character": "world",
       "path": "/media/world/wt-l4-z00-conservatory-study-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-l4-z00-conservatory-study-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-l4-z00-mid-terrace-plan-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-l4-z00-mid-terrace-plan-latest.png",
       "contentType": "image/png"
     },
     {
