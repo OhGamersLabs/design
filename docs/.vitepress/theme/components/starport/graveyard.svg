@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" fill="none">
+  <defs>
+    <radialGradient id="corona">
+      <stop stop-color="#fff1b4"/><stop offset=".3" stop-color="#ff9d36"/><stop offset=".48" stop-color="#fa6a1a" stop-opacity=".43"/>
+      <stop offset=".7" stop-color="#ff6127" stop-opacity=".12"/><stop offset="1" stop-color="#f75c32" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember" cx=".42" cy=".46" r=".58">
+      <stop stop-color="#fffbbb"/><stop offset=".45" stop-color="#ffb947"/><stop offset=".84" stop-color="#eb5d18"/><stop offset="1" stop-color="#ffda69"/>
+    </radialGradient>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#c2a27f"/><stop offset=".25" stop-color="#84675a"/><stop offset=".8" stop-color="#513d3b"/><stop offset="1" stop-color="#a96a43"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" x2=".2" y2="1">
+      <stop stop-color="#475669"/><stop offset=".66" stop-color="#202e3b"/><stop offset="1" stop-color="#111c2e"/>
+    </linearGradient>
+    <pattern id="ribs" width="10" height="26" patternUnits="userSpaceOnUse">
+      <path d="M1 0V26M3 2V22" stroke="#d8ad76" stroke-width="1.25"/>
+      <path d="M6 2V22M8 3V21" stroke="#241f26" stroke-width="2"/>
+    </pattern>
+    <pattern id="dust" width="97" height="63" patternUnits="userSpaceOnUse">
+      <path d="M14 6l-4 6 2-5zM71 18l7 3-4 3zM47 45l-3 4-3-7zM8 55l5-1 1 3z" fill="#d49058"/>
+      <path d="M32 20l-9 5 11-1zM85 54l8 5-11-2zM52 12l6-1-3-5z" fill="#657482"/>
+      <path d="M23 49h3m-9-13 1 2m51-1-5 3m28-34-2-4" stroke="#ffd69b" stroke-width="1.2"/>
+    </pattern>
+    <clipPath id="sun"><circle cx="472" cy="210" r="66"/></clipPath>
+    <g id="hull">
+      <!-- Broken spine, hull plates, cavities and exposed deck ribs. -->
+      <path d="M-120 5h26l17-17 25-5 19-12h65l13 6 11-2 22 9 21 1-5 7 19 2-13 5 10 3-21 7 4 4-47 13-18-2-8 6h-61l-9-9-29 1-18-11-15 1z" fill="url(#steel)" stroke="#907963" stroke-width="1.4"/>
+      <path d="M-102 4h20l22-14 64-6 28 2 39 4 30 10-31 3-25 10h-93z" fill="#131e28" stroke="#485259"/>
+      <path d="M-61-7h122V9H-61z" fill="url(#ribs)"/>
+      <path d="M-96 7h33l15 6 37 2 20-4 36 3 23-7h20l-17 12-38 7-16-4-8 6h-23l-2-8-26-2-12-6-16 3z" fill="url(#shell)" stroke="#e59959" stroke-width="1.3"/>
+      <path d="m-75-9 21-11 30-6 8 6 35-3 10 9-53 4-17-3-22 9zM35-19l16-5 28 7 15 2-16 4-11-2-4 4z" fill="#597081" stroke="#869199"/>
+      <path d="M-44 14v-28l10-6 9 4v23l-6 7-2 11h-9zM16-28l11 1 2 48-10 9-7-13zM55-20l10 3-3 29-9 2z" fill="#384452" stroke="#18232f" stroke-width="2"/>
+      <path d="m-39 21 1-32 9-5M24-21l-1 42-5 5m40-42v30" stroke="#e3b37c" stroke-width="2.5"/>
+      <path d="M-22 0h32m23 0h16m18-1h20m-169 5h11" stroke="#ffc382" stroke-width="2" stroke-dasharray="4 5"/>
+      <path d="M-38-21v-18h6v12m55 7v-18h4v13M-13 20v16m54-10v10m17-54v-11m17 27 46 1M-76 10l-45-2" stroke="#87919a" stroke-width="2"/>
+      <path d="m-74 18 23 4h17l-4 4m24 4h39l8-6 29-2 28-9" stroke="#ffac58" stroke-width="1.5"/>
+    </g>
+    <g id="shard" stroke-width="1.2">
+      <path d="m-18 4 10-9 15-1 12 5-5 5-18 5z" fill="#4b4850" stroke="#73808a"/>
+      <path d="m-16 5 24-3 6-3-5 6-17 4z" fill="#b3754e"/>
+      <path d="M-7-6v14M1-4v11M8-3v7" stroke="#162333" stroke-width="3"/>
+      <path d="M-4-9h12m-18 19 19-3" stroke="#e6b374"/>
+    </g>
+  </defs>
+
+  <g stroke="#c09972" opacity=".45">
+    <path d="M643 63C510-27 258 19 177 125S170 380 427 401c103 9 184-8 242-34" stroke-dasharray="2 7"/>
+    <path d="M655 330C592 366 387 370 295 300S264 122 440 84" stroke-dasharray="22 5 2 5"/>
+    <path d="M91 210H688M472 44V382" opacity=".28"/>
+    <circle cx="472" cy="210" r="104" stroke-dasharray="1 7"/>
+  </g>
+  <path d="M475 15C190 10 73 177 117 264s207 174 538 112c-247-20-365-76-361-173S343 79 475 15z" fill="url(#dust)" opacity=".77"/>
+  <circle cx="472" cy="210" r="219" fill="url(#corona)"/>
+  <g stroke="#f3a152" stroke-width="1.5">
+    <circle cx="472" cy="210" r="75" stroke-dasharray="56 63 31 68 73 29 12 148"/>
+    <circle cx="472" cy="210" r="85" stroke-dasharray="1 6"/>
+    <path d="M401 185q-28-27 12-19m14-4q-41-33-3-11m100 19q31-9 11 17m-98 78q-1 22 20 12m53-8q18 19 7-14"/>
+  </g>
+  <circle cx="472" cy="210" r="66" fill="url(#ember)" stroke="#ffe1a7" stroke-width="2"/>
+  <g clip-path="url(#sun)" stroke-linejoin="round">
+    <path d="M413 173q16 9 21-13 14 17 24 7l6 9-17 16 11 8-22 18-24-4 10 15-7 7-25-28zM498 145l-24 31 16 2 23 18-15 6 13 15-24 17-25 7-12 31 57 17 40-62-13-71z" fill="#ec6417" opacity=".62"/>
+    <path d="M404 215q17-8 26 9t26-8 23-18 13 13 27 20 22 3m-127-49q17-5 20-19t17 7 33-3 27 8M421 249l12-8 20 6 13-20 11-1 7-16 7-2" stroke="#fff8a6" stroke-width="3.5" opacity=".75"/>
+    <path d="m431 165 18 19-2 24 17-1 5 14 12-7m20-69 5 20 19 18-14 14 16 18-10 20-18-1-7 31" stroke="#ffb735" stroke-width="6"/>
+    <path d="M413 210q16-15 21 0t9-10 21-14 24-10m14 83q-17-22 11-10m-80 16 11-20 13 9" stroke="#b5491c" stroke-width="3" opacity=".6"/>
+  </g>
+  <g opacity=".9">
+    <use href="#shard" transform="translate(124 183) rotate(41) scale(.71)"/>
+    <use href="#shard" transform="translate(198 205) rotate(-57)"/>
+    <use href="#shard" transform="translate(359 135) rotate(-43) scale(.74)"/>
+    <use href="#shard" transform="translate(412 43) rotate(-19) scale(.53)"/>
+    <use href="#shard" transform="translate(319 272) rotate(63)"/>
+    <use href="#shard" transform="translate(160 303) rotate(31) scale(.61)"/>
+    <use href="#shard" transform="translate(395 328) rotate(-9) scale(.83)"/>
+    <use href="#shard" transform="translate(497 314) rotate(14) scale(.58)"/>
+    <use href="#shard" transform="translate(610 396) rotate(52) scale(.78)"/>
+  </g>
+  <use href="#hull" transform="translate(321 91) rotate(-28) scale(1.03 .94)"/>
+  <use href="#hull" transform="translate(238 171) rotate(-44) scale(.46 .53)"/>
+  <use href="#hull" transform="translate(164 156) rotate(-75) scale(.29 .39)"/>
+  <use href="#hull" transform="translate(194 252) rotate(52) scale(.36 -.55)"/>
+  <use href="#hull" transform="translate(283 292) rotate(48) scale(.8 -.98)"/>
+  <use href="#hull" transform="translate(455 365) rotate(12) scale(.95 -.63)"/>
+  <use href="#hull" transform="translate(589 353) rotate(19) scale(.46 -.44)"/>
+  <path d="M349 465Q348 407 373 372" stroke="#70dfdc" stroke-width="2.5" stroke-dasharray="11 7"/>
+  <path d="m378 367-3 17-4-6-8-1z" fill="#89f4e9"/>
+</svg>

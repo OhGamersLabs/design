@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" fill="none">
+  <defs>
+    <radialGradient id="ice" cx=".24" cy=".25" r=".78">
+      <stop stop-color="#fbfff2"/><stop offset=".22" stop-color="#a0f3ed"/><stop offset=".49" stop-color="#4fb2c2"/>
+      <stop offset=".85" stop-color="#286189"/><stop offset="1" stop-color="#102741"/>
+    </radialGradient>
+    <radialGradient id="shade" cx=".3" cy=".36" r=".74">
+      <stop offset=".46" stop-color="#0d2845" stop-opacity="0"/><stop offset=".89" stop-color="#102944" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#539dc8" stop-opacity=".4"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="white"/><stop offset=".21" stop-color="#d7fdff"/><stop offset=".32" stop-color="#62d4ff" stop-opacity=".84"/>
+      <stop offset=".65" stop-color="#2483e7" stop-opacity=".23"/><stop offset="1" stop-color="#2264d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="1" y2=".05">
+      <stop stop-color="#fdedc0"/><stop offset=".32" stop-color="#d6aa78"/><stop offset=".7" stop-color="#735247"/><stop offset="1" stop-color="#f5daab"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="1" y2=".3">
+      <stop stop-color="#182a40"/><stop offset=".32" stop-color="#6a6261"/><stop offset=".57" stop-color="#9a815b"/><stop offset="1" stop-color="#fff0cd"/>
+    </linearGradient>
+    <clipPath id="globe"><circle cx="506" cy="229" r="117"/></clipPath>
+    <g id="support">
+      <path d="M-46-5l12-6h9l5-7 18-1 4 6 14 2 9 8 14-1v7H14L3 11l-18 1-4-5h-17z" fill="#324058" stroke="#909eab" stroke-width="1.5"/>
+      <path d="m-39-6 13-2 12-7 10 1 12 7 12 2-11 8-19 3-20-6" fill="url(#panel)"/>
+      <path d="M-21-12v16m8-17V9M-4-14V9m9-16V4" stroke="#172433" stroke-width="3"/>
+      <path d="m-27-9 12-6 20 2 12 7 22 2" stroke="#edcb95" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <g opacity=".56">
+    <path d="M48 211H697M285 20V412M506 47V400" stroke="#7acae9" opacity=".28"/>
+    <circle cx="284" cy="211" r="198" stroke="#6383a3" stroke-dasharray="4 9"/>
+    <circle cx="284" cy="211" r="124" stroke="#598aab" stroke-dasharray="16 5 2 5"/>
+    <circle cx="506" cy="229" r="141" stroke="#96d6d1" stroke-dasharray="2 6"/>
+    <ellipse cx="506" cy="229" rx="241" ry="77" transform="rotate(-26 506 229)" stroke="#d6c3a9" stroke-dasharray="3 8"/>
+  </g>
+  <!-- The broken structure and the planet's ring are separate shapes. -->
+  <path d="M276 46a165 165 0 0 0 0 330" stroke="#70818f" stroke-width="28" stroke-dasharray="58 10 95 26 131 14 41 18 77 55"/>
+  <path d="M276 46a165 165 0 0 0 0 330" stroke="url(#panel)" stroke-width="20" stroke-dasharray="58 10 95 26 131 14 41 18 77 55"/>
+  <path d="M272 30A181 181 0 0 0 278 393" stroke="#a58767" stroke-width="3" stroke-dasharray="54 12 42 8 72 42 57 6 130 36 60"/>
+  <path d="M278 61a150 150 0 0 0 0 300" stroke="#ffe0ad" stroke-width="3" stroke-dasharray="46 11 81 34 124 8 29 25 56"/>
+  <path d="M276 46a165 165 0 0 0 0 330" stroke="#263245" stroke-width="17" stroke-dasharray="2 11 4 10"/>
+  <g transform="translate(284 211)">
+    <use href="#support" transform="rotate(74) translate(-165 0) scale(.8)"/>
+    <use href="#support" transform="rotate(49) translate(-165 0) scale(.9)"/>
+    <use href="#support" transform="rotate(14) translate(-165 0)"/>
+    <use href="#support" transform="rotate(-10) translate(-165 0) scale(.68)"/>
+    <use href="#support" transform="rotate(-46) translate(-165 0)"/>
+    <use href="#support" transform="rotate(-66) translate(-165 0) scale(.81)"/>
+  </g>
+  <g fill="#d1ae83">
+    <path d="M210 39l9-8 8 9-11 6zM91 142l10-3 5 19-10 1zM91 263l5 4-7 8-5-7zM281 367l11 10-4 5zM295 30l4-12 6 14 12 4-13 2-4 11-3-11-10-2z"/>
+    <path d="m66 194 6 5-4 5-4-7zm116-98-14-8 12 2zM235 352l14-13 5 7zM108 303l12 1-4 15zM311 76l2-9 9 2-7 7z"/>
+  </g>
+  <circle cx="284" cy="211" r="158" fill="url(#light)"/>
+  <circle cx="284" cy="211" r="45" fill="#ddfbff" stroke="#f6ffff" stroke-width="2"/>
+  <g stroke="#a2f6ff">
+    <circle cx="284" cy="211" r="61" stroke-width="1.5" stroke-dasharray="44 10 5 22"/>
+    <circle cx="284" cy="211" r="79" stroke-dasharray="1 6"/>
+    <path d="M174 211h220m-110-92v184M216 145l130 130m1-127L218 282" opacity=".69"/>
+  </g>
+  <path d="m284 143 9 55 47 13-47 11-9 56-10-57-54-10 54-13z" fill="white"/>
+
+  <g transform="translate(506 229) rotate(-26)">
+    <ellipse rx="199" ry="48" stroke="url(#rim)" stroke-width="13"/>
+    <ellipse rx="211" ry="54" stroke="#ab987f" stroke-width="2"/>
+    <ellipse rx="180" ry="41" stroke="#d3c4b2" stroke-width="4"/>
+  </g>
+  <circle cx="506" cy="229" r="117" fill="url(#ice)" stroke="#bafaf6" stroke-width="2.3"/>
+  <g clip-path="url(#globe)">
+    <g transform="rotate(-26 506 229)">
+      <path d="M370 136q56 19 78 6l23 6 28-2 36 9 27-11 87 7-42-52-151-8zM423 188l28-6 22 4 16-9 42 5 8-8 21 8 49-6-12-15-42 6-31-7-10 6-29-7-31 9-5-4z" fill="#f7fff4" opacity=".9"/>
+      <path d="m389 203 26 2 8-13 28 10 18-3 12 12 20 1-20 8-36-1 7 8-21-1-6 8-39-11zm133 7 34-16 37-4 31 6-12 17-39-4-21 11zM452 313l18-11 64 2 28 6 26-13 31 30-31 39-175-6z" fill="#d5faf3" opacity=".84"/>
+      <path d="m391 250 22 2 19 12 16-5 19 9 42-4 13 10 47-7 24 5 24-10 19 21-50-1-26 8-28-4-12 8-48-7-30 4-11-16-36-3z" fill="#6ebdcb"/>
+      <path d="M385 173q73 33 138 11l37 4 41-12M410 303l27 8 12-9 24-4 26 2 33-9 28 9 49-15M379 226l44 15 16-9 31 21 26-12 31 8 11-7 58 9 30-14" stroke="#e1ffff" stroke-width="2.4" opacity=".76"/>
+      <path d="M378 190q108 93 253 44" stroke="#224d72" stroke-width="18" opacity=".58"/>
+    </g>
+    <circle cx="506" cy="229" r="117" fill="url(#shade)"/>
+    <path d="M389 235c20-99 87-128 152-120" stroke="#f0ffff" stroke-width="7" opacity=".62"/>
+  </g>
+  <g transform="translate(506 229) rotate(-26)">
+    <path d="M-199 0a199 48 0 0 0 398 0" stroke="url(#rim)" stroke-width="13"/>
+    <path d="M-211 0a211 54 0 0 0 422 0" stroke="#c2ae97" stroke-width="2"/>
+    <path d="M-180 0a180 41 0 0 0 360 0" stroke="#e2d5bf" stroke-width="4"/>
+    <path d="M-199 0a199 48 0 0 0 398 0" stroke="#fff2cc" stroke-width="2" stroke-dasharray="42 8 17 28"/>
+  </g>
+  <path d="M329 466Q332 429 385 359" stroke="#70dfdc" stroke-width="2.5" stroke-dasharray="11 7"/>
+  <path d="m391 352-5 16-4-6-7-2z" fill="#89f4e9"/>
+</svg>
