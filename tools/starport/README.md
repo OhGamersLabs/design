@@ -15,6 +15,7 @@ node --test test/starport.test.mjs
 
 - 生成器写入 `docs/public/characters/world/wt-survey-*-latest.svg`。`--check` 逐字节比对，不写入文件。
 - 总图以塔轴为原点，东为 +X，北为 −Z。两层共用比例尺。下城地形取自 `basin/grid.js`，道路取自实际街道中心线。纵剖沿 Z = 0，海拔与平距同尺。图上点符号及文字按可读性放大。
+- 山海长线从游戏的 `landform/traverse.js` 取折点及里程。校对 `relief.stations`（八个街口）与 `relief.profile`（平距取整至米、标高取至 0.1 米）。`?trail=through` 从西山桥头下山，`&back=1` 从回响酒馆上山，`&from=L17` 可选峡湾浮台。
 - 四处详图分别读取炉坊基址与石阶、峡谷路径和站台、潮门与北港低潮岩面。四个入口、分路及平距取自 `landform/routes.js`。入口坐标是 X、Z，先对照游戏中 `?trail=` 的默认落脚点，再复核 `&way=1` 支路和互动位置。
 - 生成器遇到标高、半径、路径或站点不一致时会中止。核对场景后，修订 `docs/.vitepress/data/world/world.json` 中的 `starport.relief`、`WhiteTowerAtlas.vue` 的图注及 `docs/world/starport.md` 的搜索摘要。查看新图中引线、道路和文字是否重叠。
 - 查阅路线时，游戏参数附加 `&street=walk` 可从原街区出发走到入口。生成器同时核对每条引路的出发地和长度。

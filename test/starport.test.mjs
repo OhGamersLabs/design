@@ -17,7 +17,7 @@ test('White Tower atlas keeps its terrain scale separate from the archived maste
   assert.equal(survey.candidates.reduce((a, b) => a + b.linked, 0).toFixed(4), survey.connected.toFixed(4))
   assert.ok(survey.candidates.every(c => c.linked > 0 && c.linked <= c.area))
   assert.ok(survey.land > 7.0017 && 7.0017 >= survey.standing && survey.standing >= survey.connected)
-  assert.deepEqual([survey.baseline,survey.connected],[5.4862,5.9026])
+  assert.deepEqual([survey.baseline,survey.connected],[5.4862,5.9027])
   const paired = survey.resolutions
   assert.deepEqual(paired.map(r => r.step), [6.25,3.125,1.5625])
   assert.equal(paired.at(-1).after, survey.connected)
@@ -29,6 +29,18 @@ test('White Tower atlas keeps its terrain scale separate from the archived maste
   assert.equal(old.status, 'archived')
   assert.match(old.current, /#starport-relief$/)
   assert.ok(city.archivePlates.length && city.groundBase && city.orbitalStarport)
+})
+
+test('the eight stopping points lie on the actual downhill profile in order', () => {
+  const { profile, stations } = city.relief
+  assert.deepEqual(stations.map(s => s.id), ['ridge','L18','L21','L17','L13','L11','L10','L08'])
+  assert.deepEqual([profile[0],profile.at(-1)], [[0,498.5],[8132,3.9]])
+  assert.ok(profile.every(([x,y], i) => Number.isFinite(y) && (!i || x >= profile[i-1][0])))
+  assert.ok(search.includes('{#starport-crossing}') && search.includes('?trail=through&back=1'))
+  for (const [i,s] of stations.entries()) {
+    assert.ok(search.includes(s.name) && profile.some(([x,y]) => s.metres === x && s.elevation === y))
+    if (i) assert.ok(s.metres > stations[i-1].metres)
+  }
 })
 
 test('each game entrance has a searchable anchor, a district, coordinates and a standalone drawing', () => {

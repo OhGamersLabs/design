@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import WhiteTowerCrossing from './WhiteTowerCrossing.vue'
 import { ref } from 'vue'
 import { data } from '../../data/world.data.mjs'
 import WorldImage from './WorldImage.vue'
@@ -84,6 +85,8 @@ async function copyTrail(query: string) {
         <p><b>桥上与桥下</b>桥西端 +498.5 米，东端接入 +500 米街面。盘底的 +420 米是海拔，桥下街道越往山里走，头顶与上盘的距离越短。</p>
       </div>
     </div>
+
+    <WhiteTowerCrossing :copied="copied" @copy="copyTrail" />
 
     <div id="starport-trails" class="wt-chapter">
       <p class="wt-folio">L4　/　四处山海手稿</p>
@@ -219,17 +222,17 @@ async function copyTrail(query: string) {
 .wt-atlas .wt-columns p { margin: 6px 0; }
 .wt-atlas .wt-columns b { display: block; margin-top: 14px; color: var(--wt-water); }
 .wt-trail { margin: 32px 0; padding-top: 16px; border-top: 1px solid var(--bunny-rule-strong); }
-.wt-trail-head, .wt-trail-foot div { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; align-items: center; font-size: 14px; }
+.wt-trail-head, :deep(.wt-trail-foot div) { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; align-items: center; font-size: 14px; }
 .wt-trail-head { margin-bottom: 16px; }
 .wt-trail-head em { margin-right: 12px; font-size: 29px; }
 .wt-atlas .wt-route { margin: 15px 0 3px; color: var(--wt-water); font-weight: 650; }
 .wt-atlas .wt-action { margin: 8px 0 15px; }
 .wt-action b { color: var(--wt-rust); margin-right: 1em; }
-.wt-trail-foot { padding-top: 10px; border-top: 1px solid var(--bunny-rule); color: var(--bunny-ink-2); font-size: 14px; }
-.wt-trail-foot div { margin-top: 6px; }
-.wt-trail-foot button { padding: 6px 10px; color: var(--wt-water); background: var(--bunny-fabric); }
-.wt-trail-foot button:hover { background: var(--bunny-bone); }
-.wt-trail-foot button code { user-select: all; color: inherit; font-size: 14px; padding: 0; margin-right: .8em; background: transparent; }
+:deep(.wt-trail-foot) { padding-top: 10px; border-top: 1px solid var(--bunny-rule); color: var(--bunny-ink-2); font-size: 14px; }
+:deep(.wt-trail-foot div) { margin-top: 6px; }
+:deep(.wt-trail-foot button) { padding: 6px 10px; color: var(--wt-water); background: var(--bunny-fabric); }
+:deep(.wt-trail-foot button:hover) { background: var(--bunny-bone); }
+:deep(.wt-trail-foot button code) { user-select: all; color: inherit; font-size: 14px; padding: 0; margin-right: .8em; background: transparent; }
 .wt-land { display: grid; grid-template-columns: 1fr 1.45fr; gap: 10px 24px; margin-top: 18px; }
 .wt-land dd { text-align: right; font-variant-numeric: tabular-nums; }
 .wt-land dd small { font-weight: 400; }
@@ -252,7 +255,7 @@ async function copyTrail(query: string) {
   .wt-chapter { margin-top: 36px; }
   .wt-atlas .wt-index nav { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 20px; }
   .wt-atlas .wt-index a { gap: 6px; font-size: 14px; }
-  .wt-trail-foot button { padding-block: 10px; }
+  :deep(.wt-trail-foot button) { padding-block: 10px; }
 }
 @container (max-width: 355px) {
   .wt-atlas .wt-index nav { grid-template-columns: minmax(0,1fr); }

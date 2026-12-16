@@ -18,28 +18,10 @@ export function relief({ rockFloor, step }) {
   })
 }
 
-// Follow actual lower road centre lines. Never extend a path across an
-// unconnected junction just to make an illustration look continuous.
-function traverse(roads) {
-  const first = roads.find(r => r.ridge).trail
-  const start = first.findIndex(([x,z]) => x === -2400 && z === 0)
-  if (start < 0) throw Error('Missing ridge fork')
-  const points = first.slice(start)
-  const ids = ['L18','L21','L17','L13','L11','L10','L08']
-  for (const [index, to] of ids.entries()) {
-    if (!index) continue
-    const from = ids[index-1]
-    const r = roads.find(r => r.from === from && r.to === to || r.from === to && r.to === from)
-    const path = r.from === from ? r.trail : r.trail.toReversed()
-    if (Math.hypot(points.at(-1)[0] - path[0][0], points.at(-1)[1] - path[0][1]) > .01) throw Error('Trail discontinuity')
-    points.push(...path.slice(1))
-  }
-  return points
-}
-
-function lowerCity(g) {
-  const walk = traverse(g.causeways)
-  const km = walk.slice(1).reduce((d, [x,z], i) => d + Math.hypot(x - walk[i][0], z - walk[i][1]), 0) / 1000
+// Use the same ordered bends as the in-game traversal, including the bridge approaches.
+function lowerCity(g, road) {
+  const walk = road.nodes.map(({x,z}) => [x,z])
+  const km = road.length / 1000
   const out = [
     mark(g.DECK_RADIUS, 'none', ink, 5, 'opacity=".32"'),
     mark(g.DECK_RADIUS, 'none', paper, 3, 'stroke-dasharray="11 9"'),
@@ -100,7 +82,7 @@ function upperCity(g) {
   return out
 }
 
-export function plan(g, ground, sites, upper) {
+export function plan(g, ground, sites, upper, road) {
   const title = upper ? '上城 · 三道环渠' : '下城 · 山海与街路'
   const bridge = [[g.PASS.start,0],[g.PASS.end,0]]
   const out = [
@@ -108,7 +90,7 @@ export function plan(g, ground, sites, upper) {
     '<g clip-path="url(#rim)">',mark(g.CITY_RADIUS,sea),
     `<g opacity="${upper ? .46 : 1}">`,...ground,'</g></g>',
     mark(g.CITY_RADIUS,'none',muted,1.8),
-    ...(upper ? upperCity(g) : lowerCity(g)),
+    ...(upper ? upperCity(g) : lowerCity(g, road)),
   ]
   const outline = upper ? g.DECK_RADIUS : g.CITY_RADIUS
   for (const i of range(6)) {
