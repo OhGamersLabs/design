@@ -13,8 +13,16 @@ test('White Tower atlas keeps its terrain scale separate from the archived maste
   assert.deepEqual(city.facts.map(f => f.value), ['5,000 m', '4,000 m', '+500 m', '+1,000 m'])
   assert.equal(city.pillars.length, 6)
   assert.equal(city.zones.length, 7)
-  assert.equal(survey.candidates.reduce((a, b) => a + b.area, 0).toFixed(2), '6.49')
-  assert.ok(survey.land > 6.49)
+  assert.equal(survey.candidates.reduce((a, b) => a + b.area, 0).toFixed(4), '7.0017')
+  assert.equal(survey.candidates.reduce((a, b) => a + b.linked, 0).toFixed(4), survey.connected.toFixed(4))
+  assert.ok(survey.candidates.every(c => c.linked > 0 && c.linked <= c.area))
+  assert.ok(survey.land > 7.0017 && 7.0017 >= survey.standing && survey.standing >= survey.connected)
+  assert.deepEqual([survey.baseline,survey.connected],[5.4862,5.9026])
+  const paired = survey.resolutions
+  assert.deepEqual(paired.map(r => r.step), [6.25,3.125,1.5625])
+  assert.equal(paired.at(-1).after, survey.connected)
+  assert.equal(paired.at(-1).before, survey.baseline)
+  assert.ok(paired.slice(1).every(r => (r.after - r.before).toFixed(2) === '0.42'))
   assert.match(survey.note, /只用于预留用地/)
   assert.doesNotMatch(search, /3,55[02]|12,000 m|2,400 m/)
   const old = JSON.parse(readFileSync('docs/public/catalog/world/wt-city-archive.json', 'utf8'))
@@ -30,6 +38,7 @@ test('each game entrance has a searchable anchor, a district, coordinates and a 
     assert.ok(city.zones.some(z => z.id === 'zone-' + t.zone))
     assert.ok(Math.hypot(t.x, t.z) > 0 && Math.hypot(t.x, t.z) <= 2500)
     assert.ok(t.location && t.route && t.wayfinding && t.landscape)
+    assert.ok(t.street && t.lead > 0)
     assert.ok(t.feedback && search.includes(t.action))
     for (const [i, path] of t.routes.entries()) {
       assert.ok(path.meters > 0 && path.name)
@@ -37,7 +46,7 @@ test('each game entrance has a searchable anchor, a district, coordinates and a 
     }
     assert.ok(survey.candidates.some(c => c.label === t.ecosystem))
   }
-  for (const key of ['lower', 'upper', 'section', ...trails.map(t => t.key)]) {
+  for (const key of ['lower', 'upper', 'section', 'access', ...trails.map(t => t.key)]) {
     const svg = readFileSync('docs/public/characters/world/wt-survey-' + key + '-latest.svg', 'utf8')
     assert.match(svg, /<title>白塔星城/)
     assert.doesNotMatch(svg, /NaN|Infinity|undefined|<script|href=/)

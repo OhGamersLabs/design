@@ -25,10 +25,13 @@ assert.deepEqual([city.CITY_RADIUS,city.DECK_RADIUS,city.SOFFIT,city.DECK,city.S
 assert.deepEqual([tower.DECK_Y,tower.COURT_Y,tower.GARDEN_Y,tower.APEX], [620,620.6,940,1000])
 assert.deepEqual([city.WELL_RING,city.WELL_RADIUS,city.wells.length,city.PASS.end-city.PASS.start], [1920,70,6,405])
 const { destinations, trailPlans } = routes
+const { streetPaths } = await load('landform/approach')
 assert.deepEqual([foundry.mills.length,foundry.courts.length], [13,2])
 assert.deepEqual(trails.map(t => t.key).sort(), Object.keys(trailPlans).sort())
 for (const trail of trails) {
   const ways = trailPlans[trail.key]
+  const [approach] = streetPaths[trail.key]
+  assert.deepEqual([approach.name, Math.round(approach.length)], [trail.street,trail.lead])
   const { name, action } = destinations[trail.key]
   assert.deepEqual([name,action], [trail.title,trail.action])
   assert.deepEqual(ways.map(p => ({ name:p.name, meters:Math.round(p.distance) })), trail.routes)

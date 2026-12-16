@@ -7,6 +7,8 @@ import ReleaseImage from './ReleaseImage.vue'
 const city = data.starport!
 const { hero, trails, survey } = city.relief
 const reserved = survey.candidates.reduce((sum, item) => sum + item.area, 0)
+const signed = (n: number) => (n > 0 ? '+' : '−') + Math.abs(n).toFixed(2)
+const streetEntry = (key: string) => '?trail=' + key + '&street=walk'
 const plan = ref('lower')
 const plans = [
   { id: 'lower', name: '下城山海', detail: '按山势深浅着色。红线串起西山、炉坊、峡湾、运河与回响酒馆。北港在主线之外。' },
@@ -87,7 +89,7 @@ async function copyTrail(query: string) {
       <p class="wt-folio">L4　/　四处山海手稿</p>
       <h2>从画里找到下脚的地方</h2>
       <p>设定画看气氛，局部图看实际路径。图纸上北下南，入口坐标依次为 X、Z，路线长度均为平距，单位为米。</p>
-      <p>游戏中按 <kbd>Q</kbd> 打开山海步道，也可把下方参数加在游戏地址末尾。进入后按 <kbd>G</kbd> 自动跟走，靠近路标按 <kbd>E</kbd> 互动。</p>
+      <p>在游戏街头按 <kbd>Q</kbd> 打开街区图，选择「山海步道」。也可以把下方参数加在游戏地址末尾。<kbd>G</kbd> 切换跟走和自由步行，<kbd>E</kbd> 操作沿途设施。</p>
       <article v-for="(t, i) in trails" :id="'trail-' + t.key" :key="t.key" class="wt-trail">
         <div class="wt-trail-head">
           <h3><em>0{{ i + 2 }}</em>{{ t.title }}</h3>
@@ -106,6 +108,12 @@ async function copyTrail(query: string) {
         <p class="wt-action"><b>{{ t.action }}</b>{{ t.feedback }}</p>
         <div class="wt-trail-foot">
           <span>入口　{{ t.location }}　{{ t.x }} / {{ t.z }}</span>
+          <div>
+            <span>从{{ t.street }}走到入口　{{ t.lead }} m</span>
+            <button type="button" @click="copyTrail(streetEntry(t.key))" :aria-label="'复制从' + t.street + '出发的游戏参数'">
+              <span aria-live="polite">{{ copied === streetEntry(t.key) ? '已复制' : copied === 'manual-' + streetEntry(t.key) ? streetEntry(t.key) : '复制沿街跟走参数' }}</span>
+            </button>
+          </div>
           <div v-for="(r, way) in t.routes" :key="r.name">
             <span>{{ r.name }}　{{ r.meters }} m</span>
             <button type="button" @click="copyTrail(entry(t.key, way))" :aria-label="'复制游戏参数 ' + entry(t.key, way)">
@@ -118,23 +126,34 @@ async function copyTrail(query: string) {
     </div>
 
     <div id="starport-survey" class="wt-chapter">
-      <p class="wt-folio">L3.5　/　用地初勘</p>
+      <p class="wt-folio">L3.5　/　下城步行复测</p>
       <h2>{{ survey.title }}</h2>
+      <p>从北港储罐群走到检修桥，或从酒馆穿过潮门，沿途都要能原路返回。北部裸岩与潮滩的通路增加，西山则把一部分缓坡让给了陡崖与炉坊。</p>
+      <ReleaseImage single-file :src="plate('access')" :width="2800" :height="1970" alt="重构前后下城自然用地和街道的双向连通对照"
+        caption="下城步行复测 · 绿色为通过双向检查的格点，橙色为未通过的候选地" group="mountain-drawings" />
       <div class="wt-land">
         <div class="wt-total">
-          <strong>{{ reserved.toFixed(2) }} km²</strong>
-          <span>初勘候选面积</span>
-          <p>约占下城 {{ survey.land }} km² 干陆地的 {{ (reserved / survey.land * 100).toFixed(1) }}%。实际可玩面积另行实测。</p>
+          <strong>{{ survey.connected.toFixed(2) }} km²</strong>
+          <span>通过静态双向检查的格点折算面积</span>
+          <p>约占下城干陆地的 {{ (survey.connected / survey.land * 100).toFixed(1) }}%。比改造前增加 {{ (survey.connected - survey.baseline).toFixed(2) }} km²。</p>
         </div>
         <dl>
           <div v-for="item in survey.candidates" :key="item.label">
             <dt>{{ item.label }}<small>{{ item.detail }}</small></dt>
-            <dd>{{ item.area }} km²</dd>
+            <dd>{{ item.linked.toFixed(2) }} km²<small>较原来 {{ signed(item.linked-item.before) }} km²</small></dd>
           </div>
         </dl>
       </div>
       <div class="wt-method"><b>筛查方法与限制</b>
-        <p>{{ survey.basis }}</p><p>{{ survey.note }}</p>
+        <p>{{ survey.basis }}</p>
+        <p>每隔 1.5625 米取样。{{ survey.land.toFixed(2) }} km² 干陆地中，入选 {{ reserved.toFixed(2) }} km²，可站立 {{ survey.standing.toFixed(2) }} km²。{{ survey.note }}</p>
+        <div class="wt-sampling">
+          <b>取样间距如何影响面积</b>
+          <p>粗网格可能跨过一整条狭长通路。把间距从 3.125 米再减半，两次算出的净增量都约为 0.42 km²。上图采用间距最小的一组。</p>
+          <div class="wt-check" v-for="r in survey.resolutions" :key="r.step">
+            <span>间距 {{ r.step }} m</span><span>{{ r.before.toFixed(3) }} → {{ r.after.toFixed(3) }} km²</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -211,7 +230,12 @@ async function copyTrail(query: string) {
 .wt-trail-foot button { padding: 6px 10px; color: var(--wt-water); background: var(--bunny-fabric); }
 .wt-trail-foot button:hover { background: var(--bunny-bone); }
 .wt-trail-foot button code { user-select: all; color: inherit; font-size: 14px; padding: 0; margin-right: .8em; background: transparent; }
-.wt-land { display: grid; grid-template-columns: 1fr 1.45fr; gap: 10px 24px; }
+.wt-land { display: grid; grid-template-columns: 1fr 1.45fr; gap: 10px 24px; margin-top: 18px; }
+.wt-land dd { text-align: right; font-variant-numeric: tabular-nums; }
+.wt-land dd small { font-weight: 400; }
+.wt-check { display: flex; justify-content: space-between; gap: .4em; flex-wrap: wrap; max-width: 38em; border-bottom: 1px solid var(--bunny-rule); padding: .6em 0; font-variant-numeric: tabular-nums; }
+.wt-sampling { padding: 15px 0; }
+.wt-sampling b { color: var(--wt-water); }
 .wt-land dl { margin: 0; }
 .wt-land dl > div { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--bunny-rule); }
 .wt-land dd { margin: 0; color: var(--wt-water); font-weight: 700; }

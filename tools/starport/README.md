@@ -17,7 +17,17 @@ node --test test/starport.test.mjs
 - 总图以塔轴为原点，东为 +X，北为 −Z。两层共用比例尺。下城地形取自 `basin/grid.js`，道路取自实际街道中心线。纵剖沿 Z = 0，海拔与平距同尺。图上点符号及文字按可读性放大。
 - 四处详图分别读取炉坊基址与石阶、峡谷路径和站台、潮门与北港低潮岩面。四个入口、分路及平距取自 `landform/routes.js`。入口坐标是 X、Z，先对照游戏中 `?trail=` 的默认落脚点，再复核 `&way=1` 支路和互动位置。
 - 生成器遇到标高、半径、路径或站点不一致时会中止。核对场景后，修订 `docs/.vitepress/data/world/world.json` 中的 `starport.relief`、`WhiteTowerAtlas.vue` 的图注及 `docs/world/starport.md` 的搜索摘要。查看新图中引线、道路和文字是否重叠。
-- 用地初勘采用独立的选址提案。数字用于比较生态分区，不随渲染地形刷新，不能直接用作实机可达面积。
+- 查阅路线时，游戏参数附加 `&street=walk` 可从原街区出发走到入口。生成器同时核对每条引路的出发地和长度。
+
+## 下城步行复测
+
+第八张图独立取两次游戏检查的格点数据。按场景的 `tools/landform/survey.mjs` 和 `access.mjs` 先后输出地形和连通报告，使用相同尺度与筛选条件。检查地形时使用对应版本的建筑投影，连通检查指向对应版本的游戏。原版为 world 的 `b5d0428`，道路预留沿用该版的 `keepClear`。新版取公共道路预留 `publicWay`，另行刻画自然步道。
+
+```sh
+node tools/starport/access.mjs "$OLD_SURVEY" "$OLD_FIELD" "$SURVEY" "$FIELD" --check
+```
+
+去掉 `--check` 会重绘对照图。地形目录提供 `survey.json`、`ward.bin`、`out.bin`，连通目录提供 `access-report.json` 与 `linked.bin`。图面将每边 3,200 个格点合并成 800 个显示单元，按每个单元出现最多的类别上色。面积以全部原始格点核算。1.5625 米间距和 3.125 米间距用于相互验证，6.25 米间距保留作窄路漏检的对照。所有结果仅表示下城候选地中与道路双向连通的静态格点投影。
 
 ## 本地查阅
 
