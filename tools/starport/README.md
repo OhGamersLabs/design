@@ -1,0 +1,32 @@
+# 白塔星城山海图纸
+
+`/world/starport` 的图纸直接使用随设计站提交的七张 SVG。建站和浏览均可脱离游戏工程。只有调整地形、路线或重新出图时才需要配套的 `world` 仓库。
+
+## 按实机几何重新出图
+
+在两个仓库各自安装依赖后，从设计站根目录执行。把示例中的目录换成包含 `src/geography.js` 和 `tools/landform/tides/shoreprint.mjs` 的场景目录。
+
+```sh
+SCENE=../world/scenes/white-tower
+node tools/starport/build.mjs "$SCENE"
+node tools/starport/build.mjs "$SCENE" --check
+node --test test/starport.test.mjs
+```
+
+- 生成器写入 `docs/public/characters/world/wt-survey-*-latest.svg`。`--check` 逐字节比对，不写入文件。
+- 总图以塔轴为原点，东为 +X，北为 −Z。两层共用比例尺。下城地形取自 `basin/grid.js`，道路取自实际街道中心线。纵剖沿 Z = 0，海拔与平距同尺。图上点符号及文字按可读性放大。
+- 四处详图分别读取炉坊基址与石阶、峡谷路径和站台、潮门与北港低潮岩面。四个入口、分路及平距取自 `landform/routes.js`。入口坐标是 X、Z，先对照游戏中 `?trail=` 的默认落脚点，再复核 `&way=1` 支路和互动位置。
+- 生成器遇到标高、半径、路径或站点不一致时会中止。核对场景后，修订 `docs/.vitepress/data/world/world.json` 中的 `starport.relief`、`WhiteTowerAtlas.vue` 的图注及 `docs/world/starport.md` 的搜索摘要。查看新图中引线、道路和文字是否重叠。
+- 用地初勘采用独立的选址提案。数字用于比较生态分区，不随渲染地形刷新，不能直接用作实机可达面积。
+
+## 本地查阅
+
+```sh
+npm run build
+npm run check:site
+python3 tools/local-preview.py --port 4781
+```
+
+浏览 [山海手稿](http://127.0.0.1:4781/world/starport)。总图切换上下城，点图可放大。五幅设定画的整幅 WebP、缩略图和清单都随站点入库。按仓库原图约定，PNG 放在本地 `.release/world/wt-relief-*-latest.png`，通过 `/media/world/` 查阅，完整素材库可执行 `npm run check:local`。只有原图入口依赖本地 PNG。
+
+十二公里原图和方案在 [原案总规](http://127.0.0.1:4781/world/starport#starport-archive) 归档。原案 Markdown 以静态下载提供，排除在当前页面和搜索索引之外。

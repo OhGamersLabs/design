@@ -5218,6 +5218,36 @@
     },
     {
       "character": "world",
+      "path": "/media/world/wt-relief-bridge-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-relief-bridge-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-relief-fissure-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-relief-fissure-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-relief-ridge-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-relief-ridge-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-relief-tidal-arch-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-relief-tidal-arch-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
+      "path": "/media/world/wt-relief-windlass-latest.png",
+      "key": "x_ops/design/characters/world/latest/wt-relief-windlass-latest.png",
+      "contentType": "image/png"
+    },
+    {
+      "character": "world",
       "path": "/media/world/wt-ship-guihang-ark-latest.png",
       "key": "x_ops/design/characters/world/latest/wt-ship-guihang-ark-latest.png",
       "contentType": "image/png"

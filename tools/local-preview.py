@@ -16,6 +16,11 @@ def local_media():
             for item in catalog['assets']}
 
 
+class PreviewServer(http.server.ThreadingHTTPServer):
+    # VitePress starts module preloads and the atlas illustrations together.
+    # The five-connection default can reset a cold browser's pending images.
+    request_queue_size = 128
+
 
 class Handler(http.server.BaseHTTPRequestHandler):
     def do_HEAD(self):
@@ -61,4 +66,4 @@ if __name__ == '__main__':
     parser.add_argument('--port', type=int, default=4173)
     args = parser.parse_args()
     print(f'Local layout preview: http://127.0.0.1:{args.port}/', flush=True)
-    http.server.ThreadingHTTPServer(('127.0.0.1', args.port), Handler).serve_forever()
+    PreviewServer(('127.0.0.1', args.port), Handler).serve_forever()

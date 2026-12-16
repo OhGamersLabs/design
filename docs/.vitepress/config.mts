@@ -9,6 +9,9 @@ export default defineConfig({
   title: 'OhGamers 星环设定集',
   description: 'OhGamers 星环纪元官方美术设定集：十一人全员主视觉、角色图鉴、世界总纲、主线漫画连载与通用制作规范。',
   cleanUrls: true,
+  // Serve the superseded technical manuscript as a download only. Indexing
+  // it as a second page would return obsolete elevations in local search.
+  srcExclude: ['public/catalog/world/wt-city-archive.md'],
   appearance: false,
   markdown: { headers: true },
   head: [

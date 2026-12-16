@@ -1,0 +1,57 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import test from 'node:test'
+import { loadWorld } from '../docs/.vitepress/world.mjs'
+import { assetById } from '../docs/.vitepress/theme/character-site.mjs'
+
+const world = loadWorld()
+const city = world.starport
+const { hero, trails, survey } = city.relief
+const search = readFileSync('docs/world/starport.md', 'utf8')
+
+test('White Tower atlas keeps its terrain scale separate from the archived master plan', () => {
+  assert.deepEqual(city.facts.map(f => f.value), ['5,000 m', '4,000 m', '+500 m', '+1,000 m'])
+  assert.equal(city.pillars.length, 6)
+  assert.equal(city.zones.length, 7)
+  assert.equal(survey.candidates.reduce((a, b) => a + b.area, 0).toFixed(2), '6.49')
+  assert.ok(survey.land > 6.49)
+  assert.match(survey.note, /只用于预留用地/)
+  assert.doesNotMatch(search, /3,55[02]|12,000 m|2,400 m/)
+  const old = JSON.parse(readFileSync('docs/public/catalog/world/wt-city-archive.json', 'utf8'))
+  assert.equal(old.status, 'archived')
+  assert.match(old.current, /#starport-relief$/)
+  assert.ok(city.archivePlates.length && city.groundBase && city.orbitalStarport)
+})
+
+test('each game entrance has a searchable anchor, a district, coordinates and a standalone drawing', () => {
+  assert.deepEqual(trails.map(t => t.key), ['west', 'gorge', 'tide', 'north'])
+  for (const t of trails) {
+    assert.ok(search.includes('{#trail-' + t.key + '}') && search.includes('?trail=' + t.key))
+    assert.ok(city.zones.some(z => z.id === 'zone-' + t.zone))
+    assert.ok(Math.hypot(t.x, t.z) > 0 && Math.hypot(t.x, t.z) <= 2500)
+    assert.ok(t.location && t.route && t.wayfinding && t.landscape)
+    assert.ok(t.feedback && search.includes(t.action))
+    for (const [i, path] of t.routes.entries()) {
+      assert.ok(path.meters > 0 && path.name)
+      assert.ok(search.includes('?trail=' + t.key + (i ? '&way=' + i : '')))
+    }
+    assert.ok(survey.candidates.some(c => c.label === t.ecosystem))
+  }
+  for (const key of ['lower', 'upper', 'section', ...trails.map(t => t.key)]) {
+    const svg = readFileSync('docs/public/characters/world/wt-survey-' + key + '-latest.svg', 'utf8')
+    assert.match(svg, /<title>白塔星城/)
+    assert.doesNotMatch(svg, /NaN|Infinity|undefined|<script|href=/)
+  }
+})
+
+test('five distinct environment studies resolve to the full-size art, original and thumbnail', () => {
+  const art = [hero, ...trails]
+  assert.equal(new Set(art.map(p => p.id)).size, 5)
+  for (const plate of art) {
+    const a = assetById(world.assets, plate.id)
+    assert.equal(a.web.path, '/characters/world/' + plate.id + '.webp')
+    assert.equal(a.thumb.path, '/site/thumbs/world/' + plate.id + '.webp')
+    assert.equal(a.original.path, '/media/world/' + plate.id + '.png')
+    assert.ok(a.web.width > a.thumb.width && a.web.width >= 1600)
+  }
+})
