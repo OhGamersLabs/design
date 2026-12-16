@@ -13,22 +13,36 @@ test('White Tower atlas keeps its terrain scale separate from the archived maste
   assert.deepEqual(city.facts.map(f => f.value), ['5,000 m', '4,000 m', '+500 m', '+1,000 m'])
   assert.equal(city.pillars.length, 6)
   assert.equal(city.zones.length, 7)
-  assert.equal(survey.candidates.reduce((a, b) => a + b.area, 0).toFixed(4), '7.0017')
+  assert.equal(survey.candidates.reduce((a, b) => a + b.area, 0).toFixed(4), '7.0021')
   assert.equal(survey.candidates.reduce((a, b) => a + b.linked, 0).toFixed(4), survey.connected.toFixed(4))
   assert.ok(survey.candidates.every(c => c.linked > 0 && c.linked <= c.area))
-  assert.ok(survey.land > 7.0017 && 7.0017 >= survey.standing && survey.standing >= survey.connected)
-  assert.deepEqual([survey.baseline,survey.connected],[5.4862,5.9027])
+  assert.ok(survey.land > 7.0021 && 7.0021 >= survey.standing && survey.standing >= survey.connected)
+  assert.deepEqual([survey.baseline,survey.connected],[5.4862,5.9149])
   const paired = survey.resolutions
   assert.deepEqual(paired.map(r => r.step), [6.25,3.125,1.5625])
   assert.equal(paired.at(-1).after, survey.connected)
   assert.equal(paired.at(-1).before, survey.baseline)
-  assert.ok(paired.slice(1).every(r => (r.after - r.before).toFixed(2) === '0.42'))
+  assert.ok(paired.slice(1).every(r => (r.after - r.before).toFixed(2) === '0.43'))
   assert.match(survey.note, /只用于预留用地/)
   assert.doesNotMatch(search, /3,55[02]|12,000 m|2,400 m/)
   const old = JSON.parse(readFileSync('docs/public/catalog/world/wt-city-archive.json', 'utf8'))
   assert.equal(old.status, 'archived')
   assert.match(old.current, /#starport-relief$/)
   assert.ok(city.archivePlates.length && city.groundBase && city.orbitalStarport)
+})
+
+test('two reversible hillside walks preserve the bridge underpass and street entrance', () => {
+  const paths = city.relief.hillsides
+  assert.deepEqual(paths.map(r=>[r.key,r.profile.length,r.profile.at(-1)[0]]),[['kilns',21,409],['pines',28,650]])
+  for (const {key,stations,profile} of paths) {
+    assert.equal(stations.length,5)
+    assert.ok(search.includes('?trail='+key))
+    for (const s of stations) {
+      assert.ok(search.includes(s.name))
+      assert.ok(profile.some(([x,y])=>x===s.metres&&y===s.elevation))
+    }
+  }
+  assert.equal(paths[1].stations.find(s=>s.id==='bridge').elevation,284.6)
 })
 
 test('the eight stopping points lie on the actual downhill profile in order', () => {

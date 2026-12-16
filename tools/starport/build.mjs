@@ -11,7 +11,7 @@ import { west, gorge, tide, rift } from './trails.mjs'
 const [scene, option] = process.argv.slice(2)
 if (!scene || option && option !== '--check') throw Error('Provide a White Tower scene directory, optionally followed by --check.')
 const world = new URL('../../docs/.vitepress/data/world/world.json', import.meta.url)
-const { trails, stations, profile } = JSON.parse(await readFile(world, 'utf8')).starport.relief
+const { trails, stations, profile, hillsides } = JSON.parse(await readFile(world, 'utf8')).starport.relief
 const load = f => import(pathToFileURL(resolve(scene, 'src', f + '.js')).href)
 const [city, grid, tower, steps, valley, rock, cable, shore, sands, foundry, routes] = await Promise.all([
   'geography', 'basin/grid', 'terrace/registration', 'landform/west/plan',
@@ -27,10 +27,17 @@ assert.deepEqual([city.WELL_RING,city.WELL_RADIUS,city.wells.length,city.PASS.en
 const { destinations, trailPlans } = routes
 const { streetPaths } = await load('landform/approach')
 const { mountainRoad: road } = await load('landform/traverse')
-assert.deepEqual(profile, road.nodes.map(({y}, i) => [Math.round(road.lengths[i]), +y.toFixed(1)]))
-assert.deepEqual(stations, road.stations.map(({id, name, index}) => ({
-  id, name, metres: profile[index][0], elevation: profile[index][1],
-})))
+const { hillsideTrails } = await load('landform/hillsides')
+assert.deepEqual(hillsides.map(t=>t.key),Object.keys(hillsideTrails))
+assert.equal(steps.hillSteps.reduce((n,t)=>n+t.steps,0),225)
+function checkProfile({profile, stations}, path) {
+  assert.deepEqual(profile, path.nodes.map(({y}, i) => [Math.round(path.lengths[i]), +y.toFixed(1)]))
+  assert.deepEqual(stations, path.stations.map(({id, name, index}) => ({
+    id, name, metres: profile[index][0], elevation: profile[index][1],
+  })))
+}
+checkProfile({profile,stations},road)
+for(const t of hillsides)checkProfile(t,hillsideTrails[t.key])
 assert.deepEqual([foundry.mills.length,foundry.courts.length], [13,2])
 assert.deepEqual(trails.map(t => t.key).sort(), Object.keys(trailPlans).sort())
 for (const trail of trails) {
@@ -48,7 +55,7 @@ for (const trail of trails) {
 const ground = relief(grid)
 const coast = headlandPrint(sands.tideAt(0).level)
 const images = {
-  lower: plan(city,ground,trails,false,road), upper: plan(city,ground,trails,true),
+  lower: plan(city,ground,trails,false,road,hillsideTrails), upper: plan(city,ground,trails,true),
   section: section(city,grid,tower), west: west(steps,city,grid,foundry), gorge: gorge(valley,rock,cable),
   tide: tide(shore,sands,grid,coast.east), north: rift(shore,sands,grid,coast.north),
 }

@@ -12,7 +12,7 @@ const signed = (n: number) => (n > 0 ? '+' : '−') + Math.abs(n).toFixed(2)
 const streetEntry = (key: string) => '?trail=' + key + '&street=walk'
 const plan = ref('lower')
 const plans = [
-  { id: 'lower', name: '下城山海', detail: '按山势深浅着色。红线串起西山、炉坊、峡湾、运河与回响酒馆。北港在主线之外。' },
+  { id: 'lower', name: '下城山海', detail: '按山势深浅着色。红线串起西山、炉坊、峡湾、运河与回响酒馆。青线分别通往炉街眺台和松岭眺台。' },
   { id: 'upper', name: '上城环渠', detail: '三道环渠半径约 667、1,050、1,433 米。浅青色径向带为九条透光晶廊，黑色空心圆为六座主井。' },
 ]
 const plate = (id: string) => `/characters/world/wt-survey-${id}-latest.svg`
@@ -131,7 +131,7 @@ async function copyTrail(query: string) {
     <div id="starport-survey" class="wt-chapter">
       <p class="wt-folio">L3.5　/　下城步行复测</p>
       <h2>{{ survey.title }}</h2>
-      <p>从北港储罐群走到检修桥，或从酒馆穿过潮门，沿途都要能原路返回。北部裸岩与潮滩的通路增加，西山则把一部分缓坡让给了陡崖与炉坊。</p>
+      <p>北部裸岩与潮滩增加了可通行的地面。山脊和溪谷仍减少约 14.2 公顷，主要是陡坡增多。炉后新石阶为山舍接回约 1.2 公顷的通路。</p>
       <ReleaseImage single-file :src="plate('access')" :width="2800" :height="1970" alt="重构前后下城自然用地和街道的双向连通对照"
         caption="下城步行复测 · 绿色为通过双向检查的格点，橙色为未通过的候选地" group="mountain-drawings" />
       <div class="wt-land">
@@ -150,9 +150,10 @@ async function copyTrail(query: string) {
       <div class="wt-method"><b>筛查方法与限制</b>
         <p>{{ survey.basis }}</p>
         <p>每隔 1.5625 米取样。{{ survey.land.toFixed(2) }} km² 干陆地中，入选 {{ reserved.toFixed(2) }} km²，可站立 {{ survey.standing.toFixed(2) }} km²。{{ survey.note }}</p>
+        <p>松岭山径从桥下穿过，实走连通。图上只按水平坐标取一层地面，桥下接出的约 1.55 公顷林地仍按未连通处理。</p>
         <div class="wt-sampling">
           <b>取样间距如何影响面积</b>
-          <p>粗网格可能跨过一整条狭长通路。把间距从 3.125 米再减半，两次算出的净增量都约为 0.42 km²。上图采用间距最小的一组。</p>
+          <p>粗网格可能跨过一整条狭长通路。把间距从 3.125 米再减半，两次算出的净增量都约为 0.43 km²。上图采用间距最小的一组。</p>
           <div class="wt-check" v-for="r in survey.resolutions" :key="r.step">
             <span>间距 {{ r.step }} m</span><span>{{ r.before.toFixed(3) }} → {{ r.after.toFixed(3) }} km²</span>
           </div>

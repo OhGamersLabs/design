@@ -19,7 +19,7 @@ export function relief({ rockFloor, step }) {
 }
 
 // Use the same ordered bends as the in-game traversal, including the bridge approaches.
-function lowerCity(g, road) {
+function lowerCity(g, road, hills) {
   const walk = road.nodes.map(({x,z}) => [x,z])
   const km = road.length / 1000
   const out = [
@@ -31,6 +31,11 @@ function lowerCity(g, road) {
     ...g.places.filter(p=>p.id.startsWith('L')).map(p => ring(...at([p.x,p.z]), 5.7, paper, ink, 2.7)),
   ]
   // Offsets keep lettering off route junctions and the two depth frames.
+  for (const {nodes} of Object.values(hills)) {
+    const path=nodes.map(({x,z})=>[x,z])
+    out.push(route(path,paper,11), route(path,teal,6), ring(...at(path.at(-1)),7,teal,paper,2))
+  }
+  out.push(line([[56,868],[112,868]],teal,6),text(126,875,'炉后与松岭山径',21,ink,'start',halo))
   const labels = [
     ['L22','高墙灰隙',-52,-26], ['L01','暗账冷港',46,34], ['L09','东海湾',33,-28],
     ['L18','蒸汽无名坊',30,44], ['L21','铁骨修械廊',20,-34], ['L17','峡湾浮台',-63,53],
@@ -82,7 +87,7 @@ function upperCity(g) {
   return out
 }
 
-export function plan(g, ground, sites, upper, road) {
+export function plan(g, ground, sites, upper, road, hills) {
   const title = upper ? '上城 · 三道环渠' : '下城 · 山海与街路'
   const bridge = [[g.PASS.start,0],[g.PASS.end,0]]
   const out = [
@@ -90,7 +95,7 @@ export function plan(g, ground, sites, upper, road) {
     '<g clip-path="url(#rim)">',mark(g.CITY_RADIUS,sea),
     `<g opacity="${upper ? .46 : 1}">`,...ground,'</g></g>',
     mark(g.CITY_RADIUS,'none',muted,1.8),
-    ...(upper ? upperCity(g) : lowerCity(g, road)),
+    ...(upper ? upperCity(g) : lowerCity(g, road, hills)),
   ]
   const outline = upper ? g.DECK_RADIUS : g.CITY_RADIUS
   for (const i of range(6)) {

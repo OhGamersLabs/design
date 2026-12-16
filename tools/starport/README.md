@@ -1,8 +1,10 @@
 # 白塔星城山海图纸
 
-`/world/starport` 的图纸直接使用随设计站提交的七张 SVG。建站和浏览均可脱离游戏工程。只有调整地形、路线或重新出图时才需要配套的 `world` 仓库。
+`/world/starport` 的图纸直接使用随设计站提交的八张 SVG。建站和浏览均可脱离游戏工程。只有调整地形、路线或重新出图时才需要配套的 `world` 仓库。
 
 ## 按实机几何重新出图
+
+下城总图另绘两条山径。游戏的 `landform/hillsides.js` 给出各自的地面层、站点和里程，出图会逐点核对 `relief.hillsides`。松岭山径从桥下走，不能用同一位置的桥面标高替换。
 
 在两个仓库各自安装依赖后，从设计站根目录执行。把示例中的目录换成包含 `src/geography.js` 和 `tools/landform/tides/shoreprint.mjs` 的场景目录。
 
