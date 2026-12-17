@@ -1,3 +1,4 @@
+import { traceFor } from './approach.js'
 import { openingFor } from './doors.js'
 import { doorFrame, routeClearance, length, round, atDistance, spatialLength, sum } from './geometry.js'
 import { gradeLanes, threshold } from './grading.js'
@@ -272,6 +273,7 @@ export function createBook(atlas, data) {
     }
   })
   const lots = atlas.lots.map((l) => lotDetail(l, atlas, data, lanes))
+  for (const m of lots) if (m.lane) m.access.trace = traceFor(m, person.radius)
   const extra = shared(data)
   const all = [...lots, ...extra]
   const byId = Object.fromEntries(all.map((m) => [m.key, m]))
@@ -307,4 +309,15 @@ export function createBook(atlas, data) {
     byId,
     highlights: highlights.map((id) => byId[id]),
   }
+}
+
+// Use the same ordered set for sidebar groups and previous / next links.
+export function chapterPages(list, current) {
+  const groups = chapterOrder.map((name) => ({ name, entries: list.filter((m) => m.group === name) }))
+  const sequence = groups.flatMap((group) => group.entries)
+  const index = sequence.indexOf(current)
+  const size = sequence.length
+  const neighbors =
+    index < 0 || size < 2 ? [] : [sequence[(index + size - 1) % size], sequence[(index + 1) % size]]
+  return { groups, neighbors }
 }

@@ -121,7 +121,9 @@ function plan(m) {
       221,
       534,
       302,
-      poly(path, 'none', paper, v.px * lane.w + 2, false) + poly(path, 'none', red, 3, false),
+      poly(path, 'none', paper, v.px * lane.w + 2, false) +
+        (m.access.trace.turn ? poly(path, 'none', dim, 2, false, '5 5') : '') +
+        poly(m.access.trace.points.map(p), 'none', red, 3, false),
     )
   }
   if (!m.rib) a += dot(...p(m.door), 7, red, paper, 2.4)
@@ -133,7 +135,7 @@ function plan(m) {
 
 function pathway(m, book) {
   const { lane, access: a } = m
-  let txt = block(54, 659, 1002, '03', '从门口到街上', lane.connects + '　/　沿步线展开')
+  let txt = block(54, 659, 1002, '03', '从门口到街上', lane.connects + '　/　沿巷轴展开')
   const natural = lane.points.map((p, i) => [length(lane.points.slice(0, i + 1)), lane.ground[i]])
   const all = [...a.grade.line, ...natural]
   const v = viewport(

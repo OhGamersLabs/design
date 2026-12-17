@@ -112,12 +112,19 @@ function alley(m, book) {
   for (const [pts, size, c] of [
     [next, 4, sea],
     ...linked.map((l) => [l.points, l.w, dim]),
-    [lane.points, lane.w, red],
+    [lane.points, lane.w, a.trace.turn ? dim : red],
   ]) {
     const line = pts.map(p.p)
     w += poly(line, 'none', '#e0dbca', Math.max(5, p.px * size), false) + poly(line, 'none', c, 3, false)
   }
   w += poly(outline.map(p.p), m.family.body, ink, 2.4)
+  if (a.trace.turn) {
+    const moved = a.trace.points.map(p.p)
+    w +=
+      poly(moved, 'none', light, Math.max(6, 0.6 * p.px), false) +
+      poly(moved, 'none', red, 3, false) +
+      dot(...moved[1], 5, red, light, 2)
+  }
   for (const { d } of a.stops.slice(1)) w += dot(...p.p(atDistance(lane.points, d)), 6, ink, light, 2)
   w += index(...p.p(m.door), '门') + north(1026, 272) + ruler(91, 690, p.px, 139)
   s += clip('lane', 54, 219, 1022, 500, w)
@@ -146,6 +153,38 @@ function alley(m, book) {
   })
   if (a.stops.length > 5)
     s += label(1112, 524, '另有 ' + (a.stops.length - 5) + ' 个接点，详见地块数据。', 17, dim)
+  if (a.trace.turn) {
+    const [q, r, t] = a.trace.points
+    const nx = (r[0] - q[0]) / a.trace.turn,
+      nz = (r[1] - q[1]) / a.trace.turn
+    const local = ([x, z]) => [
+      1242 + 100 * ((x - q[0]) * nz - (z - q[1]) * nx),
+      608 + 100 * ((x - q[0]) * nx + (z - q[1]) * nz),
+    ]
+    const band = poly([local(q), local(r), local(t)], 'none', '#bfdfcc', 60, false)
+    const steps = poly([local(q), local(r), local(t)], 'none', red, 3, false)
+    s +=
+      line(1112, 551, 1626, 551, faint) +
+      clip(
+        'corner',
+        1112,
+        560,
+        260,
+        175,
+        rect(1112, 560, 260, 175, 'url(#grid)') +
+          band +
+          poly([local(q), local(t)], 'none', dim, 2, false, '6 4') +
+          steps +
+          rect(1112, 579, 130 - m.w * 50, 29, 'url(#stone)', ink, 2) +
+          rect(1242 + m.w * 50, 579, 130 - m.w * 50, 29, 'url(#stone)', ink, 2) +
+          dot(...local(r), 30, 'none', jade, 2) +
+          dot(...local(r), 4, red),
+      )
+    s +=
+      label(1390, 590, '门前转角   1 : 40', 20, red, 650) +
+      words(1390, 626, '先走 0.60 米再转。红线为步线，绿带宽 0.60 米。灰虚线为巷轴。', 12, 17, dim, 26)
+    return s
+  }
   s +=
     line(1112, 551, 1626, 551, faint) +
     label(1112, 592, '从图纸到街景', 21, red, 650) +

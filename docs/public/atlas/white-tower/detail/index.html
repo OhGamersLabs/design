@@ -81,6 +81,7 @@
         <div id="notes"></div>
       </div>
       <section class="evidence" id="evidence"></section>
+      <nav id="pager" class="pager" aria-label="按当前目录翻页" hidden></nav>
     </section>
     <section id="audit" hidden>
       <div class="mast">
@@ -89,17 +90,19 @@
       </div>
       <p class="intro">每次打开图册时，依据当前图纸重算。点击地点名称回看图纸，导出数据可查高程、尺寸与取值。详图代表设计提案，记录不包含实机或工程安全验收。</p>
       <div id="summary"></div>
+      <section id="priority" class="basis" hidden></section>
       <section class="basis">
         <h2>核验依据与范围</h2>
         <p>地块轮廓与 33 点剖面取自图 03、24、25。主城用 2 米山脊原始高程，村镇用 2.5 米地形。平面 X 向东、Z 向南，标高以海平面为零。原坡、设计基底和门槛分别记录，资料精度不代表现场测量精度。</p>
         <p>门前巷按图面长度试排。新排梯段每级最高 0.18 米，踏面 0.28 米，每跑至多 16 级。绞盘巷到茶棚的首跑用 18 级以对齐门前平台。折返梯另核对三列长度。村镇在支巷相接处共用同一标高。高侧不能入户时改在岩壁换层。</p>
+        <p>在门洞处切开外墙，沿出门步线逐段量到两侧门框和相邻建筑的最近距离，按单人半径 0.30 米核对。18 条贴墙的村镇小巷从门口向外走 0.60 米再转向，巷轴和街口位置照原图。</p>
         <p>门侧余墙只量到最近折角。双扇平移各需门宽的一半加 0.09 米止挡。余墙不足的 11 处改用分节上翻，核对上方 0.38 米和向内收纳深度。可对比<a href="#B012/door/1">铸台窄门</a>与<a href="#B018/door/1">主观测厅</a>。</p>
         <p>室内步线从图 07 至 19 中 12 栋入口层的门槛走到 48 个目的地。按墙体、柱与陈设轮廓重新算最近距离，中心线两侧各留 0.60 米。早市单独检查 10 开间、上下井位、货台与东阶。人物高 1.70 米，肘高 1.00 米，手部活动取 0.60 米试排半径。</p>
         <p>同类道具按代表地址查阅。标高和互动是游戏美术设计参数。地基承载、排水能力、风与潮汐、动态设备安全、人物动画与攀爬碰撞仍需单独验证。</p>
       </section>
       <div class="checks">
         <label>范围<select id="scope" aria-label="选择核验范围"></select></label>
-        <label>结果<select id="status" aria-label="选择核验结果"><option value="">全部</option><option value="bad">需修正</option><option value="ok">通过</option></select></label>
+        <label>结果<select id="status" aria-label="选择核验结果"><option value="">全部</option><option value="bad">需修正</option><option value="review">优先实测</option><option value="ok">通过</option></select></label>
         <label>查找<input id="filter" type="search" placeholder="编号、地点或核验项"></label>
         <button id="report">导出核验数据</button>
       </div>

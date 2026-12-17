@@ -1,4 +1,4 @@
-import { createBook, chapterOrder } from './model.js'
+import { createBook, chapterPages } from './model.js'
 import { laneId } from './grading.js'
 import { tabs, exportRecord } from './plates.js'
 import { audit } from './audit.js'
@@ -76,10 +76,15 @@ function catalogue(reveal = false) {
   const list = scope.filter((m) => !q || match(terms(m), q))
   const extras = !all && item && !q && !list.includes(item)
   if (extras) list.unshift(item)
+  const { groups, neighbors } = chapterPages(list, item)
+  const [prev, next] = neighbors
+  $('pager').innerHTML = neighbors.length
+    ? link(prev.key, '← ' + prev.title) + link(next.key, next.title + ' →')
+    : ''
+  $('pager').hidden = !neighbors.length
   $('places').innerHTML =
-    chapterOrder
-      .map((group) => {
-        const entries = list.filter((m) => m.group === group)
+    groups
+      .map(({ name: group, entries }) => {
         if (!entries.length) return ''
         return (
           '<h3>' +
@@ -257,6 +262,8 @@ function notes(m, t) {
         ['剖线最大切入', fmt(m.cut) + ' m'],
         ['剖线下方留空', fmt(m.fill) + ' m'],
       ])
+    if (a?.trace.turn)
+      s += para('入户巷沿墙而过。向门外走 0.60 米再转弯，步线保留原有巷宽、门位和街口。详见入户巷道图。')
     if (a?.shaft)
       s += para(
         '升降行程 ' +
@@ -331,6 +338,12 @@ function notes(m, t) {
   }
   const near = neighbors[m.key]
   if (near) s += '<p>接着看　' + near.map((k) => link(k, book.byId[k].title)).join('　') + '</p>'
+  const tight = report.review.find((r) => r.key === m.key)
+  if (tight)
+    s +=
+      '<p class="priority">优先实测　·　扣除角色半径后，转角仅余约 ' +
+      tight.reserveMm +
+      ' mm。实机复查转身与碰撞。</p>'
   return s + '<button id="datafile">导出本处数据</button>'
 }
 const neighbors = {
@@ -346,15 +359,21 @@ const neighbors = {
 function row(r) {
   const m = book.byId[r.key]
   const target =
-    { 门扇: '/door', 人物: '/use', 零件: '/part', 引用: '/use', 室内: '/entry', 接坡: '/grade' }[
-      r.group
-    ] ?? ''
+    {
+      步线: m?.floor ? '/grade' : '/lane',
+      门扇: '/door',
+      人物: '/use',
+      零件: '/part',
+      引用: '/use',
+      室内: '/entry',
+      接坡: '/grade',
+    }[r.group] ?? ''
   const ref = m ? link(m.key + target, m.key + ' ' + m.title) : '全境'
   return (
     '<div class="record"><b class="' +
-    (r.ok ? 'positive' : 'fail') +
+    (r.review ? 'priority' : r.ok ? 'positive' : 'fail') +
     '">' +
-    (r.ok ? '通过' : '需修正') +
+    (r.review ? '优先实测' : r.ok ? '通过' : '需修正') +
     '</b><span>' +
     ref +
     '</span><span>' +
@@ -449,10 +468,6 @@ function showDesk(hash) {
     )
   const records = report.byKey[m.key] || [],
     ok = records.filter((x) => x.ok).length
-  const seq = book.highlights.includes(m) ? book.highlights : book.lots,
-    idx = seq.indexOf(m)
-  const prev = seq[(idx - 1 + seq.length) % seq.length],
-    next = seq[(idx + 1) % seq.length]
   $('evidence').innerHTML =
     '<div class="heading"><h2>本处核验</h2>' +
     link('audit', '看全城记录 →') +
@@ -467,11 +482,7 @@ function showDesk(hash) {
     records.length +
     ' 项通过　·　查看取值</summary>' +
     records.map(row).join('') +
-    '</details><p>图纸校核只涵盖标出的尺寸、平面路径和设计关系。实机碰撞、设备承载与作者审定分开记录。</p>' +
-    '<div class="pager">' +
-    link(prev.key, '← ' + prev.title) +
-    link(next.key, next.title + ' →') +
-    '</div>'
+    '</details><p>图纸校核只涵盖标出的尺寸、平面路径和设计关系。实机碰撞、设备承载与作者审定分开记录。</p>'
   if (!same) {
     zoomTo(1)
     window.scrollTo(0, 0)
@@ -488,7 +499,7 @@ function showRecords(reset = true) {
   const rows = report.rows.filter(
     (r) =>
       (!scope || r.group === scope) &&
-      (!status || r.ok === (status === 'ok')) &&
+      (!status || (status === 'review' ? r.review : r.ok === (status === 'ok'))) &&
       (!q || match([r.key, r.label, r.evidence, book.byId[r.key]?.title].join(' '), q)),
   )
   $('matches').textContent = rows.length
@@ -509,6 +520,18 @@ function initAudit() {
   ]
     .map(([name, v]) => '<div>' + name + '<b>' + v + '</b></div>')
     .join('')
+  $('priority').hidden = !report.review.length
+  $('priority').innerHTML =
+    '<h2>先测这几处门前转角</h2><p>按半径 0.30 米的角色试走，扣除半径后的平面余量小于 0.05 米。以下数值按毫米取整。优先在实机里检查门框、衣摆和转身时的碰撞。</p><p>' +
+    report.review
+      .map((r) =>
+        link(
+          r.key + (book.byId[r.key].floor ? '/grade' : '/lane'),
+          r.key + '　约 ' + r.reserveMm + ' mm ↗',
+        ),
+      )
+      .join('　　 ') +
+    '</p>'
   const groups = [...new Set(rows.map((r) => r.group))]
   $('scope').innerHTML =
     '<option value="">全部检查</option>' + groups.map((k) => '<option>' + k + '</option>').join('')
@@ -528,6 +551,7 @@ function initAudit() {
         type: '游戏空间设计校核',
         source: book.data.source,
         waiting,
+        priority: report.review,
         rows,
         entries: book.lots.map((m) => ({
           ref: m.key,

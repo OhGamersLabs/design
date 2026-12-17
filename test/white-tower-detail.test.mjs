@@ -2,8 +2,9 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { loadBook, verify } from '../tools/check-tower.mjs'
+import { approachCheck } from '../docs/public/atlas/white-tower/detail/approach.js'
 import { audit } from '../docs/public/atlas/white-tower/detail/audit.js'
-import { createBook } from '../docs/public/atlas/white-tower/detail/model.js'
+import { chapterPages, createBook } from '../docs/public/atlas/white-tower/detail/model.js'
 import { tabs } from '../docs/public/atlas/white-tower/detail/plates.js'
 import { junction, stairLevel } from '../docs/public/atlas/white-tower/detail/grading.js'
 import { routeClearance, dist } from '../docs/public/atlas/white-tower/detail/geometry.js'
@@ -47,6 +48,10 @@ test('render the whole city, with both scales, three states and clean vector exp
 
 test('entry to deck, two market floors and the uncommitted ship are protected by independent checks', () => {
   rejects((d) => (d.tower.selected.width = 24), 'rose', /D 档/)
+  rejects((d) => (d.tower.tower.stairDepth = -0.2), 'rose', /三级/)
+  rejects((d) => (d.tower.tower.stairDepth = 0.1), 'rose', /三级/)
+  rejects((d) => (d.tower.tower.doorClear = 4), 'rose', /退距/)
+  rejects((d) => (d.tower.tower.doorHeight = 5), 'rose', /退距/)
   rejects((d) => (d.tower.tower.garden = 800), 'rose', /三级/)
   rejects((d) => (d.tower.eastEntry.entry[1][0] += 15), 'tower', /换乘/)
   rejects((d) => (d.tower.yard.shipLength = 120), 'yard', /占位/)
@@ -140,6 +145,17 @@ test('obstacles are measured from the actual path, including crossings between v
 })
 
 test('world page, 29 original figures and the new viewer share valid destinations', () => {
+  const visible = (scope, key) => chapterPages(scope, book.byId[key]).neighbors.map((m) => m.key)
+  assert.equal(visible(book.lots, 'B008')[1], 'B009')
+  assert.equal(visible(book.highlights, 'B008')[1], 'B010')
+  assert.deepEqual(visible(book.lots, 'yard'), [])
+  assert.deepEqual(visible([book.byId.B018], 'B018'), [])
+  for (const scope of [book.highlights, book.lots, book.all.filter((m) => m.opening?.overhead)]) {
+    const ordered = chapterPages(scope).groups.flatMap((g) => g.entries)
+    assert.equal(ordered.length, scope.length)
+    assert.equal(visible(scope, ordered[0].key)[0], ordered.at(-1).key)
+    assert.equal(visible(scope, ordered.at(-1).key)[1], ordered[0].key)
+  }
   const html = read(detail + 'index.html')
   const reader = read('public/atlas/white-tower/reader.js')
   const renderer = read('.vitepress/theme/components/WhiteTowerPlan.vue')
@@ -202,4 +218,43 @@ test('props are placed at their host only. An out-of-scale grip or unreachable d
   const failures = audit(altered).failed
   assert.ok(failures.some((r) => r.key === 'B018' && r.group === '人物'))
   assert.ok(failures.some((r) => r.key === 'B000' && r.group === '零件'))
+})
+
+test('exit traces clear cut-open door jambs, neighboring buildings and stay in their original lane', () => {
+  const check = approachCheck(book.lots, 0.3)
+  const entrances = book.lots.filter((m) => m.lane)
+  const revised = entrances.filter((m) => m.access.trace.turn)
+  assert.equal(revised.length, 18)
+  assert.ok(revised.every((m) => m.rural && m.access.trace.original < 0.3 && check(m).gap > 0.36))
+  for (const m of entrances) {
+    const a = check(m)
+    assert.ok(a.ok && a.gap >= 0.3 && a.offset + 0.3 <= m.lane.w / 2, m.key)
+  }
+  const bad = structuredClone(book.byId.H088)
+  bad.access.trace = { ...bad.access.trace, points: bad.lane.points, turn: 0 }
+  assert.equal(check(bad).ok, false)
+  assert.ok(check(bad).gap < 0.002)
+  const m = book.byId.H088,
+    [x, z] = m.access.trace.points[1]
+  const adjacent = {
+    key: 'test',
+    outline: [
+      [x - 0.15, z - 0.15],
+      [x + 0.15, z - 0.15],
+      [x + 0.15, z + 0.15],
+      [x - 0.15, z + 0.15],
+      [x - 0.15, z - 0.15],
+    ],
+  }
+  const near = approachCheck([m, adjacent], 0.3)(m)
+  assert.equal(near.ok, false)
+  assert.equal(near.nearest, 'test')
+  assert.ok(check(book.byId.H162).gap < 0.307)
+  const review = audit(book).review
+  assert.deepEqual(
+    review.map((r) => r.key),
+    ['H162', 'B056', 'H010', 'H061'],
+  )
+  assert.equal(review[0].reserveMm, 7)
+  assert.ok(review.every((r) => r.ok && r.reserveMm < 50))
 })

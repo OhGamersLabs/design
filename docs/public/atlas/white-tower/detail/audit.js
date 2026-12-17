@@ -1,3 +1,4 @@
+import { approachCheck } from './approach.js'
 import { fitting, fittingFits } from './fittings.js'
 import { fits } from './doors.js'
 import {
@@ -31,6 +32,7 @@ export function audit(book) {
     const row = { key, group, label, ok: !!result, evidence }
     rows.push(row)
     ;(byKey[key] ??= []).push(row)
+    return row
   }
   const all = (label, pass, note) => test('all', '总图', label, pass, note)
   const refs = new Set(book.lots.map((m) => m.key))
@@ -62,6 +64,7 @@ export function audit(book) {
       Object.keys(data.floors).length === 12,
     '地块、详图、代表作与互动点',
   )
+  const measure = approachCheck(book.lots, person.radius)
   for (const m of book.lots) {
     const { key, lot, outline, section: s, lane, access: a, floor, frame } = m
     const check = (name, pass, note, group = '接坡') => test(key, group, name, pass, note)
@@ -109,6 +112,24 @@ export function audit(book) {
           near(lane.stops[0].y, lane.entry),
         '门宽 ' + m.w + ' m，高 ' + m.h + ' m，门槛 +' + m.y + ' m',
       )
+      const safe = measure(m)
+      const corner = check(
+        '出门转角净距',
+        safe.ok,
+        (a.trace.turn ? '向门外走 ' + a.trace.turn + ' m 后转向' : '沿原巷线') +
+          ' · 至 ' +
+          safe.nearest +
+          ' 最近 ' +
+          round(safe.gap) +
+          ' m，中心横移 ' +
+          round(safe.offset) +
+          ' m',
+        '步线',
+      )
+      // A thin positive margin passes the schematic check. List these
+      // approaches separately for first-pass collision testing in the game.
+      corner.reserveMm = Math.round((safe.gap - person.radius) * 1000)
+      corner.review = safe.ok && safe.gap - person.radius < 0.05
       const o = m.opening
       check(
         '门扇收纳',
@@ -263,7 +284,8 @@ export function audit(book) {
   }
   testSystems(book, test)
   const failed = rows.filter((r) => !r.ok)
-  return { rows, failed, byKey, passed: rows.length - failed.length }
+  const review = rows.filter((r) => r.review).sort((a, b) => a.reserveMm - b.reserveMm)
+  return { rows, failed, review, byKey, passed: rows.length - failed.length }
 }
 
 function testMarket(d, m, check) {
@@ -367,8 +389,8 @@ function testSystems(book, test) {
     stage.every((p) => inside(p, deck) && project(p, deck).gap >= 1) &&
       near(stage[0][0] - 38, 3) &&
       near(50 - stage[1][0], 3) &&
-      t.doorClear >= 3.2 &&
-      t.doorHeight >= 4.2,
+      t.doorClear === 3.2 &&
+      t.doorHeight === 4.2,
     '6 m 见方 · 拍摄中线两端各留 3 m',
   )
   check(
@@ -377,6 +399,8 @@ function testSystems(book, test) {
     t.garden === 800.6 &&
       t.balcony === 800 &&
       t.stepCount === 3 &&
+      t.stairDepth === 0.54 &&
+      t.stairHeight === 0.2 &&
       near(t.stepCount * t.stairHeight, t.garden - t.balcony) &&
       near(upperWalk[0][2], t.garden) &&
       near(upperWalk.at(-1)[2], t.balcony) &&

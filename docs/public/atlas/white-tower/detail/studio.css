@@ -479,6 +479,9 @@ dd {
 .positive {
   color: var(--teal);
 }
+#notes .priority,
+.record .priority,
+#priority a,
 #notes .fail,
 .fail {
   color: var(--rust);
@@ -813,6 +816,7 @@ summary {
   #notes,
   #states,
   .evidence,
+  #pager,
   #audit button,
   .checks {
     display: none !important;
