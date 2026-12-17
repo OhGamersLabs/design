@@ -1,0 +1,413 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 2100 1485" style="background:#f4efdf;text-rendering:geometricPrecision;stroke-linejoin:round;stroke-linecap:round" role="img" aria-label="桥面、桥头与台阶"><defs>
+<pattern id="stone" width="22" height="12" patternUnits="userSpaceOnUse">
+<path d="M0 0H22M0 6H22M5 0V6M16 6V12" fill="none" stroke="#70634e" stroke-width=".62" opacity=".43"/></pattern>
+<pattern id="field" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">
+<path d="M0 0V11" fill="none" stroke="#8e7251" stroke-width="1.5" opacity=".47"/></pattern>
+<pattern id="water" width="21" height="7" patternUnits="userSpaceOnUse">
+<path d="M0 4Q5 0 11 4T21 4" stroke="#e1f2dc" stroke-width=".86" opacity=".8" fill="none"/></pattern>
+<pattern id="mesh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+<path d="M0 0V9" fill="none" stroke="#8a2e25" stroke-width="2" opacity=".64"/></pattern>
+<pattern id="pave" width="21" height="21" patternUnits="userSpaceOnUse">
+<path d="M0 0H21V21" stroke-width="1.16" stroke="#9b886f" opacity=".48" fill="none"/></pattern>
+<pattern id="weld" width="10" height="10" patternUnits="userSpaceOnUse">
+<path d="M0 0L10 10M10 0L0 10" stroke="#a29479" stroke-width=".79" fill="none"/></pattern>
+<pattern id="graph" width="8" height="8" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r=".91" fill="#70744c"/></pattern>
+<pattern id="deck" width="4.2" height="4.2" patternUnits="userSpaceOnUse">
+<path d="M0 0V4.2" fill="none" stroke="#73543c" stroke-width=".75" opacity=".72"/></pattern>
+<g id="tree">
+<circle cx="2.8" cy="4.3" r="9.6" fill="#314d44" opacity=".26"/>
+<path d="M-2 -10Q3 -11 5 -7Q9 -7 9 -3Q12 1 8 4Q8 9 2 9Q-3 12 -5 8Q-10 8 -9 3Q-12 -2 -8 -5Q-7 -10 -2 -10Z" stroke="#3d614c" stroke-width=".65"/>
+<path d="M-8 2Q-9 -8 -1 -8L3 -6L1 -5L5 -3L1 1L-2 0L-4 4Z" fill="#f5f0ba" opacity=".32"/>
+<path d="M0 0L2 -6M0 0L-4 -3M0 0L7 0M0 0L-4 6" stroke="#354d3e" stroke-width=".57" opacity=".76"/>
+<circle r="1" fill="#3f553c"/></g>
+<g id="pine">
+<circle cx="3.5" cy="4" r="9.8" fill="#2f403e" opacity=".23"/>
+<path d="M0 -11L3 -6L7 -8L6 -3L11 -2L7 2L10 5L5 5L4 10L0 7L-4 11L-5 5L-10 6L-7 1L-10 -3L-6 -4L-6 -9L-2 -6Z" stroke="#405b52" stroke-width=".78"/>
+<path d="M0 -9L2 -3L7 -2L2 1L2 4L-2 2L-6 4L-5 -2L-7 -3L-2 -4Z" fill="#dbe4ac" opacity=".48"/>
+<circle r="1.45" fill="#39534b"/></g>
+</defs>
+<rect x="0" y="0" width="2100" height="1485" fill="#f4efdf"/>
+<rect x="0" y="0" width="14" height="1485" fill="#365c7a"/>
+<path d="M51 143 2050 143" fill="none" stroke="#173b3e" stroke-width="1.68"/>
+<path d="M49 1315 2050 1315" fill="none" stroke="#173b3e" stroke-width="1.55"/>
+<text x="51" y="46" font-family="&#x27;Songti SC&#x27;,&#x27;STSong&#x27;,&#x27;Noto Serif CJK SC&#x27;,&#x27;SimSun&#x27;,serif" font-size="20" font-weight="730" text-anchor="start" fill="#173b3e" letter-spacing="3">白 塔 山 城</text>
+<text x="216" y="46" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22" font-weight="500" text-anchor="start" fill="#365c7a">／</text>
+<text x="264" y="46" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="18.4" font-weight="640" text-anchor="start" fill="#365c7a" letter-spacing="1.4">L5   /   步行高差</text>
+<text x="51" y="116" font-family="&#x27;Songti SC&#x27;,&#x27;STSong&#x27;,&#x27;Noto Serif CJK SC&#x27;,&#x27;SimSun&#x27;,serif" font-size="55" font-weight="800" text-anchor="start" fill="#173b3e" letter-spacing="2">桥面、桥头与台阶</text>
+<text x="825" y="110" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.5" font-weight="520" text-anchor="start" fill="#495d55">沿行进方向把桥街摊直，平面宽度和纵剖面使用同一把尺。</text>
+<text x="1932" y="46" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.5" font-weight="540" text-anchor="end" fill="#495d55" letter-spacing="1.18">空间设计讨论稿　　2026.12.17</text>
+<text x="1932" y="110" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="17.6" font-weight="710" text-anchor="end" fill="#365c7a" letter-spacing="1.85">BRIDGE APPROACHES</text>
+<rect x="1957" y="0" width="93" height="143" fill="#365c7a"/>
+<text x="2003.5" y="61" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="16.5" font-weight="590" text-anchor="middle" fill="#fff9e9" letter-spacing="2.5">WT</text>
+<text x="2003.5" y="113" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="37" font-weight="660" text-anchor="middle" fill="#fffdf4" letter-spacing="1.4">26</text>
+<rect x="50" y="161" width="1460" height="1135" fill="#fffdf4" stroke="#173b3e" stroke-width="1.13"/>
+<text x="78" y="202" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="19.7" font-weight="700" text-anchor="start" fill="#365c7a">01</text>
+<text x="129" y="202" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.8" font-weight="681" text-anchor="start" fill="#173b3e">飞瀑桥  /  全段</text>
+<text x="1472" y="202" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19.8" font-weight="661" text-anchor="end" fill="#495d55">水平投影  77.7 m    ·    下降  7 m</text>
+<text x="78" y="267" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="617" text-anchor="start" fill="#495d55">平面展开</text>
+<text x="78" y="343" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="617" text-anchor="start" fill="#495d55">等尺剖面</text>
+<g data-layer="steps">
+<rect x="216" y="221" width="272.95" height="90" fill="#f6e9ca" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M216 225 488.95 225" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M216 307 488.95 307" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M216 331 488.95 351 488.95 360 216 340Z" fill="#97b4ad"/>
+<path d="M216 331 488.95 351" fill="none" stroke="#276561" stroke-width="1.86"/>
+<circle cx="216" cy="331" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="298.48" y="250" width="108" height="33" fill="#fffdf4" stroke="#276561" stroke-width="1.2" rx="4"/>
+<text x="352.48" y="271.81" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.6" font-weight="651" text-anchor="middle" fill="#276561">缓坡  7.3%</text>
+<rect x="488.95" y="221" width="343.66" height="90" fill="#eed7b5" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M488.95 225 832.61 225" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M488.95 307 832.61 307" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M569.82 226 569.82 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M572.62 226 572.62 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M575.42 226 575.42 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M578.22 226 578.22 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M581.02 226 581.02 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M583.82 226 583.82 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M586.62 226 586.62 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M589.42 226 589.42 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M592.22 226 592.22 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M595.02 226 595.02 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M597.82 226 597.82 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M600.62 226 600.62 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M720.94 226 720.94 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M723.74 226 723.74 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M726.54 226 726.54 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M729.34 226 729.34 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M732.14 226 732.14 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M734.94 226 734.94 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M737.74 226 737.74 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M740.54 226 740.54 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M743.34 226 743.34 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M746.14 226 746.14 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M748.94 226 748.94 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M751.74 226 751.74 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M488.95 351 569.82 351 569.82 351 569.82 352.67 572.62 352.67 572.62 354.33 575.42 354.33 575.42 356 578.22 356 578.22 357.67 581.02 357.67 581.02 359.33 583.82 359.33 583.82 361 586.62 361 586.62 362.67 589.42 362.67 589.42 364.33 592.22 364.33 592.22 366 595.02 366 595.02 367.67 597.82 367.67 597.82 369.33 600.62 369.33 600.62 371 720.94 371 720.94 371 720.94 372.67 723.74 372.67 723.74 374.33 726.54 374.33 726.54 376 729.34 376 729.34 377.67 732.14 377.67 732.14 379.33 734.94 379.33 734.94 381 737.74 381 737.74 382.67 740.54 382.67 740.54 384.33 743.34 384.33 743.34 386 746.14 386 746.14 387.67 748.94 387.67 748.94 389.33 751.74 389.33 751.74 391 832.61 391 832.61 400 488.95 360Z" fill="#d6a796"/>
+<path d="M488.95 351 569.82 351 569.82 351 569.82 352.67 572.62 352.67 572.62 354.33 575.42 354.33 575.42 356 578.22 356 578.22 357.67 581.02 357.67 581.02 359.33 583.82 359.33 583.82 361 586.62 361 586.62 362.67 589.42 362.67 589.42 364.33 592.22 364.33 592.22 366 595.02 366 595.02 367.67 597.82 367.67 597.82 369.33 600.62 369.33 600.62 371 720.94 371 720.94 371 720.94 372.67 723.74 372.67 723.74 374.33 726.54 374.33 726.54 376 729.34 376 729.34 377.67 732.14 377.67 732.14 379.33 734.94 379.33 734.94 381 737.74 381 737.74 382.67 740.54 382.67 740.54 384.33 743.34 384.33 743.34 386 746.14 386 746.14 387.67 748.94 387.67 748.94 389.33 751.74 389.33 751.74 391 832.61 391" fill="none" stroke="#a94931" stroke-width="1.86"/>
+<circle cx="488.95" cy="351" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="598.32" y="250" width="124.93" height="33" fill="#fffdf4" stroke="#a94931" stroke-width="1.2" rx="4"/>
+<text x="660.78" y="271.81" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.6" font-weight="651" text-anchor="middle" fill="#a94931">2 跑 · 24 级</text>
+<rect x="832.61" y="221" width="70.71" height="90" fill="#eed7b5" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M832.61 225 903.32 225" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M832.61 307 903.32 307" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M860.97 226 860.97 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M863.77 226 863.77 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M866.57 226 866.57 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M869.37 226 869.37 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M872.17 226 872.17 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M874.97 226 874.97 306" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M832.61 391 860.97 391 860.97 391 860.97 392.67 863.77 392.67 863.77 394.33 866.57 394.33 866.57 396 869.37 396 869.37 397.67 872.17 397.67 872.17 399.33 874.97 399.33 874.97 401 903.33 401 903.32 410 832.61 400Z" fill="#d6a796"/>
+<path d="M832.61 391 860.97 391 860.97 391 860.97 392.67 863.77 392.67 863.77 394.33 866.57 394.33 866.57 396 869.37 396 869.37 397.67 872.17 397.67 872.17 399.33 874.97 399.33 874.97 401 903.33 401" fill="none" stroke="#a94931" stroke-width="1.86"/>
+<circle cx="832.61" cy="391" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="844.49" y="250" width="46.95" height="33" fill="#fffdf4" stroke="#a94931" stroke-width="1.2" rx="4"/>
+<text x="867.97" y="271.32" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="15.2" font-weight="651" text-anchor="middle" fill="#a94931">6级</text>
+<rect x="903.32" y="221" width="90" height="90" fill="#f6e9ca" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M903.32 225 993.32 225" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M903.32 307 993.32 307" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M903.32 401 993.32 401 993.32 410 903.32 410Z" fill="#97b4ad"/>
+<path d="M903.32 401 993.32 401" fill="none" stroke="#276561" stroke-width="1.86"/>
+<circle cx="903.32" cy="401" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/></g>
+<circle cx="993.32" cy="401" r="3.25" fill="#173b3e" stroke="#fffdf4" stroke-width="0.89"/>
+<text x="216" y="370" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="611" text-anchor="start" fill="#173b3e" stroke="#fffdf4" stroke-width="5" paint-order="stroke">飞瀑桥口   +400</text>
+<text x="1094" y="262" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19" font-weight="646" text-anchor="start" fill="#ae482c">末段 6 级接屋顶街</text>
+<text x="1008.32" y="408" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="670" text-anchor="start" fill="#173b3e">屋顶街  +393</text>
+<path d="M62 531 1495 531" fill="none" stroke="#b7b9a5" stroke-width="1.16"/>
+<text x="279" y="448" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="509" text-anchor="start" fill="#495d55">往西接花廊，向下换提篮台。</text>
+<path d="M216 443 252.4 443" fill="none" stroke="#ae482c" stroke-width="2.2"/>
+<path d="M262 443 250 447.68 250 438.32Z" fill="#ae482c"/>
+<text x="78" y="577" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="19.7" font-weight="700" text-anchor="start" fill="#365c7a">02</text>
+<text x="129" y="577" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.8" font-weight="681" text-anchor="start" fill="#173b3e">泉上书廊  /  东段</text>
+<text x="1472" y="577" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19.8" font-weight="661" text-anchor="end" fill="#495d55">水平投影  113.2 m    ·    下降  14.5 m</text>
+<text x="78" y="642" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="617" text-anchor="start" fill="#495d55">平面展开</text>
+<text x="78" y="718" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="617" text-anchor="start" fill="#495d55">等尺剖面</text>
+<g data-layer="steps">
+<rect x="216" y="605" width="540" height="72" fill="#f6e9ca" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M216 609 756 609" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M216 673 756 673" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M216 706 756 706 756 715 216 715Z" fill="#97b4ad"/>
+<path d="M216 706 756 706" fill="none" stroke="#276561" stroke-width="1.86"/>
+<circle cx="216" cy="706" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="432" y="625" width="108" height="33" fill="#fffdf4" stroke="#276561" stroke-width="1.2" rx="4"/>
+<text x="486" y="646.81" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.6" font-weight="651" text-anchor="middle" fill="#276561">平段  54 m</text>
+<rect x="756" y="605" width="450" height="72" fill="#eed7b5" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M756 609 1206 609" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M756 673 1206 673" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M820.07 610 820.07 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M822.87 610 822.87 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M825.67 610 825.67 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M828.47 610 828.47 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M831.27 610 831.27 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M834.07 610 834.07 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M836.87 610 836.87 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M839.67 610 839.67 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M842.47 610 842.47 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M845.27 610 845.27 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M848.07 610 848.07 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M850.87 610 850.87 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M853.67 610 853.67 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M856.47 610 856.47 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M859.27 610 859.27 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M862.07 610 862.07 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M960 610 960 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M962.8 610 962.8 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M965.6 610 965.6 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M968.4 610 968.4 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M971.2 610 971.2 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M974 610 974 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M976.8 610 976.8 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M979.6 610 979.6 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M982.4 610 982.4 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M985.2 610 985.2 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M988 610 988 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M990.8 610 990.8 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M993.6 610 993.6 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M996.4 610 996.4 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M999.2 610 999.2 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1002 610 1002 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1099.93 610 1099.93 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1102.73 610 1102.73 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1105.53 610 1105.53 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1108.33 610 1108.33 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1111.13 610 1111.13 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1113.93 610 1113.93 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1116.73 610 1116.73 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1119.53 610 1119.53 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1122.33 610 1122.33 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1125.13 610 1125.13 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1127.93 610 1127.93 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1130.73 610 1130.73 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1133.53 610 1133.53 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1136.33 610 1136.33 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1139.13 610 1139.13 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1141.93 610 1141.93 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M756 706 820.07 706 820.07 706 820.07 707.67 822.87 707.67 822.87 709.33 825.67 709.33 825.67 711 828.47 711 828.47 712.67 831.27 712.67 831.27 714.33 834.07 714.33 834.07 716 836.87 716 836.87 717.67 839.67 717.67 839.67 719.33 842.47 719.33 842.47 721 845.27 721 845.27 722.67 848.07 722.67 848.07 724.33 850.87 724.33 850.87 726 853.67 726 853.67 727.67 856.47 727.67 856.47 729.33 859.27 729.33 859.27 731 862.07 731 862.07 732.67 960 732.67 960 732.67 960 734.33 962.8 734.33 962.8 736 965.6 736 965.6 737.67 968.4 737.67 968.4 739.33 971.2 739.33 971.2 741 974 741 974 742.67 976.8 742.67 976.8 744.33 979.6 744.33 979.6 746 982.4 746 982.4 747.67 985.2 747.67 985.2 749.33 988 749.33 988 751 990.8 751 990.8 752.67 993.6 752.67 993.6 754.33 996.4 754.33 996.4 756 999.2 756 999.2 757.67 1002 757.67 1002 759.33 1099.93 759.33 1099.93 759.33 1099.93 761 1102.73 761 1102.73 762.67 1105.53 762.67 1105.53 764.33 1108.33 764.33 1108.33 766 1111.13 766 1111.13 767.67 1113.93 767.67 1113.93 769.33 1116.73 769.33 1116.73 771 1119.53 771 1119.53 772.67 1122.33 772.67 1122.33 774.33 1125.13 774.33 1125.13 776 1127.93 776 1127.93 777.67 1130.73 777.67 1130.73 779.33 1133.53 779.33 1133.53 781 1136.33 781 1136.33 782.67 1139.13 782.67 1139.13 784.33 1141.93 784.33 1141.93 786 1206 786 1206 795 756 715Z" fill="#d6a796"/>
+<path d="M756 706 820.07 706 820.07 706 820.07 707.67 822.87 707.67 822.87 709.33 825.67 709.33 825.67 711 828.47 711 828.47 712.67 831.27 712.67 831.27 714.33 834.07 714.33 834.07 716 836.87 716 836.87 717.67 839.67 717.67 839.67 719.33 842.47 719.33 842.47 721 845.27 721 845.27 722.67 848.07 722.67 848.07 724.33 850.87 724.33 850.87 726 853.67 726 853.67 727.67 856.47 727.67 856.47 729.33 859.27 729.33 859.27 731 862.07 731 862.07 732.67 960 732.67 960 732.67 960 734.33 962.8 734.33 962.8 736 965.6 736 965.6 737.67 968.4 737.67 968.4 739.33 971.2 739.33 971.2 741 974 741 974 742.67 976.8 742.67 976.8 744.33 979.6 744.33 979.6 746 982.4 746 982.4 747.67 985.2 747.67 985.2 749.33 988 749.33 988 751 990.8 751 990.8 752.67 993.6 752.67 993.6 754.33 996.4 754.33 996.4 756 999.2 756 999.2 757.67 1002 757.67 1002 759.33 1099.93 759.33 1099.93 759.33 1099.93 761 1102.73 761 1102.73 762.67 1105.53 762.67 1105.53 764.33 1108.33 764.33 1108.33 766 1111.13 766 1111.13 767.67 1113.93 767.67 1113.93 769.33 1116.73 769.33 1116.73 771 1119.53 771 1119.53 772.67 1122.33 772.67 1122.33 774.33 1125.13 774.33 1125.13 776 1127.93 776 1127.93 777.67 1130.73 777.67 1130.73 779.33 1133.53 779.33 1133.53 781 1136.33 781 1136.33 782.67 1139.13 782.67 1139.13 784.33 1141.93 784.33 1141.93 786 1206 786" fill="none" stroke="#a94931" stroke-width="1.86"/>
+<circle cx="756" cy="706" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="918.54" y="625" width="124.93" height="33" fill="#fffdf4" stroke="#a94931" stroke-width="1.2" rx="4"/>
+<text x="981" y="646.81" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.6" font-weight="651" text-anchor="middle" fill="#a94931">3 跑 · 48 级</text>
+<rect x="1206" y="605" width="142.34" height="72" fill="#eed7b5" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M1206 609 1348.34 609" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M1206 673 1348.34 673" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M1209.54 610 1209.54 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1212.34 610 1212.34 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1215.14 610 1215.14 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1217.94 610 1217.94 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1220.74 610 1220.74 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1223.54 610 1223.54 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1226.34 610 1226.34 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1229.14 610 1229.14 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1231.94 610 1231.94 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1234.74 610 1234.74 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1237.54 610 1237.54 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1240.34 610 1240.34 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1243.14 610 1243.14 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1260.37 610 1260.37 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1263.17 610 1263.17 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1265.97 610 1265.97 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1268.77 610 1268.77 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1271.57 610 1271.57 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1274.37 610 1274.37 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1277.17 610 1277.17 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1279.97 610 1279.97 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1282.77 610 1282.77 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1285.57 610 1285.57 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1288.37 610 1288.37 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1291.17 610 1291.17 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1293.97 610 1293.97 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1311.2 610 1311.2 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1314 610 1314 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1316.8 610 1316.8 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1319.6 610 1319.6 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1322.4 610 1322.4 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1325.2 610 1325.2 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1328 610 1328 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1330.8 610 1330.8 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1333.6 610 1333.6 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1336.4 610 1336.4 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1339.2 610 1339.2 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1342 610 1342 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1344.8 610 1344.8 672" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M1206 786 1209.54 786 1209.54 786 1209.54 787.68 1212.34 787.68 1212.34 789.35 1215.14 789.35 1215.14 791.03 1217.94 791.03 1217.94 792.7 1220.74 792.7 1220.74 794.38 1223.54 794.38 1223.54 796.05 1226.34 796.05 1226.34 797.73 1229.14 797.73 1229.14 799.4 1231.94 799.4 1231.94 801.08 1234.74 801.08 1234.74 802.75 1237.54 802.75 1237.54 804.43 1240.34 804.43 1240.34 806.1 1243.14 806.1 1243.14 807.78 1260.37 807.78 1260.37 807.78 1260.37 809.46 1263.17 809.46 1263.17 811.13 1265.97 811.13 1265.97 812.81 1268.77 812.81 1268.77 814.48 1271.57 814.48 1271.57 816.16 1274.37 816.16 1274.37 817.83 1277.17 817.83 1277.17 819.51 1279.97 819.51 1279.97 821.18 1282.77 821.18 1282.77 822.86 1285.57 822.86 1285.57 824.53 1288.37 824.53 1288.37 826.21 1291.17 826.21 1291.17 827.88 1293.97 827.88 1293.97 829.56 1311.2 829.56 1311.2 829.56 1311.2 831.24 1314 831.24 1314 832.91 1316.8 832.91 1316.8 834.59 1319.6 834.59 1319.6 836.26 1322.4 836.26 1322.4 837.94 1325.2 837.94 1325.2 839.61 1328 839.61 1328 841.29 1330.8 841.29 1330.8 842.96 1333.6 842.96 1333.6 844.64 1336.4 844.64 1336.4 846.31 1339.2 846.31 1339.2 847.99 1342 847.99 1342 849.66 1344.8 849.66 1344.8 851.34 1348.34 851.34 1348.34 860.34 1206 795Z" fill="#d6a796"/>
+<path d="M1206 786 1209.54 786 1209.54 786 1209.54 787.68 1212.34 787.68 1212.34 789.35 1215.14 789.35 1215.14 791.03 1217.94 791.03 1217.94 792.7 1220.74 792.7 1220.74 794.38 1223.54 794.38 1223.54 796.05 1226.34 796.05 1226.34 797.73 1229.14 797.73 1229.14 799.4 1231.94 799.4 1231.94 801.08 1234.74 801.08 1234.74 802.75 1237.54 802.75 1237.54 804.43 1240.34 804.43 1240.34 806.1 1243.14 806.1 1243.14 807.78 1260.37 807.78 1260.37 807.78 1260.37 809.46 1263.17 809.46 1263.17 811.13 1265.97 811.13 1265.97 812.81 1268.77 812.81 1268.77 814.48 1271.57 814.48 1271.57 816.16 1274.37 816.16 1274.37 817.83 1277.17 817.83 1277.17 819.51 1279.97 819.51 1279.97 821.18 1282.77 821.18 1282.77 822.86 1285.57 822.86 1285.57 824.53 1288.37 824.53 1288.37 826.21 1291.17 826.21 1291.17 827.88 1293.97 827.88 1293.97 829.56 1311.2 829.56 1311.2 829.56 1311.2 831.24 1314 831.24 1314 832.91 1316.8 832.91 1316.8 834.59 1319.6 834.59 1319.6 836.26 1322.4 836.26 1322.4 837.94 1325.2 837.94 1325.2 839.61 1328 839.61 1328 841.29 1330.8 841.29 1330.8 842.96 1333.6 842.96 1333.6 844.64 1336.4 844.64 1336.4 846.31 1339.2 846.31 1339.2 847.99 1342 847.99 1342 849.66 1344.8 849.66 1344.8 851.34 1348.34 851.34" fill="none" stroke="#a94931" stroke-width="1.86"/>
+<circle cx="1206" cy="786" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="1249.82" y="625" width="54.7" height="33" fill="#fffdf4" stroke="#a94931" stroke-width="1.2" rx="4"/>
+<text x="1277.17" y="646.32" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="15.2" font-weight="651" text-anchor="middle" fill="#a94931">39级</text></g>
+<circle cx="1348.34" cy="851.34" r="3.25" fill="#173b3e" stroke="#fffdf4" stroke-width="0.89"/>
+<text x="216" y="745" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="611" text-anchor="start" fill="#173b3e" stroke="#fffdf4" stroke-width="5" paint-order="stroke">沿溪书廊   +455</text>
+<text x="1363.34" y="858.34" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="670" text-anchor="start" fill="#173b3e">讲堂东阶  +440.5</text>
+<path d="M62 906 1495 906" fill="none" stroke="#b7b9a5" stroke-width="1.16"/>
+<text x="216" y="792" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.5" font-weight="619" text-anchor="start" fill="#ae482c">末段 39 级，14.2 米水平距离内下降约 6.5 米。</text>
+<text x="216" y="826" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.2" font-weight="513" text-anchor="start" fill="#495d55">这里留给行人。与秤街往来的货物改走秤台厢。</text>
+<text x="78" y="952" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="19.7" font-weight="700" text-anchor="start" fill="#365c7a">03</text>
+<text x="129" y="952" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.8" font-weight="681" text-anchor="start" fill="#173b3e">听炉桥  /  下段</text>
+<text x="1472" y="952" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19.8" font-weight="661" text-anchor="end" fill="#495d55">水平投影  61 m    ·    下降  18.2 m</text>
+<text x="78" y="1017" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="617" text-anchor="start" fill="#495d55">平面展开</text>
+<text x="78" y="1093" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="617" text-anchor="start" fill="#495d55">等尺剖面</text>
+<g data-layer="steps">
+<rect x="216" y="976" width="457.93" height="80" fill="#eed7b5" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M216 980 673.93 980" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M216 1052 673.93 1052" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M228.25 981 228.25 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M231.05 981 231.05 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M233.85 981 233.85 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M236.65 981 236.65 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M239.45 981 239.45 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M242.25 981 242.25 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M245.05 981 245.05 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M247.85 981 247.85 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M250.65 981 250.65 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M253.45 981 253.45 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M256.25 981 256.25 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M259.05 981 259.05 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M261.85 981 261.85 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M264.65 981 264.65 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M267.45 981 267.45 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M296.29 981 296.29 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M299.09 981 299.09 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M301.89 981 301.89 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M304.69 981 304.69 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M307.49 981 307.49 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M310.29 981 310.29 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M313.09 981 313.09 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M315.89 981 315.89 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M318.69 981 318.69 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M321.49 981 321.49 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M324.29 981 324.29 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M327.09 981 327.09 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M329.89 981 329.89 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M332.69 981 332.69 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M335.49 981 335.49 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M364.33 981 364.33 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M367.13 981 367.13 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M369.93 981 369.93 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M372.73 981 372.73 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M375.53 981 375.53 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M378.33 981 378.33 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M381.13 981 381.13 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M383.93 981 383.93 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M386.73 981 386.73 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M389.53 981 389.53 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M392.33 981 392.33 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M395.13 981 395.13 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M397.93 981 397.93 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M400.73 981 400.73 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M429.57 981 429.57 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M432.37 981 432.37 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M435.17 981 435.17 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M437.97 981 437.97 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M440.77 981 440.77 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M443.57 981 443.57 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M446.37 981 446.37 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M449.17 981 449.17 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M451.97 981 451.97 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M454.77 981 454.77 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M457.57 981 457.57 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M460.37 981 460.37 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M463.17 981 463.17 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M465.97 981 465.97 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M494.81 981 494.81 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M497.61 981 497.61 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M500.41 981 500.41 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M503.21 981 503.21 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M506.01 981 506.01 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M508.81 981 508.81 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M511.61 981 511.61 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M514.41 981 514.41 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M517.21 981 517.21 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M520.01 981 520.01 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M522.81 981 522.81 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M525.61 981 525.61 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M528.41 981 528.41 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M531.21 981 531.21 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M560.05 981 560.05 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M562.85 981 562.85 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M565.65 981 565.65 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M568.45 981 568.45 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M571.25 981 571.25 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M574.05 981 574.05 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M576.85 981 576.85 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M579.65 981 579.65 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M582.45 981 582.45 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M585.25 981 585.25 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M588.05 981 588.05 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M590.85 981 590.85 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M593.65 981 593.65 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M596.45 981 596.45 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M625.29 981 625.29 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M628.09 981 628.09 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M630.89 981 630.89 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M633.69 981 633.69 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M636.49 981 636.49 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M639.29 981 639.29 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M642.09 981 642.09 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M644.89 981 644.89 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M647.69 981 647.69 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M650.49 981 650.49 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M653.29 981 653.29 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M656.09 981 656.09 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M658.89 981 658.89 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M661.69 981 661.69 1051" fill="none" stroke="#a94931" stroke-width="1.22"/>
+<path d="M216 1081 228.25 1081 228.25 1081 228.25 1082.7 231.05 1082.7 231.05 1084.4 233.85 1084.4 233.85 1086.1 236.65 1086.1 236.65 1087.8 239.45 1087.8 239.45 1089.5 242.25 1089.5 242.25 1091.2 245.05 1091.2 245.05 1092.9 247.85 1092.9 247.85 1094.6 250.65 1094.6 250.65 1096.3 253.45 1096.3 253.45 1098 256.25 1098 256.25 1099.7 259.05 1099.7 259.05 1101.4 261.85 1101.4 261.85 1103.1 264.65 1103.1 264.65 1104.8 267.45 1104.8 267.45 1106.5 296.29 1106.5 296.29 1106.5 296.29 1108.2 299.09 1108.2 299.09 1109.9 301.89 1109.9 301.89 1111.6 304.69 1111.6 304.69 1113.3 307.49 1113.3 307.49 1115 310.29 1115 310.29 1116.7 313.09 1116.7 313.09 1118.4 315.89 1118.4 315.89 1120.1 318.69 1120.1 318.69 1121.8 321.49 1121.8 321.49 1123.5 324.29 1123.5 324.29 1125.2 327.09 1125.2 327.09 1126.9 329.89 1126.9 329.89 1128.6 332.69 1128.6 332.69 1130.3 335.49 1130.3 335.49 1132 364.33 1132 364.33 1132 364.33 1133.7 367.13 1133.7 367.13 1135.4 369.93 1135.4 369.93 1137.1 372.73 1137.1 372.73 1138.8 375.53 1138.8 375.53 1140.5 378.33 1140.5 378.33 1142.2 381.13 1142.2 381.13 1143.9 383.93 1143.9 383.93 1145.6 386.73 1145.6 386.73 1147.3 389.53 1147.3 389.53 1149 392.33 1149 392.33 1150.7 395.13 1150.7 395.13 1152.4 397.93 1152.4 397.93 1154.1 400.73 1154.1 400.73 1155.8 429.57 1155.8 429.57 1155.8 429.57 1157.5 432.37 1157.5 432.37 1159.2 435.17 1159.2 435.17 1160.9 437.97 1160.9 437.97 1162.6 440.77 1162.6 440.77 1164.3 443.57 1164.3 443.57 1166 446.37 1166 446.37 1167.7 449.17 1167.7 449.17 1169.4 451.97 1169.4 451.97 1171.1 454.77 1171.1 454.77 1172.8 457.57 1172.8 457.57 1174.5 460.37 1174.5 460.37 1176.2 463.17 1176.2 463.17 1177.9 465.97 1177.9 465.97 1179.6 494.81 1179.6 494.81 1179.6 494.81 1181.3 497.61 1181.3 497.61 1183 500.41 1183 500.41 1184.7 503.21 1184.7 503.21 1186.4 506.01 1186.4 506.01 1188.1 508.81 1188.1 508.81 1189.8 511.61 1189.8 511.61 1191.5 514.41 1191.5 514.41 1193.2 517.21 1193.2 517.21 1194.9 520.01 1194.9 520.01 1196.6 522.81 1196.6 522.81 1198.3 525.61 1198.3 525.61 1200 528.41 1200 528.41 1201.7 531.21 1201.7 531.21 1203.4 560.05 1203.4 560.05 1203.4 560.05 1205.1 562.85 1205.1 562.85 1206.8 565.65 1206.8 565.65 1208.5 568.45 1208.5 568.45 1210.2 571.25 1210.2 571.25 1211.9 574.05 1211.9 574.05 1213.6 576.85 1213.6 576.85 1215.3 579.65 1215.3 579.65 1217 582.45 1217 582.45 1218.7 585.25 1218.7 585.25 1220.4 588.05 1220.4 588.05 1222.1 590.85 1222.1 590.85 1223.8 593.65 1223.8 593.65 1225.5 596.45 1225.5 596.45 1227.2 625.29 1227.2 625.29 1227.2 625.29 1228.9 628.09 1228.9 628.09 1230.6 630.89 1230.6 630.89 1232.3 633.69 1232.3 633.69 1234 636.49 1234 636.49 1235.7 639.29 1235.7 639.29 1237.4 642.09 1237.4 642.09 1239.1 644.89 1239.1 644.89 1240.8 647.69 1240.8 647.69 1242.5 650.49 1242.5 650.49 1244.2 653.29 1244.2 653.29 1245.9 656.09 1245.9 656.09 1247.6 658.89 1247.6 658.89 1249.3 661.69 1249.3 661.69 1251 673.94 1251 673.93 1260 216 1090Z" fill="#d6a796"/>
+<path d="M216 1081 228.25 1081 228.25 1081 228.25 1082.7 231.05 1082.7 231.05 1084.4 233.85 1084.4 233.85 1086.1 236.65 1086.1 236.65 1087.8 239.45 1087.8 239.45 1089.5 242.25 1089.5 242.25 1091.2 245.05 1091.2 245.05 1092.9 247.85 1092.9 247.85 1094.6 250.65 1094.6 250.65 1096.3 253.45 1096.3 253.45 1098 256.25 1098 256.25 1099.7 259.05 1099.7 259.05 1101.4 261.85 1101.4 261.85 1103.1 264.65 1103.1 264.65 1104.8 267.45 1104.8 267.45 1106.5 296.29 1106.5 296.29 1106.5 296.29 1108.2 299.09 1108.2 299.09 1109.9 301.89 1109.9 301.89 1111.6 304.69 1111.6 304.69 1113.3 307.49 1113.3 307.49 1115 310.29 1115 310.29 1116.7 313.09 1116.7 313.09 1118.4 315.89 1118.4 315.89 1120.1 318.69 1120.1 318.69 1121.8 321.49 1121.8 321.49 1123.5 324.29 1123.5 324.29 1125.2 327.09 1125.2 327.09 1126.9 329.89 1126.9 329.89 1128.6 332.69 1128.6 332.69 1130.3 335.49 1130.3 335.49 1132 364.33 1132 364.33 1132 364.33 1133.7 367.13 1133.7 367.13 1135.4 369.93 1135.4 369.93 1137.1 372.73 1137.1 372.73 1138.8 375.53 1138.8 375.53 1140.5 378.33 1140.5 378.33 1142.2 381.13 1142.2 381.13 1143.9 383.93 1143.9 383.93 1145.6 386.73 1145.6 386.73 1147.3 389.53 1147.3 389.53 1149 392.33 1149 392.33 1150.7 395.13 1150.7 395.13 1152.4 397.93 1152.4 397.93 1154.1 400.73 1154.1 400.73 1155.8 429.57 1155.8 429.57 1155.8 429.57 1157.5 432.37 1157.5 432.37 1159.2 435.17 1159.2 435.17 1160.9 437.97 1160.9 437.97 1162.6 440.77 1162.6 440.77 1164.3 443.57 1164.3 443.57 1166 446.37 1166 446.37 1167.7 449.17 1167.7 449.17 1169.4 451.97 1169.4 451.97 1171.1 454.77 1171.1 454.77 1172.8 457.57 1172.8 457.57 1174.5 460.37 1174.5 460.37 1176.2 463.17 1176.2 463.17 1177.9 465.97 1177.9 465.97 1179.6 494.81 1179.6 494.81 1179.6 494.81 1181.3 497.61 1181.3 497.61 1183 500.41 1183 500.41 1184.7 503.21 1184.7 503.21 1186.4 506.01 1186.4 506.01 1188.1 508.81 1188.1 508.81 1189.8 511.61 1189.8 511.61 1191.5 514.41 1191.5 514.41 1193.2 517.21 1193.2 517.21 1194.9 520.01 1194.9 520.01 1196.6 522.81 1196.6 522.81 1198.3 525.61 1198.3 525.61 1200 528.41 1200 528.41 1201.7 531.21 1201.7 531.21 1203.4 560.05 1203.4 560.05 1203.4 560.05 1205.1 562.85 1205.1 562.85 1206.8 565.65 1206.8 565.65 1208.5 568.45 1208.5 568.45 1210.2 571.25 1210.2 571.25 1211.9 574.05 1211.9 574.05 1213.6 576.85 1213.6 576.85 1215.3 579.65 1215.3 579.65 1217 582.45 1217 582.45 1218.7 585.25 1218.7 585.25 1220.4 588.05 1220.4 588.05 1222.1 590.85 1222.1 590.85 1223.8 593.65 1223.8 593.65 1225.5 596.45 1225.5 596.45 1227.2 625.29 1227.2 625.29 1227.2 625.29 1228.9 628.09 1228.9 628.09 1230.6 630.89 1230.6 630.89 1232.3 633.69 1232.3 633.69 1234 636.49 1234 636.49 1235.7 639.29 1235.7 639.29 1237.4 642.09 1237.4 642.09 1239.1 644.89 1239.1 644.89 1240.8 647.69 1240.8 647.69 1242.5 650.49 1242.5 650.49 1244.2 653.29 1244.2 653.29 1245.9 656.09 1245.9 656.09 1247.6 658.89 1247.6 658.89 1249.3 661.69 1249.3 661.69 1251 673.94 1251" fill="none" stroke="#a94931" stroke-width="1.86"/>
+<circle cx="216" cy="1081" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="378.27" y="1000" width="133.39" height="33" fill="#fffdf4" stroke="#a94931" stroke-width="1.2" rx="4"/>
+<text x="444.97" y="1021.81" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.6" font-weight="651" text-anchor="middle" fill="#a94931">7 跑 · 100 级</text>
+<rect x="673.93" y="976" width="152.32" height="80" fill="#f6e9ca" stroke="#173b3e" stroke-width="1.5"/>
+<path d="M673.93 980 826.25 980" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M673.93 1052 826.25 1052" fill="none" stroke="#8c613a" stroke-width="1.7"/>
+<path d="M673.93 1251 826.25 1263.5 826.25 1272.5 673.93 1260Z" fill="#97b4ad"/>
+<path d="M673.93 1251 826.25 1263.5" fill="none" stroke="#276561" stroke-width="1.86"/>
+<circle cx="673.93" cy="1251" r="3.22" fill="#173b3e" stroke="#fffdf4" stroke-width="0.92"/>
+<rect x="696.09" y="1000" width="108" height="33" fill="#fffdf4" stroke="#276561" stroke-width="1.2" rx="4"/>
+<text x="750.09" y="1021.81" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="16.6" font-weight="651" text-anchor="middle" fill="#276561">缓坡  8.2%</text></g>
+<circle cx="826.25" cy="1263.5" r="3.25" fill="#173b3e" stroke="#fffdf4" stroke-width="0.89"/>
+<text x="216" y="1184" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="611" text-anchor="start" fill="#173b3e" stroke="#fffdf4" stroke-width="5" paint-order="stroke">水阀折角   +510</text>
+<text x="841.25" y="1270.5" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="17.8" font-weight="670" text-anchor="start" fill="#173b3e">水阀岔口  +491.8</text>
+<text x="936.25" y="1131" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19.3" font-weight="640" text-anchor="start" fill="#173b3e">进岔口前，台阶汇入缓坡。</text>
+<text x="936.25" y="1170" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="557" text-anchor="start" fill="#495d55">终点和水阀岔口取同一标高。</text>
+<text x="936.25" y="1208" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="557" text-anchor="start" fill="#495d55">过桥中途没有供货车穿行的平路。</text>
+<text x="1553" y="192" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18" font-weight="680" text-anchor="start" fill="#365c7a" letter-spacing="1.75">过涧时看脚下   /   详图索引</text>
+<text x="1553" y="245" font-family="&#x27;Songti SC&#x27;,&#x27;STSong&#x27;,&#x27;Noto Serif CJK SC&#x27;,&#x27;SimSun&#x27;,serif" font-size="33" font-weight="740" text-anchor="start" fill="#173b3e" letter-spacing="1.1">跨过去以后，怎么落地</text>
+<text x="1553" y="294" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="21.2" font-weight="460" text-anchor="start" fill="#495d55">图左保持每段的水平长度和升降，平面转角展开。</text>
+<text x="1553" y="326" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="21.2" font-weight="460" text-anchor="start" fill="#495d55">每处平台能否落在原街宽内，另对照图 04 校核。</text>
+<path d="M1553 390 2048 390" fill="none" stroke="#b7b9a5" stroke-width="1.16"/>
+<g data-go="20">
+<circle cx="1570" cy="432" r="17.8" fill="#365c7a" stroke="#fffdf4" stroke-width="1.65"/>
+<text x="1570" y="437.87" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="17.8" font-weight="700" text-anchor="middle" fill="#fffdf4">1</text>
+<text x="1605" y="439" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.6" font-weight="686" text-anchor="start" fill="#173b3e">飞瀑桥  ·  9 m 宽</text>
+<text x="1605" y="472" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.4" font-weight="500" text-anchor="start" fill="#495d55">屋顶入口保留 9 m 平段。</text>
+<path d="M1605 512 2048 512" fill="none" stroke="#b7b9a5" stroke-width="1.16"/></g>
+<g data-go="12">
+<circle cx="1570" cy="541" r="17.8" fill="#365c7a" stroke="#fffdf4" stroke-width="1.65"/>
+<text x="1570" y="546.87" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="17.8" font-weight="700" text-anchor="middle" fill="#fffdf4">2</text>
+<text x="1605" y="548" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.6" font-weight="686" text-anchor="start" fill="#173b3e">泉上书廊  ·  7.2 m 宽</text>
+<text x="1605" y="581" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.4" font-weight="500" text-anchor="start" fill="#495d55">54 m 书廊后转向，下至讲堂东阶。</text>
+<path d="M1605 621 2048 621" fill="none" stroke="#b7b9a5" stroke-width="1.16"/></g>
+<g data-go="18">
+<circle cx="1570" cy="650" r="17.8" fill="#365c7a" stroke="#fffdf4" stroke-width="1.65"/>
+<text x="1570" y="655.87" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="17.8" font-weight="700" text-anchor="middle" fill="#fffdf4">3</text>
+<text x="1605" y="657" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="22.6" font-weight="686" text-anchor="start" fill="#173b3e">听炉桥  ·  8 m 宽</text>
+<text x="1605" y="690" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.4" font-weight="500" text-anchor="start" fill="#495d55">穿过折角才见到水阀岔口。</text></g>
+<text x="1553" y="805" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18" font-weight="680" text-anchor="start" fill="#365c7a" letter-spacing="1.75">三条货路绕开长阶</text>
+<text x="1553" y="850" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="21" font-weight="460" text-anchor="start" fill="#495d55">冰箱在北谷库转托盘，菜筐走卸货巷，铜索走绞盘</text>
+<text x="1553" y="884" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="21" font-weight="460" text-anchor="start" fill="#495d55">巷侧轨。重货在坡脚上架，推车留在平段。</text>
+<rect x="1553" y="1016" width="495" height="279" fill="#173b3e"/>
+<text x="1574" y="1054" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.3" font-weight="650" text-anchor="start" fill="#f2cd85" letter-spacing="1.15">图 28   /   三段直梯放不下</text>
+<text x="1574" y="1092" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.15" font-weight="450" text-anchor="start" fill="#fff9e9">按每级暂取 0.28 米进深，塔东长阶一段和绞盘巷</text>
+<text x="1574" y="1122" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.15" font-weight="450" text-anchor="start" fill="#fff9e9">两段排不下直梯。在街宽内分成三列折返。图中的</text>
+<text x="1574" y="1152" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20.15" font-weight="450" text-anchor="start" fill="#fff9e9">级数用于检查空间，不作工程施工参数。</text>
+<text x="52" y="1363" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="20" font-weight="680" text-anchor="start" fill="#173b3e" letter-spacing="1.5">图例</text>
+<path d="M137 1356 177 1356" fill="none" stroke="#276561" stroke-width="3.4"/>
+<text x="188" y="1363" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19" font-weight="540" text-anchor="start" fill="#173b3e">平段或坡道</text>
+<path d="M331 1356 371 1356" fill="none" stroke="#a94931" stroke-width="3.4"/>
+<text x="382" y="1363" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19" font-weight="540" text-anchor="start" fill="#173b3e">梯段</text>
+<circle cx="485" cy="1356" r="9.5" fill="#173b3e" stroke="#fffdf4" stroke-width="1.25"/>
+<circle cx="485" cy="1356" r="3.6" fill="#fffdf4"/>
+<text x="519" y="1363" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19" font-weight="540" text-anchor="start" fill="#173b3e">换坡点</text>
+<rect x="624" y="1346" width="33" height="19" fill="#efdbb7" stroke="#495d55" stroke-width="0.8" opacity="0.84"/>
+<text x="675" y="1363" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="19" font-weight="540" text-anchor="start" fill="#173b3e">平台</text>
+<text x="2049" y="1364" font-family="&#x27;Avenir Next&#x27;,&#x27;Helvetica Neue&#x27;,&#x27;Arial&#x27;,sans-serif" font-size="21.1" font-weight="660" text-anchor="end" fill="#173b3e" letter-spacing="1.15">A3　/　1 : 500　/　单位 m</text>
+<path d="M51 1393 2050 1393" fill="none" stroke="#b7b9a5" stroke-width="0.9"/>
+<text x="52" y="1438" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.7" font-weight="500" text-anchor="start" fill="#495d55">图 04 给出转角和实际方位。本图沿桥轴展开，只显示所标区间，两视图均按 1:500 绘制。</text>
+<text x="2049" y="1438" font-family="&#x27;PingFang SC&#x27;,&#x27;Noto Sans CJK SC&#x27;,&#x27;Microsoft YaHei&#x27;,sans-serif" font-size="18.4" font-weight="530" text-anchor="end" fill="#495d55">按行进顺序从左向右读　　高程单位 m</text></svg>

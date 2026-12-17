@@ -79,6 +79,19 @@ body {
   font-size: 14px;
   font-weight: 700;
 }
+/* Keep the search and menu controls on-screen beside the atlas title. */
+@media (max-width: 440px), (min-width: 768px) and (max-width: 900px) {
+  body:has(.world-page--starport) .VPNavBarTitle .title {
+    font-size: 14px;
+    gap: 4px;
+  }
+  body:has(.world-page--starport) .VPNavBarTitle .title::before { display: none; }
+  body:has(.world-page--starport) .VPNavBarTitle .og-site-nav-mark { margin-right: 2px; width: 25px; }
+}
+@media (max-width: 360px), (min-width: 768px) and (max-width: 805px) {
+  body:has(.world-page--starport) .VPNavBarTitle .title { font-size: 12px; }
+  body:has(.world-page--starport) .VPNavBarTitle .og-site-nav-mark { display: none; }
+}
 .VPHome { padding-bottom: 80px !important; }
 .VPHomeHero { padding-top: 88px !important; padding-bottom: 56px !important; }
 .VPHomeHero .name { font-size: 18px; font-weight: 650; letter-spacing: .015em; line-height: 1.6; }
