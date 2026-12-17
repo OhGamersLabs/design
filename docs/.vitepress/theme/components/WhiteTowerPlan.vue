@@ -5,6 +5,15 @@ import { data as world } from '../../data/world.data.mjs'
 const { title, subtitle, intro, city, facts } = world.starport
 const { terrace } = city
 const url = (id: string) => withBase(city.atlas + '#' + id)
+const detail = (id: string) => withBase(city.atlas + 'detail/#' + id)
+const examples = [
+  ['B000/shop/1', 'B000-shop', '廊下早市', '走东阶上楼，让菜筐走第五间。'],
+  ['B018/faces', 'B018-faces', '星环学苑', '从遮光窗、暗廊看到主观测厅的铜穹。'],
+  ['B169/grade', 'B169-grade', '东湾上驿', '对照原坡与地坪，看低侧如何架起石廊。'],
+  ['rose/rose/2', 'rose-rose', '白玫瑰东门', '向海打开两扇门，环廊仍可绕行。'],
+  ['H132/bank/2', 'H132-bank', '回响镇东渡口', '从山巷下到候船席，行李沿侧轨去栈桥。'],
+  ['B000/use/1', 'B000-use', '提篮与人', '从装筐到收件，按站姿查操作高度。'],
+]
 const chapters = [
   { name: '山海与主城', level: 'L3 / L3.5', ids: ['01', '02'] },
   { name: '街道与聚落', level: 'L4', ids: ['03', '04', '05', '06', '24', '25', '29'] },
@@ -20,12 +29,13 @@ const chapters = [
   <section id="starport-plan" class="mountain" aria-labelledby="city-heading">
     <div class="mast">
       <div>
-        <div class="eyebrow">WHITE TOWER　 /　 L3 – L5</div>
+        <div class="eyebrow">WHITE TOWER　 /　 L3 – L7</div>
         <h1 id="city-heading">{{ title }}</h1>
       </div>
-      <a class="open" :href="url('02')" target="_blank" rel="noopener">
-        打开交互图册 <span aria-hidden="true">↗</span>
-      </a>
+      <div class="directory">
+        <a class="open" :href="url('02')" target="_blank" rel="noopener">打开交互图册 ↗</a>
+        <a class="open" :href="detail('B000')" target="_blank" rel="noopener">L6–L7 详图 ↗</a>
+      </div>
     </div>
     <p class="intro">{{ intro }}</p>
     <figure class="plan">
@@ -116,6 +126,38 @@ const chapters = [
       </div>
     </section>
 
+    <section id="starport-detail">
+      <div class="eyebrow">L6　 /　 L7　　建筑细部与人物尺度</div>
+      <h2>从山坡走到门前</h2>
+      <p>沿巷子走到门口，有时能平着进屋，有时脚下已经是邻家的屋顶。对照四面立面和原坡剖面，看看门槛落在哪一级。走进屋里，再用 1.70 米的站姿试一试秤杆、铜闩和提篮台。</p>
+      <div class="examples">
+        <article v-for="[target, image, name, caption] in examples" :key="image">
+          <a :href="detail(target)" target="_blank" rel="noopener">
+            <img :src="withBase('/characters/world/white-tower/wt-detail-' + image.toLowerCase() + '-latest.svg')" width="1680" height="1188"
+              loading="lazy" :alt="name + '的尺寸与构造图'" />
+            <strong>{{ name }} ↗</strong>
+          </a>
+          <p>{{ caption }}</p>
+        </article>
+      </div>
+      <div class="links">
+        <a :href="detail('B000')" target="_blank" rel="noopener">进详图目录 ↗</a>
+        <a :href="detail('B012/door/1')" target="_blank" rel="noopener">窄墙上翻门</a>
+        <a :href="detail('tower')" target="_blank" rel="noopener">塔庭换乘</a>
+        <a :href="detail('carA')" target="_blank" rel="noopener">六种交通</a>
+        <a :href="detail('yard')" target="_blank" rel="noopener">归航号离场</a>
+        <a :href="detail('H182')" target="_blank" rel="noopener">茶村晾筛</a>
+      </div>
+    </section>
+
+    <section id="starport-checks" class="checks">
+      <div class="eyebrow">L6　 /　 L7　　设计核验</div>
+      <h2>每一处标高都能回到原图</h2>
+      <p>查 474 个地块和 463 条门前巷，逐条对照门位与接街高度。12 栋入口层另查 48 条室内步线。早市单独检查货台、东阶和两层街，塔肋检查四个入口能否绕行。</p>
+      <p class="note">图纸是空间设计提案。核验记录里会列出计算取值、尚待实机复测的动作，以及仍未确定的船型与设备条件。</p>
+      <a class="open" :href="detail('audit')" target="_blank" rel="noopener">查看设计核验记录 ↗</a>
+    </section>
+
     <section id="starport-index">
       <div class="eyebrow">ATLAS　 /　 01 — 29</div>
       <h2>白塔山城平面图册</h2>
@@ -203,5 +245,16 @@ const chapters = [
   .plan figcaption { gap: 3px; padding: 10px 12px; }
   .mountain .chapter h3 small { display: inline; margin-right: 12px; }
   .mountain .chapter div { grid-template-columns: 1fr; }
+}
+.directory { display: flex; flex-wrap: wrap; gap: 8px; }
+.examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 20px; margin: 26px 0; }
+.examples img { aspect-ratio: 420 / 297; background: #f8f4e9; border: 1px solid var(--line); }
+.examples strong { display: block; margin-top: 12px; font-size: 17px; }
+.examples article p { font-size: 14px; line-height: 1.6; margin: 4px 0; }
+.examples a:hover img { outline: 2px solid var(--pine); }
+.mountain .checks { border-block: 1px solid var(--line); padding: 26px 0; }
+.checks .open { margin-top: 8px; }
+@container tower (max-width: 550px) {
+  .examples { grid-template-columns: minmax(0, 1fr); }
 }
 </style>

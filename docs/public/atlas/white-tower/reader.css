@@ -1081,3 +1081,16 @@ body.measure-mode #plate [data-go]:hover > text {
     letter-spacing: 1px;
   }
 }
+
+.details {
+  display: block;
+  margin: 10px 0;
+  padding: 8px 10px;
+  border: 1px solid #91ada0;
+  color: #154f46;
+  background: #e4eee6;
+  border-radius: 4px;
+  font: 600 13px/1.5 'PingFang SC', sans-serif;
+  text-decoration: none;
+}
+.details:hover { background: #d4e5d8; }

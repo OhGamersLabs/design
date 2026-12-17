@@ -2271,14 +2271,15 @@
 <path d="M1043.95 606.25 1068.47 611.98 1107.94 626.34" fill="none" stroke="#a56a26" stroke-width="5.4"/>
 <path d="M1067.24 611.69 1079.31 615.97" fill="none" stroke="#a56a26" stroke-width="3.1"/>
 <path d="M1084.2 617.7 1077.25 617.92 1078.94 613.16Z" fill="#a56a26"/>
-<path d="M1100.28 630.58 1100.28 630.58" fill="none" stroke="#fffdf4" stroke-width="8"/>
-<path d="M1100.28 630.58 1100.28 630.58" fill="none" stroke="#a56a26" stroke-width="5.4" stroke-dasharray="9 5"/>
+<path d="M1107.94 626.34 1138.95 637.63 1145.18 640.96 1139.03 657.88 1101.44 644.2" fill="none" stroke="#fffdf4" stroke-width="8"/>
+<path d="M1107.94 626.34 1138.95 637.63 1145.18 640.96 1139.03 657.88 1101.44 644.2" fill="none" stroke="#a56a26" stroke-width="5.4"/>
+<path d="M1118 650.3 1126 650.8 1123.8 656Z" fill="#a56a26"/>
 <circle cx="894.28" cy="549.64" r="5.8" fill="#fffdf4" stroke="#a56a26" stroke-width="2.7"/>
 <circle cx="977.57" cy="581.02" r="5.8" fill="#fffdf4" stroke="#a56a26" stroke-width="2.7"/>
 <circle cx="1043.95" cy="606.25" r="5.8" fill="#fffdf4" stroke="#a56a26" stroke-width="2.7"/>
 <circle cx="1107.94" cy="626.34" r="5.8" fill="#fffdf4" stroke="#a56a26" stroke-width="2.7"/>
 <circle cx="1101.44" cy="644.2" r="5.8" fill="#fffdf4" stroke="#a56a26" stroke-width="2.7"/>
-<path d="M1107.94 626.34 1100.28 630.58 1101.44 644.2" fill="none" stroke="#a56a26" stroke-width="3.2" stroke-dasharray="4 3"/></g>
+<circle cx="1139.03" cy="657.88" r="5.8" fill="#fffdf4" stroke="#a56a26" stroke-width="2.7"/></g>
 <g data-layer="route-night">
 <path d="M1380.52 769.19 1342.02 673.23 1247.61 654.83" fill="none" stroke="#fffdf4" stroke-width="8"/>
 <path d="M1380.52 769.19 1342.02 673.23 1247.61 654.83" fill="none" stroke="#593e81" stroke-width="5.4" stroke-dasharray="9 5"/>
