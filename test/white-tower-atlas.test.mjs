@@ -82,6 +82,7 @@ test('disc city references are isolated from the active site and retain the sect
   }
   assert.ok(discArchive.references.some((p) => p.id === 'wt-ship-guihang-ark-latest'))
   assert.ok(starport.groundBase.blueprints.length && starport.orbitalStarport.blueprints.length)
+  assert.doesNotMatch(starport.groundBase.intro, /09 号纪念干坞|5\.52°/)
   assert.doesNotMatch(JSON.stringify([starport.intro, starport.facts, starport.scaleLadder, city]),
     /3,552|6,450|十二分区|12\.0 km|120 m/)
 })

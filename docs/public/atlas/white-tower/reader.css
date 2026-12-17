@@ -716,9 +716,17 @@ body:not(.measure-mode) #plate [data-lot]:hover path:first-of-type,
 #loading {
   position: absolute;
   top: 50%;
-  width: 100%;
+  left: 50%;
+  z-index: 2;
+  width: max-content;
+  max-width: 95%;
+  transform: translate(-50%, -50%);
+  padding: 10px 16px;
+  border-radius: 5px;
+  background: var(--paper);
+  box-shadow: 0 3px 16px #22443918;
   text-align: center;
-  pointer-events: none;
+  cursor: default;
   color: var(--ink);
 }
 [hidden] {
@@ -1041,9 +1049,14 @@ body.measure-mode #plate [data-go]:hover > text {
   color: #efe3c1;
 }
 #loading button {
-  text-decoration: underline;
-  margin-left: 1em;
+  min-height: 40px;
+  min-width: 56px;
+  margin-left: 8px;
+  color: white;
+  background: var(--a);
+  border-radius: 4px;
 }
+#loading button:hover { color: white; background: var(--deep); }
 @media (max-width: 1160px) {
   #edition {
     display: none;

@@ -632,6 +632,21 @@ function lotInfo(i, move = false) {
   $('lotbox').scrollTop = 0
   $('lotbox').classList.add('open')
 }
+// A failed or pending request must never leave the previous drawing available for export.
+const drawingControls = document.querySelectorAll('#files, #toolbar button, #foot button, #save, #print')
+function drawingReady(ready) {
+  drawingControls.forEach((control) => (control.disabled = !ready))
+  plate.hidden = !ready
+  $('loading').hidden = ready
+  if (!ready) {
+    delete document.body.dataset.page
+    $('where').textContent = ''
+    $('status').textContent = ''
+    $('variants').replaceChildren()
+    $('jump').replaceChildren()
+  }
+}
+
 async function openHash() {
   const m = location.hash.match(/^#(\d{1,2})(?:\/(\d{1,3}))?$/)
   let k = m && book[number(m[1])] ? number(m[1]) : '02',
@@ -640,7 +655,8 @@ async function openHash() {
   const id = ++serial
   bye()
   const loading = $('loading')
-  loading.hidden = false
+  measureMode(false)
+  drawingReady(false)
   loading.textContent = '正在载入图 ' + k + '…'
   let body
   try {
@@ -655,7 +671,7 @@ async function openHash() {
   if (id !== serial) return
   sid = k
   plate.innerHTML = body
-  $('loading').hidden = true
+  drawingReady(true)
   selectList()
   $('counter').innerHTML = k + ' <small>/ 29</small>'
   $('where').textContent = a.level.split('/')[0].trim() + '　' + a.title
@@ -663,7 +679,6 @@ async function openHash() {
   $('prev').disabled = k === '01'
   $('next').disabled = k === '29'
   controls()
-  measureMode(false)
   $('ruler').disabled = sid === '26'
   $('ruler').title = sid === '26' ? '展开图请读图面标注' : '两点量距（M）'
   if (!keep) fit()
@@ -892,7 +907,7 @@ function bind() {
     { passive: false },
   )
   canvas.addEventListener('pointerdown', (e) => {
-    if (e.button !== 0) return
+    if (e.button !== 0 || plate.hidden || e.target.closest('#loading')) return
     const p = local(e)
     pointers.set(e.pointerId, p)
     if (pointers.size === 1) {
@@ -978,10 +993,15 @@ function bind() {
   mobile.addEventListener('change', () => navState(!mobile.matches))
 }
 async function init() {
+  navState(false)
+  drawingReady(false)
+  const indexControls = [$('nav'), $('find'), $('brand'), $('helpbtn')]
+  indexControls.forEach((control) => (control.disabled = true))
   data = await (await loadFile('./atlas.json', 'application/json')).json()
   book = Object.fromEntries(data.sheets.map((s) => [s.id, s]))
   list()
   bind()
+  indexControls.forEach((control) => (control.disabled = false))
   navState(!mobile.matches)
   if (window.ResizeObserver) {
     new ResizeObserver(() => {
@@ -995,6 +1015,8 @@ async function init() {
   await openHash()
 }
 init().catch((e) => {
+  navState(false)
+  drawingReady(false)
   $('loading').textContent = '图册暂时无法加载。'
   $('loading').append(button('', '刷新', () => location.reload()))
   console.error(e)
