@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123638">
+  <title>白塔山城 · 建筑与人的尺度</title>
+  <meta name="description" content="沿山坡查看白塔山城的立面、门槛和街道，比较从塔庭到海湾的尺度与互动。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23143637'/%3E%3Cpath d='M9 26 14 6h4l5 20M7 14h18M5 27h22' stroke='%23efdcad' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./studio.css">
+  <script type="module">
+    import('./studio.js').catch(() => {
+      document.querySelector('#notice p').textContent = '详图模块暂时无法读取，请重试或先看静态图。'
+      const retry = document.querySelector('#retry')
+      retry.hidden = false
+      retry.addEventListener('click', event => { event.preventDefault(); location.reload() })
+    })
+  </script>
+</head>
+<body>
+  <header>
+    <button class="menu" id="menu" aria-controls="index" aria-expanded="false" aria-label="展开详图目录">☰</button>
+    <a class="identity" href="/world/starport#starport-detail">
+      <svg viewBox="0 0 36 46" aria-hidden="true" stroke="currentColor" stroke-width="1.5" fill="none">
+        <path d="M18 1v7m-3 4 3-5 3 5 4 18 5 10H6l5-10zm-4 19h14M4 44h28"/><ellipse cx="18" cy="19" rx="15" ry="3"/>
+      </svg>
+      白塔山城<span> / 设计站</span>
+    </a>
+    <a class="previous" href="../#02">平面图册 <small>L3 – L5</small></a>
+    <a class="current" href="#B000">建筑与人 <small>L6 – L7</small></a>
+    <a class="ledger" href="#audit" id="ledger">核验记录</a>
+  </header>
+  <section id="notice" class="vp-doc" role="status">
+    <h1>从山坡走到门前</h1>
+    <p>交互图载入后可检索地块与剖面，也可以直接读以下样图。</p>
+    <p><a href="../#14">查看廊下早市原图</a>　<a href="/world/starport">回到设计站</a></p>
+    <p><a id="retry" href="./" hidden>重新加载</a></p>
+    <noscript>交互详图需要 JavaScript。下列图纸支持浏览器原生缩放。</noscript>
+    <h2 id="B000">廊下早市与山城详图</h2>
+    <figure class="fallback" id="B000/shop/1"><figcaption>廊下早市</figcaption><img src="/characters/world/white-tower/wt-detail-b000-shop-latest.svg" alt="廊下早市" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="B018/faces"><figcaption>主观测厅</figcaption><img src="/characters/world/white-tower/wt-detail-b018-faces-latest.svg" alt="主观测厅" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="rose/rose/2"><figcaption>东露台</figcaption><img src="/characters/world/white-tower/wt-detail-rose-rose-latest.svg" alt="东露台" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="B012/door/1"><figcaption>铸台窄门上翻</figcaption><img src="/characters/world/white-tower/wt-detail-b012-door-latest.svg" alt="铸台窄门上翻" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="B018/door/1"><figcaption>观测厅双扇侧滑</figcaption><img src="/characters/world/white-tower/wt-detail-b018-door-latest.svg" alt="观测厅双扇侧滑" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="B169/grade"><figcaption>东坡剖面</figcaption><img src="/characters/world/white-tower/wt-detail-b169-grade-latest.svg" alt="东坡剖面" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="B000/use/1"><figcaption>提篮操作</figcaption><img src="/characters/world/white-tower/wt-detail-b000-use-latest.svg" alt="提篮操作" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="H132/bank/2"><figcaption>东渡口</figcaption><img src="/characters/world/white-tower/wt-detail-h132-bank-latest.svg" alt="东渡口" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="tower"><figcaption>塔庭东口</figcaption><img src="/characters/world/white-tower/wt-detail-tower-tower-latest.svg" alt="塔庭东口" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="carA"><figcaption>山腹斜行舱</figcaption><img src="/characters/world/white-tower/wt-detail-cara-car-latest.svg" alt="山腹斜行舱" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="yard"><figcaption>归航号展场</figcaption><img src="/characters/world/white-tower/wt-detail-yard-yard-latest.svg" alt="归航号展场" loading="lazy" width="1680" height="1188"></figure>
+    <figure class="fallback" id="H182"><figcaption>晾茶筛</figcaption><img src="/characters/world/white-tower/wt-detail-h182-use-latest.svg" alt="晾茶筛" loading="lazy" width="1680" height="1188"></figure>
+  </section>
+  <button id="veil" aria-label="收起目录" hidden></button>
+  <aside id="index" hidden>
+    <div class="search">
+      <div><b>详图目录</b><button id="close" class="menu" aria-label="收起详图目录">×</button></div>
+      <input type="search" placeholder="搜烟火街、H132 或铜闩" id="query" aria-label="搜索地块与详图" autocomplete="off">
+      <div class="switch" aria-label="目录范围">
+        <button id="short" aria-pressed="true">精选</button>
+        <button id="every" aria-pressed="false">全部地块</button>
+      </div>
+    </div>
+    <nav id="places" aria-label="街坊和建筑"></nav>
+  </aside>
+  <main class="vp-doc" hidden>
+    <section id="desk">
+      <div class="mast">
+        <div><div class="eyebrow" id="crumb"></div><h1 id="title"></h1></div>
+        <div id="sources"></div>
+      </div>
+      <div id="tabs" aria-label="详图选择"></div>
+      <div class="spread">
+        <div class="drawing">
+          <div class="tools">
+            <div><button id="less" aria-label="缩小">−</button><button id="fit" title="复位">适合</button><button id="more" aria-label="放大">＋</button></div>
+            <div><button id="wide" aria-pressed="false">大图</button><button id="save">下载 SVG</button><button id="print">打印</button></div>
+          </div>
+          <div id="field" aria-label="图纸，可放大后拖动" tabindex="0"><div id="paper"></div></div>
+          <div id="states" aria-label="操作步骤"></div>
+        </div>
+        <div id="notes"></div>
+      </div>
+      <section class="evidence" id="evidence"></section>
+      <nav id="pager" class="pager" aria-label="按当前目录翻页" hidden></nav>
+    </section>
+    <section id="audit" hidden>
+      <div class="mast">
+        <div><div class="eyebrow">WHITE TOWER　 /　L6–L7</div><h1>设计核验记录</h1></div>
+        <a href="#B000" id="back">回到详图</a>
+      </div>
+      <p class="intro">每次打开图册时，依据当前图纸重算。点击地点名称回看图纸，导出数据可查高程、尺寸与取值。详图代表设计提案，记录不包含实机或工程安全验收。</p>
+      <div id="summary"></div>
+      <section id="priority" class="basis" hidden></section>
+      <section class="basis">
+        <h2>核验依据与范围</h2>
+        <p>地块轮廓与 33 点剖面取自图 03、24、25。主城用 2 米山脊原始高程，村镇用 2.5 米地形。平面 X 向东、Z 向南，标高以海平面为零。原坡、设计基底和门槛分别记录，资料精度不代表现场测量精度。</p>
+        <p>门前巷按图面长度试排。新排梯段每级最高 0.18 米，踏面 0.28 米，每跑至多 16 级。绞盘巷到茶棚的首跑用 18 级以对齐门前平台。折返梯另核对三列长度。村镇在支巷相接处共用同一标高。高侧不能入户时改在岩壁换层。</p>
+        <p>在门洞处切开外墙，沿出门步线逐段量到两侧门框和相邻建筑的最近距离，按单人半径 0.30 米核对。18 条贴墙的村镇小巷从门口向外走 0.60 米再转向，巷轴和街口位置照原图。</p>
+        <p>门侧余墙只量到最近折角。双扇平移各需门宽的一半加 0.09 米止挡。余墙不足的 11 处改用分节上翻，核对上方 0.38 米和向内收纳深度。可对比<a href="#B012/door/1">铸台窄门</a>与<a href="#B018/door/1">主观测厅</a>。</p>
+        <p>室内步线从图 07 至 19 中 12 栋入口层的门槛走到 48 个目的地。按墙体、柱与陈设轮廓重新算最近距离，中心线两侧各留 0.60 米。早市单独检查 10 开间、上下井位、货台与东阶。人物高 1.70 米，肘高 1.00 米，手部活动取 0.60 米试排半径。</p>
+        <p>同类道具按代表地址查阅。标高和互动是游戏美术设计参数。地基承载、排水能力、风与潮汐、动态设备安全、人物动画与攀爬碰撞仍需单独验证。</p>
+      </section>
+      <div class="checks">
+        <label>范围<select id="scope" aria-label="选择核验范围"></select></label>
+        <label>结果<select id="status" aria-label="选择核验结果"><option value="">全部</option><option value="bad">需修正</option><option value="review">优先实测</option><option value="ok">通过</option></select></label>
+        <label>查找<input id="filter" type="search" placeholder="编号、地点或核验项"></label>
+        <button id="report">导出核验数据</button>
+      </div>
+      <div id="matches" role="status"></div>
+      <div id="results"></div>
+      <button id="next">再看 50 条</button>
+      <section id="later"></section>
+    </section>
+  </main>
+</body>
+</html>

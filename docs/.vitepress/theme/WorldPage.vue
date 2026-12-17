@@ -143,6 +143,8 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
         <a href="#starport-streets">十二种建筑风貌</a>
         <a href="#starport-terrace">白玫瑰环廊与东露台</a>
         <a href="#starport-walks">山道、早市与归航号展场</a>
+        <a href="#starport-detail">建筑与人 · L6–L7 详图</a>
+        <a href="#starport-checks">设计核验记录</a>
         <a href="#starport-index">平面图册 · 全部 29 张</a>
         <a href="#starport-macro">母域星海与外围节点</a>
         <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">基地与星港全景</a>

@@ -346,6 +346,16 @@ function controls() {
     })
     $('variants').append(seg)
   }
+  // The detailed atlas uses stable lot codes rather than an array offset.
+  const detail = {
+    '01': 'H037', '02': 'tower', '03': 'B018', '04': 'carA', '05': 'B169/grade', '06': 'B000/use',
+    '07': 'B032', '08': 'B008', '09': 'B010', 10: 'B014', 11: 'B016', 12: 'B018', 13: 'B021',
+    14: 'B000', 15: 'B025', 16: 'B026', 17: 'B012', 18: 'B028', 19: 'B030', 20: 'B000/shop/2',
+    21: 'yard', 22: 'tower', 23: 'rose', 24: 'H104', 25: 'H182', 26: 'arch0', 27: 'H132',
+    28: 'stairB', 29: 'B169/grade',
+  }
+  $('details').href = './detail/#' + detail[sid]
+  $('details').textContent = '图 ' + sid + '　/　L6–L7 详图 ↗'
   $('jump').replaceChildren()
   if (book[sid].related?.length) {
     $('jump').append(box('span', 'quiet', '关联图　'))
@@ -607,7 +617,9 @@ function lotInfo(i, move = false) {
     stat.append(a)
   }
   t.append(stat)
-  t.append(buildSection(v))
+  const link = box('a', 'details', 'L6–L7　' + v.ref + ' 建筑与人 ↗')
+  link.href = './detail/#' + v.ref + (v.type === 'market' ? '' : '/grade')
+  t.append(link, buildSection(v))
   if (v.type === 'outlot') {
     t.append(
       box('p', 'quiet', '门前巷 ' + v.to + '　' + num(v.walk) + ' m　·　' + v.intent + '，接 ' + v.via),

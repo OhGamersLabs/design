@@ -8,6 +8,9 @@
   },
   "scripts": {
     "dev": "vitepress dev docs --host 127.0.0.1",
+    "check:tower": "node tools/check-tower.mjs",
+    "tower:examples": "node tools/check-tower.mjs --examples",
+    "prebuild": "npm run check:tower",
     "build": "node tools/release-catalog.mjs && node tools/build-body-measurements.mjs && node tools/build-garment-measurements.mjs && vitepress build docs",
     "preview": "vitepress preview docs --host 127.0.0.1",
     "test": "node --test && python3 -m unittest discover -s test -p '*_test.py'",
