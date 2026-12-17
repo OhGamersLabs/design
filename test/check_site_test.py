@@ -199,6 +199,17 @@ class SiteCheckTests(unittest.TestCase):
         self.add_robot();self.page('/standards/','<p>2026-10-29 与 2026-11-16</p>');self.good('R12a')
         self.append('/standards/','<p>2026-11-17</p>');self.bad('R12a')
 
+    def test_world_card_dates_only_apply_to_the_two_rosters(self):
+        self.json('docs/.vitepress/data/world/world.json', {
+            'storyCast': {'standardCards': [{'updated':'2026-12-06'}]},
+        })
+        self.page('/', '<time>2026-12-06</time>')
+        self.page('/world/cast', '<time>2026-12-06</time>')
+        self.good('R12a')
+        self.page('/world/starport', '<time>2026-12-06</time>')
+        self.append('/world/cast', '<time>2026-12-07</time>')
+        self.assertEqual({'/world/cast','/world/starport'}, {e.page for e in self.check('R12a')})
+
     def test_multichar_unlisted_skips_page_expectations_and_keeps_a1(self):
         robot=self.add_robot(listed=False)
         for rule in ('R6','R9','R13','R14','D4','A1','A2'):self.good(rule)

@@ -400,6 +400,12 @@ def r11(c):
 
 def r12a(c):
     errors=[]
+    # These two views show individual card dates, not just the atlas-wide
+    # update date. Keep those dates local to the views that render the cards.
+    source=c.cfg.root/'docs/.vitepress/data/world/world.json'
+    cast=c.read(source).get('storyCast') if source.is_file() else None
+    cards=cast.get('standardCards',[]) if isinstance(cast,dict) else []
+    card_dates={row['updated'] for row in cards if isinstance(row,dict) and isinstance(row.get('updated'),str)}
     for p in c.scanned():
         if not c.current(p):continue
         value=regex_text(p.body)
@@ -407,6 +413,7 @@ def r12a(c):
         if re.search(r'[0-9０-９]+(?:\.[0-9０-９]+)?\s*(?:cm|厘米|公分|mm|毫米)',re.sub(r'厘米身高\s*未设定','',value)):errors.append(fail('R12a',p.path,'visible centimeter/millimeter number'))
         spec=c.character(p.path)
         allowed=set(spec.allowed_dates) if spec else ({date for character in c.characters for date in character.allowed_dates} | set(c.cfg.shared_allowed_dates or ()))
+        if p.path in ('/','/world/cast'):allowed.update(card_dates)
         for date in sorted(set(re.findall(r'[0-9]{4}-[0-9]{2}-[0-9]{2}',value))-allowed):errors.append(fail('R12a',p.path,'date is outside allowed set: '+date))
         if c.node('emoji',text=value):errors.append(fail('R12a',p.path,'visible emoji'))
     return errors

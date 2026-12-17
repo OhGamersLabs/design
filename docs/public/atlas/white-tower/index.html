@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5,viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <title>白塔山城 · 平面图册</title>
+    <meta
+      name="description"
+      content="白塔星城的山海全境、街坊和建筑平面图，可检索地点、切换图层、查看高程与量距。"
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 256 256%22%3E%3Ccircle cx=%22128%22 cy=%22128%22 r=%22122%22 fill=%22%23171B24%22 stroke=%22%23E59E35%22 stroke-width=%2210%22/%3E%3Cg transform=%22translate(33.5,75.5) scale(0.875)%22 fill=%22none%22 stroke=%22%23FFF8EB%22 stroke-width=%2224%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M 79.52 103.85 A 48 48 0 1 1 108 60 A 48 48 0 1 0 204 60 L 167.5 60%22/%3E%3Cpath d=%22M 136.48 16.15 A 48 48 0 0 1 192.23 28.51%22 stroke=%22%23F5B95A%22/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./reader.css" />
+    <script src="./reader.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <button
+        class="tool ico"
+        id="nav"
+        title="展开或收起目录"
+        aria-label="图纸目录"
+        data-icon="menu"
+      ></button>
+      <button id="brand" title="回到主城总图">
+        <svg id="logo" viewBox="0 0 36 46">
+          <path
+            d="M17.9 1v6m-4 5 1.4-4H21l1.3 4 2.8 21 4 5M7 38l4-5 2.8-21M13 15h10m-12 17h14M17 16l-1.4 15M4 40h28M1 44h34"
+          />
+          <ellipse cx="18" cy="19" rx="13.8" ry="2.8" />
+          <path d="M29 7v6m-3-3h6M5 26v4m-2-2h4" />
+        </svg>
+        <h1>白塔山城</h1>
+      </button>
+      <i class="sep mastsep"></i><span id="sub">平面图册</span><span class="stamp">L3 — L5</span>
+      <div class="flex"></div>
+      <a class="tool" id="home" href="/world/starport#starport-plan">返回设定集</a
+      ><span id="edition">2026.12.17　/　塔庭与五片街坊已确认</span>
+      <button class="tool" id="helpbtn" data-icon="help" title="阅图说明" aria-label="阅图说明"></button>
+      <button class="tool" id="files" data-icon="export" aria-label="打印或保存">
+        <span class="wide">输出图纸</span>
+      </button>
+    </header>
+    <div id="veil"></div>
+    <aside id="sidebar">
+      <div class="head">
+        <div class="secTitle">
+          <h2>图纸目录</h2>
+          <small>29 张 · A3</small>
+        </div>
+        <label class="search" data-icon="search"
+          ><input
+            type="search"
+            id="find"
+            placeholder="图号、地点或建筑"
+            autocomplete="off"
+            aria-label="搜索图号、地点或建筑"
+          /><kbd>/</kbd></label
+        >
+      </div>
+      <nav id="chapters" class="vp-doc" aria-label="图纸分组">
+        <a class="fallback" href="#01">01　山腰长出一座城</a>
+        <a class="fallback" href="#02">02　沿着山脊围住白塔</a>
+        <a class="fallback" href="#03">03　从白塔到十二种街景</a>
+        <a class="fallback" href="#04">04　下坡有捷径，上山有回路</a>
+        <a class="fallback" href="#05">05　从屋顶走进山林</a>
+        <a class="fallback" href="#06">06　同一条街，一天有四种走法</a>
+        <a class="fallback" href="#07">07　北门阅廊</a>
+        <a class="fallback" href="#08">08　西鞍守关楼</a>
+        <a class="fallback" href="#09">09　白瓷阅堂</a>
+        <a class="fallback" href="#10">10　背坡冰窖</a>
+        <a class="fallback" href="#11">11　双檐秤厅</a>
+        <a class="fallback" href="#12">12　主观测厅</a>
+        <a class="fallback" href="#13">13　日光花房</a>
+        <a class="fallback" href="#14">14　廊下早市 +386</a>
+        <a class="fallback" href="#15">15　观海正廊</a>
+        <a class="fallback" href="#16">16　东湾换乘厅</a>
+        <a class="fallback" href="#17">17　炉前街 · 铸台</a>
+        <a class="fallback" href="#18">18　涡轮殿</a>
+        <a class="fallback" href="#19">19　风索总厅</a>
+        <a class="fallback" href="#20">20　早市屋顶街 +393</a>
+        <a class="fallback" href="#21">21　归航号离开后的路</a>
+        <a class="fallback" href="#22">22　从街道走进白塔</a>
+        <a class="fallback" href="#23">23　白玫瑰环廊与东露台</a>
+        <a class="fallback" href="#24">24　三座镇，三种来路</a>
+        <a class="fallback" href="#25">25　山路串起六处村驿</a>
+        <a class="fallback" href="#26">26　桥面、桥头与台阶</a>
+        <a class="fallback" href="#27">27　山巷尽头的候船屋</a>
+        <a class="fallback" href="#28">28　把三段直梯折回来</a>
+        <a class="fallback" href="#29">29　山腰的屋顶如何错开</a>
+      </nav>
+    </aside>
+    <noscript>
+      <style>
+        html, body { height: auto; overflow: visible; }
+        #area, #veil, #sidebar, header button, header span, header i { display: none }
+        header { justify-content: end; }
+        .paper-book { margin-top: var(--top); }
+        .paper-book img { width: 100%; height: auto; display: block; scroll-margin-top: var(--top); }
+      </style>
+      <div class="paper-book vp-doc">
+        <img id="01" alt="01　山腰长出一座城" src="../../characters/world/white-tower/wt-01-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="02" alt="02　沿着山脊围住白塔" src="../../characters/world/white-tower/wt-02-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="03" alt="03　从白塔到十二种街景" src="../../characters/world/white-tower/wt-03-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="04" alt="04　下坡有捷径，上山有回路" src="../../characters/world/white-tower/wt-04-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="05" alt="05　从屋顶走进山林" src="../../characters/world/white-tower/wt-05-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="06" alt="06　同一条街，一天有四种走法" src="../../characters/world/white-tower/wt-06-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="07" alt="07　北门阅廊" src="../../characters/world/white-tower/wt-07-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="08" alt="08　西鞍守关楼" src="../../characters/world/white-tower/wt-08-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="09" alt="09　白瓷阅堂" src="../../characters/world/white-tower/wt-09-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="10" alt="10　背坡冰窖" src="../../characters/world/white-tower/wt-10-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="11" alt="11　双檐秤厅" src="../../characters/world/white-tower/wt-11-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="12" alt="12　主观测厅" src="../../characters/world/white-tower/wt-12-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="13" alt="13　日光花房" src="../../characters/world/white-tower/wt-13-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="14" alt="14　廊下早市 +386" src="../../characters/world/white-tower/wt-14-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="15" alt="15　观海正廊" src="../../characters/world/white-tower/wt-15-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="16" alt="16　东湾换乘厅" src="../../characters/world/white-tower/wt-16-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="17" alt="17　炉前街 · 铸台" src="../../characters/world/white-tower/wt-17-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="18" alt="18　涡轮殿" src="../../characters/world/white-tower/wt-18-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="19" alt="19　风索总厅" src="../../characters/world/white-tower/wt-19-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="20" alt="20　早市屋顶街 +393" src="../../characters/world/white-tower/wt-20-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="21" alt="21　归航号离开后的路" src="../../characters/world/white-tower/wt-21-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="22" alt="22　从街道走进白塔" src="../../characters/world/white-tower/wt-22-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="23" alt="23　白玫瑰环廊与东露台" src="../../characters/world/white-tower/wt-23-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="24" alt="24　三座镇，三种来路" src="../../characters/world/white-tower/wt-24-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="25" alt="25　山路串起六处村驿" src="../../characters/world/white-tower/wt-25-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="26" alt="26　桥面、桥头与台阶" src="../../characters/world/white-tower/wt-26-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="27" alt="27　山巷尽头的候船屋" src="../../characters/world/white-tower/wt-27-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="28" alt="28　把三段直梯折回来" src="../../characters/world/white-tower/wt-28-latest.svg" width="2100" height="1485" loading="lazy" />
+        <img id="29" alt="29　山腰的屋顶如何错开" src="../../characters/world/white-tower/wt-29-latest.svg" width="2100" height="1485" loading="lazy" />
+      </div>
+    </noscript>
+    <main id="area">
+      <div id="toolbar">
+        <button id="prev" class="tool" data-icon="back" title="上一张（←）" aria-label="上一张"></button>
+        <div id="counter">01 <small>/ 29</small></div>
+        <button id="next" class="tool" data-icon="next" title="下一张（→）" aria-label="下一张"></button>
+        <i class="sep"></i><span id="where"></span>
+        <div class="flex"></div>
+        <div id="variants"></div>
+        <button id="layers" class="tool" data-icon="layers" aria-label="开关图层" title="开关图层">
+          <span>图层</span>
+        </button>
+      </div>
+      <div id="canvas" tabindex="0" aria-label="平面图，可滚轮缩放或拖动平移">
+        <div id="plate"></div>
+        <div id="loading" role="status">正在载入图纸…</div>
+        <output id="measured" hidden></output>
+        <div id="flash" role="status"></div>
+      </div>
+      <div id="foot">
+        <span id="status"></span>
+        <div class="flex"></div>
+        <div id="jump"></div>
+        <i class="sep mini-hide"></i
+        ><button id="minus" data-icon="minus" class="tool" aria-label="缩小" title="缩小"></button>
+        <button id="pagePercent" title="重置缩放">100%</button
+        ><button id="plus" class="tool" data-icon="plus" aria-label="放大" title="放大"></button>
+        <button
+          id="ruler"
+          class="tool"
+          data-icon="ruler"
+          aria-pressed="false"
+          aria-label="两点量距"
+          title="两点量距（M）"
+        >
+          <span>量距</span>
+        </button>
+        <button class="tool" id="fit" data-icon="fit" aria-label="整页" title="整页（0）"></button>
+        <button class="tool" id="focus" data-icon="focus" title="聚焦图面" aria-label="聚焦图面">
+          <span>看图</span>
+        </button>
+        <button id="fullscreen" class="tool" data-icon="screen" aria-label="全屏" title="全屏"></button>
+      </div>
+    </main>
+    <section class="pane" id="layerbox">
+      <div class="cap">
+        本页图层<button class="tool" data-hide data-icon="close" aria-label="关闭图层"></button>
+      </div>
+      <div id="layerlist"></div>
+      <button class="strong" id="resetlayers">恢复本页初始状态</button>
+    </section>
+    <section class="pane" id="lotbox">
+      <div class="cap">
+        建筑定位<button class="tool" data-hide data-icon="close" aria-label="关闭建筑信息"></button>
+      </div>
+      <div id="lottxt"></div>
+    </section>
+    <section class="pane" id="help">
+      <div class="cap">
+        如何阅图<button class="tool" data-hide data-icon="close" aria-label="关闭说明"></button>
+      </div>
+      <p>先看 01 的全境和 02 的街坊。图 03 可点编号进入建筑群详图，也可点屋顶查询编号、风貌和高程。</p>
+      <p>
+        主城可查 222 处体量，含 10 片塔肋。图 24、25 可查村镇 252 处。输入 B169 或 H176
+        查看地形剖面。室内详图按代表建筑展开。
+      </p>
+      <p>
+        建筑卡显示地块外缘高低点之间的剖面，未计整地。图 05 可分看活动与景观。14 和 20 可以同机位换层。21
+        切换归航号离场前后。23 切换东门。
+      </p>
+      <p>
+        <kbd>←</kbd> <kbd>→</kbd> 翻页　<kbd>/</kbd> 搜索　<kbd>0</kbd>
+        整页<br />滚轮或双指缩放，拖动平移，双击放大。
+      </p>
+      <p>
+        <kbd>M</kbd> 量距。点同幅平面内的两个位置，读取水平直线距离。再点可重测，按 <kbd>Esc</kbd> 退出。图
+        26 是展开图，请读标注。
+      </p>
+      <p>
+        已确定塔庭和五片街坊的布局、东露台 D
+        档尺寸。楼栋细节及交通方案仍可调整，归航号船型和尺寸待定。图上比例以 A3 原大打印为准。
+      </p>
+    </section>
+    <section class="pane" id="exports">
+      <div class="cap">
+        保存与打印<button class="tool" data-hide data-icon="close" aria-label="关闭输出"></button>
+      </div>
+      <button class="file" id="print" data-icon="print">打印当前视图层<small>A3 横向</small></button>
+      <button class="file" id="save" data-icon="export">保存当前矢量图<small>SVG</small></button>
+      <p class="quiet" style="margin: 10px 0 4px">
+        按完整图幅输出当前图层和情境。请选 A3 横向，按实际大小打印，并核对图中的比例尺。
+      </p>
+    </section>
+    <div id="tip"></div>
+  </body>
+</html>

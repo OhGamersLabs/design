@@ -145,7 +145,7 @@ export function loadWorld(root = defaultRoot) {
   })
   const readingOrder = [
     { path: '/world/', title: '世界观总览' },
-    { path: '/world/starport', title: '白塔星港建筑图鉴' },
+    { path: '/world/starport', title: '白塔星城与星港' },
     { path: '/world/races', title: '五大种族与姓氏谱系' },
     { path: '/world/cast', title: '剧情角色与敌方图鉴' },
   ]
@@ -206,23 +206,15 @@ export function loadWorld(root = defaultRoot) {
       prohibitions: list(tier.prohibitions).map(text),
     }
   }
-  const starport = rawStarport ? {
-    title: text(rawStarport.title),
-    subtitle: text(rawStarport.subtitle),
-    intro: text(rawStarport.intro),
-    facts: parseFacts(rawStarport.facts),
-    scaleLadder: list(rawStarport.scaleLadder).map((entry) => {
-      const item = record(entry)
-      return { code: text(item.code), title: text(item.title), body: text(item.body) }
-    }),
-    pillars: list(rawStarport.pillars).map((entry) => {
+  const rawArchive = rawStarport ? record(readJson(resolve(root, 'docs/.vitepress/data/world/white-tower-disc.json'))) : null
+  const discArchive = rawArchive ? {
+    references: list(rawArchive.references).map(resolveWorldPlate),
+    pillars: list(rawArchive.pillars).map((entry) => {
       const item = record(entry)
       return { code: text(item.code), clock: text(item.clock), title: text(item.title), detail: text(item.detail) }
     }),
-    macroPlates: list(rawStarport.macroPlates).map(resolveWorldPlate),
-    aerialPlates: rawStarport.aerialPlates === undefined ? [] : list(rawStarport.aerialPlates).map(resolveWorldPlate),
-    modulePlates: list(rawStarport.modulePlates).map(resolveWorldPlate),
-    zones: list(rawStarport.zones).map((entry) => {
+    modulePlates: list(rawArchive.modulePlates).map(resolveWorldPlate),
+    zones: list(rawArchive.zones).map((entry) => {
       const zone = record(entry)
       const rawVernacular = zone.vernacularArchitecture === undefined || zone.vernacularArchitecture === null
         ? null
@@ -254,10 +246,10 @@ export function loadWorld(root = defaultRoot) {
         povPlates: zone.povPlates === undefined ? [] : list(zone.povPlates).map(resolveWorldPlate),
       }
     }),
-    vernacularKitMatrices: rawStarport.vernacularKitMatrices === undefined || rawStarport.vernacularKitMatrices === null
+    vernacularKitMatrices: rawArchive.vernacularKitMatrices === undefined || rawArchive.vernacularKitMatrices === null
       ? null
       : (() => {
-        const m = record(rawStarport.vernacularKitMatrices)
+        const m = record(rawArchive.vernacularKitMatrices)
         return {
           title: text(m.title),
           subtitle: text(m.subtitle),
@@ -276,6 +268,54 @@ export function loadWorld(root = defaultRoot) {
           }),
         }
       })(),
+  } : null
+  const parseMountainCity = (value) => {
+    const city = record(value)
+    const atlas = record(readJson(resolve(root, 'docs/public/atlas/white-tower/atlas.json')))
+    const styles = record(atlas.styles)
+    const terrace = record(city.terrace)
+    const heights = record(city.elevations)
+    return {
+      atlas: text(city.atlas),
+      layout: text(city.layout),
+      studies: text(city.studies),
+      terrace: {
+        option: text(terrace.option),
+        diameter: number(terrace.diameter),
+        width: number(terrace.width),
+        projection: number(terrace.projection),
+        clearDepth: number(terrace.clearDepth),
+        garden: number(heights.garden),
+        balcony: number(heights.balcony),
+      },
+      places: list(city.places).map((entry) => {
+        const place = record(entry)
+        return {
+          name: text(place.name),
+          letter: text(place.letter),
+          purpose: text(place.purpose),
+          styles: list(place.styles).map((code) => {
+            const style = record(styles[text(code)])
+            return { zone: text(style.zone), sheet: text(style.detail), origin: text(style.historic) }
+          }),
+        }
+      }),
+      sheets: Object.fromEntries(Object.entries(record(city.sheets)).map(([id, name]) => [id, text(name)])),
+    }
+  }
+  const starport = rawStarport ? {
+    city: parseMountainCity(rawStarport.mountainCity),
+    discArchive,
+    title: text(rawStarport.title),
+    subtitle: text(rawStarport.subtitle),
+    intro: text(rawStarport.intro),
+    facts: parseFacts(rawStarport.facts),
+    scaleLadder: list(rawStarport.scaleLadder).map((entry) => {
+      const item = record(entry)
+      return { code: text(item.code), title: text(item.title), body: text(item.body) }
+    }),
+    macroPlates: list(rawStarport.macroPlates).map(resolveWorldPlate),
+    aerialPlates: rawStarport.aerialPlates === undefined ? [] : list(rawStarport.aerialPlates).map(resolveWorldPlate),
     groundBase: parseSiteSection(rawStarport.groundBase),
     orbitalStarport: parseSiteSection(rawStarport.orbitalStarport),
     l7Assets: parseSiteSection(rawStarport.l7Assets),
