@@ -26,5 +26,6 @@ import WorldSky from './WorldSky.vue'
 
 <style scoped>
 .disc-chapters > p { color: var(--vp-c-text-2); }
-.disc-chapters > nav { margin-bottom: 30px; }
+.disc-chapters > nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 16px 0 30px; }
+.disc-chapters > nav a { display: inline-flex; align-items: center; min-height: 32px; }
 </style>
