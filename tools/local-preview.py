@@ -17,6 +17,12 @@ def local_media():
 
 
 
+class PreviewServer(http.server.ThreadingHTTPServer):
+    # Chromium queues prefetch requests alongside the visible atlas plates.
+    # The default backlog of five can reset connections during a fast switch.
+    request_queue_size = 128
+
+
 class Handler(http.server.BaseHTTPRequestHandler):
     def do_HEAD(self):
         self.serve(head=True)
@@ -61,4 +67,4 @@ if __name__ == '__main__':
     parser.add_argument('--port', type=int, default=4173)
     args = parser.parse_args()
     print(f'Local layout preview: http://127.0.0.1:{args.port}/', flush=True)
-    http.server.ThreadingHTTPServer(('127.0.0.1', args.port), Handler).serve_forever()
+    PreviewServer(('127.0.0.1', args.port), Handler).serve_forever()
