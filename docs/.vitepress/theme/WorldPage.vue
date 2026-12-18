@@ -12,6 +12,8 @@ import WorldRelicMeasurements from './components/WorldRelicMeasurements.vue'
 import WorldMysteryOnboarding from './components/WorldMysteryOnboarding.vue'
 import WorldCoinInteractive from './components/WorldCoinInteractive.vue'
 import WorldArkGenerations from './components/WorldArkGenerations.vue'
+import WorldObservations from './components/starport/WorldObservations.vue'
+import { chartAnchor, domainPlate } from './components/starport/observations.mjs'
 import CharacterPersona from './components/CharacterPersona.vue'
 import WorldImage from './components/WorldImage.vue'
 import ReleaseImage from './components/ReleaseImage.vue'
@@ -148,6 +150,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
         <a href="#starport-checks">设计核验记录</a>
         <a href="#starport-index">平面图册 · 全部 29 张</a>
         <a href="#starport-macro">母域星海与外围节点</a>
+        <a href="#starport-observations">星图 02 · 锈骨舰墓与冰封废星</a>
         <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">基地与星港全景</a>
         <a v-if="world.starport.macroPlates.some(plate => plate.id === 'wt-space-zero-gate-activation-latest')" href="#wt-space-zero-gate-activation-latest">零号母门与归航号通航</a>
         <a href="#starport-scales">尺度索引 · L0–L7</a>
@@ -471,7 +474,10 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
             <p>从白塔母星出发，沿着人类航线可以找到三号船坞、内环跃迁门、四十光年外的零号要塞和纷争圈矿带双星。</p>
           </div>
           <div class="world-starport-plates">
-            <article v-for="plate in world.starport.macroPlates" :key="plate.id" class="world-relic-card world-starport-plate">
+            <article v-for="plate in world.starport.macroPlates" :key="plate.id"
+                     :id="plate.id === domainPlate ? chartAnchor : undefined"
+                     :tabindex="plate.id === domainPlate ? -1 : undefined"
+                     class="world-relic-card world-starport-plate">
               <div class="world-relic-card__head">
                 <span class="world-pillar-card__code">{{ plate.level }}</span>
                 <h3 :id="plate.id" tabindex="-1">{{ plate.caption }}</h3>
@@ -482,6 +488,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                 :detail="plate.detail"
                 group="white-tower-macro"
               />
+              <WorldObservations v-if="plate.id === domainPlate" :source="world.assets[plate.id].web" />
             </article>
           </div>
 
@@ -1309,6 +1316,9 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
   display: grid;
   gap: 22px;
   margin: 18px 0 28px;
+}
+#starport-chart-02 {
+  scroll-margin-top: calc(var(--vp-nav-height) + 16px);
 }
 .world-starport-plates--spaced {
   margin-top: 22px;
