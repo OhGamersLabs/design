@@ -1,11 +1,10 @@
 <script setup lang="ts">
 import WhiteTowerCrossing from './WhiteTowerCrossing.vue'
 import { ref } from 'vue'
-import { data } from '../../data/world.data.mjs'
+import { data as city } from '../../data/white-tower-relief.data.mjs'
 import WorldImage from './WorldImage.vue'
 import ReleaseImage from './ReleaseImage.vue'
 
-const city = data.starport!
 const { hero, trails, survey } = city.relief
 const reserved = survey.candidates.reduce((sum, item) => sum + item.area, 0)
 const signed = (n: number) => (n > 0 ? '+' : '−') + Math.abs(n).toFixed(2)
@@ -36,9 +35,9 @@ async function copyTrail(query: string) {
   <section id="starport-relief" class="wt-atlas">
     <header class="wt-opening">
       <p class="wt-folio">{{ city.subtitle }}</p>
-      <h1 class="world-detail-title">{{ city.title }}</h1>
+      <h3 class="world-detail-title">{{ city.title }} · 旧案</h3>
       <p class="wt-lead">{{ city.intro }}</p>
-      <WorldImage :id="hero.id" :caption="hero.caption" :detail="hero.detail" group="mountain-studies" />
+      <WorldImage :assets="city.assets" :id="hero.id" :caption="hero.caption" :detail="hero.detail" group="mountain-studies" />
       <dl class="wt-datums">
         <div v-for="fact in city.facts" :key="fact.term">
           <dt>{{ fact.term }}</dt>
@@ -47,7 +46,7 @@ async function copyTrail(query: string) {
       </dl>
     </header>
 
-    <div id="starport-plan" class="wt-chapter">
+    <div id="disc-plan" class="wt-chapter">
       <p class="wt-folio">L3　/　山海总平面</p>
       <h2>一条山脊接入上下城</h2>
       <div class="wt-plan">
@@ -92,14 +91,14 @@ async function copyTrail(query: string) {
       <p class="wt-folio">L4　/　四处山海手稿</p>
       <h2>从画里找到下脚的地方</h2>
       <p>设定画看气氛，局部图看实际路径。图纸上北下南，入口坐标依次为 X、Z，路线长度均为平距，单位为米。</p>
-      <p>在游戏街头按 <kbd>Q</kbd> 打开街区图，选择「山海步道」。也可以把下方参数加在游戏地址末尾。<kbd>G</kbd> 切换跟走和自由步行，<kbd>E</kbd> 操作沿途设施。</p>
+      <p>仅限五公里双层城旧版。在街头按 <kbd>Q</kbd> 打开街区图，选择「山海步道」。也可以把下方参数加在游戏地址末尾。<kbd>G</kbd> 切换跟走和自由步行，<kbd>E</kbd> 操作沿途设施。</p>
       <article v-for="(t, i) in trails" :id="'trail-' + t.key" :key="t.key" class="wt-trail">
         <div class="wt-trail-head">
           <h3><em>0{{ i + 2 }}</em>{{ t.title }}</h3>
           <a :href="'#zone-' + t.zone">下 {{ t.zone }} 区 · {{ t.ecosystem }}</a>
         </div>
         <div class="wt-columns">
-          <WorldImage :id="t.id" :caption="t.title + ' · 设定画'" group="mountain-studies" />
+          <WorldImage :assets="city.assets" :id="t.id" :caption="t.title + ' · 设定画'" group="mountain-studies" />
           <ReleaseImage single-file :src="plate(t.key)" :width="1760" :height="990" :alt="t.title + '路线平面'"
             :caption="t.title + ' · 路线图'" group="mountain-drawings" />
         </div>

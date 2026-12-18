@@ -16,6 +16,7 @@ SHARED_COLLECTIONS = {
     'origins': '角色原始手稿',
     'base-bodies': '通用素体设计',
     'world': '星环纪元核心信物设定',
+    'world-relief': '白塔星城 · 五公里双层城手稿',
     'story': '星环纪元主线漫画连载',
 }
 

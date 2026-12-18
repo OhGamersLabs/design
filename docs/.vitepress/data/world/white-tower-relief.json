@@ -1030,42 +1030,11 @@
       ]
     }
   },
-  "archivePlates": [
-    {
-      "id": "wt-l0-orbital-system-latest",
-      "level": "L2 · 宜居主星与近中轨",
-      "caption": "原案 · 白塔母星及近地轨道关系图",
-      "detail": "原案图纸。图内标高、尺度与路线已停用。"
-    },
-    {
-      "id": "wt-l1-plate-masterplan-latest",
-      "level": "L3 · 1:40,000 PLAN",
-      "caption": "原案 · 六扇区双层圆盘总平面",
-      "detail": "原案图纸。图内标高、尺度与路线已停用。"
-    },
-    {
-      "id": "wt-l1-circulation-routing-latest",
-      "level": "L3 · 1:40,000 ROUTING",
-      "caption": "原案 · 主城换乘与立体交通图",
-      "detail": "原案图纸。图内标高、尺度与路线已停用。"
-    },
-    {
-      "id": "wt-l1-plate-section-latest",
-      "level": "L3 · 1:20,000 SECTION",
-      "caption": "原案 · 主城主塔与跨海纵剖",
-      "detail": "原案图纸。图内标高、尺度与路线已停用。"
-    },
-    {
-      "id": "wt-aerial-plate-panorama-latest",
-      "level": "L3 · 三地史诗全景 01",
-      "caption": "原案 · 双层圆盘空中全景",
-      "detail": "原案图纸。图内标高、尺度与路线已停用。"
-    },
-    {
-      "id": "wt-l3-hex-shaft-module-latest",
-      "level": "L5 · 1:500 STANDARD MODULE",
-      "caption": "原案 · 六角主井模块平立剖",
-      "detail": "原案图纸。图内标高、尺度与路线已停用。"
-    }
-  ]
+  "assetNames": {
+    "wt-relief-bridge-latest": "山海设定画 02 · 西山淬火石阶",
+    "wt-relief-fissure-latest": "山海设定画 05 · 北港岩隙",
+    "wt-relief-ridge-latest": "山海设定画 01 · 西山入城",
+    "wt-relief-tidal-arch-latest": "山海设定画 04 · 东海湾潮门",
+    "wt-relief-windlass-latest": "山海设定画 03 · 风索谷底"
+  }
 }

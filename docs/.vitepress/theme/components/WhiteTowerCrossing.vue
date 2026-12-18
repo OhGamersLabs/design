@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { data } from '../../data/world.data.mjs'
+import { data as city } from '../../data/white-tower-relief.data.mjs'
 
 defineProps<{ copied: string }>()
 const emit = defineEmits<{ copy: [query: string] }>()
-const { stations: main, profile, hillsides } = data.starport!.relief
+const { stations: main, profile, hillsides } = city.relief
 const paths = [
   {key: 'through', title: '山海长线', stations: main, profile, detail: '沿下城总图的红线走，从西山桥头经峡湾浮台和运河老街，到东海湾的回响酒馆。'},
   ...hillsides
@@ -76,7 +76,7 @@ function choose(i: number) {
         <button type="button" @click="turn">调转方向</button>
       </div>
       <div>
-        <span>把参数加到游戏地址末尾。按 Q 查看步道，按 G 切换跟走。</span>
+        <span>仅适用于五公里双层城旧版。按 Q 查看步道，按 G 切换跟走。</span>
         <button type="button" @click="emit('copy', query)" :aria-label="'复制' + current.title + '参数 ' + query">
           <code>{{ query }}</code>
           <span aria-live="polite">{{ copied === query ? '已复制' : copied === 'manual-' + query ? '请手动复制' : '复制参数' }}</span>

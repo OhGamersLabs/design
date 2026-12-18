@@ -4,7 +4,7 @@
   "language": "zh-CN",
   "title": "星环纪元核心信物设定",
   "status": "local-review",
-  "asset_count": 158,
+  "asset_count": 153,
   "assets": [
     {
       "id": "acting-cross-d01-appetite-latest",
@@ -3177,121 +3177,6 @@
         "height": 1024,
         "bytes": 1353668,
         "sha256": "94c9a8ebc78aaf27eec03c10baff4e00ce410e8c212d1bb6ed1ee4d20ba8ef4f",
-        "alpha": false
-      }
-    },
-    {
-      "id": "wt-relief-bridge-latest",
-      "character": "world",
-      "title": "wt-relief-bridge-latest",
-      "original": {
-        "path": "/media/world/wt-relief-bridge-latest.png",
-        "mime_type": "image/png",
-        "width": 1672,
-        "height": 941,
-        "bytes": 3911330,
-        "sha256": "595c4092e923c11d5b95ff156c15454bd7051239efb9f5fa1c07339d0b1a6159",
-        "alpha": false
-      },
-      "web": {
-        "path": "/characters/world/wt-relief-bridge-latest.webp",
-        "mime_type": "image/webp",
-        "width": 1672,
-        "height": 941,
-        "bytes": 851952,
-        "sha256": "229aa5effa3715b888685d29c293a4ed2274bf3476a03100c1b7ab0ace7d3c9a",
-        "alpha": false
-      }
-    },
-    {
-      "id": "wt-relief-fissure-latest",
-      "character": "world",
-      "title": "wt-relief-fissure-latest",
-      "original": {
-        "path": "/media/world/wt-relief-fissure-latest.png",
-        "mime_type": "image/png",
-        "width": 1672,
-        "height": 941,
-        "bytes": 2902156,
-        "sha256": "2d822e685dbf8e17171281ef26c771efbcdd5bc4123ddcc13d6c7bbb094ea715",
-        "alpha": false
-      },
-      "web": {
-        "path": "/characters/world/wt-relief-fissure-latest.webp",
-        "mime_type": "image/webp",
-        "width": 1672,
-        "height": 941,
-        "bytes": 422018,
-        "sha256": "02f7b1b590b289c220ae93844bec090dbfb5f9e96631cc92ca8edc11524f8058",
-        "alpha": false
-      }
-    },
-    {
-      "id": "wt-relief-ridge-latest",
-      "character": "world",
-      "title": "wt-relief-ridge-latest",
-      "original": {
-        "path": "/media/world/wt-relief-ridge-latest.png",
-        "mime_type": "image/png",
-        "width": 1672,
-        "height": 941,
-        "bytes": 3699513,
-        "sha256": "ff1ecf198b1bcaaacc358fda15d25e04777d2755af3d299d44c952eea3166eae",
-        "alpha": false
-      },
-      "web": {
-        "path": "/characters/world/wt-relief-ridge-latest.webp",
-        "mime_type": "image/webp",
-        "width": 1672,
-        "height": 941,
-        "bytes": 837912,
-        "sha256": "a550c64ffa3c3261c9e0f77ea5aa9da627507812ad290a28a00929209f4f2913",
-        "alpha": false
-      }
-    },
-    {
-      "id": "wt-relief-tidal-arch-latest",
-      "character": "world",
-      "title": "wt-relief-tidal-arch-latest",
-      "original": {
-        "path": "/media/world/wt-relief-tidal-arch-latest.png",
-        "mime_type": "image/png",
-        "width": 1672,
-        "height": 941,
-        "bytes": 3346316,
-        "sha256": "a58d2cc1b847a5b8eafdb25b21ed6b1d6ae69f5b367101971f8ddb6384b1f682",
-        "alpha": false
-      },
-      "web": {
-        "path": "/characters/world/wt-relief-tidal-arch-latest.webp",
-        "mime_type": "image/webp",
-        "width": 1672,
-        "height": 941,
-        "bytes": 624482,
-        "sha256": "bf4e84cec8c63e18e25ce5cc18e9338540b6e5b8e3a6e2c798b7b5fced43baf4",
-        "alpha": false
-      }
-    },
-    {
-      "id": "wt-relief-windlass-latest",
-      "character": "world",
-      "title": "wt-relief-windlass-latest",
-      "original": {
-        "path": "/media/world/wt-relief-windlass-latest.png",
-        "mime_type": "image/png",
-        "width": 1672,
-        "height": 941,
-        "bytes": 3433462,
-        "sha256": "0f2f66386a906838ab03eb907c7561c70b981e54890c2908e4cd2cda8acbb4e5",
-        "alpha": false
-      },
-      "web": {
-        "path": "/characters/world/wt-relief-windlass-latest.webp",
-        "mime_type": "image/webp",
-        "width": 1672,
-        "height": 941,
-        "bytes": 648714,
-        "sha256": "471c054eb854de1f5bcaada31634e915b0147908e0ef75816e50da2162316350",
         "alpha": false
       }
     },

@@ -80,7 +80,7 @@ test('discovery uses character.json and the home file alone determines listing',
   write(root, 'docs/characters/robot/index.md', '# Robot')
   assert.equal(discoverCharacters(root)[1].listed, true)
 })
-for (const id of ['Bad', 'two--words', 'origins', 'base-bodies', 'world', 'story']) test(`discovery rejects invalid or shared collection id ${id}`, (t) => {
+for (const id of ['Bad', 'two--words', 'origins', 'base-bodies', 'world', 'world-relief', 'story']) test(`discovery rejects invalid or shared collection id ${id}`, (t) => {
   const root = sandbox(t)
   write(root, `docs/.vitepress/data/${id}/character.json`, { name: id, role: '角色', order: 1, pages: [] })
   assert.throws(() => discoverCharacters(root), /Invalid character id/)

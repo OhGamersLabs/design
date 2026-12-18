@@ -1,6 +1,6 @@
 # 白塔星城旧稿 · 十二公里方案
 
-> 历史设计手稿，仅供查阅。图中的城市直径、塔高、辖区人口、交通运量和日照估算均已停用。现行方案以[五公里版山海总图](/world/starport#starport-relief)与[西山纵剖](/world/starport#starport-section)为准。
+> 十二公里方案中的城市直径、塔高、辖区人口、交通运量与日照估算均已停用。现行布局见[塔庭与五片街坊](/world/starport#starport-plan)。
 
 <!-- v3.2 Urban Masterplan Blueprint Reference (Zero-Hole 9 Flush Crystal Sky-Boulevards + Two-Bounce Heliostats + 89-Link Vertical Elevator Network; published at /characters/world/wt-l1-v3-urban-masterplan-blueprint.png) -->
 ![白塔星城 v3.2 十二分区城市总规、零大洞透光晶廊与 89 条立体垂直电梯网蓝图](/characters/world/wt-l1-v3-urban-masterplan-blueprint.png)

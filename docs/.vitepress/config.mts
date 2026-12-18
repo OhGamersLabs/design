@@ -11,7 +11,7 @@ export default defineConfig({
   cleanUrls: true,
   // Serve the superseded technical manuscript as a download only. Indexing
   // it as a second page would return obsolete elevations in local search.
-  srcExclude: ['public/catalog/world/wt-city-archive.md'],
+  srcExclude: ['public/catalog/world/wt-city-archive.md', 'public/catalog/world/wt-relief-notes.md'],
   appearance: false,
   markdown: { headers: true },
   head: [

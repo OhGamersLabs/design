@@ -6,13 +6,14 @@ import ReleaseImage from './ReleaseImage.vue'
 
 const props = withDefaults(defineProps<{
   id: string
+  assets?: typeof data.assets
   caption?: string
   detail?: string
   group?: string
   useThumb?: boolean
 }>(), { useThumb: false })
 
-const asset = computed(() => assetById(data.assets, props.id))
+const asset = computed(() => assetById(props.assets ?? data.assets, props.id))
 </script>
 
 <template>

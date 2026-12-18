@@ -8,7 +8,7 @@ import { box, ink, line, muted, north, paper, ring, scaleBar, sheet, text } from
 const [oldTerrain, oldField, terrain, field, check] = process.argv.slice(2)
 if (!field || check && check !== '--check') throw Error('Supply both survey and field directories for each version.')
 const json = async f => JSON.parse(await readFile(f, 'utf8'))
-const { survey } = (await json(new URL('../../docs/.vitepress/data/world/world.json', import.meta.url))).starport.relief
+const { survey } = (await json(new URL('../../docs/.vitepress/data/world/white-tower-relief.json', import.meta.url))).relief
 const water = '#c4dfe0', land = '#e3e1ca', reached = '#148476', pending = '#dc9b51'
 const heavy = 'font-weight="700"'
 const area = cells => cells * 1.5625 ** 2 / 1e6

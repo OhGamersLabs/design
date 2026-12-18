@@ -10,8 +10,8 @@ import { west, gorge, tide, rift } from './trails.mjs'
 
 const [scene, option] = process.argv.slice(2)
 if (!scene || option && option !== '--check') throw Error('Provide a White Tower scene directory, optionally followed by --check.')
-const world = new URL('../../docs/.vitepress/data/world/world.json', import.meta.url)
-const { trails, stations, profile, hillsides } = JSON.parse(await readFile(world, 'utf8')).starport.relief
+const world = new URL('../../docs/.vitepress/data/world/white-tower-relief.json', import.meta.url)
+const { trails, stations, profile, hillsides } = JSON.parse(await readFile(world, 'utf8')).relief
 const load = f => import(pathToFileURL(resolve(scene, 'src', f + '.js')).href)
 const [city, grid, tower, steps, valley, rock, cable, shore, sands, foundry, routes] = await Promise.all([
   'geography', 'basin/grid', 'terrace/registration', 'landform/west/plan',
