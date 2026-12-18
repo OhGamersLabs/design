@@ -412,6 +412,17 @@ test('CharacterPage validates layers against its data, including a number beyond
   assert.match(await renderComponent('CharacterPage.vue', data, 'characters/fixture/part-2.md', {}, { pageType: 'layer', layer: 12 }), /bunny-page--layer/)
   await assert.rejects(renderComponent('CharacterPage.vue', data, 'characters/fixture/part-2.md', {}, { pageType: 'layer', layer: 9 }), /Invalid character layer/)
 })
+test('Bonnie banner serves one local illustration and a direct full-art link before hydration', async () => {
+  const html = await renderComponent('components/BonnieSkyBanner.vue', loader.load(), 'characters/bonnie/index.md')
+  const src = '/characters/bonnie/cloud-breeze-latest.svg'
+  assert.equal(html.match(/<iframe\b/g)?.length, 1)
+  assert.ok(html.includes(`src="${src}"`))
+  assert.ok(html.includes(`href="${src}"`))
+  assert.match(html, /sandbox="allow-same-origin"/)
+  assert.match(html, /邦妮·弗林/)
+  assert.match(html, /Bonnie Flynn/)
+  assert.doesNotMatch(html, /daggers-standing-card|data:image\//)
+})
 test('hero starts at the first tab and custom chips have inline colour without a modifier', async (t) => {
   const root = sandbox(t); addCharacter(root, 'fixture')
   const html = await renderComponent('components/CharacterHero.vue', loadCharacters(root), 'characters/fixture/index.md')

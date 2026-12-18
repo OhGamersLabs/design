@@ -1,22 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "立绘卡",
-      "caption": "角色右手垂持墨黑微链刃，角色左手自背后反手握柄准备拔刀",
-      "assets": [
-        "daggers-standing-card-latest"
-      ]
-    },
-    {
-      "key": "scene",
-      "label": "场景定稿",
-      "caption": "SUN-05 张臂前冲，2026-10-29 定稿",
-      "assets": [
-        "sun05-scene-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "完整三视",
       "caption": "正面、角色右侧面、背面，双匕首挂在背后裤腰皮带上",
@@ -43,6 +27,14 @@
       "caption": "STRUCTURE20，2026-10-28 通过",
       "assets": [
         "structure20-lineart-latest"
+      ]
+    },
+    {
+      "key": "scene",
+      "label": "场景定稿",
+      "caption": "SUN-05 张臂前冲，2026-10-29 定稿",
+      "assets": [
+        "sun05-scene-latest"
       ]
     }
   ],
@@ -105,6 +97,10 @@
   "updated": "2026-12-14",
   "chapters": [
     {
+      "id": "design",
+      "label": "设计档案"
+    },
+    {
       "id": "identity",
       "label": "身份与画风"
     },
@@ -153,12 +149,6 @@
       "title": "七情六欲八板三十面孔谱系",
       "asset": "expressions-desires-latest",
       "caption": "按 ISTP 野猫怪盗人格棱镜拆解八组三十张独立面孔，真实切换卸镜露额、挂颈常态与战备戴眼态。"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "双匕首站姿立绘角色卡",
-      "asset": "daggers-standing-card-latest",
-      "caption": "角色右手垂持墨黑微链刃，角色左手反手握持骨白高频弯刃准备拔刀。"
     },
     {
       "date": "2026-11-22",
