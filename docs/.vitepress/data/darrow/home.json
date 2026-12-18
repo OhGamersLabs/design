@@ -3,7 +3,7 @@
     {
       "key": "card",
       "label": "双主角角色卡",
-      "caption": "达罗兄妹同框定稿：脊背相靠真背对背、斜角高俯视镜头同时抛起压纹 OG 金币，双方角色右腰币匣均呈敞口空槽态，2026-11-22 定稿",
+      "caption": "罗伊与罗娅背靠背，同时抛起手中的硬币。两人角色右腰的磁吸匣均为空槽。",
       "assets": [
         "character-card-latest"
       ]
@@ -32,25 +32,25 @@
   ],
   "highlights": [
     {
-      "date": "2026-12-07",
+      "asset": "base-kit-front-latest",
+      "date": "2026-12-13",
+      "title": "罗伊内搭与机能球鞋 · 站姿正面",
+      "caption": "罗伊内搭与机能球鞋 · 站姿正面"
+    },
+    {
+      "date": "2026-12-09",
       "title": "罗伊 · 七情六欲八板三十面孔",
       "asset": "expressions-desires-latest",
       "caption": "按 ESTP 护短赌徒人格拆解八板三十张独立面孔，兑现痛辣扇风、迎风敞领、揉眼起床气与护短逆鳞反差。"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "title": "罗娅 · 七情六欲九板二十八面孔",
       "asset": "female-expressions-desires-pleasure-latest",
       "caption": "按 ESTJ 实干管家人格拆解九板二十八张独立面孔，兑现归零划勾、手剥金橘、掐鼻抗困与越框锁敌神态。"
     },
     {
-      "date": "2026-11-22",
-      "title": "双主角同框主卡",
-      "asset": "character-card-latest",
-      "caption": "罗伊与罗娅背对背斜角高俯视同步抛币，双空槽币匣与全套成对装具一次定格。"
-    },
-    {
-      "date": "2026-11-23",
+      "date": "2026-11-25",
       "title": "幼年罗伊设定卡",
       "asset": "child-roy-card-latest",
       "caption": "八岁零号事变期设定卡：约五点二头身孩童比例、无护目镜与战术手套，同期幼年兄妹双卡详见页末专章。"
@@ -107,7 +107,7 @@
   ],
   "chipNote": "哑光炭黑运动内搭、过膝袜与双脚亮橙捆扎带托出成对街头机能撞色，角色右腰 OG 压纹金币与细橙压胶线条形成双主角共同视觉锚点。",
   "status": "本地审阅版，不是生产发布",
-  "updated": "2026-12-07",
+  "updated": "2026-12-13",
   "chapters": [
     {
       "id": "identity",

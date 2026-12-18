@@ -29,7 +29,7 @@ const topologyRules = [
   {
     code: '04 · GARMENT & MEDALLION UNIFICATION',
     title: '角色服饰丝印与核心纪念币同源统一',
-    body: '从邦妮角色左臂兜盖白色丝印、初代三周年阻波黄铜币同色冲压浮雕，到克露丝二代透波金瓷壳纯金浮雕及品牌高反差铂银镶嵌徽章，全系资产统一采用该连体拓扑，杜绝混入普通分离字体 O+G。',
+    body: '邦妮角色左臂兜盖上的白色丝印、纪念币浮雕和铂银徽章都用同一条连体曲线。图板只规范标志与材质，剧情道具的结构见母核与双生腕环。',
   },
 ]
 </script>
@@ -110,29 +110,30 @@ const topologyRules = [
       <div class="brand-plate-card__head">
         <div>
           <span class="brand-cad-card__code">OFFICIAL EMBLEM &amp; MEDALLION MASTER SHEET</span>
-          <h3>连体徽记四态标准母版：暗底丝带原标、初代阻波黄铜币与二代暗晶环双配色正圆币</h3>
+          <h3>标志应用 · 暗底、黄铜、暖金与铂银</h3>
         </div>
       </div>
 
       <WorldImage
         id="og-emblem-and-coin-standard-latest"
-        caption="OhGamers 品牌连体徽记与两代纪念币正视四态母版"
-        detail="画面左上方暗底丝带原标 · 画面右上方初代阻波黄铜币 · 画面左下方二代纯金浮雕币 · 画面右下方铂银高反差头像徽章"
+        caption="OhGamers 连体徽记应用"
+        detail="画面左上方暗底丝带原标 · 画面右上方黄铜纪念币 · 画面左下方暖金浮雕 · 画面右下方铂银高反差头像徽章"
         group="brand-emblem-standard"
       />
 
+      <p><a :href="withBase('/world/#coin-pact')">查看剧情道具与双生腕环 ↗</a></p>
       <div class="brand-quad-notes">
         <div class="brand-quad-note">
           <b>画面左上方 · 曜黑底丝带标准徽记</b>
           <span>适用于深色界面、服饰反白丝印与品牌角标，收尾处带有柔和明度过渡以强调丝带穿插层次。</span>
         </div>
         <div class="brand-quad-note">
-          <b>画面右上方 · 初代三周年阻波黄铜正圆币</b>
-          <span>伦恩以波导铋黄铜一体冲压的街机店庆纪念币正面，素底无车轮放射线，中央凸起同色黄铜连体徽记。</span>
+          <b>画面右上方 · 三周年黄铜纪念币</b>
+          <span>街机店庆纪念币正面为素底，中央是同色黄铜浮雕。</span>
         </div>
         <div class="brand-quad-note">
-          <b>画面左下方 · 二代零点透波金瓷纯金浮雕款</b>
-          <span>克露丝重制的旋锁式金瓷战术外皮世界内实物正面，环形透波暗晶窗围绕暖金拉丝连体浮雕徽记。</span>
+          <b>画面左下方 · 暖金浮雕款</b>
+          <span>环形暗晶窗围绕暖金拉丝的连体浮雕。</span>
         </div>
         <div class="brand-quad-note">
           <b>画面右下方 · 官号数字头像铂银高反差镶嵌款</b>

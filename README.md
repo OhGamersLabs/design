@@ -1,20 +1,27 @@
 # OhGamers Design Library
 
-OhGamers 角色设计资料站，使用 VitePress 1.6.4 与 Vue 3，按角色主页、衣层页、参考页与旧 URL 跳转桩组织当前图片。
+OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站内搜索默认指向现行资料。已被取代的方案集中在「往期档案」，仍可通过原有书签查阅。
 
-`catalog/releases.json` 的 `contentReady: false` 与角色主页的 `releaseReady: false` 表示审阅状态，不构成生产发布、工程认证或艺术终稿批准。
+`catalog/releases.json` 的 `contentReady: false` 与各主页的 `releaseReady: false` 表示审阅状态。现行资料可能仍在审阅，正式发布、工程认证与艺术定稿需要另行确认。
 
 ## 站点结构
 
-- 首页 `/` 上半部分是十人角色卡墙（卡片图、正式全名、职业、最近更新），中段展示「世界观与五大种族」入口，下方独立分区展示四档通用素体；顶栏列出「角色」「世界观」「通用规范」下拉。
-- 独立专栏 `/world/` 收录星环纪元世界观总览（`/world/`）与五大种族及姓氏谱系详录（`/world/races`），数据单一权威位于 `docs/.vitepress/data/world/world.json`，并同步渲染至每位角色主页的「背景故事」章节。
-- 独立专栏 `/standards/` 收录全家族四档通用 2D 素体与跨角色设计规范（`/standards/`、`/standards/female-standard`、`/standards/female-curvy`、`/standards/male-standard`、`/standards/male-heavy`），对应共享集合 `base-bodies`，不是角色。
-- 每个角色使用 `/characters/<id>/` 作为主页，页面数据位于 `docs/.vitepress/data/<id>/`。当前 Bunny 主页仍为 `/characters/bonnie/`，展示精选、身份与画风、身体基准、衣层、表情、武器与携行、动作与场景。
-- 角色内页分为层级页和参考页；阅读顺序由该角色的 `character.json` 决定。Bunny 的身体到双匕首各页，以及图面尺寸、画风与配色、使用检查沿用原来的顺序。
-- 旧 URL 由各角色的 `anchor-map.json` 映射到当前内容；跳转桩不进导航和搜索。原档案及下载页跳到角色主页。
-- `origins` 是各角色共享的画师原稿集合，不是角色。
+- 首页 `/` 从人物图版进入星环小队、剧情人物、白塔山城、主线故事和通用规范。达罗兄妹共用一份角色档案。
+- 角色主页 `/characters/<id>/` 的图签、图卡和最近更新来自 `docs/.vitepress/data/<id>/`。按 `character.json` 确定阅读顺序，按 `anchor-map.json` 迁移角色旧网址和锚点。角色原稿从「往期档案」查阅。
+- `/world/` 收录母核、抛币与归航号。山城图册、星港和母域星图在 `/world/starport`，种族谱系和剧情图鉴分别在 `/world/races` 和 `/world/cast`。对应文字设定来自 `docs/.vitepress/data/world/world.json`，山城图册从 `docs/public/atlas/white-tower/` 读取。
+- `/story/` 是主线总览。`/story/student-half-price` 收录第一话《学生半价》最新审阅稿。阅读图与缩略图在 `docs/public/books/student-half-price/`，页序、跨页、场次和文件指纹在 `docs/.vitepress/data/story/student-half-price.json`。读者可以用 `#p-19` 等页码分享书签。画中沿用的地名只适用于本稿，现行地理设定查山城图册。
+- `/standards/` 收录四档通用素体、表演和徽记规范。通用素体使用共享集合 `base-bodies`。
+- `/history/` 分组收录圆盘城、地形步道试作、群像、角色原稿与动作研究、母核与归航号早期图解，以及《0.00 的游戏币》。原 `/story/ep01` 书签继续定位到这部作品。
 
-`bunny-` CSS 类名前缀是所有角色页面共用的样式。站点只展示当前图片，历史不在站点中展示或提供下载。
+## 如何归档一版内容
+
+1. 先核对当前整合分支的正文、图稿清单和设定依据。同一题材只留一个现行入口。独立试作或未定稿明确标注状态，文件名里的 `-latest` 只代表该图的固定地址。
+2. 在 `docs/.vitepress/data/editions.json` 登记档案。填写唯一的 `id`、归档日期 `archivedOn`、主题、标题、版别、摘要、封面、固定提交对应的 `source` 和返回现行资料的 `current`、`currentTitle`。在 `keywords` 补充档案专用的检索词，便于按俗称或地名查找。整页迁移用 `previousPath`，同页移出的章节用 `anchors` 或 `prefixes`。不要复用这些路径或锚点。
+3. 新建 `docs/history/<id>.md`，参考 `docs/history/origins.md` 使用 `layout: HistoryPage`、`search: false`、`releaseReady: false` 及 `noindex, follow`。保留原有章节锚点。整页迁移还需在原址留下带链接的无脚本回退页，同样关闭搜索和索引。档案条会显示归档状态、返回入口和源文件链接。
+4. 先给归档图固定内容，再向现行页加入新稿。执行 `npm run archive:pin -- <id> <collection>/<slug> ...`，把清单中网页图与原图的 SHA-256 组合指纹写入 `edition-pins.json`。非清单附件使用站点路径，例如 `npm run archive:pin -- relief /catalog/world/wt-relief-notes.md`，由构建检查对应文件的完整字节。该命令只追加，不覆盖。为新稿另建图像 ID，在档案阅读页中保留原图引用。图册、图板等按需加载的资源要随所属阅读器迁移。
+5. 更新首页、正文、最近更新与搜索标题，移除现行页中的过期图文。重新构建并检查原书签、档案回链和默认搜索。新漫画若替换了整部作品，也需为前一部另建档案，保留原始页序、跨页及文件指纹。
+
+`npm run build` 完成后会自动运行 `npm run check:editions`。检查覆盖档案归属和指纹、回链、旧书签冲突、原稿、角色最近更新、漫画阅读文件及生成的搜索索引。搜索结果必须落在现行页的有效锚点上。再用 `npm run check:site` 和 `npm run check:local` 校验链接及原始文件。
 
 ## 本地运行
 
@@ -25,6 +32,7 @@ npm ci
 npm test
 npm run build
 npm run check:local
+npm run check:site
 python3 tools/local-preview.py --port 4173
 ```
 
@@ -32,7 +40,7 @@ python3 tools/local-preview.py --port 4173
 
 ## 图像与原图
 
-每张图使用稳定的 `<slug>`，只包含小写字母、数字和连字符，并以 `-latest` 结束，例如 `body-front-latest`。名称不放衣层编号、迭代号或制作过程词。原图更新时保留同一文件名和 URL。
+角色与设定清单中的每张图使用稳定的 `<slug>`，只包含小写字母、数字和连字符，并以 `-latest` 结束，例如 `body-front-latest`。名称不放衣层编号、迭代号或制作过程词。同一图稿的技术修正沿用原址。已归档的图稿禁止原地替换。
 
 - 网页图：`docs/public/characters/<char>/<slug>.webp`。
 - 原始 PNG：`.release/<char>/<slug>.png`，不进 Git；新克隆必须恢复原图后才能运行 `check:local`。
@@ -42,7 +50,7 @@ python3 tools/local-preview.py --port 4173
 - 逐图尺寸、字节数与 SHA-256：`catalog/<char>/manifest.json` 及其 `docs/public/catalog/<char>/manifest.json` 副本。
 - Worker 精确允许路径：`catalog/releases.json`，schemaVersion 2，只保存角色、URL、R2 key 和 MIME，不固定远端文件大小或哈希。
 
-新增图片时，把对应 WebP 和 PNG 放进上述位置，在 `asset-names.json` 中登记中文名，并在当前页面或页面数据中引用 slug。替换图片时直接替换同名 WebP 和 PNG；不新增旧图入口。`catalog/legacy-ids.json` 仅保存这次迁移的旧 ID 对照，不参与页面渲染。站点不再制作或提供 ZIP 原图包。
+新增图片时，把对应 WebP 和 PNG 放进上述位置，在 `asset-names.json` 中登记中文名，并在当前页面或页面数据中引用 slug。校色、修正输出格式等不改变方案的更新可替换未归档的同名 WebP 和 PNG。方案变更时按上节归档。`catalog/legacy-ids.json` 仅保存这次迁移的旧 ID 对照，不参与页面渲染。站点不再制作或提供 ZIP 原图包。
 
 完成添加或替换后执行：
 
@@ -80,7 +88,7 @@ python3 tools/cloudflare-local.py dry-run               # Worker 部署预检
 python3 tools/cloudflare-local.py deploy                # 此命令会部署 Worker/静态站
 ```
 
-`publish` 逐图核对本地清单的 SHA-256 与字节数，不要求 `contentReady: true`，因此支持审阅站。缺失对象直接上传；内容相同则跳过。替换已有对象前，先把远端旧字节保存到 `x_ops/design/characters/<char>/history/<去掉-latest的slug>-<UTC YYYYMMDDTHHMMSSZ>.png`，读回验证后再覆盖当前对象，并读回验证新内容。历史只保留在 R2；站点和 Worker 允许路径中没有历史入口。大于 50 MB 的 PUT 使用 `wrangler r2 object put --remote`。每张图独立输出状态，任一失败最终返回非零。同一角色的发布须串行执行；若历史时间戳已存在，工具拒绝覆盖，保留远端当前对象。
+`publish` 逐图核对本地清单的 SHA-256 与字节数，不要求 `contentReady: true`，因此支持审阅站。缺失对象直接上传；内容相同则跳过。替换已有对象前，先把远端旧字节保存到 `x_ops/design/characters/<char>/history/<去掉-latest的slug>-<UTC YYYYMMDDTHHMMSSZ>.png`，读回验证后再覆盖当前对象，并读回验证新内容。这些 R2 对象备份仅供恢复，Worker 不提供该前缀的读取入口。站内「往期档案」另用登记过的资料和独立页面。大于 50 MB 的 PUT 使用 `wrangler r2 object put --remote`。每张图独立输出状态，任一失败最终返回非零。同一角色的发布须串行执行；若历史时间戳已存在，工具拒绝覆盖，保留远端当前对象。
 
 `deploy` 保留生产就绪检查：`check:release` 在 `contentReady` / `releaseReady` 为 false 时仍拒绝。审阅部署需在另外授权的发布流程中使用已验证的目标；不要为放行审阅站修改就绪标志。`preflight(client)`、`Client`、`credential` 和 `wrangler` 保持供外部包装器调用的接口。凭据不进入仓库、日志或报告。
 
@@ -102,13 +110,14 @@ Worker 只读清单中的精确 R2 对象路径，仅接受 GET/HEAD，不提供
 
 在 `docs/characters/<id>/` 添加 Markdown 页面，使用 `layout: CharacterPage` 和 `pageType: home | layer | reference | stub`。层级页另填数据中存在的 `layer`，参考页填 `category`，跳转桩设置 `search: false` 并写入锚点映射。主页使用 `releaseReady: false`，英雄区状态为 `本地审阅版，不是生产发布`。只有 `docs/characters/<id>/index.md` 存在时才出现首页卡片和「角色」菜单入口，按 `order` 升序、同序按 ID 排列；只有数据的角色也会加载和校验。
 
-把网页 WebP 放在 `docs/public/characters/<id>/`，同名原始 PNG 放在 `.release/<id>/`。画师原稿使用 `docs/public/characters/origins/<id>-original-latest.webp` 与 `.release/origins/<id>-original-latest.png`；`OriginNote` 展示本角色的这张原稿，原稿不加入灯箱组。页面路径和层级路径须在本角色的 `/characters/<id>/` 下，所有引用的图片 ID 都须存在。
+把网页 WebP 放在 `docs/public/characters/<id>/`，同名原始 PNG 放在 `.release/<id>/`。画师原稿使用 `docs/public/characters/origins/<id>-original-latest.webp` 与 `.release/origins/<id>-original-latest.png`；`OriginNote` 链接到原稿档案内对应的角色，原稿不加入现行页灯箱。页面路径和层级路径须在本角色的 `/characters/<id>/` 下，所有引用的图片 ID 都须存在。
 
 准备好原图后运行：
 
 ```sh
 python3 tools/build-local-catalog.py
 python3 tools/build-thumbs.py
+npm run archive:pin -- origins origins/<id>-original-latest   # 将 <id> 替换为新增角色 ID
 npm test
 npm run build
 npm run check:local
@@ -127,7 +136,10 @@ docs/.vitepress/data/<id>/  # 每个角色的页面数据与检查期望
 docs/.vitepress/data/base-bodies/ # 全家族通用素体结构数据与图名
 docs/standards/             # 通用规范与四档通用素体详情页
 docs/characters/<id>/       # 各角色主页、内页与跳转桩
-docs/public/characters/     # 当前 -latest WebP 与派生标尺
+docs/history/               # 独立归档页和分类目录
+docs/story/                 # 主线、漫画阅读页和迁移入口
+docs/public/books/          # 彩漫阅读图和缩略图
+docs/public/characters/     # 清单中的 WebP 与派生标尺
 docs/public/site/thumbs/    # 自动生成的 -latest 缩略图与索引
 catalog/<id>/               # 自动生成的角色清单及可选测量数据
 catalog/base-bodies/        # 共享通用素体清单

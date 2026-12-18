@@ -2,10 +2,11 @@ import {alias,kinds,forms,habitats,traits} from './names.js'
 
 const at=sel=>document.querySelector(sel)
 const grid=at('#grid'),screen=matchMedia('(max-width:970px)')
-const home=location.pathname.includes('/site/botany/')?'../../world/starport#starport-botany':'../../?flora=plane'
-const stand=code=>home.includes('starport')?'../../world/starport#flora-'+code:'../../?flora='+code
+const inArchive=location.pathname.includes('/site/botany/')
+const home=inArchive?'../../history/disc#starport-botany':'../../?flora=plane'
+const stand=code=>inArchive?'../../history/disc#flora-'+code:'../../?flora='+code
 at('.back').href=home
-at('.back').textContent='白塔花木志 ↗'
+at('.back').textContent=inArchive?'圆盘城花木档案 ↗':'白塔花木志 ↗'
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({38:'&amp;',60:'&lt;',62:'&gt;',34:'&quot;',39:'&#39;'})[c.charCodeAt()])
 const terms=v=>String(v).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()
 const height=q=>(q.height>=1?q.height+' m':q.height>=.01?+(q.height*100).toFixed(2)+' cm':+(q.height*1000).toFixed(1)+' mm')

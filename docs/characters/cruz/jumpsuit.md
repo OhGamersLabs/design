@@ -31,4 +31,4 @@ aside: false
 - **下装与腰框**：高腰米白色紧身长裤搭配深V斜切焦棕大腿上段拼片，腰围环绕一片几何 V 形米白模塑腰框并配深炭灰内嵌描边；角色右上胯点缀亮青长条嵌块，角色左上胯设浅灰矩形卡扣与细青边，大腿外侧中缝顺延一条细亮青装饰线。
 - **嵌入式六角护膝**：双侧镜像对称的哑光深炭蓝修长六角复合装甲片直接嵌合于膝部模塑凹槽内（无脑后系带），表面带有四向斜切倒角、双侧哑光银平头铆钉与上部亮青盾形中心嵌徽。
 
-<AssetImage id="jumpsuit-board-latest" group="layer-1-structure" detail="1536×1024 灰模分件与穿戴结构" />
+<AssetImage id="jumpsuit-board-latest" group="layer-1-structure" show-dimensions detail="灰模分件与穿戴结构" />

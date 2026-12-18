@@ -31,4 +31,4 @@ aside: false
 - **外侧脚踝旋钮与平滑后领**：亮青圆形机械旋钮严格装在角色左靴与角色右靴的**外侧（外踝）**，避免内踝行进干涉，且使角色右侧面与角色左侧面均可清晰展示旋钮构造；靴筒后侧为连续平滑深棕软垫后领，无突出后提环。
 - **全指装甲战术手套**：深炭灰耐磨弹力全指工程手套至腕部收口（以便齐整收入夹克罗纹袖口之内），带深棕魔术贴腕带、亮青流线手背护甲片与金黄色分段式指节防撞条，掌心及指腹内侧覆有亮青防滑抓握垫。
 
-<AssetImage id="boots-gloves-board-latest" group="layer-2-structure" detail="1536×1024 灰模分件与穿戴结构" />
+<AssetImage id="boots-gloves-board-latest" group="layer-2-structure" show-dimensions detail="灰模分件与穿戴结构" />

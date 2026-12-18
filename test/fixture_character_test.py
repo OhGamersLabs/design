@@ -158,6 +158,7 @@ class FixtureCharacterTest(unittest.TestCase):
             else:
                 self.fixture_only_catalog(root,Path(temporary)/'generated-fixture')
                 print('Fixture character: .release/bonnie is absent; generated fixture catalogs separately; skipped check:local and check:site (native originals required).',flush=True)
+            self.run_flow(root,'npm','run','archive:pin','--','origins','origins/fixture-original-latest')
             self.run_flow(root,'python3','tools/build-thumbs.py')
             self.run_flow(root,'npm','run','build')
             if has_originals:

@@ -3,6 +3,7 @@ import { computed, ref } from 'vue'
 import { withBase } from 'vitepress'
 import ReleaseImage from './ReleaseImage.vue'
 import WorldImage from './WorldImage.vue'
+import { data as assets } from '../../data/mechanics.data.mjs'
 import spec from '../../../../catalog/world/coin-core-dimensions.json'
 
 type FilterMode = 'ruler' | 'shell' | 'yangyin' | 'carry' | 'clean'
@@ -61,7 +62,7 @@ const showFigureCheck = computed(() => activeMode.value === 'ruler' || activeMod
 
     <div class="relic-measurements__layout">
       <div class="relic-measurements__figure">
-        <WorldImage
+        <WorldImage :assets="assets"
           v-show="activeMode === 'clean'"
           id="coin-core-orthographic-board-latest"
           caption="核心信物正交三视母版 · 无标尺纯净正投影与包芯剖面原图"
@@ -83,7 +84,7 @@ const showFigureCheck = computed(() => activeMode.value === 'ruler' || activeMod
           <a :href="withBase(spec.resources.json)" download>下载核心信物尺寸 JSON</a>
         </div>
 
-        <div v-if="showFigureCheck" class="relic-measurements__check">
+        <div v-if="showFigureCheck" class="relic-measurements__check" tabindex="0" role="region" aria-label="人物携行量测">
           <h4>人物携行三视图面核对（罗伊角色右腰匣）</h4>
           <p>
             配准基准取罗伊正面身体图（{{ spec.characterCheck.bodyCanvas }}，可见发冠至赤脚地面 H0 = {{ spec.designUnit.H0Px }} px）；在罗伊护具角色右侧面携行图中读取半露纪念币弦宽与斜挂腰匣包络，属二维投影估读而非三维装配验收：
@@ -109,7 +110,7 @@ const showFigureCheck = computed(() => activeMode.value === 'ruler' || activeMod
         </div>
       </div>
 
-      <div class="relic-measurements__readings">
+      <div class="relic-measurements__readings" tabindex="0" role="region" aria-label="正交三视图面读数">
         <table>
           <caption>正交三视母版图面读数（{{ spec.source.width }}×{{ spec.source.height }} 原生像素）</caption>
           <thead>
@@ -210,7 +211,7 @@ const showFigureCheck = computed(() => activeMode.value === 'ruler' || activeMod
 }
 .relic-measurements__layout {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 22px;
   align-items: start;
 }
@@ -247,6 +248,10 @@ const showFigureCheck = computed(() => activeMode.value === 'ruler' || activeMod
 }
 .relic-measurements__readings {
   min-width: 0;
+}
+.relic-measurements__check, .relic-measurements__readings {
+  max-width: 100%;
+  overflow-x: auto;
 }
 .relic-measurements table {
   display: table;

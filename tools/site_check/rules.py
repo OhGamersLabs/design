@@ -243,6 +243,7 @@ def r4(c):
     for p in c.scanned():
         if not c.current(p):continue
         value=clean_text(p.visible_text()).replace('抗锯齿','')
+        if p.path=='/story/student-half-price':value=value.replace('旧货桥','')  # Scene 4 is a place name.
         spec=c.character(p.path)
         forbidden=spec.forbidden_words if spec else ()
         for word in PROCESS_WORDS+forbidden+EDITORIAL_CLAIMS:
@@ -263,7 +264,7 @@ def r6(c):
     return errors
 
 
-def street_plates(c,errors):
+def street_plates(c,page,errors):
     # The atlas swaps these local stills at runtime. Only the two default
     # frames have static HTML references, so verify the whole named set.
     manifest=c.cfg.root/'docs/.vitepress/data/world/street-plates.json'
@@ -273,12 +274,12 @@ def street_plates(c,errors):
     allowed=set()
     for name,digest in plates.items():
         if not re.fullmatch(r'[a-zA-Z0-9-]+\.webp',name):
-            errors.append(fail('R7','/world/starport','invalid street plate name: '+name))
+            errors.append(fail('R7',page,'invalid street plate name: '+name))
             continue
         path='site/streets/'+name
         image=c.cfg.dist/path
         if not image.is_file() or hashlib.sha256(image.read_bytes()).hexdigest()!=digest:
-            errors.append(fail('R7','/world/starport','missing or changed street plate: '+name))
+            errors.append(fail('R7',page,'missing or changed street plate: '+name))
             continue
         allowed.add('/'+path)
     return allowed
@@ -297,7 +298,7 @@ def tower_plates(c,page,errors):
 
     if page=='/site/botany/':
         if 'botany' in starport:paths.add('site/botany/folio.svg')
-    elif page=='/world/starport':
+    elif page in ('/world/starport','/history/disc'):
         if 'sky' in starport:
             for hour in starport['sky']['hours']:plate('skies','U05-'+hour['id'])
             for look in starport['sky']['looks']:plate('skies',look['key'])
@@ -343,10 +344,21 @@ def r7(c):
     public=c.cfg.root/'docs/public'
     allowed.update('/'+p.relative_to(public).as_posix() for p in (public/'catalog').rglob('*.json'))
     errors=[]
+    street_reader='/history/disc' if any(e['id']=='disc' for e in archived_editions(c)) else '/world/starport'
     for p in c.nonstubs():
-        page_assets=allowed|street_plates(c,errors) if p.path=='/world/starport' else allowed
-        if p.path in ('/world/starport','/site/botany/'):
+        page_assets=allowed|street_plates(c,p.path,errors) if p.path==street_reader else allowed
+        if p.path in (street_reader,'/site/botany/'):
             page_assets=page_assets|tower_plates(c,p.path,errors)
+        if p.path in ('/story/','/story/student-half-price'):
+            manifest=c.cfg.root/'docs/.vitepress/data/story/student-half-price.json'
+            if manifest.exists():
+                # Build validation separately verifies every JPEG, including lazy thumbnails.
+                pages=c.read(manifest)['pages']
+                files={'/books/student-half-price/01.jpg'} if pages else set()
+                if p.path!='/story/':
+                    files.update(f'/books/student-half-price/{folder}{n:02d}.jpg'
+                                 for folder in ('','thumbs/') for n in range(1,len(pages)+1))
+                page_assets=page_assets|files
         for node,url in refs(p):
             resolved=resolve_url(url,p.path)
             if resolved is None or resolved[0] not in page_assets:errors.append(fail('R7',p.path,'address is outside asset allowlist: '+url))
@@ -486,6 +498,9 @@ def r12a(c):
         spec=c.character(p.path)
         allowed=set(spec.allowed_dates) if spec else ({date for character in c.characters for date in character.allowed_dates} | set(c.cfg.shared_allowed_dates or ()))
         if p.path in ('/','/world/cast'):allowed.update(card_dates)
+        if p.path.startswith('/history/'):
+            allowed.update(entry.get('archivedOn') for entry in archived_editions(c)
+                           if p.path in ('/history/','/history/'+entry['id']))
         for date in sorted(set(re.findall(r'[0-9]{4}-[0-9]{2}-[0-9]{2}',value))-allowed):errors.append(fail('R12a',p.path,'date is outside allowed set: '+date))
         if c.node('emoji',text=value):errors.append(fail('R12a',p.path,'visible emoji'))
     return errors
@@ -500,10 +515,19 @@ def r12b(c):
     return errors
 
 
+def archived_editions(c):
+    registry=c.cfg.root/'docs/.vitepress/data/editions.json'
+    return c.read(registry) if registry.is_file() else []
+
+
 def r13(c):
     errors=[]
     origins={a['id'] for a in c.assets() if a.get('web',{}).get('path','').startswith('/characters/origins/')}
     homes={spec.home:spec for spec in c.listed}
+    archive='/history/origins' if any(e['id']=='origins' for e in archived_editions(c)) else None
+    required={s.id+'-original-latest' for s in c.listed}
+    if archive and c.wanted(archive) and archive not in c.pages:
+        errors.append(fail('R13',archive,'originals archive missing'))
     for p in c.scanned():
         occurrences={}
         def add(owner,aid):
@@ -519,10 +543,12 @@ def r13(c):
             if resolved and re.match(r'^/(?:characters|media|site/thumbs)/origins/[^/]+\.(?:webp|png)$',resolved[0]):
                 add(figure_for(node) or node,Path(resolved[0]).stem)
         spec=homes.get(p.path)
-        expected=1 if spec else 0
-        actual=len(occurrences)
-        if spec and actual==1 and any(aids!={spec.id+'-original-latest'} for _,aids in occurrences.values()):actual=0
-        if actual!=expected:errors.append(fail('R13',p.path,f'original figure count must be {expected}, got {actual}'))
+        expected=required if p.path==archive else ({spec.id+'-original-latest'} if spec and not archive else set())
+        actual=[keys for _,keys in occurrences.values()]
+        if len(actual)!=len(expected) or any(len(keys)!=1 for keys in actual) or set().union(*actual)!=expected:
+            errors.append(fail('R13',p.path,'each expected original must appear exactly once in its own figure'))
+        if archive and spec and not any(a.attrs['href']==archive+'#'+spec.id for a in p.body.find('a','href')):
+            errors.append(fail('R13',p.path,'link to archived drawing missing'))
         for owner,_ in occurrences.values():
             if owner.find(attr='data-lightbox-group') or owner.ancestor(lambda n:'data-lightbox-group' in n.attrs):errors.append(fail('R13',p.path,'original must not belong to lightbox group'))
     for home in homes:
@@ -654,9 +680,11 @@ def r16(c):
     files=sorted((c.cfg.dist/'assets/chunks').glob('@localSearchIndexroot.*.js'))
     if len(files)!=1:return [fail('R16','search',f'expected one local search index, found {len(files)}')]
     results=[c.node('search',files[0],spec.name) for spec in c.listed];errors=[]
+    previous={entry['previousPath'] for entry in archived_editions(c) if 'previousPath' in entry}
     for document in sorted({document for result in results for document in result['documentIds']}):
         path=normalize_path(urlsplit(document).path)
         if path in c.stubs:errors.append(fail('R16',path,'redirect stub is in local search index'))
+        elif path.startswith('/history/') or path in previous:errors.append(fail('R16',path,'archived page is in local search index'))
         elif path not in c.pages:errors.append(fail('R16',path,'search document targets a missing page'))
     return errors
 

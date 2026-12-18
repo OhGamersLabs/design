@@ -90,12 +90,12 @@ releaseReady: false
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="catgirl-breakdown-sheet-latest" detail="战斗猫娘 · 第 3 到第 6 层 4K 分层拆解总览" />
+  <AssetImage id="catgirl-breakdown-sheet-latest" show-dimensions detail="战斗猫娘 · 第 3 到第 6 层拆解总览" />
   <AssetImage id="character-card-latest" detail="战斗猫娘动态角色卡" use-thumb />
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="日常 Q 版 · 第 0 到第 2 层及太空舱 4K 拆解总览" />
+  <AssetImage id="breakdown-sheet-latest" show-dimensions detail="日常 Q 版 · 第 0 到第 2 层及太空舱拆解总览" />
   <AssetImage id="chibi-card-latest" detail="日常 Q 版乘舱动态角色卡" use-thumb />
 </div>
 

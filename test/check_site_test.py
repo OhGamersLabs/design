@@ -440,6 +440,34 @@ class SiteCheckTests(unittest.TestCase):
     def test_r4_editorial_claim(self):self.mutate_text('R4','一眼就能认出')
     def test_r6_zero_gate(self):self.good('R6');self.write('docs/characters/bunny/index.md','---\ntitle: Bunny\n---');self.bad('R6')
     def test_r6_duplicate_gate(self):self.good('R6');self.write('docs/characters/bunny/index.md','---\nreleaseReady: false\nreleaseReady: false\n---');self.bad('R6')
+    def test_r4_place_name_is_specific_to_the_comic(self):
+        self.page('/story/student-half-price','<p>旧货桥</p>')
+        self.good('R4')
+        self.append('/story/student-half-price','<p>旧图</p>')
+        self.append(self.layer,'<p>旧货桥</p>')
+        self.assertEqual({e.page for e in self.check('R4')},{self.layer,'/story/student-half-price'})
+
+    def test_r7_reader_images_are_limited_to_their_story_and_declared_sheets(self):
+        self.json('docs/.vitepress/data/story/student-half-price.json',{'pages':[{},{}]})
+        img=lambda name:'<img src="/books/student-half-price/'+name+'.jpg">'
+        self.page('/story/',img('01'))
+        self.page('/story/student-half-price',img('02')+img('thumbs/02'))
+        self.good('R7')
+        self.append('/story/',img('02'))
+        self.append('/story/student-half-price',img('03'))
+        self.append(self.layer,img('01'))
+        self.assertEqual({e.page for e in self.check('R7')},{self.layer,'/story/','/story/student-half-price'})
+
+    def test_archive_date_is_local_to_its_record_and_directory(self):
+        self.json('docs/.vitepress/data/editions.json',[{'id':'study','archivedOn':'2026-12-19'}])
+        label='<time>2026-12-19</time>'
+        self.page('/history/',label)
+        self.page('/history/study',label)
+        self.good('R12a')
+        self.page('/history/unrelated',label)
+        self.append(self.layer,label)
+        self.assertEqual({e.page for e in self.check('R12a')},{self.layer,'/history/unrelated'})
+
     def street_scene(self):
         data=self.image_bytes('WEBP')
         self.write('dist/site/streets/C00-open.webp',data)
@@ -448,6 +476,17 @@ class SiteCheckTests(unittest.TestCase):
         self.page('/world/starport',ref)
         self.good('R7')
         return ref
+
+    def test_r7_legacy_streets_move_with_the_reader_and_are_still_verified(self):
+        picture=self.street_scene()
+        self.json('docs/.vitepress/data/editions.json',[{'id':'disc'}])
+        self.page('/history/disc',picture)
+        self.bad('R7')
+        self.page('/world/starport','山城')
+        self.good('R7')
+        self.page('/history/disc','<div>展开街景</div>')
+        self.write('dist/site/streets/C00-open.webp',self.image_bytes('WEBP',color=(40,40,40)))
+        self.bad('R7')
 
     def test_r7_street_assets_are_page_specific(self):
         self.append(self.layer,self.street_scene())
@@ -559,6 +598,41 @@ class SiteCheckTests(unittest.TestCase):
     def test_r12a_emoji(self):self.mutate_text('R12a','🐰')
     def test_r12a_date(self):self.mutate_text('R12a','2026-10-30')
     def test_r12b_purple(self):self.good('R12b');self.write('dist/assets/site.css','body{color:#6551B9}');self.bad('R12b')
+    def test_r13_archive_replaces_embedded_originals_and_requires_direct_links(self):
+        self.json('docs/.vitepress/data/editions.json',[{'id':'origins'}])
+        drawing=self.figure('bunny-original-latest')
+        link='<a href="/history/origins#bunny">原稿</a>'
+        self.replace(self.home,drawing,link)
+        self.bad('R13')
+        self.page('/history/origins','<section id="bunny">'+drawing+'</section>')
+        self.good('R13')
+        self.replace(self.home,link,drawing)
+        self.bad('R13')
+        self.replace(self.home,drawing,link)
+        self.replace('/history/origins','<button >','<button data-lightbox-group="origin">')
+        self.bad('R13')
+    def test_r13_archive_rejects_duplicate_instead_of_a_missing_character(self):
+        robot=self.add_robot()
+        self.json('docs/.vitepress/data/editions.json',[{'id':'origins'}])
+        drawing=self.figure('bunny-original-latest')
+        self.replace(self.home,drawing,'<a href="/history/origins#bunny">原稿</a>')
+        self.replace(robot.home,self.figure('robot-original-latest',character='robot'),'<a href="/history/origins#robot">原稿</a>')
+        self.page('/history/origins',drawing+self.figure('robot-original-latest',character='robot'))
+        self.good('R13')
+        self.page('/history/origins',drawing+drawing)
+        self.bad('R13')
+    def test_r16_archive_and_previous_paths_cannot_be_searched(self):
+        self.json('docs/.vitepress/data/editions.json',[{'id':'first-issue','previousPath':'/story/ep01'}])
+        for route in ('/history/','/history/first-issue','/story/ep01'):
+            self.page(route,'<h2 id="x">归档</h2>')
+            self.search_index(self.search_docs()+[{'id':route+'#x','title':'归档','titles':[],'text':'Bunny'}])
+            self.bad('R16')
+    def test_r1_custom_content_boundaries(self):
+        self.write('dist/history/index.html','<header id="outside"></header><main data-page-content><article id="bunny"></article></main>')
+        self.append(self.home,'<a href="/history/#bunny">原稿</a>')
+        self.good('R1')
+        self.append(self.home,'<a href="/history/#outside">错误位置</a>')
+        self.bad('R1')
     def test_r13_duplicate_origin(self):self.good('R13');self.append(self.home,self.figure('bunny-original-latest'));self.bad('R13')
     def test_r13_grouped_origin(self):self.good('R13');self.replace(self.home,'<button >','<button data-lightbox-group="origin">');self.bad('R13')
     def test_r13_layer_without_origin(self):self.good('R13',pages=[self.layer]);self.append(self.layer,self.figure('bunny-original-latest'));self.bad('R13',pages=[self.layer])

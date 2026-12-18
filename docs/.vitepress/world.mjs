@@ -378,6 +378,7 @@ export function loadWorld(root = defaultRoot) {
         tagline: text(item.tagline),
         signature: text(item.signature),
         story: text(item.story),
+        ...(item.plateNote === undefined ? {} : { plateNote: text(item.plateNote) }),
         persona: item.persona === undefined ? null : parsePersona(item.persona),
         ...(exprAsset ? { expressionsAsset: exprAsset, expressionsImage: resolvedExpr } : {}),
         ...(exprPlates.length ? { expressionPlates: exprPlates } : {}),

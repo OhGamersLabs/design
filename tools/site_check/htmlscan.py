@@ -132,7 +132,10 @@ class Page:
     def docs(self):return [n for n in self.body.walk() if n.has_class('vp-doc')]
     @property
     def ids(self):
-        return [n.attrs['id'] for n in self.body.walk() if 'id' in n.attrs and (n.has_class('vp-doc') or n.ancestor(lambda a:a.has_class('vp-doc')))]
+        # Custom layouts explicitly mark the same content boundary as .vp-doc.
+        def content(node):
+            return node.has_class('vp-doc') or node.tag=='main' and 'data-page-content' in node.attrs
+        return [n.attrs['id'] for n in self.body.walk() if 'id' in n.attrs and (content(n) or n.ancestor(content))]
     @property
     def all_ids(self):return [n.attrs['id'] for n in self.root.walk() if 'id' in n.attrs]
     def visible_text(self,*,separator=''):return self.body.text(alt=True,separator=separator)

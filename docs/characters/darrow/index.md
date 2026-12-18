@@ -111,21 +111,21 @@ releaseReady: false
 
 ## 拆解与角色卡 {#breakdown}
 
-<p>双主角同框主卡、兄妹 1.08×/1.00× 并肩对照，以及各自五层 4K 拆解长图与单人抛币角色卡。</p>
+<p>双主角同框主卡、兄妹 1.08×/1.00× 并肩对照，以及各自的五层拆解长图与单人抛币角色卡。</p>
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="character-card-latest" detail="双主角背对背斜角高俯视同步抛币主卡（原生 4K）" />
+  <AssetImage id="character-card-latest" show-dimensions detail="双主角背对背斜角高俯视同步抛币主卡" />
   <AssetImage id="duo-front-latest" detail="罗伊（1.08×）与罗娅（1.00×）同基线并肩正面立绘对照" use-thumb />
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="罗伊 · 第 0 到第 4 层五阶段 4K 拆解全览" />
+  <AssetImage id="breakdown-sheet-latest" show-dimensions detail="罗伊 · 第 0 到第 4 层的五阶段拆解全览" />
   <AssetImage id="male-card-latest" detail="罗伊 · 单人低蹲撑地抛起手心尺度金币角色卡" use-thumb />
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="female-breakdown-sheet-latest" detail="罗娅 · 第 5 到第 9 层五阶段 4K 拆解全览" />
+  <AssetImage id="female-breakdown-sheet-latest" show-dimensions detail="罗娅 · 第 5 到第 9 层的五阶段拆解全览" />
   <AssetImage id="female-card-latest" detail="罗娅 · 单人低蹲撑地抛起手心尺度金币角色卡" use-thumb />
 </div>
 
@@ -138,7 +138,7 @@ releaseReady: false
 
 <div class="bunny-expression-grid">
   <AssetImage id="child-roy-card-latest" detail="幼年罗伊（八岁） · 画面左半全身正背立绘、画面右半克制三态神情与掌心完好压封 OG 黄铜街机币特写" use-thumb />
-  <AssetImage id="child-roya-card-latest" detail="幼年罗娅（八岁） · 画面左半全身正背立绘、画面右半三态神情与双手捧持的 09 暗礁六角船工铝牌特写" use-thumb />
+  <AssetImage id="child-roya-card-latest" detail="幼年罗娅（八岁） · 画面左半全身正背立绘、画面右半三态神情与双手捧持的 09 号六角船工铝牌特写" use-thumb />
 </div>
 
 <div class="bunny-expression-grid">
@@ -151,6 +151,6 @@ releaseReady: false
   <AssetImage id="child-roya-expressions-rainy-latest" detail="幼年罗娅第 2 板 · 暴雨夜惊痛与收泪坚强（3 面孔，从左往右：警卫破门瞬间小双手悬停下唇外缘瞳孔骤缩惊恐 / 双手紧护胸前六角铝牌八字悲眉大颗滚泪啜泣 / 擦干泪痕红着眼圈双手平稳前递白棉手帕的早慧坚强）" group="child-roya-expressions-spectrum" />
 </div>
 
-<p class="bunny-expression-note">幼年形态与四板十二面孔专供开篇雨夜检疫机坪与童年回忆分镜锚定：八岁罗伊穿深石板蓝拼冷白随船连帽风衣配卡其工装短裤，角色左膝贴创可贴、缠白纱布小手紧护父亲塞入掌心的无字 OG 街机代币，从船坞里露虎牙傻笑的皮猴一夜蜕变为暴雨夜张臂护妹、死攥白手帕不肯哭出声的孤勇长兄；八岁罗娅穿反转配色的冷白拼深蓝随船连帽卫衣配百褶短裤与及膝黑袜，颈间贴身佩戴母亲系上的 09 暗礁六角船工铝牌，从叉腰鼓腮训哥的小管家在惊痛滚泪后迅速擦干眼泪托回白手帕，确立十年后秩序管家的早慧起点。完整逐格幼年神态清单与父母双亲档案详见剧情图鉴：<a href="/world/cast#child-roy-expressions">幼年罗伊两板六面孔档案</a> · <a href="/world/cast#child-roya-expressions">幼年罗娅两板六面孔档案</a> · <a href="/world/cast#renn-darrow">父亲伦恩·达罗</a>（<a href="/world/cast#renn-darrow-expressions">六板十八面孔</a>） · <a href="/world/cast#eileen-darrow">母亲艾琳·达罗</a>（<a href="/world/cast#eileen-darrow-expressions">六板十八面孔</a>）。</p>
+<p class="bunny-expression-note">四板十二张表情图记录了兄妹八岁时的日常和雨夜检疫机坪上的经历。罗伊穿深石板蓝拼冷白随船连帽风衣配卡其工装短裤，角色左膝贴创可贴、缠白纱布小手紧护父亲塞入掌心的无字 OG 街机代币，从船坞里露虎牙傻笑的皮猴一夜蜕变为暴雨夜张臂护妹、死攥白手帕不肯哭出声的孤勇长兄；八岁罗娅穿反转配色的冷白拼深蓝随船连帽卫衣配百褶短裤与及膝黑袜，颈间贴身佩戴母亲系上的 09 号六角船工铝牌，从叉腰鼓腮训哥的小管家在惊痛滚泪后迅速擦干眼泪托回白手帕，确立十年后秩序管家的早慧起点。完整逐格幼年神态清单与父母双亲档案详见剧情图鉴：<a href="/world/cast#child-roy-expressions">幼年罗伊两板六面孔档案</a> · <a href="/world/cast#child-roya-expressions">幼年罗娅两板六面孔档案</a> · <a href="/world/cast#renn-darrow">父亲伦恩·达罗</a>（<a href="/world/cast#renn-darrow-expressions">六板十八面孔</a>） · <a href="/world/cast#eileen-darrow">母亲艾琳·达罗</a>（<a href="/world/cast#eileen-darrow-expressions">六板十八面孔</a>）。</p>
 
 <p class="bunny-section-links"><a href="/characters/darrow/body">第 0 层：罗伊 · 身体</a> · <a href="/characters/darrow/goggles">第 4 层：罗伊 · 深红护目镜</a> · <a href="/characters/darrow/female-body">第 5 层：罗娅 · 身体</a> · <a href="/characters/darrow/female-goggles">第 9 层：罗娅 · 橙红护目镜</a></p>

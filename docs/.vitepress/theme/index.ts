@@ -10,6 +10,7 @@ import LatestList from './components/LatestList.vue'
 import ChapterBar from './components/ChapterBar.vue'
 import BodyMeasurements from './components/BodyMeasurements.vue'
 import GarmentMeasurements from './components/GarmentMeasurements.vue'
+import HistoryPage from './HistoryPage.vue'
 import SiteLayout from './SiteLayout.vue'
 import CharacterPage from './CharacterPage.vue'
 import CharacterRoster from './CharacterRoster.vue'
@@ -31,6 +32,7 @@ export default {
   Layout: SiteLayout,
   enhanceApp({ app }) {
     if (import.meta.env.SSR) app.config.throwUnhandledErrorInProduction = true
+    app.component('HistoryPage', HistoryPage)
     app.component('CharacterPage', CharacterPage)
     app.component('CharacterRoster', CharacterRoster)
     app.component('BaseBodyPage', BaseBodyPage)

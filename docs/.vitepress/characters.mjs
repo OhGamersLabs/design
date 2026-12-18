@@ -119,11 +119,7 @@ export function siteNav(roster, majorCast = []) {
       ],
     },
     {
-      text: '主线连载', activeMatch: '^/story/',
-      items: [
-        { text: '连载总览', link: '/story/', activeMatch: '^/story/$' },
-        { text: '第 01 话：0.00 的游戏币', link: '/story/ep01', activeMatch: '^/story/ep01' },
-      ],
+      text: '主线故事', link: '/story/', activeMatch: '^/story/',
     },
     {
       text: '通用规范', activeMatch: '^/standards/',
@@ -135,5 +131,6 @@ export function siteNav(roster, majorCast = []) {
         { text: '重壮男素体', link: '/standards/male-heavy', activeMatch: '^/standards/male-heavy' },
       ],
     },
+    { text: '往期档案', link: '/history/', activeMatch: '^/history/' },
   ]
 }

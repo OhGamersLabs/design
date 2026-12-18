@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onBeforeUnmount, ref } from 'vue'
 import { data as archive } from '../../data/white-tower-streets.data.mjs'
+import { data as disc } from '../../data/disc.data.mjs'
 import WorldImage from './WorldImage.vue'
 import StreetProof from './StreetProof.vue'
 
@@ -87,7 +88,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
     <div class="views" :class="{ paired: views.length === 2 }" aria-live="polite">
       <article v-for="scene in views" :key="scene.plate">
         <div class="plate">
-          <WorldImage :id="scene.plate" :caption="'name' in scene ? scene.name + ' · 原设' : '白塔 · ' + (scene.key === 'court' ? '主轴工程图' : scene.label + '原设')" group="city-study" />
+          <WorldImage :assets="disc.assets" :id="scene.plate" :caption="'name' in scene ? scene.name + ' · 原设' : '白塔 · ' + (scene.key === 'court' ? '主轴工程图' : scene.label + '原设')" group="city-study" />
         </div>
         <div class="notes">
           <div class="kicker">

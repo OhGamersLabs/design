@@ -31,4 +31,4 @@ aside: false
 - **多袋工装裤与后腰拱门穿尾**：双腿穿多袋哑光深炭灰机能工装长裤，腰部束橙白双色战术腰带，腰带后腰正中开出一扇贴合尾部根部的半圆拱门穿尾洞，让向角色左侧卷起的蓬松柴尾顺畅穿过。
 - **护膝胫甲与重坦战靴**：双膝及小腿覆盖折面哑光科技白配亮橘点缀重型护膝与胫甲，衔接厚实方正的重坦战靴（双足靴底与后跟带防滑胎纹，全套第 5 层达成双侧对称）。
 
-<AssetImage id="vanguard-suit-board-latest" group="layer-5-structure" detail="3520×2352 灰模分件与穿戴结构" />
+<AssetImage id="vanguard-suit-board-latest" group="layer-5-structure" show-dimensions detail="灰模分件与穿戴结构" />

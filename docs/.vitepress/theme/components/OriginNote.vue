@@ -1,10 +1,14 @@
 <script setup lang="ts">
+import { withBase } from 'vitepress'
 import { useCharacter } from '../use-character'
-import AssetImage from './AssetImage.vue'
 
 const data = useCharacter()
 </script>
 
 <template>
-  <AssetImage :id="`${data.id}-original-latest`" class="bunny-origin" caption="画师原稿 · 设计依据" detail="现行造型以本站三视为准" use-thumb />
+  <a v-if="data.assets[data.id + '-original-latest']" class="origin-link" :href="withBase('/history/origins#' + data.id)">往期档案 · 画师原稿 ↗</a>
 </template>
+
+<style scoped>
+.origin-link { display: inline-block; margin-top: 16px; font-size: 13px; }
+</style>

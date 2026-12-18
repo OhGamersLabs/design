@@ -31,4 +31,4 @@ aside: false
 - **对称白边橄榄灰绿工装短裤与过膝高筒袜**：修身橄榄灰绿工装短裤配对称白色滚边翻盖腿袋与素面裤腰环（本层不提前加载腰带或腿带）；双腿穿紧贴素体轮廓的哑光炭黑全包脚过膝高筒袜，在短裤下缘与袜口之间留出利落修长的大腿肌肤区间。
 - **家族同系镜像高帮机能球鞋**：双脚穿与罗伊同设计语言的完全镜像高帮机能球鞋，电光青主鞋面配亮橙双捆扎带、银白无字加高鞋舌、陶土橙防撞鞋头、洁白厚实中底与亮橙防滑齿炭黑大底。
 
-<AssetImage id="female-base-kit-board-latest" group="layer-6-structure" detail="3520×2352 原生 4K 灰模分件与穿戴结构板" />
+<AssetImage id="female-base-kit-board-latest" group="layer-6-structure" show-dimensions detail="原生 灰模分件与穿戴结构板" />
