@@ -76,7 +76,7 @@ function choose(i: number) {
         <button type="button" @click="turn">调转方向</button>
       </div>
       <div>
-        <span>仅适用于五公里双层城旧版。按 Q 查看步道，按 G 切换跟走。</span>
+        <span>仅适用于五公里双层城原型。按 Q 查看步道，按 G 切换跟走。</span>
         <button type="button" @click="emit('copy', query)" :aria-label="'复制' + current.title + '参数 ' + query">
           <code>{{ query }}</code>
           <span aria-live="polite">{{ copied === query ? '已复制' : copied === 'manual-' + query ? '请手动复制' : '复制参数' }}</span>

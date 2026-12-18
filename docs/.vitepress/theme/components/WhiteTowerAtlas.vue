@@ -35,7 +35,7 @@ async function copyTrail(query: string) {
   <section id="starport-relief" class="wt-atlas">
     <header class="wt-opening">
       <p class="wt-folio">{{ city.subtitle }}</p>
-      <h3 class="world-detail-title">{{ city.title }} · 旧案</h3>
+      <h3 class="world-detail-title">{{ city.title }} · 双层城存档</h3>
       <p class="wt-lead">{{ city.intro }}</p>
       <WorldImage :assets="city.assets" :id="hero.id" :caption="hero.caption" :detail="hero.detail" group="mountain-studies" />
       <dl class="wt-datums">
@@ -91,7 +91,7 @@ async function copyTrail(query: string) {
       <p class="wt-folio">L4　/　四处山海手稿</p>
       <h2>从画里找到下脚的地方</h2>
       <p>设定画看气氛，局部图看实际路径。图纸上北下南，入口坐标依次为 X、Z，路线长度均为平距，单位为米。</p>
-      <p>仅限五公里双层城旧版。在街头按 <kbd>Q</kbd> 打开街区图，选择「山海步道」。也可以把下方参数加在游戏地址末尾。<kbd>G</kbd> 切换跟走和自由步行，<kbd>E</kbd> 操作沿途设施。</p>
+      <p>仅限五公里双层城原型。在街头按 <kbd>Q</kbd> 打开街区图，选择「山海步道」。也可以把下方参数加在游戏地址末尾。<kbd>G</kbd> 切换跟走和自由步行，<kbd>E</kbd> 操作沿途设施。</p>
       <article v-for="(t, i) in trails" :id="'trail-' + t.key" :key="t.key" class="wt-trail">
         <div class="wt-trail-head">
           <h3><em>0{{ i + 2 }}</em>{{ t.title }}</h3>
