@@ -5847,6 +5847,46 @@
     "sourcePath": "/characters/story/ep01-p42-latest.webp",
     "sourceSha256": "dbbf32ac64363923cad18e8f04ada337befc875d01cbf3f3691f735824530397"
   },
+  "world-relief/wt-relief-bridge-latest": {
+    "path": "/site/thumbs/world-relief/wt-relief-bridge-latest.webp",
+    "width": 480,
+    "height": 270,
+    "sha256": "d2fe59b40e4acbc7747846ee25d51f708759eb26ad73717bf19af4805afda0d8",
+    "sourcePath": "/characters/world-relief/wt-relief-bridge-latest.webp",
+    "sourceSha256": "229aa5effa3715b888685d29c293a4ed2274bf3476a03100c1b7ab0ace7d3c9a"
+  },
+  "world-relief/wt-relief-fissure-latest": {
+    "path": "/site/thumbs/world-relief/wt-relief-fissure-latest.webp",
+    "width": 480,
+    "height": 270,
+    "sha256": "ff228867ee74fe55fa4813357c8aac583a9f1f32040b9ead6c6e2887b1f906ac",
+    "sourcePath": "/characters/world-relief/wt-relief-fissure-latest.webp",
+    "sourceSha256": "02f7b1b590b289c220ae93844bec090dbfb5f9e96631cc92ca8edc11524f8058"
+  },
+  "world-relief/wt-relief-ridge-latest": {
+    "path": "/site/thumbs/world-relief/wt-relief-ridge-latest.webp",
+    "width": 480,
+    "height": 270,
+    "sha256": "f3a68ffffa5d5eed06abb68439680fb543e46181fbef020b0a42e393156d8ca6",
+    "sourcePath": "/characters/world-relief/wt-relief-ridge-latest.webp",
+    "sourceSha256": "a550c64ffa3c3261c9e0f77ea5aa9da627507812ad290a28a00929209f4f2913"
+  },
+  "world-relief/wt-relief-tidal-arch-latest": {
+    "path": "/site/thumbs/world-relief/wt-relief-tidal-arch-latest.webp",
+    "width": 480,
+    "height": 270,
+    "sha256": "b32f8e20e90fa95373271a8f4999a0a204b360637753b1e4b0c09d7ef925db7e",
+    "sourcePath": "/characters/world-relief/wt-relief-tidal-arch-latest.webp",
+    "sourceSha256": "bf4e84cec8c63e18e25ce5cc18e9338540b6e5b8e3a6e2c798b7b5fced43baf4"
+  },
+  "world-relief/wt-relief-windlass-latest": {
+    "path": "/site/thumbs/world-relief/wt-relief-windlass-latest.webp",
+    "width": 480,
+    "height": 270,
+    "sha256": "218f8d0f3074b5d6c31025af0c09ddb0f5b7d409aa03139a3755384fa72671f2",
+    "sourcePath": "/characters/world-relief/wt-relief-windlass-latest.webp",
+    "sourceSha256": "471c054eb854de1f5bcaada31634e915b0147908e0ef75816e50da2162316350"
+  },
   "world/acting-cross-d01-appetite-latest": {
     "path": "/site/thumbs/world/acting-cross-d01-appetite-latest.webp",
     "width": 480,

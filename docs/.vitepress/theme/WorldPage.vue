@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import DiscReliefStudy from './components/DiscReliefStudy.vue'
+import WorldFinish from './components/WorldFinish.vue'
 import WhiteTowerPlan from './components/WhiteTowerPlan.vue'
 import { useData, withBase } from 'vitepress'
 import { data as world } from '../data/world.data.mjs'
@@ -158,6 +160,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
         <a v-if="world.starport.orbitalStarport" href="#starport-orbital-port">白塔轨道星港</a>
         <a v-if="world.starport.l7Assets" href="#starport-l7-assets">舰船、载具与道具</a>
         <a href="#starport-archive">圆盘方案存档</a>
+        <a href="#disc-relief">五公里双层城手稿</a>
       </nav>
       <p class="bunny-side-card__callout">
         <b>沿山读图</b>图 01 看全境，图 02 看主城。打开图 03，点屋顶查高程，点图号看入口层。
@@ -796,7 +799,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                         <div class="world-vernacular-tier__head">
                           <span class="world-pillar-card__code">{{ tierKey === 'upper' ? 'UPPER TIER · 上盘普通建筑' : 'LOWER TIER · 盘底普通建筑' }} · {{ tier.subdistrictId }}</span>
                           <h5>{{ tier.title }}</h5>
-                          <p class="world-vernacular-tier__dna">{{ tier.dna }}</p>
+                          <p class="world-vernacular-tier__dna"><WorldFinish :value="tier.dna" /></p>
                         </div>
 
                         <div class="world-vernacular-meta">
@@ -816,27 +819,27 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
                         <dl class="world-vernacular-grammar">
                           <div>
                             <dt>基座 Podium</dt>
-                            <dd>{{ tier.facadeGrammar.podium }}</dd>
+                            <dd><WorldFinish :value="tier.facadeGrammar.podium" /></dd>
                           </div>
                           <div>
                             <dt>墙身与窗型</dt>
-                            <dd>{{ tier.facadeGrammar.bayAndFenestration }}</dd>
+                            <dd><WorldFinish :value="tier.facadeGrammar.bayAndFenestration" /></dd>
                           </div>
                           <div>
                             <dt>冠顶与檐口</dt>
-                            <dd>{{ tier.facadeGrammar.rooflineAndCornice }}</dd>
+                            <dd><WorldFinish :value="tier.facadeGrammar.rooflineAndCornice" /></dd>
                           </div>
                         </dl>
 
                         <div class="world-relic-badges">
                           <div v-for="arch in tier.archetypes" :key="arch.name" class="world-relic-badge">
                             <b>{{ arch.name }} <small>({{ arch.floors }} · {{ arch.heightM }} · 面宽 {{ arch.frontageM }})</small></b>
-                            <span>{{ arch.use }}<template v-if="arch.signs.length"> · {{ arch.signs.join(' / ') }}</template></span>
+                            <span><WorldFinish :value="arch.use" /><template v-if="arch.signs.length"> · {{ arch.signs.join(' / ') }}</template></span>
                           </div>
                         </div>
 
                         <p class="world-vernacular-notes">
-                          <b>光影：</b>{{ tier.lightingMood }}
+                          <b>光影：</b><WorldFinish :value="tier.lightingMood" />
                           <br />
                           <b>红线：</b>{{ tier.prohibitions.join('；') }}
                         </p>
@@ -918,6 +921,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
               </template>
             </div>
           </section>
+          <DiscReliefStudy />
         </div>
 
         <nav class="bunny-pager" aria-label="相邻页面">

@@ -8,7 +8,7 @@ import {
 } from './data/character-data.mjs'
 
 const defaultRoot = fileURLToPath(new URL('../../', import.meta.url))
-const SHARED_DATA_DIRS = new Set(['origins', 'base-bodies', 'world', 'story'])
+const SHARED_DATA_DIRS = new Set(['origins', 'base-bodies', 'world', 'world-relief', 'story'])
 
 /** A data folder exists independently of its optional home page. @param {string} root @returns {import('./theme/character-site-types').CharacterDefinition[]} */
 export function discoverCharacters(root = defaultRoot) {

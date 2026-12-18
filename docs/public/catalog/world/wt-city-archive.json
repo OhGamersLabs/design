@@ -1,0 +1,892 @@
+{
+  "status": "archived",
+  "note": "白塔星城十二公里历史总规。仅供追溯旧图标注，不用于现行建模、交通或游玩面积计算。",
+  "current": "/world/starport#starport-plan",
+  "version": "v3.2.4-SSOT",
+  "blueprintImage": "/characters/world/wt-l1-v3-urban-masterplan-blueprint.png",
+  "verifiedSummary": {
+    "blocks": 197,
+    "bridges": 72,
+    "landmarks": 53,
+    "upper_landmarks": 24,
+    "lower_landmarks": 25,
+    "collisions": 0,
+    "s3_old_trench_abolished": true,
+    "solar_atriums": 3,
+    "s3_sun_raycast_pass": "25/25",
+    "total_3d_instances": 4290,
+    "buildings_pure_blender": 1909,
+    "upper_s3_healed_buildings": 425,
+    "trees_instanced": 1615,
+    "trees_by_sector": {
+      "S3": 489,
+      "S2": 369,
+      "S4": 368,
+      "S1": 275,
+      "S5": 114,
+      "S6": 0
+    },
+    "commercial_plazas": 766,
+    "plazas_by_sector": {
+      "S3": 210,
+      "S2": 161,
+      "S4": 151,
+      "S1": 124,
+      "S5": 120,
+      "S6": 0
+    },
+    "pocket_parks": 33,
+    "urban_greenery_commercial_kits": 13,
+    "healed_s3_infill_blocks": 3,
+    "market_squares": 89,
+    "unique_pure_blender_prototypes": 55
+  },
+  "macroInterface": {
+    "discDiameterM": 12000,
+    "soffitZM": 2000,
+    "upperDeckZM": 2650,
+    "plateThicknessM": 650,
+    "towerTipZM": 6450,
+    "windBaffleSkirtRangeZM": [
+      1150,
+      2000
+    ],
+    "upperCanalRadiiM": [
+      2000,
+      3150,
+      4300
+    ],
+    "subDeckMaglevRadiiM": [
+      2000,
+      4900
+    ],
+    "lowerS3CanalStreetAnchor": {
+      "r_m": 4130,
+      "theta_deg": 131.5,
+      "z_m": 6
+    },
+    "seaLevelWanfanCoord": {
+      "x_m": 6180,
+      "y_m": 0,
+      "z_m": 0
+    },
+    "s2ExpressSkyTubeLoopLengthM": 4047.1,
+    "drydock09GateWidthM": 56,
+    "drydock09InnerBasinM": [
+      176,
+      66
+    ],
+    "groundBaseDistanceKm": 26,
+    "groundBaseBearingDeg": 42,
+    "maglevViaductLengthKm": 22.44,
+    "massDriverLengthKm": 11,
+    "massDriverSlopeDeg": 16,
+    "massDriverMuzzleZM": 3057,
+    "massDriverMaxPierM": 1064.1,
+    "s3OldTrenchAbolished": true,
+    "daylightArchitecturePlanA": {
+      "sunVectorDeg": {
+        "azimuth_deg": 235,
+        "elevation_deg": 52
+      },
+      "solarAtriums": [
+        {
+          "id": "ATRIUM_S3_PIONEER",
+          "nameZh": "上3区 · 屋顶双反射定日镜与先驱晶廊",
+          "r_m": 4050,
+          "az_deg": 160.3,
+          "outerDiameterM": 360,
+          "oculusClearDiameterM": 240
+        },
+        {
+          "id": "ATRIUM_S2_CLOUDSAIL",
+          "nameZh": "上2区 · 万帆齐平透光晶廊与全景垂运站",
+          "r_m": 3725,
+          "az_deg": 90,
+          "outerDiameterM": 280,
+          "oculusClearDiameterM": 180
+        },
+        {
+          "id": "ATRIUM_S4_TERRACE",
+          "nameZh": "上4区 · 瓷阶齐平透光晶廊与西崖折返缆车",
+          "r_m": 3725,
+          "az_deg": 196,
+          "outerDiameterM": 280,
+          "oculusClearDiameterM": 180
+        }
+      ],
+      "translucentCanalSectors": [
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "industrialGrateCanalSectors": [
+        "S5"
+      ],
+      "sealedZeroDaylightSectors": [
+        "S1",
+        "S6"
+      ]
+    }
+  },
+  "subdistricts12": [
+    {
+      "key": "UPPER_S1",
+      "nameZh": "上1区 · 金秤云台",
+      "nameEn": "Upper S1 · Libra Scales Terrace",
+      "tier": "UPPER",
+      "populationK": 32,
+      "buildingCoverage": 0.62,
+      "FAR": 6.8,
+      "greeneryRatio": 0.18
+    },
+    {
+      "key": "UPPER_S2",
+      "nameZh": "上2区 · 万帆云廊外交区",
+      "nameEn": "Upper S2 · Starport Embassies & Cloud-Terrace Overlook",
+      "tier": "UPPER",
+      "populationK": 68,
+      "buildingCoverage": 0.64,
+      "FAR": 6.2,
+      "greeneryRatio": 0.24
+    },
+    {
+      "key": "UPPER_S3",
+      "nameZh": "上3区 · 先驱原学苑",
+      "nameEn": "Upper S3 · Pioneer Academy & Heliostat Atrium Campus",
+      "tier": "UPPER",
+      "populationK": 54,
+      "buildingCoverage": 0.56,
+      "FAR": 4.1,
+      "greeneryRatio": 0.32
+    },
+    {
+      "key": "UPPER_S4",
+      "nameZh": "上4区 · 瓷阶栖居带",
+      "nameEn": "Upper S4 · Porcelain Terrace Residential Belt",
+      "tier": "UPPER",
+      "populationK": 118,
+      "buildingCoverage": 0.68,
+      "FAR": 5.4,
+      "greeneryRatio": 0.22
+    },
+    {
+      "key": "UPPER_S5",
+      "nameZh": "上5区 · 锻炉维生环",
+      "nameEn": "Upper S5 · Forge & Life-Support Industrial Ring",
+      "tier": "UPPER",
+      "populationK": 26,
+      "buildingCoverage": 0.6,
+      "FAR": 3.8,
+      "greeneryRatio": 0.1
+    },
+    {
+      "key": "UPPER_S6",
+      "nameZh": "上6区 · 白瓷静谧院",
+      "nameEn": "Upper S6 · Sterile Porcelain Cloister & Enforcer Citadel",
+      "tier": "UPPER",
+      "populationK": 22,
+      "buildingCoverage": 0.58,
+      "FAR": 4.4,
+      "greeneryRatio": 0
+    },
+    {
+      "key": "LOWER_S1",
+      "nameZh": "下1区 · 暗账冷港",
+      "nameEn": "Lower S1 · Shadow-Ledger Cold Port",
+      "tier": "LOWER",
+      "populationK": 8,
+      "buildingCoverage": 0.65,
+      "FAR": 2.6,
+      "greeneryRatio": 0
+    },
+    {
+      "key": "LOWER_S2",
+      "nameZh": "下2区 · 东海湾迎星港与回响大集市",
+      "nameEn": "Lower S2 · East Bay Sea-Level Wanfan Starport & Echo Bazaar",
+      "tier": "LOWER",
+      "populationK": 92,
+      "buildingCoverage": 0.72,
+      "FAR": 3.2,
+      "greeneryRatio": 0.08
+    },
+    {
+      "key": "LOWER_S3",
+      "nameZh": "下3区 · 烟火运河老街",
+      "nameEn": "Lower S3 · Hearthfire Canal Old Town",
+      "tier": "LOWER",
+      "populationK": 166,
+      "buildingCoverage": 0.75,
+      "FAR": 3.5,
+      "greeneryRatio": 0.06
+    },
+    {
+      "key": "LOWER_S4",
+      "nameZh": "下4区 · 风索工匠谷",
+      "nameEn": "Lower S4 · Wind-Cable Artisan Valley",
+      "tier": "LOWER",
+      "populationK": 62,
+      "buildingCoverage": 0.58,
+      "FAR": 2.4,
+      "greeneryRatio": 0.14
+    },
+    {
+      "key": "LOWER_S5",
+      "nameZh": "下5区 · 蒸汽无名坊",
+      "nameEn": "Lower S5 · Steam Nameless Foundry",
+      "tier": "LOWER",
+      "populationK": 74,
+      "buildingCoverage": 0.68,
+      "FAR": 3.4,
+      "greeneryRatio": 0.02
+    },
+    {
+      "key": "LOWER_S6",
+      "nameZh": "下6区 · 高墙灰隙",
+      "nameEn": "Lower S6 · Greywall Garrison & Buffer Slum",
+      "tier": "LOWER",
+      "populationK": 38,
+      "buildingCoverage": 0.66,
+      "FAR": 2.8,
+      "greeneryRatio": 0
+    }
+  ],
+  "landmarks53": [
+    {
+      "code": "T1",
+      "tier": "MEGASTRUCTURE",
+      "sector": "S00",
+      "nameZh": "00 号白塔执政主塔与加压白玫瑰穹顶",
+      "nameEn": "00 Main Tower & Pressurized 108F White Rose Dome",
+      "polar": {
+        "r_m": 0,
+        "theta_deg": 0,
+        "z_m": 0
+      }
+    },
+    {
+      "code": "T2",
+      "tier": "MEGASTRUCTURE",
+      "sector": "OUTER_RING",
+      "nameZh": "外环六座 800 m 蜂巢垂运主井",
+      "nameEn": "Outer 6 Hexagonal Vertical Shaft Ring (HEX-01..06)",
+      "polar": {
+        "r_m": 5760,
+        "theta_deg": 0,
+        "z_m": -120
+      }
+    },
+    {
+      "code": "T3",
+      "tier": "MEGASTRUCTURE",
+      "sector": "S03",
+      "nameZh": "v3.2 零大洞 9 条齐平 48 m 透光晶廊、屋顶双反射定日镜与 89 条立体垂直电梯网",
+      "nameEn": "v3.2 Zero-Hole 9 Flush Crystal Sky-Boulevards, Two-Bounce Rooftop Heliostats & 89-Link Vertical Elevator Network",
+      "polar": {
+        "r_m": 4050,
+        "theta_deg": 160.3,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "T4",
+      "tier": "MEGASTRUCTURE",
+      "sector": "OFFSHORE_NE",
+      "nameZh": "东北 26 km 近海礁链基地与 16° 质量投射轨",
+      "nameEn": "26 km NE Volcanic Reef Base & 11 km @ 16° Mass Driver",
+      "polar": {
+        "r_m": 26000,
+        "theta_deg": 42,
+        "z_m": 0
+      }
+    },
+    {
+      "code": "U01",
+      "tier": "UPPER",
+      "sector": "S01",
+      "nameZh": "天秤黑金激光宝库主塔",
+      "nameEn": "Libra Black-Gold Laser Vault Spire",
+      "polar": {
+        "r_m": 3730,
+        "theta_deg": 32.3,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U02",
+      "tier": "UPPER",
+      "sector": "S01",
+      "nameZh": "五长老天秤穹顶议会厅",
+      "nameEn": "Five Elders Domed Council Rotunda",
+      "polar": {
+        "r_m": 1640,
+        "theta_deg": 22,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U03",
+      "tier": "UPPER",
+      "sector": "S01",
+      "nameZh": "中央信用清算大交易所",
+      "nameEn": "Central Credit Clearing Exchange",
+      "polar": {
+        "r_m": 2570,
+        "theta_deg": 44,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U04",
+      "tier": "UPPER",
+      "sector": "S01",
+      "nameZh": "金秤高等裁决法院与钟楼",
+      "nameEn": "High Appellate Court & Gilt Campanile",
+      "polar": {
+        "r_m": 4780,
+        "theta_deg": 18,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U05",
+      "tier": "UPPER",
+      "sector": "S02",
+      "nameZh": "云端迎星观海长廊与穿梭台",
+      "nameEn": "Cloud-Terrace Starport Overlook & Sky-Shuttle Deck",
+      "polar": {
+        "r_m": 4800,
+        "theta_deg": 90,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U06",
+      "tier": "UPPER",
+      "sector": "S02",
+      "nameZh": "硅窑原精瓷总商馆",
+      "nameEn": "Porcelain Trade Guild Palace",
+      "polar": {
+        "r_m": 2570,
+        "theta_deg": 76,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U07",
+      "tier": "UPPER",
+      "sector": "S02",
+      "nameZh": "内环殖民地外交礼宾馆",
+      "nameEn": "Colonial Diplomatic Chancery Complex",
+      "polar": {
+        "r_m": 1640,
+        "theta_deg": 98,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U08",
+      "tier": "UPPER",
+      "sector": "S02",
+      "nameZh": "星潮剧场与滨水音乐厅",
+      "nameEn": "Starlight Conservatory Opera House",
+      "polar": {
+        "r_m": 3730,
+        "theta_deg": 105,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U09",
+      "tier": "UPPER",
+      "sector": "S03",
+      "nameZh": "先驱研究所黄铜浑天仪主馆",
+      "nameEn": "Pioneer Institute Brass Orrery Rotunda",
+      "polar": {
+        "r_m": 2640,
+        "theta_deg": 158,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U10",
+      "tier": "UPPER",
+      "sector": "S03",
+      "nameZh": "先驱大图书馆与金羽梧桐院",
+      "nameEn": "Grand Pioneer Library & Golden-Sycamore Quad",
+      "polar": {
+        "r_m": 3730,
+        "theta_deg": 171.5,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U11",
+      "tier": "UPPER",
+      "sector": "S03",
+      "nameZh": "南向天球观象双穹顶台",
+      "nameEn": "Southern Celestial Twin-Dome Observatory",
+      "polar": {
+        "r_m": 4760,
+        "theta_deg": 136,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U12",
+      "tier": "UPPER",
+      "sector": "S03",
+      "nameZh": "达罗旧学苑林荫纪念讲堂",
+      "nameEn": "Pioneer Boulevard Memorial Lecture Hall",
+      "polar": {
+        "r_m": 1640,
+        "theta_deg": 144,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U13",
+      "tier": "UPPER",
+      "sector": "S04",
+      "nameZh": "瓷阶冰蓝通勤信用总闸厅",
+      "nameEn": "Porcelain Terrace Ice-Blue Commuter Gatehall",
+      "polar": {
+        "r_m": 3730,
+        "theta_deg": 210,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U14",
+      "tier": "UPPER",
+      "sector": "S04",
+      "nameZh": "云阶双子连廊栖居塔",
+      "nameEn": "Skybridge Cascade Twin Residence Towers",
+      "polar": {
+        "r_m": 1640,
+        "theta_deg": 198,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U15",
+      "tier": "UPPER",
+      "sector": "S04",
+      "nameZh": "上四区温室疗养公园与钟亭",
+      "nameEn": "Civic Botanical Solarium & Terrace Gardens",
+      "polar": {
+        "r_m": 2570,
+        "theta_deg": 224,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U16",
+      "tier": "UPPER",
+      "sector": "S04",
+      "nameZh": "西岭绝壁悬挑观景礼台",
+      "nameEn": "West-Cliff Cantilevered Belvedere Pavilion",
+      "polar": {
+        "r_m": 4790,
+        "theta_deg": 210,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U17",
+      "tier": "UPPER",
+      "sector": "S05",
+      "nameZh": "直径 260 m 蓝玻抗震阻尼巨穹",
+      "nameEn": "Ø 260 m Cobalt-Glass Seismic Damper Dome",
+      "polar": {
+        "r_m": 3730,
+        "theta_deg": 270,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U18",
+      "tier": "UPPER",
+      "sector": "S05",
+      "nameZh": "白蓝球形推进剂与冷媒总库",
+      "nameEn": "Cryogenic Spherical Propellant Tank Farm",
+      "polar": {
+        "r_m": 2570,
+        "theta_deg": 254,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U19",
+      "tier": "UPPER",
+      "sector": "S05",
+      "nameZh": "巨型双曲线海水淡化冷塔群",
+      "nameEn": "Hyperbolic Thermal & Desalination Cooling Plant",
+      "polar": {
+        "r_m": 2570,
+        "theta_deg": 286,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U20",
+      "tier": "UPPER",
+      "sector": "S05",
+      "nameZh": "西山双轨铁矿高架编组站",
+      "nameEn": "West-Mountain Dual-Rail Ore Transfer Terminal",
+      "polar": {
+        "r_m": 4780,
+        "theta_deg": 270,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U21",
+      "tier": "UPPER",
+      "sector": "S06",
+      "nameZh": "白瓷静谧院与地下零振实验室",
+      "nameEn": "Sterile Porcelain Mirror Cloister & -6.6 m Spatial Lab",
+      "polar": {
+        "r_m": 3730,
+        "theta_deg": 334,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U22",
+      "tier": "UPPER",
+      "sector": "S06",
+      "nameZh": "执印院最高指挥白瓷穹殿",
+      "nameEn": "Enforcer High Command Domed Citadel",
+      "polar": {
+        "r_m": 1640,
+        "theta_deg": 330,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U23",
+      "tier": "UPPER",
+      "sector": "S06",
+      "nameZh": "白瓷审判回廊与镜水广场",
+      "nameEn": "Arbiter Tribunal & Mirror-Water Quadrangle",
+      "polar": {
+        "r_m": 2570,
+        "theta_deg": 316,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "U24",
+      "tier": "UPPER",
+      "sector": "S06",
+      "nameZh": "执印警卫统御学院与练兵场",
+      "nameEn": "Enforcer Garrison Bastion & Parade Court",
+      "polar": {
+        "r_m": 4780,
+        "theta_deg": 344,
+        "z_m": 2650
+      }
+    },
+    {
+      "code": "L01",
+      "tier": "LOWER",
+      "sector": "S01",
+      "nameZh": "五长老恒温暗账转运主舱",
+      "nameEn": "Shadow-Ledger Armored Cryo Transfer Wharf",
+      "polar": {
+        "r_m": 4280,
+        "theta_deg": 37.5,
+        "z_m": 9.5
+      }
+    },
+    {
+      "code": "L02",
+      "tier": "LOWER",
+      "sector": "S01",
+      "nameZh": "深冷液氮储罐堡垒群",
+      "nameEn": "Sub-Zero Liquid Nitrogen Storage Bastion",
+      "polar": {
+        "r_m": 2780,
+        "theta_deg": 20,
+        "z_m": 11
+      }
+    },
+    {
+      "code": "L03",
+      "tier": "LOWER",
+      "sector": "S01",
+      "nameZh": "北冷港装甲海闸与海关堡",
+      "nameEn": "North Cold-Port Sea-Lock & Customs Fortress",
+      "polar": {
+        "r_m": 5460,
+        "theta_deg": 26.5,
+        "z_m": 13
+      }
+    },
+    {
+      "code": "L04",
+      "tier": "LOWER",
+      "sector": "S01",
+      "nameZh": "下环静音冷链磁轨总库",
+      "nameEn": "Sub-Deck Silent Cold-Chain Rail Depot",
+      "polar": {
+        "r_m": 2050,
+        "theta_deg": 46,
+        "z_m": 18
+      }
+    },
+    {
+      "code": "L05",
+      "tier": "LOWER",
+      "sector": "S02",
+      "nameZh": "东海湾海平面万帆迎星总站",
+      "nameEn": "East Bay Sea-Level Wanfan Heritage & Cloud-Sail Terminus",
+      "polar": {
+        "r_m": 6180,
+        "theta_deg": 90,
+        "z_m": 0
+      }
+    },
+    {
+      "code": "L06",
+      "tier": "LOWER",
+      "sector": "S02",
+      "nameZh": "09 号纪念干坞与归航号古迹公园",
+      "nameEn": "Drydock 09 Memorial Park & 120 m Guihang Ark",
+      "polar": {
+        "r_m": 6380,
+        "theta_deg": 96.5,
+        "z_m": 0
+      }
+    },
+    {
+      "code": "L07",
+      "tier": "LOWER",
+      "sector": "S02",
+      "nameZh": "东海湾跨海磁浮总站",
+      "nameEn": "East Bay Cross-Sea Maglev Terminus",
+      "polar": {
+        "r_m": 6350,
+        "theta_deg": 83.8,
+        "z_m": 0
+      }
+    },
+    {
+      "code": "L08",
+      "tier": "LOWER",
+      "sector": "S02",
+      "nameZh": "群星回响水手酒馆与灯船码头",
+      "nameEn": "Echo Sailors' Tavern & Lantern-Boat Quay",
+      "polar": {
+        "r_m": 4860,
+        "theta_deg": 106.5,
+        "z_m": 4.5
+      }
+    },
+    {
+      "code": "L09",
+      "tier": "LOWER",
+      "sector": "S02",
+      "nameZh": "二区双筒高速垂运换乘塔",
+      "nameEn": "S2 Twin-Shaft Express Vertical Transfer Hub",
+      "polar": {
+        "r_m": 5734,
+        "theta_deg": 74.7,
+        "z_m": 0
+      }
+    },
+    {
+      "code": "L10",
+      "tier": "LOWER",
+      "sector": "S03",
+      "nameZh": "280 m 烟火运河老街与养母小院",
+      "nameEn": "280 m Hearthfire Canal Street, Foster Mom Yard & Noodle Alley",
+      "polar": {
+        "r_m": 4130,
+        "theta_deg": 131.5,
+        "z_m": 6
+      }
+    },
+    {
+      "code": "L11",
+      "tier": "LOWER",
+      "sector": "S03",
+      "nameZh": "运河钟楼早市与拱顶水产大棚",
+      "nameEn": "Canal Clocktower Market & Vaulted Fish Hall",
+      "polar": {
+        "r_m": 3120,
+        "theta_deg": 148,
+        "z_m": 14
+      }
+    },
+    {
+      "code": "L12",
+      "tier": "LOWER",
+      "sector": "S03",
+      "nameZh": "老船匠木艇修造坞群",
+      "nameEn": "Old Canal Boatwright Slipways",
+      "polar": {
+        "r_m": 4980,
+        "theta_deg": 162,
+        "z_m": 7.5
+      }
+    },
+    {
+      "code": "L13",
+      "tier": "LOWER",
+      "sector": "S03",
+      "nameZh": "回响铝牌桥市与旧物交易所",
+      "nameEn": "Echo-Tag Arch Bridge Plaza & Salvage Exchange",
+      "polar": {
+        "r_m": 2200,
+        "theta_deg": 154,
+        "z_m": 28
+      }
+    },
+    {
+      "code": "L14",
+      "tier": "LOWER",
+      "sector": "S04",
+      "nameZh": "西南悬崖风索村与老弗林老巢",
+      "nameEn": "SW Cliff Wind-Cable Village & Flynn Loft (-2.8 m Vault)",
+      "polar": {
+        "r_m": 5290,
+        "theta_deg": 210.8,
+        "z_m": 215
+      }
+    },
+    {
+      "code": "L15",
+      "tier": "LOWER",
+      "sector": "S04",
+      "nameZh": "风索主缆绞盘总站",
+      "nameEn": "Great Wind-Cable Winch & Funicular Terminal",
+      "polar": {
+        "r_m": 4620,
+        "theta_deg": 194,
+        "z_m": 48
+      }
+    },
+    {
+      "code": "L16",
+      "tier": "LOWER",
+      "sector": "S04",
+      "nameZh": "悬崖滑翔翼织布与风帆工坊",
+      "nameEn": "Cliffside Glider-Wing & Canvas Sail Works",
+      "polar": {
+        "r_m": 5540,
+        "theta_deg": 226,
+        "z_m": 282
+      }
+    },
+    {
+      "code": "L17",
+      "tier": "LOWER",
+      "sector": "S04",
+      "nameZh": "峡湾海中缆柱中转浮台",
+      "nameEn": "Sea-Cove Cable-Pylon Transfer Platform",
+      "polar": {
+        "r_m": 3420,
+        "theta_deg": 202,
+        "z_m": 12
+      }
+    },
+    {
+      "code": "L18",
+      "tier": "LOWER",
+      "sector": "S05",
+      "nameZh": "蒸汽无名坊重工锻炉与废械改坊",
+      "nameEn": "Steam Nameless Heavy Foundry & Regrind Works",
+      "polar": {
+        "r_m": 4180,
+        "theta_deg": 268,
+        "z_m": 22
+      }
+    },
+    {
+      "code": "L19",
+      "tier": "LOWER",
+      "sector": "S05",
+      "nameZh": "西山矿道碎矿高炉群",
+      "nameEn": "West-Mountain Ore Crusher & Blast Furnaces",
+      "polar": {
+        "r_m": 5020,
+        "theta_deg": 282,
+        "z_m": 118
+      }
+    },
+    {
+      "code": "L20",
+      "tier": "LOWER",
+      "sector": "S05",
+      "nameZh": "地热蒸汽涡轮总机殿",
+      "nameEn": "Geothermal Steam Turbine Cathedral",
+      "polar": {
+        "r_m": 2280,
+        "theta_deg": 258,
+        "z_m": 10
+      }
+    },
+    {
+      "code": "L21",
+      "tier": "LOWER",
+      "sector": "S05",
+      "nameZh": "铁骨修械廊与地下义体工坊街",
+      "nameEn": "Iron-Frame Salvage Arcade & Terran Prosthetics Row",
+      "polar": {
+        "r_m": 3350,
+        "theta_deg": 288,
+        "z_m": 22
+      }
+    },
+    {
+      "code": "L22",
+      "tier": "LOWER",
+      "sector": "S06",
+      "nameZh": "15 m 执印高墙双门联锁主闸口",
+      "nameEn": "15 m Greywall Dual-Interlock Main Checkpoint",
+      "polar": {
+        "r_m": 4650,
+        "theta_deg": 330,
+        "z_m": 12
+      }
+    },
+    {
+      "code": "L23",
+      "tier": "LOWER",
+      "sector": "S06",
+      "nameZh": "执印重装维和车艇库",
+      "nameEn": "Enforcer Armored Peacekeeper Motor-Pool",
+      "polar": {
+        "r_m": 3050,
+        "theta_deg": 314,
+        "z_m": 14.5
+      }
+    },
+    {
+      "code": "L24",
+      "tier": "LOWER",
+      "sector": "S06",
+      "nameZh": "北岭山口探照灯棱堡",
+      "nameEn": "North-Pass Searchlight Surveillance Bastion",
+      "polar": {
+        "r_m": 4320,
+        "theta_deg": 348,
+        "z_m": 14.5
+      }
+    },
+    {
+      "code": "L25",
+      "tier": "LOWER",
+      "sector": "S06",
+      "nameZh": "墙外灰隙阶梯收容区集点",
+      "nameEn": "Outer Grey-Slum Terraced Ration Depot",
+      "polar": {
+        "r_m": 5260,
+        "theta_deg": 322,
+        "z_m": 118
+      }
+    }
+  ]
+}

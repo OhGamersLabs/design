@@ -26,6 +26,7 @@ const props = defineProps<{
   src: string
   alt: string
   original?: string
+  singleFile?: boolean
   caption?: string
   lightboxCaption?: string
   detail?: string
@@ -59,7 +60,8 @@ function resolveUrl(value: string): string | undefined {
 
 const imageUrl = computed(() => resolveUrl(props.src))
 const thumbnailUrl = computed(() => resolveUrl(props.thumb ?? props.src))
-const originalUrl = computed(() => resolveUrl(props.original || props.src))
+// A standalone vector drawing is already the full-resolution asset.
+const originalUrl = computed(() => props.singleFile ? undefined : resolveUrl(props.original || props.src))
 const lightboxGroup = computed(() => (
   /^\/characters\/origins\//.test(props.src) || /^\/media\/origins\//.test(props.src)
     ? undefined
