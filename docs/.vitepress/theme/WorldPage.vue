@@ -148,6 +148,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
         <a href="#starport-index">平面图册 · 全部 29 张</a>
         <a href="#starport-macro">母域星海与外围节点</a>
         <a v-if="world.starport.aerialPlates.length" href="#starport-aerial">基地与星港全景</a>
+        <a v-if="world.starport.macroPlates.some(plate => plate.id === 'wt-space-zero-gate-activation-latest')" href="#wt-space-zero-gate-activation-latest">零号母门与归航号通航</a>
         <a href="#starport-scales">尺度索引 · L0–L7</a>
         <a v-if="world.starport.groundBase" href="#starport-ground-base">白塔轨道地面基地</a>
         <a v-if="world.starport.orbitalStarport" href="#starport-orbital-port">白塔轨道星港</a>
@@ -472,7 +473,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
             <article v-for="plate in world.starport.macroPlates" :key="plate.id" class="world-relic-card world-starport-plate">
               <div class="world-relic-card__head">
                 <span class="world-pillar-card__code">{{ plate.level }}</span>
-                <h3>{{ plate.caption }}</h3>
+                <h3 :id="plate.id" tabindex="-1">{{ plate.caption }}</h3>
               </div>
               <WorldImage
                 :id="plate.id"
