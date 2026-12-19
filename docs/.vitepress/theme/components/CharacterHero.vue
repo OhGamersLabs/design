@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, useId } from 'vue'
+import { computed, ref, useId, watch } from 'vue'
 import { useCharacter } from '../use-character'
 import type { HeroTab } from '../character-site-types'
 import AssetImage from './AssetImage.vue'
@@ -8,6 +8,7 @@ const data = useCharacter()
 const active = ref<HeroTab['key'] | undefined>(data.value.home.tabs[0]?.key)
 const instanceId = useId()
 const activeTab = computed(() => data.value.home.tabs.find(tab => tab.key === active.value))
+watch(() => data.value.id, () => { active.value = data.value.home.tabs[0]?.key })
 
 function onTabKeydown(event: KeyboardEvent, index: number) {
   const count = data.value.home.tabs.length
@@ -36,6 +37,7 @@ function onTabKeydown(event: KeyboardEvent, index: number) {
           :key="tab.key"
           class="bunny-hero__panel"
           :class="`bunny-hero__panel--${tab.key}`"
+          :style="tab.key === 'three' ? { '--view-count': tab.assets.length } : undefined"
           :data-hero-panel="tab.key"
           role="tabpanel"
           :aria-labelledby="`${instanceId}-tab-${tab.key}`"

@@ -13,7 +13,7 @@ import { loadStory, pageCountLabel } from '../docs/.vitepress/story.mjs'
 import current from '../docs/.vitepress/data/world.data.mjs'
 import archive from '../docs/.vitepress/data/disc.data.mjs'
 import streets from '../docs/.vitepress/data/white-tower-streets.data.mjs'
-import { attachmentHash, checkPages, checkReview, reviewFiles, fingerprint, pinAssets, renderedPage, validateHighlights, validateRegistry, validateSearch } from '../tools/check-editions.mjs'
+import { attachmentHash, checkCharacterPages, checkPages, checkReview, checkStudies, reviewFiles, fingerprint, pinAssets, renderedPage, validateHighlights, validateRegistry, validateSearch } from '../tools/check-editions.mjs'
 
 const link = (path, hash, search) => previousEdition('/world/starport', '#' + hash, search) === '/history/' + path + (search ?? '') + '#' + hash
 
@@ -161,6 +161,71 @@ test('current hero and recent additions agree and do not reinstate the withdrawn
   assert.throws(() => validateHighlights(bonnie, owners), /archived character/)
 })
 
+test('the character archive excludes previous cards, studies and composites without dropping story ages', () => {
+  const site = loadCharacters()
+  const owners = editionAssets()
+  for (const [id, current] of Object.entries({
+    darrow: 'duo-front', cruz: 'back-rig-front', gunnar: 'rifle-front', 'soren-vane': 'magistrate-coat-front', bonnie: 'daggers-front',
+  })) {
+    const c = site.characters[id]
+    assert.equal(c.home.tabs[0].assets[0], current + '-latest')
+    assert.equal(c.portrait, current + '-latest')
+    validateHighlights(c, owners)
+    c.layers.items[0].front = id === 'bonnie' ? 'daggers-standing-card-latest' : 'character-card-latest'
+    assert.throws(() => validateHighlights(c, owners), /archived character/)
+  }
+  for (const key of ['darrow/breakdown-sheet', 'darrow/female-breakdown-sheet', 'darrow/expressions-sheet',
+    'darrow/female-expressions-sheet', 'soren-vane/breakdown-sheet', 'bonnie/expressions-sheet',
+    'bonnie/daggers-armed-expressions', 'bonnie/goggles-over-eyes', 'cruz/anchor-card', 'gunnar/anchor-card']) {
+    assert.equal(owners.get(key + '-latest'), 'character-studies')
+  }
+  for (const key of ['darrow/child-roy-card', 'darrow/child-roya-card', 'soren-vane/young-soren-card',
+    'miu/chibi-card', 'dorji/chibi-card', 'rook/purge-tristate', 'bonnie/daggers-dual-wield']) {
+    assert.equal(owners.has(key + '-latest'), false)
+  }
+})
+
+test('a layer needs its own images and original links, even if the home page shows them', () => {
+  const id = 'darrow'
+  const image = 'goggles-front-latest'
+  const asset = loadCharacters().characters[id].assets[image]
+  const home = '/characters/darrow/'
+  const path = home + 'goggles'
+  const c = { id, assets: { [image]: asset }, readingOrder: [{ path: home }, { path }],
+    layers: { items: [{ path, front: image, side: image, back: image }] } }
+  const thumb = '<img src="' + asset.thumb.path + '">'
+  const link = '<a href="' + asset.original.path + '">原图</a>'
+  const pages = new Map([[home, renderedPage(thumb + link)], [path, renderedPage(thumb + link)]])
+  checkCharacterPages(c, pages, new Map())
+  for (const fragment of [thumb, link, '']) {
+    pages.set(path, renderedPage(fragment))
+    assert.throws(() => checkCharacterPages(c, pages, new Map()), /Missing layer view/)
+  }
+  c.layers = null
+  assert.throws(() => checkCharacterPages(c, pages, new Map([['darrow/' + image, 'character-studies']])), /Missing drawing/)
+})
+
+test('each superseded illustration needs a pin, a reason and a working link into its own character', () => {
+  const home = '/characters/bonnie/'
+  const route = '/history/character-studies'
+  const pages = new Map([[home, renderedPage('<a href="' + route + '#bonnie">档案</a><h2 id="expressions">表情</h2>')],
+    [route, renderedPage('<h2 id="bonnie">邦妮</h2><a href="' + home + '">返回</a><a href="' + home + '#expressions">表情</a>')]])
+  const item = { title: '三格', note: '见八板', current: home + '#expressions', link: '分板', assets: ['expressions-sheet-latest'] }
+  const owners = new Map([['bonnie/expressions-sheet-latest', 'character-studies']])
+  const check = (...entries) => checkStudies(pages, owners, { bonnie: entries })
+  check(item)
+  assert.throws(() => check(item, item), /repeated/)
+  assert.throws(() => check({ ...item, note: '' }), /Invalid replacement/)
+  assert.throws(() => check({ ...item, current: home + '#absent' }), /Invalid replacement/)
+  assert.throws(() => check({ ...item, assets: ['daggers-front-latest'] }), /Unpinned/)
+  owners.set('/catalog/bonnie/sample.json', 'character-studies')
+  assert.throws(() => check(item), /Missing character study attachment/)
+  pages.get(route).links.add('/catalog/bonnie/sample.json')
+  check(item)
+  owners.set('bonnie/extra-latest', 'character-studies')
+  assert.throws(() => check(item), /Missing replacement/)
+})
+
 test('every search result must reach a current, existing section', () => {
   const pages = new Map([['/world/starport', renderedPage('<h2 id="starport-plan">山城</h2>')]])
   validateSearch(['/world/starport#starport-plan'], pages)
@@ -211,6 +276,9 @@ test('archive-only lookup supports old names, former paths and combined filters'
   assert.deepEqual(ids('下三区 花木'), ['disc'])
   assert.deepEqual(ids('地势 步道'), ['relief'])
   assert.deepEqual(ids('邦妮 双匕首'), ['origins'])
+  assert.deepEqual(ids('角色卡 达罗', '美术'), ['character-studies'])
+  assert.deepEqual(ids('废稿 邦妮'), ['character-studies'])
+  assert.deepEqual(ids('邦妮 标尺'), ['character-studies'])
   assert.deepEqual(ids(''), editions.map(entry => entry.id))
 })
 

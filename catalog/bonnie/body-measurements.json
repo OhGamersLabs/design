@@ -37,16 +37,14 @@
           "definition": "头发遮挡解剖颅顶，本页不估颅顶。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "头发遮挡解剖颅顶，本页不估颅顶。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "头发遮挡解剖颅顶，本页不估颅顶。"
         },
         "shoulderJoint": {
           "y": null,
           "definition": "肩关节中心不是可见轮廓点，本页不推测骨架中心。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "肩关节中心不是可见轮廓点，本页不推测骨架中心。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "肩关节中心不是可见轮廓点，本页不推测骨架中心。"
         },
         "chin": {
           "y": 411,
@@ -206,16 +204,14 @@
           "definition": "头发遮挡解剖颅顶，不作颅顶估计。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "头发遮挡解剖颅顶，不作颅顶估计。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "头发遮挡解剖颅顶，不作颅顶估计。"
         },
         "shoulderJoint": {
           "y": null,
           "definition": "肩关节中心不可见，不推测骨架中心。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "肩关节中心不可见，不推测骨架中心。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "肩关节中心不可见，不推测骨架中心。"
         },
         "chin": {
           "y": 400,
@@ -229,40 +225,35 @@
           "definition": "侧肩与上臂为连续轮廓，不读取左右肩宽或推断肩关节中心。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "侧肩与上臂为连续轮廓，不读取左右肩宽或推断肩关节中心。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "侧肩与上臂为连续轮廓，不读取左右肩宽或推断肩关节中心。"
         },
         "waist": {
           "y": null,
           "definition": "后腰轮廓被前景手臂遮挡，不能定位真实最窄腰厚截面。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "后腰轮廓被前景手臂遮挡，不能定位真实最窄腰厚截面。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "后腰轮廓被前景手臂遮挡，不能定位真实最窄腰厚截面。"
         },
         "crotch": {
           "y": null,
           "definition": "侧面裆下被前景手臂与两腿重叠遮挡。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "侧面裆下被前景手臂与两腿重叠遮挡。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "侧面裆下被前景手臂与两腿重叠遮挡。"
         },
         "knee": {
           "y": null,
           "definition": "侧面图不能可靠定位膝关节中心；主要纵向长度以正面可见代理点记录。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "侧面图不能可靠定位膝关节中心；主要纵向长度以正面可见代理点记录。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "侧面图不能可靠定位膝关节中心；主要纵向长度以正面可见代理点记录。"
         },
         "ankle": {
           "y": null,
           "definition": "侧面图不能可靠定位踝关节中心；主要纵向长度以正面可见代理点记录。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "侧面图不能可靠定位踝关节中心；主要纵向长度以正面可见代理点记录。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "侧面图不能可靠定位踝关节中心；主要纵向长度以正面可见代理点记录。"
         }
       },
       "widths": {
@@ -273,8 +264,7 @@
           "definition": "侧面不读取左右肩宽。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "侧面不读取左右肩宽。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "侧面不读取左右肩宽。"
         },
         "waist": {
           "xLeft": null,
@@ -283,8 +273,7 @@
           "definition": "真实后腰被手臂遮挡，不能把手臂后缘当作腰后缘。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "真实后腰被手臂遮挡，不能把手臂后缘当作腰后缘。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "真实后腰被手臂遮挡，不能把手臂后缘当作腰后缘。"
         },
         "hip": {
           "xLeft": null,
@@ -293,8 +282,7 @@
           "definition": "侧面不读取左右胯宽；另记录可见指定水平截面的前后投影深度。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "侧面不读取左右胯宽；另记录可见指定水平截面的前后投影深度。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "侧面不读取左右胯宽；另记录可见指定水平截面的前后投影深度。"
         }
       },
       "lengths": {
@@ -312,8 +300,7 @@
           "definition": "胸前投影可见，但同水平的躯干后缘被手臂遮挡，不赋精确胸深。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "胸前投影可见，但同水平的躯干后缘被手臂遮挡，不赋精确胸深。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "胸前投影可见，但同水平的躯干后缘被手臂遮挡，不赋精确胸深。"
         },
         "waist": {
           "xLeft": null,
@@ -322,8 +309,7 @@
           "definition": "腰前缘可见，后腰被前景手臂遮挡，不以手臂后缘代替。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "腰前缘可见，后腰被前景手臂遮挡，不以手臂后缘代替。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "腰前缘可见，后腰被前景手臂遮挡，不以手臂后缘代替。"
         },
         "hip": {
           "xLeft": 695,
@@ -365,24 +351,21 @@
           "definition": "头发遮挡解剖颅顶，不作颅顶估计。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "头发遮挡解剖颅顶，不作颅顶估计。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "头发遮挡解剖颅顶，不作颅顶估计。"
         },
         "shoulderJoint": {
           "y": null,
           "definition": "肩关节中心不可见，不推测骨架中心。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "肩关节中心不可见，不推测骨架中心。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "肩关节中心不可见，不推测骨架中心。"
         },
         "chin": {
           "y": null,
           "definition": "背面下颏不可见，不计算背面头身比。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "背面下颏不可见，不计算背面头身比。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "背面下颏不可见，不计算背面头身比。"
         },
         "shoulder": {
           "y": 510,
@@ -408,16 +391,14 @@
           "definition": "背面膝部由阴影和轮廓提示，当前只记录可靠的肩、腰和腿间隙高度；分段腿长以正面估读为主。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "背面膝部由阴影和轮廓提示，当前只记录可靠的肩、腰和腿间隙高度；分段腿长以正面估读为主。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "背面膝部由阴影和轮廓提示，当前只记录可靠的肩、腰和腿间隙高度；分段腿长以正面估读为主。"
         },
         "ankle": {
           "y": null,
           "definition": "本视图不另拟踝关节中心；分段腿长以正面可见参考点记录。",
           "visibility": "unavailable",
           "tolerancePx": null,
-          "reason": "本视图不另拟踝关节中心；分段腿长以正面可见参考点记录。",
-          "reviewedOnFinalImage": "2026-11-02；原生裁图复核遮挡/语义，保持不推断隐藏骨点。"
+          "reason": "本视图不另拟踝关节中心；分段腿长以正面可见参考点记录。"
         }
       },
       "widths": {
@@ -491,40 +472,10 @@
       }
     }
   },
-  "measurementMethod": "2026-11-02 对最终三张2352×3520 PNG分别读取原生坐标：原生头/躯干/下肢网格裁图确认语义，局部4倍放大确认下颏和腿间白隙；Pillow暗主描线扫描辅助确定冠顶、足底和指定截面端点。容差分别按描线厚度、语义转折区和遮挡重新估读。未缩放或复制旧坐标。各视角保留独立投影。",
-  "qaEvidence": [
-    {
-      "view": "front",
-      "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-      "sha256": "7621eb0040b46e99ea58be499ab20378c0afc038c320156d31d106a12353cde6",
-      "coordinates": "Crop origin (540,60); annotations use original PNG native coordinates."
-    },
-    {
-      "view": "side",
-      "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-      "sha256": "fc20d8eca5a97804cb78bf326d904aa28bd95ea1c7a8e8569c247e5094ee39f4",
-      "coordinates": "Crop origin (540,60); annotations use original PNG native coordinates."
-    },
-    {
-      "view": "back",
-      "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-      "sha256": "cec39bc6cf5a60d0a0526bcb4ea4fbcd47222ce3925538f625c864e54d5b87d6",
-      "coordinates": "Crop origin (540,60); annotations use original PNG native coordinates."
-    }
-  ],
+  "measurementMethod": "三张身体图均使用原生坐标。按各视角独立记录发冠、下颏和足底，以可见轮廓为准。被遮挡的点不补值。",
   "settingEvidence": {
     "heightCm": null,
-    "reason": "本次只记录最终图面px/H，未给定厘米身高。",
-    "requiresUserDecisionNow": false,
-    "futureCmNote": "如需厘米尺寸，需另定真实身高及换算基准。"
+    "reason": "图面比例以像素和相对身高表示，厘米身高未设定。"
   },
-  "acceptance": {
-    "artSources": "final4k MANIFEST sources; all three source hashes verified after byte-for-byte replacement.",
-    "measurementPoints": "Native-coordinate reread and marked evidence checked in this phase; this is drawing estimation, not anatomical or physical dimensional certification.",
-    "sideLimits": "At y1460 depth includes black underwear; chest and waist rear body edge remains occluded by the foreground arm.",
-    "frontLimits": "Knee y2280 ±35 px and ankle y2997 ±24 px are approximate visible reference zones, not joint centers.",
-    "backLimits": "Chin is hidden; no back head count. Knee/ankle joint center not identifiable; no inferred skeleton.",
-    "publication": "Local work only. No centimetre or circumference definition; site checks separate."
-  },
-  "updated": "2026-11-02"
+  "updated": "2026-12-14"
 }

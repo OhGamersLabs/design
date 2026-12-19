@@ -67,8 +67,10 @@ releaseReady: false
 
 ## 面部与表情 {#expressions}
 
-<p>按「MBTI 认知功能栈 · 九型防御机制 · 七情六欲反同质化谱系」为双生兄妹展开无网格凑数的原子神态设定：哥哥罗伊（ESTP · 8w7）共 8 板 30 张面孔，妹妹罗娅（ESTJ · 1w2）共 9 板 28 张面孔，真实切换卸镜露额居家态、护目镜挂颈日常态与高推发冠或半透护眼实战态。</p>
+<p>哥哥罗伊共八板三十张，妹妹罗娅共九板二十八张。两套都从平常的神情开始，分别记录他们在同一类情绪下的反应。</p>
 </div>
+
+### 罗伊 · 八组表情 {#roy-expressions}
 
 <div class="bunny-expression-grid">
   <AssetImage id="expressions-cognition-latest" detail="罗伊第 1 板 · 常态与认知（4 面孔：歪脖搭颈半垂睡眼痞散基准 / 挂颈滚币高低眉斜睨摸底 / 二指扣半透红镜破局锁定 / 高推发冠脱臼式见鬼懵圈）" group="roy-expressions-spectrum" />
@@ -80,6 +82,8 @@ releaseReady: false
   <AssetImage id="expressions-desires-latest" detail="罗伊第 7 板 · 六欲本能全开（6 面孔：捧悬赏单亮瞳舔唇角物欲 / 放下空红油碗吐舌扇风嘶哈痛辣欲 / 晃剩三币出海玻璃罐挤眼苦笑 / 敞领仰首迎百米狂风闭目自由欲 / 炸呆毛揉挤单侧脸肉起床气赖床 / 弓背亮眼咬铜币边不服输翻盘欲）" group="roy-expressions-spectrum" />
   <AssetImage id="expressions-affection-latest" detail="罗伊第 8 板 · 爱与情感破防（3 面孔：挂颈内挑八字忧眉前扑伸手急呼 / 仰头望天单手拍额耳红咬唇窘迫破防 / 前伸宽掌揉乱妹妹短发宠溺暖笑）" group="roy-expressions-spectrum" />
 </div>
+
+### 罗娅 · 九组表情 {#roya-expressions}
 
 <div class="bunny-expression-grid">
   <AssetImage id="female-expressions-cognition-latest" detail="罗娅第 1 板 · 常态与认知（4 面孔：挺脊抱臂笃定干练基准 / 轻触颈间 09 六角铝牌垂眸心算 / 半透橙镜弹道定焦 / 高推发冠执笔悬停算漏微怔）" group="roya-expressions-spectrum" />
@@ -93,41 +97,18 @@ releaseReady: false
   <AssetImage id="female-expressions-affection-latest" detail="罗娅第 9 板 · 爱与情感破防（3 面孔：挂颈紧扣衣襟内挑忧眉替哥急呼 / 递创可贴满脸通红竖眉张口凶巴巴顶嘴 / 卸下重担松肩偏头温软小妹安心浅笑）" group="roya-expressions-spectrum" />
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="expressions-sheet-latest" detail="罗伊 · 12 格 3×4 头颈动态与深红护目镜实穿及下拉半露眼演技表" use-thumb />
-  <AssetImage id="face-sheet-latest" detail="罗伊 · 正面、3/4 角色左侧面、角色左侧面与神态参考" use-thumb />
-</div>
-
-<div class="bunny-expression-grid">
-  <AssetImage id="female-expressions-sheet-latest" detail="罗娅 · 12 格 3×4 头颈动态与橙红护目镜战备切换演技表" use-thumb />
-  <AssetImage id="female-face-sheet-latest" detail="罗娅 · 裸颜少女 2×3 多角度与神态参考（Option A）" use-thumb />
-</div>
-
-<p class="bunny-expression-note">表情谱系严格由双主角截然相反的人格认知坐标与心理防御机制驱动：哥哥罗伊（ESTP 外倾感觉主导 · 8w7 护短破局赌徒）以躯干斜倚松垮与外放肢体动势为底色，用放下空辣碗吐舌扇风、敞领迎高空狂风闭目深吸、炸呆毛揉挤脸肉起床气、猛拧头手背擦红眼尾与仰头拍额耳红咬唇破防兑现市井硬汉反差；妹妹罗娅（ESTJ 外倾思维主导 · 1w2 铁面秩序管家）以挺拔抱臂和零漫符肌肉克制为底色，用执笔划完出海账册对勾舒眉轻吁、手剥小院金橘拈瓣酸甜笑、捧粗陶温茶杯松肩晒暖、熬夜死掐鼻根抗困、昂颌侧仰咬唇撑体面、双拳揪衣襟退行大哭与递创可贴红脸张口顶嘴立住立体鲜活的少女管家灵魂。</p>
-
 <CharacterPersona section="spectrum" />
 
 <div class="bunny-section-heading">
 
-## 拆解与角色卡 {#breakdown}
+## 分层对照 {#breakdown}
 
-<p>双主角同框主卡、兄妹 1.08×/1.00× 并肩对照，以及各自的五层拆解长图与单人抛币角色卡。</p>
+<p>兄妹各有五层。逐列比较正面和背面，点层号查看细节与平举四视。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="character-card-latest" show-dimensions detail="双主角背对背斜角高俯视同步抛币主卡" />
-  <AssetImage id="duo-front-latest" detail="罗伊（1.08×）与罗娅（1.00×）同基线并肩正面立绘对照" use-thumb />
-</div>
+<LayerComparison :start="0" :end="4" title="罗伊 · 从素体到深红护目镜" />
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" show-dimensions detail="罗伊 · 第 0 到第 4 层的五阶段拆解全览" />
-  <AssetImage id="male-card-latest" detail="罗伊 · 单人低蹲撑地抛起手心尺度金币角色卡" use-thumb />
-</div>
-
-<div class="bunny-expression-grid">
-  <AssetImage id="female-breakdown-sheet-latest" show-dimensions detail="罗娅 · 第 5 到第 9 层的五阶段拆解全览" />
-  <AssetImage id="female-card-latest" detail="罗娅 · 单人低蹲撑地抛起手心尺度金币角色卡" use-thumb />
-</div>
+<LayerComparison :start="5" :end="9" title="罗娅 · 从素体到橙红护目镜" />
 
 <div class="bunny-section-heading">
 

@@ -3,7 +3,7 @@
     {
       "key": "three",
       "label": "完整三视",
-      "caption": "正面、角色右侧面、背面，双匕首挂在背后裤腰皮带上",
+      "caption": "正面、角色右侧面和背面。护目镜挂在颈间，两把匕首斜挂在后腰。",
       "assets": [
         "daggers-front-latest",
         "daggers-side-latest",
@@ -128,15 +128,15 @@
   "highlights": [
     {
       "date": "2026-12-14",
-      "title": "Q 版表情包（两板八表情）",
-      "asset": "chibi-stickers-debug-latest",
-      "caption": "两张 2×2 原板与八枚透明底单张 Q 版表情，锁定刚性护目镜、角色左袖 OG 袋与双腕不对称装备。"
-    },
-    {
-      "date": "2026-12-14",
       "title": "完整装备三视",
       "asset": "daggers-front-latest",
       "caption": "正面图可对照挂颈的白色护目镜、橙色夹克和双腕护具。"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Q 版表情包（两板八表情）",
+      "asset": "chibi-stickers-debug-latest",
+      "caption": "两张 2×2 原板与八枚透明底单张 Q 版表情，锁定刚性护目镜、角色左袖 OG 袋与双腕不对称装备。"
     },
     {
       "date": "2026-12-12",
@@ -146,9 +146,9 @@
     },
     {
       "date": "2026-12-10",
-      "title": "七情六欲八板三十面孔谱系",
+      "title": "表情分板 · 八组三十张",
       "asset": "expressions-desires-latest",
-      "caption": "按 ISTP 野猫怪盗人格棱镜拆解八组三十张独立面孔，真实切换卸镜露额、挂颈常态与战备戴眼态。"
+      "caption": "举起金条、咬下酥塔、搓手卖乖。看邦妮眼里的光和鼓起的脸颊。"
     }
   ]
 }

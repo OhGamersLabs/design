@@ -67,17 +67,12 @@ releaseReady: false
 
 ## 面部与表情 {#expressions}
 
-<p>日常 Q 版与战斗猫娘各自拥有一套裸头三视图，以及紧扣「低电量省电猫 × 看戏乐子人 × 狩猎本能破功」的 3×4 双态性格演技表。</p>
+<p>两种形态各有十二格表情。裸头三视见<a href="#identity">身份与画风</a>。</p>
 </div>
 
-<div class="bunny-expression-grid">
+<div class="bunny-expression-grid bunny-dual-expressions">
   <AssetImage id="catgirl-expressions-sheet-latest" detail="战斗猫娘 12 格 3×4 演技表 · 省电哈欠、黑瞳追光点挽尊与无重力冷冽拳手" />
-  <AssetImage id="catgirl-face-sheet-latest" detail="战斗猫娘裸头三视图 · 正面 / 角色右侧面 / 背面" use-thumb />
-</div>
-
-<div class="bunny-expression-grid">
   <AssetImage id="expressions-sheet-latest" detail="日常 Q 版 12 格 3×4 演技表 · 瘫成猫饼、端小鱼干看戏与嫌弃苦药" />
-  <AssetImage id="face-sheet-latest" detail="日常 Q 版裸头三视图 · 正面 / 微 3/4 / 角色右侧面" use-thumb />
 </div>
 
 <p class="bunny-expression-note">双态均锁定三段式虹膜（上暗青、中蓝青、下暖金）与零人类侧耳结构：涵盖半阖省电倦态、捂嘴软哈欠、端小鱼干促狭看戏，见到激光红点瞬间放大成滚圆黑瞳、扑空后舔爪或理白挑染刘海假装无事发生，遇洗澡苦药炸毛哈气，以及进入无重力死斗时压平冠位猫耳的冰冷狩猎神情。</p>

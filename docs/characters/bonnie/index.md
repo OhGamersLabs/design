@@ -32,7 +32,7 @@ releaseReady: false
     <OriginNote />
   </div>
   <AssetImage id="daggers-front-latest" use-thumb />
-  <AssetImage id="head-reference-latest" detail="正面、角色右侧面、背面" use-thumb />
+  <AssetImage id="head-reference-latest" detail="不戴护目镜时的眼位和发束走向，按正面、角色右侧面、背面排列" use-thumb />
 </div>
 
 <div class="bunny-section-heading">
@@ -97,7 +97,7 @@ releaseReady: false
 
 ## 表情 {#expressions}
 
-<p>按人类「认知状态 · 七情梯度 · 六欲本能」拆解为八组高精特写板（共 30 张互不重复面孔），真实切换卸镜露额居家态、护目镜挂颈常态与半透烟灰镜战备戴眼态，彻底解放额头与眉弓起伏空间。</p>
+<p>八组共三十张表情。先看第一板，比较邦妮卸下护目镜、把它挂在颈间和戴到眼前时的目光。</p>
 </div>
 
 <div class="bunny-expression-grid">
@@ -111,12 +111,7 @@ releaseReady: false
   <AssetImage id="expressions-affection-latest" detail="第 8 板 · 爱与情感破防（3 面孔：挂颈内扬八字急眉伸角色左手张口急呼 / 挂颈不挡脸耳尖红抿唇羞赧 / 卸镜夜风温柔浅笑）" group="expressions-spectrum" />
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="goggles-over-eyes-latest" detail="战备戴眼正面态（半透深烟灰镜片隐约透出冰蓝双眸）" use-thumb />
-  <AssetImage id="expressions-sheet-latest" detail="单页 12 格紧凑速查总表" use-thumb />
-</div>
-
-<p class="bunny-expression-note">八组共三十张面孔按 ISTP 野猫怪盗的人格棱镜与欲望原子态分板绘制，真实切换卸镜露额居家态、护目镜挂颈常态与半透烟灰镜战备戴眼态，单脸特写完整呈现眉弓起伏、上下眼睑松紧、冰蓝瞳孔缩放、角色右手全指手套与角色左手半指手套五指近景解剖及克制唇线变化。</p>
+<p class="bunny-expression-note">第一板中，画面右上格的护目镜挂在颈间。画面左下格里，邦妮用角色右手扶住镜框，透过深烟灰镜片锁定目标。</p>
 
 <CharacterPersona section="spectrum" />
 
@@ -158,7 +153,7 @@ releaseReady: false
     <div class="bunny-blade bunny-blade--ivory"><div class="bunny-blade__label"><b>骨白高频弯刃</b><span>角色左手，总长设计目标约 0.263 H0</span></div><div class="bunny-blade__bar"><span></span></div></div>
     <dl class="bunny-home-facts">
       <div><dt>收纳</dt><dd>收纳于背后裤腰皮带的前后错层哑黑硬壳双短鞘中（双铆接皮带卡扣、鞘口橙色快拔锁扣）；刀尖至柄尾连线相对水平的设计目标为 28°，骨白在外浅 X 交叉，双鞘尖端完整收束于红短裤臀宽内</dd></div>
-      <div><dt>握法</dt><dd>站姿立绘为角色右手垂握、角色左手反手后腰握柄；双持时角色右手反握、角色左手正握</dd></div>
+      <div><dt>握法</dt><dd>角色右手反握墨黑微链刃，角色左手正握骨白高频弯刃</dd></div>
     </dl>
   </div>
 </div>

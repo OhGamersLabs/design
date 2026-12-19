@@ -67,17 +67,12 @@ releaseReady: false
 
 ## 面部与表情 {#expressions}
 
-<p>日常 Q 版与先锋重坦各自拥有一套裸头三视图，以及统一佩戴暖燕麦立耳毛线帽锚点的 3×4 双态性格演技表。</p>
+<p>两种形态各有十二格表情。裸头三视见<a href="#identity">身份与画风</a>。</p>
 </div>
 
-<div class="bunny-expression-grid">
+<div class="bunny-expression-grid bunny-dual-expressions">
   <AssetImage id="vanguard-expressions-sheet-latest" detail="先锋重坦 12 格 3×4 演技表 · 硬扛主炮战神与停火一秒吐舌求摸头反差" />
-  <AssetImage id="vanguard-face-sheet-latest" detail="先锋重坦裸头三视图 · 正面 / 角色右侧面 / 背面" use-thumb />
-</div>
-
-<div class="bunny-expression-grid">
   <AssetImage id="expressions-sheet-latest" detail="日常 Q 版 12 格 3×4 演技表 · 竖耳等开饭、偷吃捂鼻与睡前拍平毛线帽" />
-  <AssetImage id="face-sheet-latest" detail="日常 Q 版裸头三视图 · 正面 / 微 3/4 / 角色右侧面" use-thumb />
 </div>
 
 <p class="bunny-expression-note">双态演技统一佩戴角色左前缝有深炭灰素面织标的暖燕麦罗纹毛线帽：先锋重坦涵盖威严警戒、举盾咆哮、护主凝视，以及停火瞬间破功吐舌傻笑、忘变小张臂飞扑、享受摸头、见棉签飞机耳缩脖呜咽等憨直反差；日常 Q 版涵盖拍爪欢笑、闻饭香竖耳流口水、捂黑鼻头藏肉干、怕棉签含泪、垫在同伴靴面陪伴与睡前摘帽仔细拍平褶子。</p>

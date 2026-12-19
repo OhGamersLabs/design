@@ -6,6 +6,8 @@ import { parse } from '@vue/compiler-dom'
 import { editions, previousEdition } from '../docs/.vitepress/editions.mjs'
 import { editionAssets } from '../docs/.vitepress/edition-assets.mjs'
 import { loadCharacters } from '../docs/.vitepress/characters.mjs'
+import studies from '../docs/.vitepress/data/character-studies.json' with { type: 'json' }
+import { checkMeasurementDownloads } from './check-bonnie-measurements.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const pinFile = resolve(root, 'docs/.vitepress/data/edition-pins.json')
@@ -100,14 +102,70 @@ export function validateRegistry(records, pins, assets) {
   return owners
 }
 
+const views = layer => [layer.front, layer.side, layer.back, ...Object.values(layer.tpose ?? {})]
+
 export function validateHighlights(character, owners) {
   const { id, home } = character
   const dates = home.highlights.map(h => h.date)
   ensure(dates.length > 0 && dates[0] === home.updated && dates.every((date, i) => !i || date <= dates[i - 1]), 'Stale or unsorted highlights: ' + id)
-  const ids = [character.portrait, ...home.highlights.map(h => h.asset), ...home.tabs.flatMap(t => t.assets)]
+  ensure(home.tabs.length && home.tabs.every(tab => tab.assets.length) &&
+    new Set(home.tabs.map(tab => tab.key)).size === home.tabs.length, 'Missing or duplicate character tab: ' + id)
+  const ids = [character.portrait, ...home.highlights.map(h => h.asset), ...home.tabs.flatMap(t => t.assets),
+    ...(character.layers?.items ?? []).flatMap(views)]
   for (const image of ids) {
     const asset = character.assets[image]
     ensure(asset && !owners.has(asset.collection + '/' + image), 'Missing or archived character feature: ' + id + '/' + image)
+  }
+}
+
+// A thumbnail on the front page does not establish that a drawing is still
+// available in its own chapter. Check the artwork and its source link together.
+const shows = (page, asset) => (page.images.has(asset.web.path) || page.images.has(asset.thumb.path))
+  && page.links.has(asset.original.path)
+
+export function checkCharacterPages(character, pages, owners) {
+  const { id, assets, readingOrder, layers } = character
+  const chapters = readingOrder.map(({ path }) => {
+    ensure(pages.has(path), 'Missing character page: ' + path)
+    return pages.get(path)
+  })
+  for (const layer of layers?.items ?? []) {
+    for (const image of views(layer)) {
+      ensure(shows(pages.get(layer.path), assets[image]), 'Missing layer view or original: ' + layer.path + '/' + image)
+    }
+  }
+  for (const asset of Object.values(assets)) {
+    const key = asset.collection + '/' + asset.id
+    const owner = owners.get(key)
+    const destinations = owner ? [pages.get('/history/' + owner)] : chapters
+    ensure(destinations.some(page => page && shows(page, asset)), 'Missing drawing or original for ' + id + ': ' + key)
+  }
+}
+
+export function checkStudies(pages, owners, groups = studies) {
+  const path = '/history/character-studies'
+  const archive = pages.get(path)
+  const seen = new Set()
+  for (const [id, entries] of Object.entries(groups)) {
+    const home = '/characters/' + id + '/'
+    ensure(entries.length && archive?.ids.has(id) && archive.links.has(home) && pages.get(home)?.links.has(path + '#' + id),
+      'Missing character archive or return link: ' + id)
+    for (const { title, note, link, current, assets } of entries) {
+      const [route, anchor] = current.split('#')
+      const target = pages.get(route)
+      ensure(title?.trim() && note?.trim() && link?.trim() && assets.length && route.startsWith(home) &&
+        target && (!anchor || target.ids.has(anchor)) && archive.links.has(current), 'Invalid replacement for ' + id + ': ' + current)
+      for (const image of assets) {
+        const key = id + '/' + image
+        ensure(!seen.has(key) && owners.get(key) === 'character-studies', 'Unpinned or repeated character study: ' + key)
+        seen.add(key)
+      }
+    }
+  }
+  for (const [key, edition] of owners) {
+    if (edition !== 'character-studies') continue
+    if (key.startsWith('/')) ensure(archive?.links.has(key), 'Missing character study attachment: ' + key)
+    else ensure(seen.has(key), 'Missing replacement for character study: ' + key)
   }
 }
 
@@ -223,6 +281,9 @@ export async function runChecks() {
   const paths = files.filter(file => file.endsWith('.html') && !file.startsWith('site/'))
   const pages = new Map(paths.map(file => [routeOf(file), renderedPage(read(resolve(dist, file)))]))
   checkPages(pages, owners)
+  checkStudies(pages, owners)
+  checkMeasurementDownloads(root, dist, pages, owners)
+  for (const { id } of [...site.roster, ...site.majorCast]) checkCharacterPages(site.characters[id], pages, owners)
   const book = json(resolve(root, 'docs/.vitepress/data/story/student-half-price.json'))
   checkReview(book, resolve(dist, 'books/student-half-price'))
   const route = '/story/student-half-price'

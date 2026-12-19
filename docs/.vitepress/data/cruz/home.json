@@ -1,14 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "角色卡",
-      "caption": "原稿的站立持扳手姿势，换上完整造型",
-      "assets": [
-        "character-card-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "完整三视",
       "caption": "正面、角色右侧面、背面，大扳手斜挂于背部六角背板",
@@ -39,21 +31,21 @@
     },
     {
       "date": "2026-12-14",
+      "title": "扳手与背板",
+      "asset": "back-rig-back-latest",
+      "caption": "背面看两只快拆卡箍的位置，以及扳手两端的朝向。"
+    },
+    {
+      "date": "2026-12-14",
       "title": "全套拆解图",
       "asset": "breakdown-sheet-latest",
       "caption": "第 0 到第 5 层一图看完。"
     },
     {
-      "date": "2026-11-25",
-      "title": "3×4 演技表定稿",
-      "asset": "expressions-sheet-latest",
-      "caption": "12 格 3×4 剧场版演技，穿蓝灰战术夹克立领，涵盖扛扳手核善笑、咬垫圈瞄准、三倍苦咖啡黑眼圈与被夸蹭鼻脸红。"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "角色卡定稿",
-      "asset": "character-card-latest",
-      "caption": "原稿的持扳手站姿，统一完整六层服装、外侧鞋旋钮与角色左腿青色登山扣。"
+      "date": "2026-12-14",
+      "title": "短款战术夹克",
+      "asset": "jacket-front-latest",
+      "caption": "穿上肩带前，对照夹克前襟、袖袋和腰带的相对位置。"
     }
   ],
   "facts": [
@@ -75,7 +67,7 @@
     {
       "term": "标志工具",
       "value": "大号拉丝钢两用扳手",
-      "note": "平时斜挂于背部六角工具背板，角色卡姿势中由角色左手持握，开口钳口带阶梯齿纹"
+      "note": "扳手斜挂在六角背板上，开口端从角色右肩后方探出，梅花端靠近角色左腰。"
     },
     {
       "term": "穿戴层级",
@@ -131,7 +123,7 @@
     },
     {
       "id": "breakdown",
-      "label": "拆解与角色卡"
+      "label": "全装拆解"
     }
   ]
 }

@@ -57,8 +57,4 @@ releaseReady: false
 
 <AssetImage id="character-card-latest" detail="双手叠握栖羽光轮杖角色定稿（纯生物蝴蝶骨展翼）" use-thumb />
 
-## 画师原稿 {#origin}
-
-原稿展示角色的完整造型。上方衣层章节展示逐件确认的设计。
-
-<OriginNote />
+<OriginNote id="origin" />

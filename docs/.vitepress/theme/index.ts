@@ -4,6 +4,7 @@ import ReleaseImage from './components/ReleaseImage.vue'
 import AssetImage from './components/AssetImage.vue'
 import OriginNote from './components/OriginNote.vue'
 import LayerStrip from './components/LayerStrip.vue'
+import LayerComparison from './components/LayerComparison.vue'
 import LayerTpose from './components/LayerTpose.vue'
 import CharacterHero from './components/CharacterHero.vue'
 import LatestList from './components/LatestList.vue'
@@ -49,6 +50,7 @@ export default {
     app.component('AssetImage', AssetImage)
     app.component('OriginNote', OriginNote)
     app.component('LayerStrip', LayerStrip)
+    app.component('LayerComparison', LayerComparison)
     app.component('LayerTpose', LayerTpose)
     app.component('CharacterHero', CharacterHero)
     app.component('LatestList', LatestList)

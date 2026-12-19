@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { checkDaggerSources, checkReferencePositions } from '../tools/check-bonnie-measurements.mjs'
 import {
   activeChapterId, assetById, bodyMeasurementScope, buildAssetIndex, createDisplayTextLookup,
   focusAfterStep, garmentMeasurementScope, readingLine, readingNeighbors,   selectMeasurementMetric, selectMeasurementSource,
@@ -198,6 +199,46 @@ test('all ten cumulative layers use the approved order and four character-relati
   const home = json('../docs/.vitepress/data/bonnie/home.json')
   assert.deepEqual(home.tabs.find(({ key }) => key === 'tpose').assets, Object.values(layers[9].tpose))
   assert.equal(home.updated, '2026-12-14')
+})
+
+test('first-layer reference values and image fingerprints must follow the rendered rulers', () => {
+  checkReferencePositions(garmentMeasurements)
+  for (const field of ['nominal', 'sourceSha256', 'sourceId']) {
+    const data = structuredClone(garmentMeasurements)
+    data.referencePositions.front.topHemAboveWaist[field] = field === 'nominal' ? 0.165 : 'earlier-image'
+    assert.throws(() => checkReferencePositions(data), /Stale first-layer reference/)
+  }
+})
+
+test('dagger references follow the current body, scale board, rig and all seven fitted views', () => {
+  const source = json('../catalog/bonnie/dagger-dimensions.json')
+  const body = json('../catalog/bonnie/body-measurements.json')
+  const check = data => checkDaggerSources(data, body.views.front, manifests[0].assets)
+  check(source)
+  for (const change of [
+    d => { d.designUnit.bodySourceSHA256 = 'stale' },
+    d => { d.sourceObservations[0].source.width = 1536 },
+    d => { d.carryingDesign.mountBoard.source.sha256 = 'stale' },
+    d => { d.carryingDesign.acceptedFigureSources[2].source.height = 3520 },
+    d => { d.carryingDesign.acceptedFigureSources.pop() },
+    d => { d.sourceObservations[0].observations[0].segments.blade.length_px = 555.91 },
+  ]) {
+    const stale = structuredClone(source)
+    change(stale)
+    assert.throws(() => check(stale), assert.AssertionError)
+  }
+  assert.match(source.definitions.thickness, /窄侧视.*未单独标定/)
+  assert.equal(source.currentDimensions.thicknessObservation, null)
+})
+
+test('the archived coordinates remain distinct from current figures and contain no workstation paths', () => {
+  const old = json('../docs/public/catalog/bonnie/measurements-archive.json')
+  assert.equal(old.status, 'archived')
+  assert.equal(old.body.front.image.width, 2352)
+  assert.equal(old.garments['innerwear-front'].readings.topHemAboveWaist.points[0][0], 1175)
+  assert.match(old.carrying.visibleAppearance, /皮挂片/)
+  assert.doesNotMatch(JSON.stringify(old), /\/(?:Users|tmp|private)\/|latest\.png/)
+  assert.doesNotMatch(JSON.stringify(garmentMeasurements), /2352×3520|x1175|y1090/)
 })
 
 test('downloadable dagger specification matches the approved staggered hard-sheath carry source', () => {

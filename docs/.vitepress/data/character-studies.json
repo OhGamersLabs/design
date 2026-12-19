@@ -1,0 +1,103 @@
+{
+  "darrow": [
+    {
+      "title": "抛币姿势",
+      "note": "早期立绘以抛币动作为主。对照兄妹身高、外套下摆和腰匣位置，改看同一地线上的正面立绘。",
+      "current": "/characters/darrow/",
+      "link": "兄妹并肩立绘",
+      "assets": [
+        "character-card-latest",
+        "male-card-latest",
+        "female-card-latest"
+      ]
+    },
+    {
+      "title": "头部试画与十二格表情",
+      "note": "早期头部方案和表情总表已由两套分板接替。罗伊有八板三十张表情，罗娅有九板二十八张。",
+      "current": "/characters/darrow/#expressions",
+      "link": "兄妹表情分板",
+      "assets": [
+        "face-sheet-latest",
+        "expressions-sheet-latest",
+        "female-face-sheet-latest",
+        "female-expressions-sheet-latest"
+      ]
+    },
+    {
+      "title": "五层拆解与十二格表情",
+      "note": "两张汇总图更新了穿戴图，仍嵌有早期脸型试画和十二格表情。现行对照按兄妹分别从每层读取正面和背面。",
+      "current": "/characters/darrow/#breakdown",
+      "link": "两套五层对照",
+      "assets": [
+        "breakdown-sheet-latest",
+        "female-breakdown-sheet-latest"
+      ]
+    }
+  ],
+  "bonnie": [
+    {
+      "title": "单刀戒备立绘",
+      "note": "白底站姿卡曾用于展示拔刀前的动作。现行携行方式见完整三视，实战握法以角色右手反握、角色左手正握的双持图为准。",
+      "current": "/characters/bonnie/weapon#combat-stance",
+      "link": "双匕首握法",
+      "assets": [
+        "daggers-standing-card-latest"
+      ]
+    },
+    {
+      "title": "早期表情表",
+      "note": "十二格速查和持刀三表情由八板三十张表情接替。卸镜、挂颈和戴眼三个状态可在第一板对照。",
+      "current": "/characters/bonnie/#expressions",
+      "link": "邦妮表情分板",
+      "assets": [
+        "expressions-sheet-latest",
+        "daggers-armed-expressions-latest"
+      ]
+    },
+    {
+      "title": "戴镜全身试画",
+      "note": "早期全身图已经系上外层皮带。现行第七层只加护目镜，第八层再系皮带。战备时的镜框位置见戴镜特写。",
+      "current": "/characters/bonnie/headgear#over-eyes",
+      "link": "护目镜的战备戴法",
+      "assets": [
+        "goggles-over-eyes-latest"
+      ]
+    }
+  ],
+  "cruz": [
+    {
+      "title": "手持扳手立绘",
+      "note": "两张早期试画表现手持扳手的姿势。现行第 5 层用正面、角色右侧面和背面展示扳手卡入六角背板后的方向与高度。",
+      "current": "/characters/cruz/back-rig#wearing",
+      "link": "背板与扳手三视图",
+      "assets": [
+        "anchor-card-latest",
+        "character-card-latest"
+      ]
+    }
+  ],
+  "gunnar": [
+    {
+      "title": "低姿持枪立绘",
+      "note": "早期持枪卡沿用上一版穿戴比例。现行第 5 层以步枪在银白背甲上的挂点和上下端位置为准。",
+      "current": "/characters/gunnar/rifle#wearing",
+      "link": "全装步枪三视图",
+      "assets": [
+        "anchor-card-latest",
+        "character-card-latest"
+      ]
+    }
+  ],
+  "soren-vane": [
+    {
+      "title": "持花立绘与四层总图",
+      "note": "早期角色卡描绘索伦手持白玫瑰与外模，总图还嵌有这张卡和早期表情表。现行执印官造型按四层穿戴核对，四十二岁的副领队另有剧情专章。",
+      "current": "/characters/soren-vane/#breakdown",
+      "link": "执印官四层对照",
+      "assets": [
+        "character-card-latest",
+        "breakdown-sheet-latest"
+      ]
+    }
+  ]
+}

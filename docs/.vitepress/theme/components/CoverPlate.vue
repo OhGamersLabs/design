@@ -6,11 +6,11 @@ import { data as world } from '../../data/world.data.mjs'
 
 const covers = ['darrow', 'ange', 'rook', 'kyuzo']
   .map(id => data.characters[id])
-  .filter(person => person?.assets['character-card-latest'])
+  .filter(person => person?.home.tabs[0]?.assets.length)
 const updated = [world.updated, ...data.roster.map(item => item.updated), ...data.majorCast.map(item => item.updated)].sort().at(-1)
 const page = ref(0)
 const person = computed(() => covers[page.value])
-const art = computed(() => person.value.assets['character-card-latest'])
+const art = computed(() => person.value.assets[person.value.home.tabs[0].assets[0]])
 function move(step: number) {
   page.value = (page.value + covers.length + step) % covers.length
 }
@@ -30,13 +30,16 @@ function move(step: number) {
       </div>
       <div class="edition-note">现行设定 <span>/</span> 审阅版 <span>/</span> <time :datetime="updated">{{ updated }}</time></div>
     </div>
-    <div v-if="person" class="cover-art">
+    <div v-if="person" class="cover-art" :class="{ 'cover-pair': art.id === 'duo-front-latest' }">
       <a class="cover-portrait" :href="withBase('/characters/' + person.id + '/')" :aria-label="'查阅' + person.name + '的角色设定'">
         <figure :key="person.id" class="release-image" :data-asset-id="art.id">
           <img :src="withBase(art.web.path)" :width="art.web.width" :height="art.web.height"
                :alt="person.name" fetchpriority="high" decoding="async">
         </figure>
         <div class="registration" aria-hidden="true"></div>
+        <div v-if="art.id === 'duo-front-latest'" class="pair-labels" aria-hidden="true">
+          <span>ROY</span><span>ROYA</span>
+        </div>
       </a>
       <div class="caption">
         <a :href="withBase('/characters/' + person.id + '/')" aria-live="polite">
@@ -74,6 +77,16 @@ function move(step: number) {
 .cover-portrait, .cover-portrait figure { position: absolute; inset: 0; }
 .cover-portrait figure { margin: 0; padding: 0; border: 0; }
 .cover-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 5%; }
+.cover-pair { background: #fff; }
+.cover-pair img { object-fit: contain; object-position: center; padding-bottom: 60px; }
+.cover-pair .registration { opacity: .45; filter: invert(1); }
+.pair-labels { position: absolute; inset: 15% 5% auto; display: flex; justify-content: space-between; pointer-events: none; }
+.pair-labels span { display: flex; align-items: center; gap: 8px; font: 600 12px/1.5 ui-monospace, monospace; letter-spacing: .12em; color: #665950; }
+.pair-labels span:last-child { flex-direction: row-reverse; transform: translateY(1.4em); }
+.pair-labels span::after { content: ''; width: clamp(18px, 5vw, 72px); height: 1px; background: var(--artbook-vermilion); }
+.cover-pair .caption { padding-top: 0; background: none; color: var(--bunny-ink); }
+.cover-pair .caption a:hover { color: var(--artbook-vermilion); }
+.cover-pair .turn button { border: 1px solid var(--bunny-rule-strong); }
 .registration { position: absolute; inset: 13px; background: linear-gradient(white,white) left top/15px 1px, linear-gradient(white,white) left top/1px 15px, linear-gradient(white,white) right top/15px 1px, linear-gradient(white,white) right top/1px 15px; background-repeat: no-repeat; opacity: .9; }
 .caption { pointer-events: none; position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; align-items: flex-end; padding: 64px 5% 4.5%; background: linear-gradient(0deg, #121519ba, transparent); color: white; }
 .caption a, .turn { pointer-events: auto; }
@@ -98,6 +111,7 @@ function move(step: number) {
   .cover-links { margin-top: 18px; }
   .edition-note { position: static; font-size: 11px; margin-top: 18px; }
   .cover-art { min-height: 0; aspect-ratio: 1.27; }
+  .pair-labels span { font-size: 10px; }
   .caption strong { font-size: 15px; }
   .turn button { width: 42px; height: 42px; }
 }
