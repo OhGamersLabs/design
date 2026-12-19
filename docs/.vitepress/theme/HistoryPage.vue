@@ -83,7 +83,9 @@ const visible = computed(() => findEditions(section.value, query.value))
 .history-lead h1 { font: 800 clamp(30px, 4.5vw, 56px)/1.35 var(--artbook-serif); letter-spacing: -.03em; margin: 6px 0 12px; }
 .eyebrow { display: block; color: #90532a; font: 600 12px/1.6 var(--vp-font-family-base); letter-spacing: .1em; }
 .history-lead p, .record p { max-width: 46em; line-height: 1.8; color: var(--vp-c-text-2); }
-.history[data-edition] :deep([id]) { scroll-margin-top: calc(var(--vp-nav-height) + 72px); }
+/* Both named anchors and panels restored by the reader need to clear the archive bar. */
+.history[data-edition] { --history-scroll-offset: calc(var(--vp-nav-height) + 72px); }
+.history[data-edition] :deep([id]) { scroll-margin-top: var(--history-scroll-offset); }
 .archive-tools, .record-line, .finder { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .archive-tools { gap: 16px; padding-bottom: 18px; border-bottom: 1px solid var(--vp-c-divider); }
 .record-line time, .finder output { color: var(--bunny-ink-2); font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -115,6 +117,6 @@ const visible = computed(() => findEditions(section.value, query.value))
   .history-bar strong { order: -1; width: 100%; font-size: 11px; }
   .history-bar a { display: flex; align-items: center; min-height: 30px; }
   .history-end { font-size: 12px; flex-wrap: wrap; }
-  .history[data-edition] :deep([id]) { scroll-margin-top: calc(var(--vp-nav-height) + 90px); }
+  .history[data-edition] { --history-scroll-offset: calc(var(--vp-nav-height) + 90px); }
 }
 </style>

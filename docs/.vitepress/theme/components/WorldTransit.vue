@@ -2,6 +2,7 @@
 import { computed, ref, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import { data as archive } from '../../data/white-tower-streets.data.mjs'
 import { connections } from '../../white-tower-connections.mjs'
+import { restoreDiscPanel } from './restore-disc-panel.mjs'
 import ReleaseImage from './ReleaseImage.vue'
 
 interface Entrance { id: string; key: string; name: string; x: number; y: number; zone: number }
@@ -130,7 +131,7 @@ function restore() {
   } else if (!openLine(key, a, b)) return
   if (trip.value[Number(i)]) n.value = Number(i)
   if (Number(shot) < views.length) view.value = Number(shot)
-  nextTick(() => requestAnimationFrame(() => desk.value?.scrollIntoView({ block: 'start' })))
+  nextTick(() => restoreDiscPanel(desk.value))
 }
 onMounted(() => {
   restore()
@@ -281,7 +282,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
 .line-index button { display: flex; align-items: baseline; text-align: left; padding: 8px 5px; gap: 6px; border-bottom: 2px solid transparent; line-height: 1.5; }
 .line-index small { color: var(--bunny-ink-2); font-size: 11px; }
 .line-index button[aria-pressed=true] { border-color: var(--sea); background: var(--tint); font-weight: 600; }
-.planner { scroll-margin-top: 80px; border-top: var(--line); border-bottom: var(--line); }
+.planner { scroll-margin-top: var(--history-scroll-offset, 80px); border-top: var(--line); border-bottom: var(--line); }
 .search, .search label, .time, .angles, .alternatives, .caption, .stops, .links { display: flex; align-items: center; }
 .search { gap: 9px; margin: 16px 0; }
 .search label { padding: 0; border: var(--line); min-width: 0; flex: .32; font-size: 15px; }
@@ -328,7 +329,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
 .segments span:last-child { grid-column: 2 / -1; font-size: 13px; }
 .segments button[aria-pressed=true] { background: var(--dark); color: #f7fdfa; }
 .segments button[aria-pressed=true] span:first-child { color: #ffdf9c; }
-.window { margin-top: auto; scroll-margin-block: 80px 32px; }
+.window { margin-top: auto; scroll-margin-block: var(--history-scroll-offset, 80px) 32px; }
 .angles { gap: clamp(12px,1.8cqw,19px); margin-bottom: 8px; border-bottom: var(--line); }
 .angles b { font-size: 16px; margin-right: auto; }
 .angles button { font-size: 14px; padding: 5px 1px; border-bottom: 2px solid transparent; }

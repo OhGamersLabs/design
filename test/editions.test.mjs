@@ -7,6 +7,7 @@ import review from '../docs/.vitepress/data/story/student-half-price.json' with 
 import student from '../docs/.vitepress/data/student.data.mjs'
 import { editionById, editions, findEditions, previousEdition } from '../docs/.vitepress/editions.mjs'
 import { editionAssets } from '../docs/.vitepress/edition-assets.mjs'
+import { restoreDiscPanel } from '../docs/.vitepress/theme/components/restore-disc-panel.mjs'
 import { loadCharacters } from '../docs/.vitepress/characters.mjs'
 import { loadStory, pageCountLabel } from '../docs/.vitepress/story.mjs'
 import current from '../docs/.vitepress/data/world.data.mjs'
@@ -29,6 +30,34 @@ test('bookmarks reach independent readers, without intercepting today’s plans 
   }
   assert.equal(previousEdition('/history/disc', '#zone-01'), null)
   assert.equal(previousEdition('/characters/darrow/', '#lane-U09'), null)
+})
+
+test('disc bookmarks align after native reload restoration and ignore stale panels', () => {
+  const frames = []
+  const view = Object.assign(new EventTarget(), {
+    location: { hash: '#transit-local3-U09' },
+    performance: { getEntriesByType: () => [{ type: 'reload' }] },
+    requestAnimationFrame: fn => frames.push(fn),
+  })
+  const doc = { defaultView: view, readyState: 'interactive' }
+  const positions = []
+  const panel = { ownerDocument: doc, isConnected: true, scrollIntoView: opts => positions.push(opts.block) }
+  restoreDiscPanel(panel)
+  assert.equal(frames.length, 0)
+  doc.readyState = 'complete'
+  view.dispatchEvent(new Event('pageshow'))
+  view.dispatchEvent(new Event('pageshow'))
+  assert.equal(frames.length, 1)
+  frames.shift()()
+  assert.deepEqual(positions, ['start'])
+
+  restoreDiscPanel(panel)
+  view.location.hash = '#lane-U09-1-travel'
+  frames.shift()()
+  restoreDiscPanel(panel)
+  panel.isConnected = false
+  frames.shift()()
+  assert.deepEqual(positions, ['start'])
 })
 
 test('all declared readers are excluded from search and marked for crawlers', () => {
