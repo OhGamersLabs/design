@@ -82,6 +82,56 @@ class FakeR2:
         return [path for path, method in self.calls if method == 'GET' and '/objects/' in path]
 
 
+class FilmPublishTest(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        self.folder = self.root / '.release/bonnie'
+        self.folder.mkdir(parents=True)
+        self.manifest = self.root / 'docs/.vitepress/data/bonnie-pv.json'
+        self.manifest.parent.mkdir(parents=True)
+        self.copies, self.objects = {}, {}
+        for label in ['1080p', '720p']:
+            body = label.encode()
+            digest = hashlib.sha256(body).hexdigest()
+            name = f'parkour-{digest[:16]}.mp4'
+            (self.folder / name).write_bytes(body)
+            self.copies[label] = dict(file=name, sha256=digest, bytes=len(body))
+            self.objects['x_ops/design/films/bonnie/' + name] = body
+        self.manifest.write_text(json.dumps(dict(copies=self.copies)))
+
+    def test_dry_run_then_upload_and_verify_and_reuse(self):
+        client = FakeR2()
+        plan = deployment.publish_film(client, self.root)
+        self.assertEqual([item['status'] for item in plan], ['upload_planned'] * 2)
+        self.assertEqual(client.puts(), [])
+        deployment.publish_film(client, self.root, apply=True)
+        self.assertEqual(client.objects, self.objects)
+        self.assertEqual(len(client.downloads()), 2)
+        again = deployment.publish_film(client, self.root, apply=True)
+        self.assertEqual(client.puts(), list(self.objects))
+        self.assertEqual([item['status'] for item in again], ['already_verified'] * 2)
+
+    def test_invalid_second_copy_blocks_both_uploads(self):
+        client = FakeR2()
+        (self.folder / self.copies['720p']['file']).write_bytes(b'bad')
+        with self.assertRaisesRegex(RuntimeError, 'integrity mismatch'):
+            deployment.publish_film(client, self.root, apply=True)
+        self.copies['720p']['file'] = '../other.mp4'
+        self.manifest.write_text(json.dumps(dict(copies=self.copies)))
+        with self.assertRaisesRegex(RuntimeError, 'Invalid'):
+            deployment.publish_film(client, self.root, apply=True)
+        self.assertEqual(client.calls, [])
+
+    def test_refuses_existing_mismatch_and_detects_failed_upload(self):
+        first, second = self.objects
+        for client in [FakeR2(objects={second: b'different'}), FakeR2(corrupt_keys={first})]:
+            with self.assertRaisesRegex(RuntimeError, 'readback'):
+                deployment.publish_film(client, self.root, apply=True)
+            self.assertEqual(client.puts(), [] if second in client.objects else [first])
+
+
 class StablePublishTest(unittest.TestCase):
     def setUp(self):
         self.directory = tempfile.TemporaryDirectory(prefix='design-publish-test-')

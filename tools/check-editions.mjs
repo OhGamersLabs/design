@@ -9,6 +9,7 @@ import { loadCharacters } from '../docs/.vitepress/characters.mjs'
 import studies from '../docs/.vitepress/data/character-studies.json' with { type: 'json' }
 import { checkMeasurementDownloads } from './check-bonnie-measurements.mjs'
 import { checkPlayer, checkPlayerPages } from './check-bonnie-live2d.mjs'
+import { filmFiles } from '../worker/film.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const pinFile = resolve(root, 'docs/.vitepress/data/edition-pins.json')
@@ -185,6 +186,7 @@ export function renderedPage(source) {
       if (node.tag === 'meta' && attrs.name === 'robots') data.noindex = /\bnoindex\b/.test(attrs.content)
       if (node.tag === 'a' && attrs.href) data.links.add(attrs.href)
       if (attrs.src) data.images.add(attrs.src)
+      if (node.tag === 'video' && attrs.poster) data.images.add(attrs.poster)
       if (attrs.srcset) for (const part of attrs.srcset.split(',')) data.images.add(part.trim().split(/\s+/)[0])
       if (node.tag === 'img' && attrs.alt) data.text += attrs.alt
     }
@@ -192,6 +194,28 @@ export function renderedPage(source) {
   }
   visit(parse(source, { parseMode: 'html', comments: false }))
   return data
+}
+
+export function checkFilm(film, folder, pages) {
+  const copies = filmFiles(film.copies)
+  ensure(copies.size === 2 && film.copies['1080p'] && film.copies['720p'], 'Missing Bonnie film resolutions')
+  ensure(film.chapters[0]?.at === 0 && film.chapters.every(({ at, name }, index, all) =>
+    name && Number.isFinite(at) && at < film.duration && (!index || at > all[index - 1].at)), 'Invalid film chapters')
+  const files = new Set(['cover.webp', 'en.vtt', 'ticket.webp', 'zh.vtt'])
+  for (const entry of readdirSync(folder, { withFileTypes: true })) {
+    ensure(entry.isFile() && files.delete(entry.name), 'Unexpected film file: ' + entry.name)
+    const digest = createHash('sha256').update(readFileSync(resolve(folder, entry.name))).digest('hex')
+    ensure(film.assets[entry.name] === digest, 'Film asset changed: ' + entry.name)
+  }
+  ensure(!files.size, 'Missing Bonnie film assets')
+  ensure(pages.has('/characters/bonnie/'), 'Missing Bonnie film page')
+  for (const [path, page] of pages) {
+    const here = path === '/characters/bonnie/'
+    ensure(page.images.has('/site/films/bonnie/ticket.webp') === here, 'Wrong PV placement: ' + path)
+    ensure(![...page.images].some(url => copies.has(url) || url === '/site/films/bonnie/cover.webp'),
+      'Film loaded before opening: ' + path)
+    if (here) ensure(page.ids.has('pv') && page.text.includes(film.title), 'Missing Bonnie film entry')
+  }
 }
 
 export function checkPages(pages, owners, records = editions) {
@@ -288,6 +312,7 @@ export async function runChecks() {
   checkStudies(pages, owners)
   checkMeasurementDownloads(root, dist, pages, owners)
   checkPlayerPages(pages, dist)
+  checkFilm(json(resolve(root, 'docs/.vitepress/data/bonnie-pv.json')), resolve(dist, 'site/films/bonnie'), pages)
   const player = json(resolve(root, 'docs/.vitepress/data/bonnie-live2d.json'))
   checkPlayer(player, resolve(dist, 'site/live2d/bonnie'), resolve(root, 'docs/.vitepress/theme/bonnie/rig.generated.mjs'))
   for (const { id } of [...site.roster, ...site.majorCast]) checkCharacterPages(site.characters[id], pages, owners)
@@ -306,6 +331,7 @@ export async function runChecks() {
   validateSearch(documents, pages)
   ensure(documents.includes(route + '#reader'), 'Missing reader search entry')
   ensure(documents.includes('/characters/bonnie/#live2d'), 'Missing Bonnie Live2D search entry')
+  ensure(documents.includes('/characters/bonnie/#pv'), 'Missing Bonnie PV search entry')
   console.log('Verified Bonnie sky cover and archived playback: %d layers, %d textures and poster.', player.layers, player.textures.length)
   console.log('Verified %d review sheets and thumbnails across %d scenes.', book.pages.length, book.scenes.length)
   const attachments = [...owners.keys()].filter(key => key.startsWith('/')).length

@@ -1,0 +1,44 @@
+{
+  "title": "绝路与抢在窗前",
+  "duration": 82.176854,
+  "chapters": [
+    {
+      "at": 0,
+      "name": "长廊追逐"
+    },
+    {
+      "at": 23.12,
+      "name": "水上截路"
+    },
+    {
+      "at": 48.052,
+      "name": "纵身跃下"
+    },
+    {
+      "at": 63.344,
+      "name": "借帆反弹"
+    },
+    {
+      "at": 74.26,
+      "name": "翻窗入室"
+    }
+  ],
+  "copies": {
+    "1080p": {
+      "file": "parkour-29b7add71841c04e.mp4",
+      "sha256": "29b7add71841c04e677430df3f119b9b370f88bb3180239c5c530d3b2c2e5b2f",
+      "bytes": 75891845
+    },
+    "720p": {
+      "file": "parkour-15a61753f411ddb8.mp4",
+      "sha256": "15a61753f411ddb871edf60748193d57fc14581a356164e0edf59a34c6a72d39",
+      "bytes": 35002062
+    }
+  },
+  "assets": {
+    "cover.webp": "9bed2ba9f6707fcaf315a62829af43879997300314b116fbf4b620a86c5cbdfa",
+    "ticket.webp": "1dc507a2928dc016c7bf46555e9efedd3e28bf86ba2bc54bbddd2e5446e81775",
+    "zh.vtt": "4a7bf110ede711ad1051dc80496e4566e06280e481bb3414fa8858459f9bbfb2",
+    "en.vtt": "4dad3ecf583d5eb65a159c2e0b68897ffb8e5877803ec59316a77df315d92da6"
+  }
+}

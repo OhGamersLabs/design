@@ -43,6 +43,14 @@ OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站
 
 播放目录 `docs/public/site/live2d/bonnie/` 只收录封面和贴图。`docs/.vitepress/data/bonnie-live2d.json` 中的顺序对应 `theme/bonnie/rig.generated.mjs` 的绘制顺序。换版时需一起核对画面、动作、贴图尺寸和文件指纹。构建会检查文件范围、指纹、角色页入口与搜索落点。
 
+### 邦妮角色 PV
+
+《绝路与抢在窗前》采用 82.18 秒的含封面导演剪辑，保留原声与片头签名。角色页只加载小幅入口图。站内搜索和 `/characters/bonnie/#pv` 打开影片封面，读者点播放或选择段落后才请求正片。关闭后恢复《云上来风》原先的播放状态。
+
+`docs/.vitepress/data/bonnie-pv.json` 记录段落、两档播放文件和静态附件指纹。`docs/public/site/films/bonnie/` 只放两张 WebP 和中英文声音字幕。两个 MP4 存在本地 `.release/bonnie/`，文件名取 SHA-256 的前 16 位。核对本地影片时运行 `npm run check:local`。仅构建页面无需 MP4。母版、工程和参赛片尾留在本地。
+
+两档视频都超过 [Workers 静态文件大小限制](https://developers.cloudflare.com/workers/platform/limits/#static-assets)。Worker 只提供清单指定的两个 `/media/bonnie/parkour-<hash>.mp4`，由现有 R2 绑定读取 `x_ops/design/films/bonnie/` 下的同名对象，支持单段字节请求。发布新版时先验证两档指纹，先传文件再切站点。旧文件保留供回退，当前 Worker 只允许访问本版。更新片源时一起复核时间点、封面和字幕。
+
 ## 本地运行
 
 使用 Node.js 22 或更高版本，以及装有 Pillow 的 Python 3.10 或更高版本。
@@ -104,6 +112,8 @@ python3 tools/build-local-catalog.py --refresh-web bunny/daggers-front-latest bu
 python3 tools/cloudflare-local.py preflight
 python3 tools/cloudflare-local.py publish              # 默认 --dry-run，只读远端并输出 JSON Lines 计划
 python3 tools/cloudflare-local.py publish --apply       # 上传原图；此命令会写 R2
+python3 tools/cloudflare-local.py publish-film          # 只核对两档影片并列出计划
+python3 tools/cloudflare-local.py publish-film --apply  # 仅上传缺少的影片，读回校验，拒绝覆盖同名不同内容
 python3 tools/cloudflare-local.py dry-run               # Worker 部署预检
 python3 tools/cloudflare-local.py deploy                # 此命令会部署 Worker/静态站
 ```

@@ -116,6 +116,14 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   try {
     const local = process.argv.includes('--local')
     const result = await verifyRelease(defaultRoot, { production: !local, verifyOriginals: local })
+    if (local) {
+      const film = JSON.parse(await readFile(resolve(defaultRoot, 'docs/.vitepress/data/bonnie-pv.json'), 'utf8'))
+      for (const copy of Object.values(film.copies)) {
+        if (!/^parkour-[0-9a-f]{16}\.mp4$/.test(copy.file)) throw new Error('Invalid Bonnie film name')
+        await verifyFile(resolve(defaultRoot, '.release/bonnie', copy.file), { ...copy, path: copy.file }, 'Film')
+      }
+      console.log('Verified local Bonnie PV encodes.')
+    }
     console.log(`${local ? 'Local reference verified' : 'Release ready'}: ${result.webImages} verified web images; ${result.r2Urls} exact media URLs; ${result.releases.length} characters`)
   } catch (error) {
     console.error(error.message)

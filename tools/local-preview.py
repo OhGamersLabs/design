@@ -5,16 +5,34 @@ import http.server
 import json
 import mimetypes
 from pathlib import Path
+import re
 import urllib.parse
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = ROOT / 'docs/.vitepress/dist'
+
+
 def local_media():
     # Rebuilt catalogs can add new review images while this preview stays open.
     catalog = json.loads((ROOT / 'catalog/releases.json').read_text())
-    return {item['path']: ROOT / '.release' / item['character'] / item['key'].rsplit('/', 1)[1]
-            for item in catalog['assets']}
+    files = {item['path']: ROOT / '.release' / item['character'] / item['key'].rsplit('/', 1)[1]
+             for item in catalog['assets']}
+    film = json.loads((ROOT / 'docs/.vitepress/data/bonnie-pv.json').read_text())
+    for item in film['copies'].values():
+        name = item['file']
+        if re.fullmatch(r'parkour-[0-9a-f]{16}\.mp4', name):
+            files['/media/bonnie/' + name] = ROOT / '.release/bonnie' / name
+    return files
 
+
+def video_range(header, size):
+    match = re.fullmatch(r'bytes=(\d{0,16})-(\d{0,16})', header, re.ASCII | re.I)
+    if not match or not any(match.groups()):
+        return None
+    start, end = match.groups()
+    if not start:
+        return max(0, size - int(end)), size - 1
+    return int(start), min(int(end), size - 1) if end else size - 1
 
 
 class PreviewServer(http.server.ThreadingHTTPServer):
@@ -47,16 +65,36 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 path = Path(str(path) + '.html')
             if not path.resolve().is_relative_to(STATIC.resolve()) or not path.is_file():
                 return self.send_error(404)
-        self.send_response(200)
+        size = path.stat().st_size
+        is_film = path.suffix == '.mp4'
+        portion = video_range(self.headers.get('Range', ''), size) if is_film and not head else None
+        start, end = portion or (0, size - 1)
+        if portion and start > end:
+            self.send_response(416)
+            self.send_header('Content-Range', f'bytes */{size}')
+            self.send_header('Content-Length', '0')
+            self.end_headers()
+            return
+        self.send_response(206 if portion else 200)
+        if is_film:
+            self.send_header('Accept-Ranges', 'bytes')
+        if portion:
+            self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
         self.send_header('Content-Type', mimetypes.guess_type(path.name)[0] or 'application/octet-stream')
-        self.send_header('Content-Length', str(path.stat().st_size))
+        remaining = end - start + 1
+        self.send_header('Content-Length', str(remaining))
         self.send_header('Cache-Control', 'no-store')
         self.send_header('X-Content-Type-Options', 'nosniff')
         self.end_headers()
         if not head:
             with path.open('rb') as source:
-                while chunk := source.read(1024 * 1024):
-                    self.wfile.write(chunk)
+                source.seek(start)
+                try:
+                    while remaining and (chunk := source.read(min(1024 * 1024, remaining))):
+                        self.wfile.write(chunk)
+                        remaining -= len(chunk)
+                except (BrokenPipeError, ConnectionResetError):
+                    pass  # Seeking or closing the player cancels an in-flight request.
 
     def log_message(self, *_):
         pass
