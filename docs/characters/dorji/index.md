@@ -9,9 +9,7 @@ releaseReady: false
 
 # 多吉·库诺 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

@@ -144,9 +144,6 @@ body {
 .bunny-hero__panel .release-image__caption, .bunny-hero__panel .release-image__hint { display: none; }
 .bunny-hero__tabbar { display: flex; align-items: center; flex-wrap: wrap; gap: 0 18px; padding: 0 12px; background: var(--bunny-paper); border-bottom: 1px solid var(--bunny-rule-strong); }
 .bunny-hero__tabs { display: flex; flex-wrap: wrap; gap: 2px; }
-.bunny-page a.bunny-hero__motion { display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 20px; background: var(--bunny-ink); color: var(--bunny-paper); font-size: 13px; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
-.bunny-hero__motion svg { color: var(--bunny-orange); }
-.bunny-page a.bunny-hero__motion:hover { text-decoration: underline; }
 .bunny-hero__tabs button { padding: 11px 12px 9px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--bunny-ink-2); font-size: 15px; white-space: nowrap; cursor: pointer; }
 .bunny-hero__tabs button[aria-selected="true"] { border-bottom-color: var(--bunny-orange); color: var(--bunny-ink); font-weight: 600; }
 .bunny-hero .bunny-hero__view-caption { margin: 0 0 0 auto; padding: 8px 0; color: var(--bunny-ink-2); font-size: 13px; }
@@ -419,18 +416,15 @@ body {
 }
 .character-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
 .character-card {
-  display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--bunny-rule);
-  background: var(--bunny-paper); color: var(--bunny-ink); text-decoration: none;
+  display: flex; flex-direction: column; min-width: 0; border-bottom: 1px solid var(--bunny-rule-strong);
+  color: var(--bunny-ink); text-decoration: none;
 }
-.character-card .roster-picture { aspect-ratio: 3 / 4; }
-.character-card .roster-picture img { padding: 16px; }
 .character-card__copy { flex: 1; min-width: 0; padding: 16px; }
 .character-card__name {
   margin: 0; font-size: 20px; font-weight: 600; line-height: 1.4;
   letter-spacing: -.02em; overflow-wrap: anywhere;
 }
 .character-card__role { margin: 5px 0 0; color: var(--bunny-ink-2); font-size: 13px; line-height: 1.6; }
-.character-card .roster-updated { margin: 12px 0 0; }
 .character-card:is(:hover, :focus-visible) .character-card__name {
   text-decoration: underline; text-decoration-color: var(--bunny-orange);
   text-decoration-thickness: 2px; text-underline-offset: 4px;
@@ -439,7 +433,6 @@ body {
 @media (min-width: 960px) { .character-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1200px) { .character-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (max-width: 639px) {
-  .character-card .roster-picture img { padding: 12px; }
   .character-card__copy { padding: 14px 12px 16px; }
 }
 
@@ -797,47 +790,28 @@ body {
   line-height: 1.55;
 }
 
-.world-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-  gap: var(--bunny-gap);
-  align-items: start;
-}
-.world-hero__main {
-  padding: 28px 30px 30px;
-  border-top: 8px solid var(--bunny-ink);
-  background: var(--bunny-paper);
-}
-.world-hero__title {
-  margin: 0 !important;
-  font-size: clamp(32px, 4vw, 48px) !important;
-  font-weight: 650 !important;
-  line-height: 1.2 !important;
-  letter-spacing: -.035em !important;
-}
 .world-hero__subtitle {
-  margin: 12px 0 0 !important;
-  color: var(--bunny-ink);
-  font-size: 17px;
-  font-weight: 600;
-  line-height: 1.6;
+  max-width: min(27cqw, 19em);
+  margin: 2cqw 0;
+  font-size: clamp(16px, 1.45cqw, 21px);
+  line-height: 1.85;
+  color: #e4ebf3;
+  text-wrap: pretty;
 }
-.world-hero__intro {
-  margin: 16px 0 0 !important;
-  color: var(--bunny-ink-2);
-  font-size: 15px;
-  line-height: 1.8 !important;
-}
-.world-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 14px 20px;
-  margin-top: 24px;
-}
-.world-hero__secondary {
-  font-size: 14px;
-  font-weight: 600;
+.world-hero__actions { display: flex; flex-wrap: wrap; gap: 6px 1.6cqw; }
+.bunny-page .world-hero a { color: inherit; text-decoration: none; font-size: clamp(14px, 1.08cqw, 16px); }
+.bunny-page .world-hero a:hover { color: var(--shine); }
+.world-hero__actions a { border-bottom: 1px solid #ffffff68; line-height: 2.7; }
+.world-hero .coin-shortcut { letter-spacing: .1em; }
+.world-facts { display: grid; grid-template-columns: 1fr 1.15fr; gap: 6%; padding-block: clamp(28px, 4vw, 60px) 8px; }
+.world-facts h2 { font: 700 clamp(24px, 2.4vw, 36px)/1.45 var(--artbook-serif); }
+.world-facts p { margin-top: 18px; max-width: 36em; line-height: 1.95; }
+.world-facts .world-version { color: var(--bunny-ink-2); font-size: 13px; }
+.world-facts .bunny-facts { margin: 0; }
+@media (max-width: 760px) {
+  .world-hero__subtitle { max-width: 22em; margin: 12px 0; }
+  .world-hero__actions { gap: 4px 4cqw; }
+  .world-facts { grid-template-columns: 1fr; gap: 20px; }
 }
 .world-chapters {
   margin-inline: calc(-1 * var(--bunny-pad));
@@ -2159,7 +2133,6 @@ a.coin-slot:hover {
   .world-roster-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .world-hero,
   .character-lore,
   .coin-combat-grid,
   .coin-map-grid,
@@ -2193,7 +2166,6 @@ a.coin-slot:hover {
     flex-direction: column;
     align-items: flex-start;
   }
-  .world-hero__main,
   .world-race-detail,
   .character-lore__story,
   .character-lore__meta,
@@ -2217,7 +2189,6 @@ a.coin-slot:hover {
 .bunny-page .vp-doc h2,
 .roster-title,
 .roster-section__title,
-.world-hero__title,
 .world-detail-title {
   font-family: var(--artbook-serif);
 }
@@ -2752,77 +2723,86 @@ a.coin-slot:hover {
   padding-top: 8px;
   border-top: 0;
 }
-.artbook-filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
+.artbook-filter-bar { display: flex; flex-wrap: wrap; gap: 4px; }
 .artbook-filter-pill {
-  padding: 7px 14px;
-  border: 1px solid var(--bunny-rule-strong);
-  background: var(--bunny-paper);
+  padding: 9px 13px;
+  border-bottom: 2px solid transparent;
   color: var(--bunny-ink-2);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   cursor: pointer;
 }
-.artbook-filter-pill:hover {
-  border-color: var(--bunny-ink);
-  color: var(--bunny-ink);
-}
+.artbook-filter-pill:hover { color: var(--bunny-ink); border-color: var(--artbook-brass); }
 .artbook-filter-pill.is-active {
-  border-color: var(--bunny-ink);
-  background: var(--bunny-ink);
-  color: var(--bunny-table);
+  color: #fffaf2;
+  background: var(--atlas-ink);
   font-weight: 600;
 }
-
 .character-card {
   --card-accent: var(--artbook-brass);
-  border-color: var(--bunny-rule-strong);
-  transition: transform .16s ease, box-shadow .16s ease;
+  --portrait-width: 203%;
+  --portrait-rise: -3%;
 }
-.character-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 28px rgba(38, 30, 18, .08);
-}
+.character-card[data-character-id=darrow] { --portrait-width: 113%; --portrait-rise: -9%; }
+.character-card[data-character-id=cruz] { --portrait-width: 204%; --portrait-rise: -5%; }
+.character-card[data-character-id=dorji] { --portrait-width: 161%; --portrait-rise: -12%; }
+.character-card[data-character-id=miu] { --portrait-width: 200%; --portrait-rise: -22%; }
+.character-card[data-character-id=ange] { --portrait-width: 211%; --portrait-rise: -15%; }
+.character-card[data-character-id=kyuzo] { --portrait-width: 176%; --portrait-rise: -3%; }
+.character-card[data-character-id=rook] { --portrait-width: 145%; --portrait-rise: 0%; }
+.character-card[data-character-id=wylin] { --portrait-width: 215%; --portrait-rise: -19%; }
 .character-card .roster-picture {
-  background: linear-gradient(180deg, #f6f0e4 0%, #ebe2d2 100%);
-  border-bottom: 1px solid var(--bunny-rule);
+  isolation: isolate;
+  aspect-ratio: .97;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 39%, #fffefa 25%, color-mix(in srgb, var(--card-accent) 21%, #fcfaf6) 92%);
+  border-bottom: 3px solid var(--card-accent);
+}
+.character-card .roster-picture::before {
+  content: '';
+  position: absolute;
+  inset: 10% 4% auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--card-accent) 38%, transparent);
+  outline: 1px dashed color-mix(in srgb, var(--card-accent) 26%, transparent);
+  outline-offset: 6px;
+  mask-image: linear-gradient(to top, black 38%, transparent);
+}
+.character-card .roster-picture img {
+  inset: var(--portrait-rise) auto auto 50%;
+  transform: translateX(-50%);
+  width: var(--portrait-width);
+  height: auto;
+  max-width: none;
+  padding: 0;
+  transform-origin: center 24%;
 }
 .character-card__index {
   position: absolute;
-  z-index: 2;
-  top: 10px;
-  left: 12px;
-  color: var(--artbook-brass);
-  font-family: var(--artbook-display-en);
-  font-size: 12.5px;
-  font-weight: 700;
+  z-index: 1;
+  top: 7%;
+  left: 6%;
+  line-height: 1;
+  color: var(--atlas-ink);
+  font: italic 600 clamp(12px,1.06vw,16px)/1 var(--artbook-display-en);
 }
-.character-card__race {
-  position: absolute;
-  z-index: 2;
-  top: 10px;
-  right: 10px;
-  padding: 2px 7px;
-  border: 1px solid var(--bunny-rule-strong);
-  background: rgba(255, 253, 249, .88);
-  color: var(--bunny-ink-2);
-  font-size: 11px;
+.character-card__race { margin: 4px 0 14px; line-height: 1.55; color: var(--bunny-ink-2); }
+.character-card .cast-name {
+  font: italic clamp(14px,1.15vw,18px)/1.45 var(--artbook-display-en);
+  color: color-mix(in srgb, var(--card-accent) 65%, #111e30);
 }
-.character-card__accent-line {
-  width: 34px;
-  height: 3px;
-  margin-bottom: 10px;
-  background: var(--card-accent);
+.character-card__name { font-family: var(--artbook-serif); font-weight: 700; }
+.character-card .roster-updated { margin-top: auto; color: var(--bunny-ink-2); }
+.character-card:is(:hover, :focus-visible) .character-card__name { text-decoration-color: var(--card-accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .character-card .roster-picture img { transition: transform .35s ease; }
+  .character-card:is(:hover, :focus-visible) .roster-picture img { transform: translateX(-50%) scale(1.045); }
 }
-.character-card__name {
-  font-family: var(--artbook-serif);
-  font-weight: 700;
-}
-.character-card:is(:hover, :focus-visible) .character-card__name {
-  text-decoration-color: var(--card-accent);
+@media (max-width: 640px) {
+  .artbook-filter-bar { gap: 4px 2px; }
+  .artbook-filter-pill { padding-inline: 8px; font-size: 13px; }
+  .character-card__index { font-size: 11px; }
 }
 
 /* Dual Spread: World Bible + EP01 Manga */

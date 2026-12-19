@@ -56,6 +56,19 @@
     "cover": "/site/thumbs/darrow/character-card-latest.webp"
   },
   {
+    "id": "bonnie-pillar",
+    "archivedOn": "2026-12-19",
+    "keywords": "邦妮 弗林 Live2D WebGL 交互 动画 眨眼 摆腿 阵风",
+    "source": "f22aa40a38e00706f94c71758d36c85458e2040c/docs/.vitepress/theme/bonnie",
+    "section": "美术",
+    "title": "邦妮 · 倚柱远眺",
+    "edition": "分层动画",
+    "summary": "56 层交互审阅稿。移动指针或横向滑动可观察视差，也可以让邦妮眨眼、摆腿，或吹来一阵风。",
+    "current": "/characters/bonnie/#live2d",
+    "currentTitle": "封面《云上来风》",
+    "cover": "/site/live2d/bonnie/poster.jpg"
+  },
+  {
     "id": "origins",
     "archivedOn": "2026-12-19",
     "keywords": "草图 画师 人设 多视图 原画 达罗 罗伊 罗娅 克露丝 冈纳 维琳 罗克 安洁 多吉 弥羽 久藏 索伦 双匕首 SUN05",

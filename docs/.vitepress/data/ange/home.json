@@ -1,14 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "角色卡",
-      "caption": "双手叠握栖羽光轮杖角色定稿：0° 铅垂羽轴长杖、齐冠生物柔羽耳、角色右侧 V 形哑光金发夹、完整武装与展开纯生物蝴蝶骨光翼",
-      "assets": [
-        "character-card-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "站姿三视",
       "caption": "第六层 · 角色左胯折叠羽蕾收纳、齐冠柔羽耳与纯生物蝴蝶骨双翼（完整武装形态）",
@@ -16,6 +8,14 @@
         "plume-staff-front-latest",
         "plume-staff-right-latest",
         "plume-staff-back-latest"
+      ]
+    },
+    {
+      "key": "card",
+      "label": "角色卡",
+      "caption": "双手叠握栖羽光轮杖角色定稿：0° 铅垂羽轴长杖、齐冠生物柔羽耳、角色右侧 V 形哑光金发夹、完整武装与展开纯生物蝴蝶骨光翼",
+      "assets": [
+        "character-card-latest"
       ]
     },
     {
@@ -105,6 +105,10 @@
   "status": "本地审阅版，不是生产发布",
   "updated": "2026-12-14",
   "chapters": [
+    {
+      "id": "design",
+      "label": "设计档案"
+    },
     {
       "id": "story",
       "label": "背景故事"

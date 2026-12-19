@@ -9,9 +9,7 @@ releaseReady: false
 
 # 罗克·卡迈恩 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

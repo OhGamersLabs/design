@@ -9,9 +9,7 @@ releaseReady: false
 
 # 维琳·西莱克斯 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

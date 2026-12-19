@@ -9,9 +9,7 @@ releaseReady: false
 
 # 索伦·韦恩 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

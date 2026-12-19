@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import ScenicCover from './components/ScenicCover.vue'
 import SpatialPact from './components/SpatialPact.vue'
 import WhiteTowerPlan from './components/WhiteTowerPlan.vue'
 import { useData, withBase } from 'vitepress'
@@ -135,36 +136,37 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
 
     <div class="bunny-page__body">
       <template v-if="mode === 'overview'">
-        <section class="world-hero" aria-label="世界观提要">
-          <div class="world-hero__main">
-            <p class="roster-section__label">OhGamers · World Bible</p>
-            <h1 class="world-hero__title">{{ world.title }}</h1>
-            <p class="world-hero__subtitle">{{ world.subtitle }}</p>
-            <p class="world-hero__intro">{{ world.intro }}</p>
-            <div class="world-hero__actions">
-              <a class="roster-section__more" :href="`#coin-pact`">推演正面唤入与反面换位 <span aria-hidden="true">↓</span></a>
-              <a class="world-hero__secondary" :href="withBase('/world/starport')">浏览白塔星城平面图册与星港设定</a>
-              <a class="world-hero__secondary" :href="withBase('/world/races')">浏览五大种族与姓氏谱系</a>
-              <a class="world-hero__secondary" :href="withBase('/world/cast')">浏览剧情角色与敌方图鉴</a>
-            </div>
-          </div>
-          <aside class="bunny-idcard world-hero__card" aria-label="世界档案概览">
-            <dl class="bunny-facts">
-              <div v-for="fact in world.facts" :key="fact.term">
-                <dt>{{ fact.term }}</dt>
-                <dd>{{ fact.value }}<small v-if="fact.note">{{ fact.note }}</small></dd>
-              </div>
-            </dl>
-            <dl class="bunny-status">
-              <div><dt>状态</dt><dd>{{ world.status }}</dd></div>
-              <div><dt>最近更新</dt><dd><time :datetime="world.updated">{{ world.updated }}</time></dd></div>
-            </dl>
-          </aside>
-        </section>
+        <ScenicCover class="world-hero" :art="world.assets['wt-hero-orbital-starport-latest']"
+          alt="白塔轨道星港的船坞横跨星球上空" label="OHGAMERS　/　世界观"
+          :title="world.title" subtitle="The World of Astral Ring">
+          <p class="world-hero__subtitle">从山城的街巷出发，循着航线走向四十光年外的零号母门。</p>
+          <nav class="world-hero__actions" aria-label="查阅世界观">
+            <a :href="withBase('/world/starport')">白塔星城图册 ↗</a>
+            <a :href="withBase('/world/races')">五大种族 ↗</a>
+            <a :href="withBase('/world/cast')">剧情人物 ↗</a>
+          </nav>
+          <template #imprint>
+            <a class="coin-shortcut" href="#coin-pact">↓　推演正面唤入与反面换位</a>
+          </template>
+        </ScenicCover>
 
         <nav class="bunny-chapters world-chapters" aria-label="本页章节">
           <a v-for="chapter in world.overviewChapters" :key="chapter.id" :href="`#${chapter.id}`">{{ chapter.label }}</a>
         </nav>
+
+        <section class="world-facts" aria-label="世界档案概览">
+          <div>
+            <h2>{{ world.subtitle }}</h2>
+            <p>{{ world.intro }}</p>
+            <p class="world-version">{{ world.status }}　·　<time :datetime="world.updated">{{ world.updated }}</time></p>
+          </div>
+          <dl class="bunny-facts">
+            <div v-for="fact in world.facts" :key="fact.term">
+              <dt>{{ fact.term }}</dt>
+              <dd>{{ fact.value }}<small v-if="fact.note">{{ fact.note }}</small></dd>
+            </div>
+          </dl>
+        </section>
 
         <div class="vp-doc">
           <div class="bunny-section-heading">

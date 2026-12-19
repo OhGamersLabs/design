@@ -359,7 +359,7 @@ def r7(c):
                     files.update(f'/books/student-half-price/{folder}{n:02d}.jpg'
                                  for folder in ('','thumbs/') for n in range(1,len(pages)+1))
                 page_assets=page_assets|files
-        if p.path=='/characters/bonnie/' and (c.cfg.root/'docs/.vitepress/data/bonnie-live2d.json').is_file():
+        if p.path in ('/history/','/history/bonnie-pillar') and (c.cfg.root/'docs/.vitepress/data/bonnie-live2d.json').is_file():
             page_assets=page_assets|{'/site/live2d/bonnie/poster.jpg'}
         for node,url in refs(p):
             resolved=resolve_url(url,p.path)

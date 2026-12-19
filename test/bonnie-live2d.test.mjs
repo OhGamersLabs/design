@@ -6,6 +6,7 @@ import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import manifest from '../docs/.vitepress/data/bonnie-live2d.json' with { type: 'json' }
 import { checkPlayer, checkPlayerPages } from '../tools/check-bonnie-live2d.mjs'
+import { renderedPage } from '../tools/check-editions.mjs'
 import { loadCharacters } from '../docs/.vitepress/characters.mjs'
 
 const directory = fileURLToPath(new URL('../docs/public/site/live2d/bonnie/', import.meta.url))
@@ -42,19 +43,44 @@ test('unlisted files, missing content and links to source files fail the playbac
   assert.throws(() => check(manifest, dir), /unexpected file: artwork.psd/)
 })
 
-test('only Bonnie links to the chapter and only its cover is embedded before playback', () => {
+test('every profile starts with a design chapter and Bonnie opens on current orthographic views', () => {
   const { characters } = loadCharacters()
   for (const [id, character] of Object.entries(characters)) {
-    assert.equal(character.home.chapters.some(chapter => chapter.id === 'live2d'), id === 'bonnie', id)
+    assert.deepEqual(character.home.chapters[0], { id: 'design', label: '设计档案' }, id)
+    assert.ok(!character.home.chapters.some(chapter => chapter.id === 'live2d'), id)
   }
-  const scene = { ids: new Set(['live2d']), links: new Set(['#live2d']), images: new Set(['/site/live2d/bonnie/poster.jpg']), text: '56 层交互审阅稿' }
-  const pages = new Map([['/characters/bonnie/', scene]])
-  checkPlayerPages(pages)
-  pages.set('/history/character-studies', scene)
-  assert.throws(() => checkPlayerPages(pages), /unexpected asset/)
-  pages.delete('/history/character-studies')
-  scene.images.add('/site/live2d/bonnie/' + manifest.textures[0].file)
-  assert.throws(() => checkPlayerPages(pages), /unexpected asset/)
-  scene.links.clear()
-  assert.throws(() => checkPlayerPages(pages), /missing entry/)
+  assert.deepEqual(characters.bonnie.home.tabs[0].assets, ['daggers-front-latest', 'daggers-side-latest', 'daggers-back-latest'])
+})
+
+test('the sky animation and the archived player cannot replace or leak into one another', () => {
+  const svg = '/characters/bonnie/cloud-breeze-latest.svg'
+  const path = '/characters/bonnie/'
+  const archive = '/history/bonnie-pillar'
+  const poster = '/site/live2d/bonnie/poster.jpg'
+  const banner = '<header data-subject="bonnie"><iframe src="' + svg + '"></iframe></header>'
+  const gallery = '<section id="design"></section>'
+  const profile = markup => renderedPage('<h2 id="live2d">云上来风</h2>' + markup +
+    '<a href="' + svg + '">全屏</a><a href="' + archive + '">往期</a>')
+  const sky = profile(banner + gallery)
+  const scene = { links: new Set([path + '#live2d']), images: new Set([poster]), text: '56 层交互审阅稿', noindex: true }
+  const pages = new Map([[path, sky], [archive, scene]])
+  checkPlayerPages(pages, fileURLToPath(new URL('../docs/public/', import.meta.url)))
+  for (const change of [
+    copy => copy.set(path, profile(gallery + banner)),
+    copy => copy.set(path, profile('<img src="' + svg + '">' + gallery)),
+    copy => copy.get(path).images.clear(),
+    copy => copy.get(path).links.delete(archive),
+    copy => copy.get(path).images.add(poster + '?v=1'),
+    copy => copy.get(path).links.add('/site/live2d/bonnie/' + manifest.textures[0].file),
+    copy => { copy.get(path).text += '倚柱远眺' },
+    copy => copy.get(archive).images.add(svg),
+    copy => copy.get(archive).links.clear(),
+    copy => { copy.get(archive).noindex = false },
+    copy => copy.set('/history/character-studies', scene),
+    copy => copy.set('/characters/cruz/', sky),
+  ]) {
+    const copy = structuredClone(pages)
+    change(copy)
+    assert.throws(() => checkPlayerPages(copy), /Bonnie Live2D/)
+  }
 })

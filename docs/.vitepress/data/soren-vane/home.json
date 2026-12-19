@@ -107,6 +107,10 @@
   "updated": "2026-12-14",
   "chapters": [
     {
+      "id": "design",
+      "label": "设计档案"
+    },
+    {
       "id": "identity",
       "label": "身份与画风"
     },

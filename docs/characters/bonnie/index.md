@@ -7,24 +7,11 @@ aside: false
 releaseReady: false
 ---
 
-<script setup>
-import BonnieLive2D from '../../.vitepress/theme/bonnie/BonnieLive2D.vue'
-</script>
-
 # 邦妮·弗林 {#bunny .bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+## 云上来风 · Live2D {#live2d .bunny-sr-only}
 
-<div class="bunny-section-heading">
-
-## 倚柱远眺 · Live2D {#live2d}
-
-<p>56 层交互审阅稿。试试阵风、眨眼和摆腿。</p>
-</div>
-
-<BonnieLive2D />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

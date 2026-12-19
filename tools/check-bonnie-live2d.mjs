@@ -40,14 +40,29 @@ export function checkPlayer(manifest, directory, renderer) {
   check(bytes === manifest.bytes && digest.digest('hex') === manifest.texturesSha256, 'texture order or contents changed')
 }
 
-export function checkPlayerPages(pages) {
+const cover = '/characters/bonnie/cloud-breeze-latest.svg'
+const archive = '/history/bonnie-pillar'
+
+// The current artwork is the independent, animated SVG from a9fec89.
+// The much larger WebGL scene may only load from its own archive reader.
+export function checkPlayerPages(pages, dist) {
   const bonnie = pages.get(path)
-  check(bonnie?.ids.has('live2d') && bonnie.links.has('#live2d') && bonnie.images.has(folder + 'poster.jpg') &&
-    bonnie.text.includes('56 层交互审阅稿'), 'missing entry on character page')
+  const old = pages.get(archive)
+  check(bonnie?.openingFrame?.subject === 'bonnie' && bonnie.openingFrame.src === cover &&
+    bonnie.ids.has('design'), 'sky animation must open the profile before the design gallery')
+  check(bonnie?.ids.has('live2d') && bonnie.images.has(cover) && bonnie.links.has(cover) &&
+    bonnie.text.includes('云上来风') && bonnie.links.has(archive), 'missing current cover or archive link')
+  check(old?.images.has(folder + 'poster.jpg') && old.text.includes('56 层交互审阅稿') &&
+    old.links.has(path + '#live2d') && old.noindex, 'missing archived player or current destination')
+  if (dist) check(sha(readFileSync(join(dist, cover))) ===
+    '1c770a9aa12d23b32284b6df6cff6c4640084e7d792454e5934a037eecac3fa3', 'unexpected sky animation')
   for (const [route, page] of pages) {
     for (const src of [...page.images, ...page.links]) {
-      if (src.startsWith(folder)) check(route === path && src === folder + 'poster.jpg', 'unexpected asset on ' + route)
+      const file = new URL(src, 'https://design.invalid' + route).pathname
+      if (file.startsWith(folder)) check((route === archive || route === '/history/') &&
+        file === folder + 'poster.jpg', 'unexpected playback asset on ' + route)
+      if (file === cover) check(route === path, 'misplaced sky cover on ' + route)
     }
-    if (route !== path) check(!page.links.has('#live2d'), 'misplaced chapter on ' + route)
+    if (!route.startsWith('/history/')) check(!/倚柱远眺|56 层交互审阅稿/.test(page.text), 'archived scene on ' + route)
   }
 }

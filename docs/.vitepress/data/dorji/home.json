@@ -1,6 +1,16 @@
 {
   "tabs": [
     {
+      "key": "three",
+      "label": "先锋三视",
+      "caption": "先锋重坦形态正面、角色右侧面、背面，戴暖燕麦罗纹毛线帽的完整站姿",
+      "assets": [
+        "vanguard-beanie-front-latest",
+        "vanguard-beanie-right-latest",
+        "vanguard-beanie-back-latest"
+      ]
+    },
+    {
       "key": "card",
       "label": "先锋角色卡",
       "caption": "先锋重坦完整造型动态角色卡：裸臂裸肩、单铜孔颈环、纯白双盾臂铠与暖燕麦毛线帽",
@@ -14,16 +24,6 @@
       "caption": "日常 Q 版完整造型跳跃动态角色卡：白炭灰分节宇航服、胸前核心盒、悬浮背包与暖燕麦毛线帽",
       "assets": [
         "chibi-card-latest"
-      ]
-    },
-    {
-      "key": "three",
-      "label": "先锋三视",
-      "caption": "先锋重坦形态正面、角色右侧面、背面，戴暖燕麦罗纹毛线帽的完整站姿",
-      "assets": [
-        "vanguard-beanie-front-latest",
-        "vanguard-beanie-right-latest",
-        "vanguard-beanie-back-latest"
       ]
     },
     {
@@ -127,6 +127,10 @@
   "status": "本地审阅版，不是生产发布",
   "updated": "2026-12-15",
   "chapters": [
+    {
+      "id": "design",
+      "label": "设计档案"
+    },
     {
       "id": "identity",
       "label": "双态身份与画风"
