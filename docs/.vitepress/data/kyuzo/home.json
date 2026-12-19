@@ -1,14 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "角色卡",
-      "caption": "原稿迎战站姿重绘：换装铁血机械脏辫战盔、手持超长热能正宗与背后严格共线空置磁吸脊轨",
-      "assets": [
-        "character-card-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "完整三视",
       "caption": "正面、角色右侧面、背面，冷银未激发态超长正宗磁吸斜挂于披风外侧半开放脊轨",
@@ -16,6 +8,14 @@
         "masamune-front-latest",
         "masamune-right-latest",
         "masamune-back-latest"
+      ]
+    },
+    {
+      "key": "card",
+      "label": "角色卡",
+      "caption": "原稿迎战站姿重绘：换装铁血机械脏辫战盔、手持超长热能正宗与背后严格共线空置磁吸脊轨",
+      "assets": [
+        "character-card-latest"
       ]
     },
     {
@@ -103,6 +103,10 @@
   "status": "本地审阅版，不是生产发布",
   "updated": "2026-12-14",
   "chapters": [
+    {
+      "id": "design",
+      "label": "设计档案"
+    },
     {
       "id": "identity",
       "label": "身份与画风"

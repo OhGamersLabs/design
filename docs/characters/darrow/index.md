@@ -9,9 +9,7 @@ releaseReady: false
 
 # 罗伊 & 罗娅·达罗 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

@@ -9,9 +9,7 @@ releaseReady: false
 
 # 弥羽·奥塞尔 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

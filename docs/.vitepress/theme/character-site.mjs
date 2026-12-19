@@ -6,6 +6,14 @@ import { garmentModel } from './components/garment-measurements.mjs'
 /** @typedef {{character_id: string, assets: Array<{id: string, web: ImageFile, original: ImageFile}>}} Manifest */
 /** @typedef {Record<string, {path: string, width: number, height: number}>} Thumbnails */
 
+/** @param {import('./character-site-types').CharacterData} character */
+export function coverIllustration(character) {
+  // Prefer a current posed card for the cover, keeping the gallery free to open on turnarounds.
+  const { tabs } = character.home
+  const plate = tabs.find(tab => tab.key === 'card') ?? tabs[0]
+  return character.assets[plate.assets[0]]
+}
+
 /**
  * Join only named, indexed assets; never turn an unknown id into visible text.
  * @param {{character: string, manifests: Manifest[], names: Record<string, string>, thumbs: Thumbnails}} input

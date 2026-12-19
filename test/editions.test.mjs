@@ -283,6 +283,10 @@ test('archive-only lookup supports old names, former paths and combined filters'
   assert.deepEqual(ids('角色卡 达罗', '美术'), ['character-studies'])
   assert.deepEqual(ids('废稿 邦妮'), ['character-studies'])
   assert.deepEqual(ids('邦妮 标尺'), ['character-studies'])
+  assert.deepEqual(ids('邦妮 Live2D', '美术'), ['bonnie-pillar'])
+  assert.deepEqual(ids('倚柱远眺'), ['bonnie-pillar'])
+  assert.equal(editionById['bonnie-pillar'].current, '/characters/bonnie/#live2d')
+  assert.equal(previousEdition('/characters/bonnie/', '#live2d'), null)
   assert.deepEqual(ids(''), editions.map(entry => entry.id))
 })
 

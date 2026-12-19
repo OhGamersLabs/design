@@ -60,10 +60,7 @@ async function stop(message = '') {
 
 async function start() {
   if (playback.value === 'loading' || started.value) return
-  const bounds = panel.value?.getBoundingClientRect()
-  if (bounds && (bounds.bottom > window.innerHeight || bounds.top < 120)) {
-    panel.value?.scrollIntoView({ block: 'center', behavior: 'instant' })
-  }
+  panel.value?.scrollIntoView({ block: 'center', behavior: 'instant' })
   playback.value = 'loading'
   progress.value = 0
   const controller = new AbortController()
@@ -154,7 +151,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section ref="panel" class="pillar" aria-labelledby="live2d">
+  <section ref="panel" class="pillar" aria-label="倚柱远眺 · Live2D">
     <div class="stage" :aria-busy="playback === 'loading'">
       <img v-show="!started" :src="base + catalog.poster" width="1600" height="900" alt="邦妮靠着钢柱坐在横梁上，望向云海中的航迹" loading="lazy" />
       <canvas v-if="playback === 'loading' || started" ref="canvas" :class="{ ready: started }" role="img"
@@ -191,15 +188,17 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-.pillar { min-width: 0; margin: 0 auto 24px; width: min(100%, 1152px); color: var(--bunny-ink); scroll-margin-top: 116px; max-width: max(600px, calc((100svh - 286px) * 16 / 9)); }
-@media (max-height: 560px) {
-  .pillar { max-width: max(256px, calc((100svh - 198px) * 16 / 9)); }
+.pillar {
+  min-width: 0;
+  margin: 0 auto 24px;
+  width: min(100%, 1152px);
+  color: var(--bunny-ink);
+  scroll-margin-top: var(--history-scroll-offset);
+  /* Allow for the sticky archive bar and a full row of controls in landscape. */
+  max-width: max(256px, calc((100svh - 286px) * 16 / 9));
 }
-@media (max-width: 959px) {
-  .pillar { scroll-margin-top: 52px; }
-}
-@media (max-width: 959px) and (max-height: 560px) {
-  .pillar { max-width: max(256px, calc((100svh - 132px) * 16 / 9)); }
+@media (max-height: 620px) {
+  .pillar { max-width: max(256px, calc((100svh - var(--history-scroll-offset) - 64px) * 16 / 9)); }
 }
 .stage { aspect-ratio: 16 / 9; position: relative; overflow: hidden; background: #233d54; }
 .stage img, .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; margin: 0; }

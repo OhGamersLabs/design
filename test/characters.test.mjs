@@ -18,7 +18,7 @@ import loader from '../docs/.vitepress/data/site.data.mjs'
 import baseBodiesLoader from '../docs/.vitepress/data/base-bodies.data.mjs'
 import worldLoader from '../docs/.vitepress/data/world.data.mjs'
 import storyLoader from '../docs/.vitepress/data/story.data.mjs'
-import { assetById, buildAssetIndex, characterForPage, focusAfterStep, readingNeighbors, stepIndex } from '../docs/.vitepress/theme/character-site.mjs'
+import { assetById, buildAssetIndex, characterForPage, coverIllustration, focusAfterStep, readingNeighbors, stepIndex } from '../docs/.vitepress/theme/character-site.mjs'
 import { measurementModel } from '../docs/.vitepress/theme/components/body-measurements.mjs'
 import { garmentModel } from '../docs/.vitepress/theme/components/garment-measurements.mjs'
 import { bindImports, characterContext } from './helpers/character-context.mjs'
@@ -265,8 +265,12 @@ async function renderComponent(name, data, path, props = {}, frontmatter = {}) {
   const story = storyLoader.load()
   const modules = { vue, 'vue/server-renderer': serverRenderer, vitepress: context.vitepress, '../data/site.data.mjs': { data }, '../data/base-bodies.data.mjs': { data: baseBodies }, '../../data/base-bodies.data.mjs': { data: baseBodies }, '../data/world.data.mjs': { data: world }, '../../data/world.data.mjs': { data: world }, '../data/story.data.mjs': { data: story }, '../../data/story.data.mjs': { data: story }, './components/CoverPlate.vue': { default: empty }, './components/WorldImage.vue': { default: empty }, './components/StoryImage.vue': { default: empty }, '../use-character': context.composable, './use-character': context.composable,
     '../../data/character-studies.json': { default: studies },
+    './ScenicCover.vue': { default: { render() { return this.$slots.corner?.() } } },
+    './PlateStar.vue': { default: empty }, './OrbitDial.vue': { default: empty },
+    './ChapterBar.vue': { default: empty }, './CharacterHero.vue': { default: empty },
+    './LatestList.vue': { default: empty }, '../bonnie/BonnieSignature.vue': { default: empty },
     '../../data/site.data.mjs': { data },
-    '../character-site.mjs': { assetById, buildAssetIndex, focusAfterStep, readingNeighbors, stepIndex }, './AssetImage.vue': { default: { props: ['id', 'group'], render() { return vue.h('figure', { 'data-image-id': this.id, 'data-group': this.group }) } } },
+    '../character-site.mjs': { assetById, buildAssetIndex, coverIllustration, focusAfterStep, readingNeighbors, stepIndex }, './AssetImage.vue': { default: { props: ['id', 'group'], render() { return vue.h('figure', { 'data-image-id': this.id, 'data-group': this.group }) } } },
     './ReleaseImage.vue': { default: { props: ['src', 'group'], render() { return vue.h('figure', { 'data-source': this.src, 'data-group': this.group }) } } },
     './components/LayerCard.vue': { default: empty }, './components/ReferenceCard.vue': { default: empty }, './components/PagePager.vue': { default: empty }, './components/RedirectStub.vue': { default: empty } }
   const component = new Function('modules', bindImports(code, modules) + '\nreturn __component')(modules)
@@ -452,12 +456,42 @@ test('OriginNote links to the character’s own archived drawing, without embedd
   assert.match(darrow, /href="\/history\/character-studies#darrow"/)
   assert.doesNotMatch(darrow, /data-group|<img|data-image-id/)
 })
-test('the cover uses the same first illustration as the active character page', async () => {
+test('each profile opens on the current character before the design gallery', async () => {
+  const data = loader.load()
+  for (const [id, character] of Object.entries(data.characters)) {
+    const html = await renderComponent('components/ProfileCover.vue', data, 'characters/' + id + '/index.md')
+    assert.match(html, /<header[^>]*class="[^"]*\bprofile-opening\b/, id)
+    assert.ok(html.includes(character.name.replaceAll('&', '&amp;')) && html.includes('href="#design"'), id)
+    assert.ok(html.indexOf('</header>') < html.indexOf('id="design"'), id)
+    if (id === 'bonnie') {
+      assert.match(html, /<iframe[^>]+src="\/characters\/bonnie\/cloud-breeze-latest\.svg"[^>]+sandbox="allow-same-origin"/)
+      assert.doesNotMatch(html, /site\/live2d|倚柱远眺/)
+    } else {
+      assert.doesNotMatch(html, /<iframe|cloud-breeze|site\/live2d/)
+      const plate = character.home.tabs.find(tab => tab.key === 'card') ?? character.home.tabs[0]
+      assert.ok(html.includes(character.assets[plate.assets[0]].web.path), id)
+    }
+    const first = character.home.tabs[0]
+    if (id === 'darrow') assert.equal(first.assets[0], 'duo-front-latest')
+    else if (character.home.tabs.some(tab => tab.key === 'three')) {
+      assert.equal(first.key, 'three', id)
+      assert.ok(first.assets.length >= 3, id)
+    }
+  }
+})
+test('the home selection follows the active character cover', async () => {
   const data = loader.load()
   const cover = () => renderComponent('components/CoverPlate.vue', data, 'index.md')
   assert.match(await cover(), /\/characters\/darrow\/duo-front-latest.webp/)
   data.characters.darrow.home.tabs[0].assets = ['goggles-front-latest']
   assert.match(await cover(), /\/characters\/darrow\/goggles-front-latest.webp/)
+})
+test('a new profile can use its current gallery before it has a world entry', async (t) => {
+  const root = sandbox(t); addCharacter(root, 'fixture')
+  const html = await renderComponent('components/ProfileCover.vue', loadCharacters(root), 'characters/fixture/index.md')
+  assert.match(html, /data-subject="fixture"/)
+  assert.match(html, /<img[^>]*src="\/characters\/fixture\/line-latest.webp"/)
+  assert.doesNotMatch(html, /bonnie-sky|<iframe|undefined/)
 })
 test('comparison plates follow each sibling’s actual layers, in order, without embedding an old expression grid', async () => {
   const data = loader.load()

@@ -9,9 +9,7 @@ releaseReady: false
 
 # 安洁·阿维拉 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

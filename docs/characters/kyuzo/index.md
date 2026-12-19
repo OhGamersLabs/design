@@ -9,9 +9,7 @@ releaseReady: false
 
 # 荒铁·久藏 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

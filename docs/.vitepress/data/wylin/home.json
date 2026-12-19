@@ -1,14 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "角色卡",
-      "caption": "失重半空悬浮双掌托聚电青电紫锐利电弧的雷电法师动态定稿，双踝向下绷直悬空配平底装甲法靴",
-      "assets": [
-        "character-card-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "完整三视",
       "caption": "正面、角色右侧面、背面，高立领半袖燕尾奥术风衣配板岩蓝紫古金滚边胸领与平底装甲法靴",
@@ -16,6 +8,14 @@
         "arcane-coat-front-latest",
         "arcane-coat-right-latest",
         "arcane-coat-back-latest"
+      ]
+    },
+    {
+      "key": "card",
+      "label": "角色卡",
+      "caption": "失重半空悬浮双掌托聚电青电紫锐利电弧的雷电法师动态定稿，双踝向下绷直悬空配平底装甲法靴",
+      "assets": [
+        "character-card-latest"
       ]
     },
     {
@@ -109,6 +109,10 @@
   "status": "本地审阅版，不是生产发布",
   "updated": "2026-12-14",
   "chapters": [
+    {
+      "id": "design",
+      "label": "设计档案"
+    },
     {
       "id": "identity",
       "label": "身份与画风"

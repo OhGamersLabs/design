@@ -26,7 +26,9 @@ import CharacterLore from './components/CharacterLore.vue'
 import CharacterPersona from './components/CharacterPersona.vue'
 import ActingStandardsSection from './components/ActingStandardsSection.vue'
 import BrandEmblemStandardsSection from './components/BrandEmblemStandardsSection.vue'
+import ProfileCover from './components/ProfileCover.vue'
 import './style.css'
+import './artbook.css'
 
 export default {
   extends: DefaultTheme,
@@ -52,6 +54,7 @@ export default {
     app.component('LayerStrip', LayerStrip)
     app.component('LayerComparison', LayerComparison)
     app.component('LayerTpose', LayerTpose)
+    app.component('ProfileCover', ProfileCover)
     app.component('CharacterHero', CharacterHero)
     app.component('LatestList', LatestList)
     app.component('ChapterBar', ChapterBar)

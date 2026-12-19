@@ -109,6 +109,10 @@
   "updated": "2026-12-13",
   "chapters": [
     {
+      "id": "design",
+      "label": "设计档案"
+    },
+    {
       "id": "identity",
       "label": "双主角身份与画风"
     },

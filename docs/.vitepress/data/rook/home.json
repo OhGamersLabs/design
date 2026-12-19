@@ -1,6 +1,17 @@
 {
   "tabs": [
     {
+      "key": "three",
+      "label": "满装四视",
+      "caption": "第 7 层完整涂装终稿正面、角色右侧面、背面与角色左侧面四视图",
+      "assets": [
+        "armor-details-front-latest",
+        "armor-details-right-latest",
+        "armor-details-back-latest",
+        "armor-details-left-latest"
+      ]
+    },
+    {
       "key": "card",
       "label": "角色卡",
       "caption": "罗克·卡迈恩完整重装动态英雄卡：宽站低角重压姿态、洁净素面玫瑰粉主胸甲、双臂重炮武装与全套重设装甲涂装",
@@ -14,17 +25,6 @@
       "caption": "齐射驻地全火力展开立绘：角色右热鼓炮橙光散热、角色左方匣炮青色电容轨展开、小腿侧青光电容开启与足跟液压驻锄锁地",
       "assets": [
         "character-card-combat-latest"
-      ]
-    },
-    {
-      "key": "three",
-      "label": "满装四视",
-      "caption": "第 7 层完整涂装终稿正面、角色右侧面、背面与角色左侧面四视图",
-      "assets": [
-        "armor-details-front-latest",
-        "armor-details-right-latest",
-        "armor-details-back-latest",
-        "armor-details-left-latest"
       ]
     },
     {
@@ -125,6 +125,10 @@
   "status": "本地审阅版，不是生产发布",
   "updated": "2026-12-15",
   "chapters": [
+    {
+      "id": "design",
+      "label": "设计档案"
+    },
     {
       "id": "identity",
       "label": "身份与双态体系"

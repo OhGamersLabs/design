@@ -72,16 +72,16 @@ const topics = [
           :hidden="activeRaceFilter !== 'all' && world.characters[character.id]?.raceId !== activeRaceFilter"
         >
           <div class="roster-picture">
-            <span class="character-card__index" aria-hidden="true">NO. {{ String(index + 1).padStart(2, '0') }}</span>
-            <span v-if="world.characters[character.id]?.raceLabel" class="character-card__race" aria-hidden="true">
-              {{ world.characters[character.id].raceLabel }}
-            </span>
+            <span class="character-card__index" aria-hidden="true">Nº {{ String(index + 1).padStart(2, '0') }}</span>
             <img :src="withBase(character.portrait.path)" :width="character.portrait.width" :height="character.portrait.height" alt="" loading="lazy" decoding="async">
           </div>
           <div class="character-card__copy">
-            <div class="character-card__accent-line" aria-hidden="true"></div>
+            <span v-if="world.characters[character.id]?.enName" class="cast-name" lang="en">
+              {{ world.characters[character.id].enName }}
+            </span>
             <h2 class="character-card__name">{{ character.name }}</h2>
             <p class="character-card__role">{{ character.role }}</p>
+            <p v-if="world.characters[character.id]?.raceLabel" class="character-card__race">{{ world.characters[character.id].raceLabel }}</p>
             <p class="roster-updated">最近更新 <time :datetime="character.updated">{{ character.updated }}</time></p>
           </div>
         </a>
@@ -161,22 +161,22 @@ const topics = [
 </template>
 
 <style scoped>
-.library { max-width: 1440px; padding-top: clamp(12px, 2vw, 32px); }
+.library { max-width: 1440px; padding-top: 20px; }
 .features { border-bottom: 1px solid var(--bunny-rule-strong); display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); }
 .features a { display: flex; align-items: baseline; padding: 24px 8%; gap: 8%; }
 .features a + a { border-inline-start: 1px solid var(--bunny-rule); }
-.features i { color: #ae492e; font: italic 24px Georgia,serif; }
+.features i { color: #a9531f; font: italic 25px var(--artbook-display-en); }
 .features span, .topics span { margin-inline-start: auto; font-size: 16px; }
 .features b { font-weight: 650; font-size: 17px; }
 .features small, .topics p { display: block; margin-top: 4px; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.7; }
 .features a:hover, .history-entry:hover { background: var(--bunny-fabric); }
-.library .roster-section { margin: clamp(48px, 6.3vw, 94px) 0 0; }
-.library .roster-section__label { font: 600 12px/1.4 ui-monospace, Menlo, monospace; color: #a94026; letter-spacing: .1em; }
+.library .roster-section { margin: clamp(48px, 5.5vw, 78px) 0 0; }
+.library .roster-section__label { font: 600 12px/1.4 var(--vp-font-family-base); color: #935127; letter-spacing: .2em; }
 .library .roster-section__title { font: 800 clamp(28px,3vw,42px)/1.3 var(--artbook-serif); letter-spacing: -.025em; }
 .library .character-card[hidden] { display: none; }
-.library .character-card__copy { padding: 16px; }
-.library .character-card__name { font-size: 19px; }
-.library .character-card__race { font-size: 11px; }
+.library .character-card__copy { display: flex; flex-direction: column; padding: 16px 0 12px; }
+.library .character-card__name { font-size: clamp(19px, 1.48vw, 22px); }
+.library .character-card__race { font-size: 12px; }
 .library .roster-updated { font-size: 12px; }
 .cast-link { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; align-items: center; font-size: 14px; }
 .cast-link span { margin-right: auto; color: var(--vp-c-text-2); }
@@ -198,12 +198,11 @@ const topics = [
   .features b { font-size: 15px; }
   .features i { font-size: 18px; }
   .features small { font-size: 12px; }
-  .library .character-card__copy { padding: 12px 9px; }
-  .library .character-card__name { font-size: 16px; }
-  .library .character-card__index { font-size: 10px; }
-  .library .character-card__race { display: none; }
+  .library .character-card__copy { padding: 12px 0; }
+  .library .character-card__name { font-size: clamp(15px, 4.15vw, 19px); }
 }
 @media (max-width: 640px) {
+  .library { padding-top: 12px; }
   .topics { grid-template-columns: minmax(0,1fr); }
   .features span { display: none; }
   .cast-link span { width: 100%; }

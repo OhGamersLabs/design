@@ -9,9 +9,7 @@ releaseReady: false
 
 # 克露丝·埃雷拉 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

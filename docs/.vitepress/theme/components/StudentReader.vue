@@ -213,6 +213,17 @@ header { position: sticky; top: 0; z-index: 1; padding: 4px 20px; border-bottom:
 .zoom button { position: fixed; top: 12px; right: 16px; padding: 9px 18px; background: var(--bunny-table); font-size: 14px; box-shadow: 0 2px 14px #16151050; }
 .zoom img { margin: auto; max-width: none; cursor: zoom-out; }
 :global(body:has(.reader dialog[open])) { overflow: hidden; }
+@media (min-width: 841px) and (min-height: 621px) {
+  aside {
+    --red: #ffbf7a;
+    --bunny-ink-2: #c7d3e2;
+    --bunny-rule-strong: #fff5;
+    --bunny-rule: #fff2;
+    color: #fffaf1;
+    background: linear-gradient(150deg, #233957, #101e31 55%);
+  }
+  aside button:hover:not(:disabled) { color: var(--red); }
+}
 @media (max-width: 840px), (max-height: 620px) {
   .reader { grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr); min-height: 460px; }
   aside { display: grid; overflow: visible; grid-template-columns: 1fr auto; gap: 4px 10px; padding: 10px 14px; }

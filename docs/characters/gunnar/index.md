@@ -9,9 +9,7 @@ releaseReady: false
 
 # 冈纳·霍尔姆 {.bunny-sr-only}
 
-<CharacterHero />
-<LatestList />
-<ChapterBar />
+<ProfileCover />
 
 <div class="bunny-section-heading">
 

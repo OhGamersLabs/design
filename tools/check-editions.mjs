@@ -73,7 +73,7 @@ export function validateRegistry(records, pins, assets) {
     ensure(Number.isFinite(+saved) && saved.toISOString().slice(0, 10) === item.archivedOn, 'Invalid archive date: ' + id)
     ensure([item.title, item.section, item.edition, item.summary, item.currentTitle].every(s => s?.trim()), 'Missing edition label: ' + id)
     ensure(/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*(?:#[\w-]+)?$/.test(current) && !isArchive(current), 'Invalid current route: ' + current)
-    ensure(/^\/[a-zA-Z0-9/-]+\.(svg|webp)$/.test(cover) && !cover.startsWith('//'), 'Invalid archive cover: ' + cover)
+    ensure(/^\/[a-zA-Z0-9/-]+\.(svg|webp|jpg)$/.test(cover) && !cover.startsWith('//'), 'Invalid archive cover: ' + cover)
     ensure(/^[0-9a-f]{40}\/docs\/[a-zA-Z0-9._/-]+$/.test(source) && !source.includes('..'), 'Missing immutable source: ' + id)
     if (previousPath) {
       ensure(/^\/[a-z0-9-]+(?:\/[a-z0-9-]+)*\/?$/.test(previousPath) && !isArchive(previousPath) && !previous.has(previousPath), 'Invalid previous path: ' + previousPath)
@@ -173,19 +173,22 @@ export function checkStudies(pages, owners, groups = studies) {
 // Inspect actual SSR markup including hidden lightbox links. Exclude scripts and embedded hydration data.
 export function renderedPage(source) {
   const data = { images: new Set(), links: new Set(), ids: new Set(), noindex: false, text: '' }
-  function visit(node) {
+  function visit(node, opening) {
     if (['script', 'style', 'template'].includes(node.tag)) return
     if (node.type === 2) data.text += node.content
     if (node.tag) {
       const attrs = Object.fromEntries(node.props.map(p => [p.name, p.value?.content]))
       if (attrs.id) data.ids.add(attrs.id)
+      if (node.tag === 'header' && !data.ids.has('design') && !data.ids.has('identity'))
+        opening = attrs['data-subject']
+      if (opening && node.tag === 'iframe') data.openingFrame = { subject: opening, src: attrs.src }
       if (node.tag === 'meta' && attrs.name === 'robots') data.noindex = /\bnoindex\b/.test(attrs.content)
       if (node.tag === 'a' && attrs.href) data.links.add(attrs.href)
       if (attrs.src) data.images.add(attrs.src)
       if (attrs.srcset) for (const part of attrs.srcset.split(',')) data.images.add(part.trim().split(/\s+/)[0])
       if (node.tag === 'img' && attrs.alt) data.text += attrs.alt
     }
-    node.children?.forEach(visit)
+    node.children?.forEach(child => visit(child, opening))
   }
   visit(parse(source, { parseMode: 'html', comments: false }))
   return data
@@ -284,7 +287,7 @@ export async function runChecks() {
   checkPages(pages, owners)
   checkStudies(pages, owners)
   checkMeasurementDownloads(root, dist, pages, owners)
-  checkPlayerPages(pages)
+  checkPlayerPages(pages, dist)
   const player = json(resolve(root, 'docs/.vitepress/data/bonnie-live2d.json'))
   checkPlayer(player, resolve(dist, 'site/live2d/bonnie'), resolve(root, 'docs/.vitepress/theme/bonnie/rig.generated.mjs'))
   for (const { id } of [...site.roster, ...site.majorCast]) checkCharacterPages(site.characters[id], pages, owners)
@@ -303,7 +306,7 @@ export async function runChecks() {
   validateSearch(documents, pages)
   ensure(documents.includes(route + '#reader'), 'Missing reader search entry')
   ensure(documents.includes('/characters/bonnie/#live2d'), 'Missing Bonnie Live2D search entry')
-  console.log('Verified Bonnie Live2D playback: %d layers, %d textures and poster.', player.layers, player.textures.length)
+  console.log('Verified Bonnie sky cover and archived playback: %d layers, %d textures and poster.', player.layers, player.textures.length)
   console.log('Verified %d review sheets and thumbnails across %d scenes.', book.pages.length, book.scenes.length)
   const attachments = [...owners.keys()].filter(key => key.startsWith('/')).length
   console.log('Edition checks passed: %d pages, %d search entries, %d archives, %d pinned images, %d attachments.',
