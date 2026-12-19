@@ -71,7 +71,14 @@ test('film unsatisfiable intervals, unsupported range sets and validators', asyn
     const response = await films.fetch(request(filmPath, { headers: { Range } }), env);
     assert.equal(response.status, 416);
     assert.equal(response.headers.get('content-range'), 'bytes */7');
-    assert.deepEqual(calls, []);
+    assert.deepEqual(calls, [['head', 'x_ops/design/films/bonnie/' + film.file]]);
+  }
+  for (const [condition, status] of [[{ 'If-None-Match': metadata.httpEtag }, 304], [{ 'If-Match': '"old"' }, 412]]) {
+    const { calls, env } = bindings({ object: metadata });
+    const response = await films.fetch(request(filmPath, { headers: { Range: 'bytes=9-', ...condition } }), env);
+    assert.equal(response.status, status);
+    assert.equal(response.headers.has('content-range'), false);
+    assert.deepEqual(calls, [['head', 'x_ops/design/films/bonnie/' + film.file]]);
   }
   for (const headers of [{}, { Range: 'bytes=1-2,4-5' }, { Range: 'bytes=2-', 'If-Range': '"old"' }]) {
     const { env } = bindings();

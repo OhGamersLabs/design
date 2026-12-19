@@ -59,20 +59,26 @@ export function createHandler(doc, copies = {}) {
 
       try {
         const options = { onlyIf: request.headers };
+        let object;
         if (film && request.method === 'GET' && request.headers.has('Range')) {
           let range = filmRange(request.headers.get('Range'), film.bytes);
           const validator = request.headers.get('If-Range');
-          if (range && validator) {
+          if (range && (validator || range.length <= 0)) {
             const meta = await env.PUBLIC_RELEASES.head(film.key);
             if (!meta) return errorResponse(404, request.method);
-            if (validator !== meta.httpEtag && validator !== new Date(meta.uploaded).toUTCString()) range = null;
+            if (meta.size !== film.bytes) return errorResponse(503, request.method);
+            // Evaluate preconditions before ranges, including unsatisfiable ones.
+            if (conditionalStatus(request.headers, meta) !== 200) {
+              object = meta;
+            } else if (validator && validator !== meta.httpEtag && validator !== new Date(meta.uploaded).toUTCString()) {
+              range = null;
+            } else if (range.length <= 0) {
+              return errorResponse(416, request.method, { 'Content-Range': `bytes */${film.bytes}` });
+            }
           }
-          if (range && range.length <= 0) {
-            return errorResponse(416, request.method, { 'Content-Range': `bytes */${film.bytes}` });
-          }
-          if (range) options.range = range;
+          if (range && !object) options.range = range;
         }
-        const object = request.method === 'HEAD'
+        object ??= request.method === 'HEAD'
           ? await env.PUBLIC_RELEASES.head(asset.key)
           : await env.PUBLIC_RELEASES.get(asset.key, options);
         if (!object) return errorResponse(404, request.method);
