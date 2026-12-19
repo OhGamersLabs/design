@@ -248,6 +248,39 @@ def verify_object(client, key, expected):
         raise RuntimeError('Object readback hash or size mismatch: ' + key)
 
 
+def publish_film(client, root=ROOT, apply=False, large_put=None):
+    """Only stage the two named web encodes. Never replace an existing film."""
+    copies = json.loads((root / 'docs/.vitepress/data/bonnie-pv.json').read_text())['copies']
+    if set(copies) != {'1080p', '720p'}:
+        raise RuntimeError('Expected two Bonnie film resolutions')
+    prefix = 'x_ops/design/films/bonnie/'
+    files = {}
+    for item in copies.values():
+        name = item['file']
+        if not re.fullmatch(r'parkour-[0-9a-f]{16}\.mp4', name) or prefix + name in files:
+            raise RuntimeError('Invalid or duplicate film name')
+        body = (root / '.release/bonnie' / name).read_bytes()
+        digest = hashlib.sha256(body).hexdigest()
+        if (not body or len(body) != item['bytes'] or digest != item['sha256']
+                or name != f'parkour-{digest[:16]}.mp4'):
+            raise RuntimeError('Local film integrity mismatch: ' + name)
+        files[prefix + name] = body
+
+    present = list_objects(client, prefix)
+    for key, body in files.items():
+        if key in present:
+            verify_object(client, key, body)
+    results = []
+    for key, body in files.items():
+        status = 'already_verified' if key in present else 'upload_planned'
+        if apply and key not in present:
+            put_bytes(client, key, body, 'video/mp4', large_put=large_put)
+            verify_object(client, key, body)
+            status = 'uploaded_and_verified'
+        results.append({'key': key, 'status': status, 'bytes': len(body)})
+    return results
+
+
 def publish(client, catalog=None, root=ROOT, apply=False, clock=None, large_put=None):
     """Plan by default; preserve replaced bytes in verified R2 history before applying updates.
 
@@ -342,7 +375,7 @@ def wrangler(key, email, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['preflight', 'publish', 'dry-run', 'deploy', 'status'])
+    parser.add_argument('action', choices=['preflight', 'publish', 'publish-film', 'dry-run', 'deploy', 'status'])
     parser.add_argument('--credentials', required=True, help='Local env file; never copied')
     parser.add_argument('--email', required=True)
     mode = parser.add_mutually_exclusive_group()
@@ -350,8 +383,8 @@ def main():
     mode.add_argument('--apply', action='store_true', help='Apply publish operations and verify every uploaded object')
     parser.set_defaults(apply=False)
     args = parser.parse_args()
-    if args.apply and args.action != 'publish':
-        parser.error('--apply is only valid with publish')
+    if args.apply and args.action not in ('publish', 'publish-film'):
+        parser.error('--apply is only valid with publish or publish-film')
     key = credential(args.credentials)
     client = Client(key, args.email)
     if args.action == 'preflight':
@@ -359,6 +392,10 @@ def main():
     elif args.action == 'publish':
         preflight(client)
         publish(client, apply=args.apply)
+    elif args.action == 'publish-film':
+        preflight(client)
+        for result in publish_film(client, apply=args.apply):
+            print(json.dumps(result))
     elif args.action == 'dry-run':
         wrangler(key, args.email, ['deploy', '--dry-run', '--outdir', '.wrangler/dry-run'])
     elif args.action == 'deploy':

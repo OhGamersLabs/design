@@ -4,6 +4,7 @@ import { mkdtempSync, readFileSync, rmSync, mkdirSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import review from '../docs/.vitepress/data/story/student-half-price.json' with { type: 'json' }
+import film from '../docs/.vitepress/data/bonnie-pv.json' with { type: 'json' }
 import student from '../docs/.vitepress/data/student.data.mjs'
 import { editionById, editions, findEditions, previousEdition } from '../docs/.vitepress/editions.mjs'
 import { editionAssets } from '../docs/.vitepress/edition-assets.mjs'
@@ -13,7 +14,25 @@ import { loadStory, pageCountLabel } from '../docs/.vitepress/story.mjs'
 import current from '../docs/.vitepress/data/world.data.mjs'
 import archive from '../docs/.vitepress/data/disc.data.mjs'
 import streets from '../docs/.vitepress/data/white-tower-streets.data.mjs'
-import { attachmentHash, checkCharacterPages, checkPages, checkReview, checkStudies, reviewFiles, fingerprint, pinAssets, renderedPage, validateHighlights, validateRegistry, validateSearch } from '../tools/check-editions.mjs'
+import { attachmentHash, checkCharacterPages, checkFilm, checkPages, checkReview, checkStudies, reviewFiles, fingerprint, pinAssets, renderedPage, validateHighlights, validateRegistry, validateSearch } from '../tools/check-editions.mjs'
+
+test('only Bonnie gets the film and neither full poster nor video loads on entry', () => {
+  const markup = `<div id="pv">${film.title}<img src="/site/films/bonnie/ticket.webp"></div>`
+  const pages = new Map([['/characters/bonnie/', renderedPage(markup)]])
+  const check = (data = film) => checkFilm(data, 'docs/public/site/films/bonnie', pages)
+  check()
+  assert.throws(() => check({ ...film, chapters: film.chapters.toReversed() }), /chapters/)
+  assert.throws(() => check({ ...film, assets: {} }), /asset changed/)
+  assert.throws(() => check({ ...film, copies: {} }), /resolutions/)
+  for (const element of ['<video poster="/site/films/bonnie/cover.webp"></video>',
+    `<video src="/media/bonnie/${film.copies['1080p'].file}"></video>`]) {
+    pages.set('/characters/bonnie/', renderedPage(markup + element))
+    assert.throws(() => check(), /before opening/)
+  }
+  pages.set('/characters/bonnie/', renderedPage(markup))
+  pages.set('/history/bonnie-pillar', renderedPage(markup))
+  assert.throws(() => check(), /placement/)
+})
 
 const link = (path, hash, search) => previousEdition('/world/starport', '#' + hash, search) === '/history/' + path + (search ?? '') + '#' + hash
 

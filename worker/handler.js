@@ -1,7 +1,8 @@
 import { validateCatalog } from './catalog.js';
+import { filmFiles, filmRange } from './film.js';
 
 function errorResponse(status, method, extraHeaders = {}) {
-  const message = { 404: 'Not found', 405: 'Method not allowed', 412: 'Precondition failed', 503: 'Service unavailable' }[status];
+  const message = { 404: 'Not found', 405: 'Method not allowed', 412: 'Precondition failed', 416: 'Range not satisfiable', 503: 'Service unavailable' }[status];
   return new Response(method === 'HEAD' ? null : message, {
     status,
     headers: {
@@ -36,8 +37,9 @@ function conditionalStatus(headers, object) {
 }
 
 /** The binding can access the bucket; this handler only reads exact catalog keys. */
-export function createHandler(doc) {
+export function createHandler(doc, copies = {}) {
   const images = validateCatalog(doc);
+  const films = filmFiles(copies);
 
   return {
     async fetch(request, env) {
@@ -51,29 +53,55 @@ export function createHandler(doc) {
       }
       if (/[?%\\#]/.test(request.url)) return errorResponse(404, request.method);
 
-      const asset = images.get(rawPath);
+      const film = films.get(rawPath);
+      const asset = film ?? images.get(rawPath);
       if (!asset) return errorResponse(404, request.method);
 
       try {
-        const object = request.method === 'HEAD'
+        const options = { onlyIf: request.headers };
+        let object;
+        if (film && request.method === 'GET' && request.headers.has('Range')) {
+          let range = filmRange(request.headers.get('Range'), film.bytes);
+          const validator = request.headers.get('If-Range');
+          if (range && (validator || range.length <= 0)) {
+            const meta = await env.PUBLIC_RELEASES.head(film.key);
+            if (!meta) return errorResponse(404, request.method);
+            if (meta.size !== film.bytes) return errorResponse(503, request.method);
+            // Evaluate preconditions before ranges, including unsatisfiable ones.
+            if (conditionalStatus(request.headers, meta) !== 200) {
+              object = meta;
+            } else if (validator && validator !== meta.httpEtag && validator !== new Date(meta.uploaded).toUTCString()) {
+              range = null;
+            } else if (range.length <= 0) {
+              return errorResponse(416, request.method, { 'Content-Range': `bytes */${film.bytes}` });
+            }
+          }
+          if (range && !object) options.range = range;
+        }
+        object ??= request.method === 'HEAD'
           ? await env.PUBLIC_RELEASES.head(asset.key)
-          : await env.PUBLIC_RELEASES.get(asset.key, { onlyIf: request.headers });
+          : await env.PUBLIC_RELEASES.get(asset.key, options);
         if (!object) return errorResponse(404, request.method);
+        if (film && object.size !== film.bytes) return errorResponse(503, request.method);
 
         const status = conditionalStatus(request.headers, object);
         if (status === 412 || (status === 200 && request.method === 'GET' && !('body' in object))) {
           return errorResponse(412, request.method);
         }
         const filename = rawPath.slice(rawPath.lastIndexOf('/') + 1);
+        const partial = status === 200 && options.range;
+        const start = partial?.offset;
         return new Response(request.method === 'HEAD' || status === 304 ? null : object.body, {
-          status,
+          status: partial ? 206 : status,
           headers: {
             'Content-Type': asset.contentType,
-            'Content-Length': String(object.size),
+            'Content-Length': String(partial?.length ?? object.size),
+            ...(film && { 'Accept-Ranges': 'bytes' }),
+            ...(partial && { 'Content-Range': `bytes ${start}-${start + partial.length - 1}/${object.size}` }),
             'Content-Disposition': `inline; filename="${filename}"`,
             'ETag': object.httpEtag,
             'Last-Modified': new Date(object.uploaded).toUTCString(),
-            'Cache-Control': 'public, max-age=60, must-revalidate',
+            'Cache-Control': film ? 'public, max-age=31536000, immutable' : 'public, max-age=60, must-revalidate',
             'X-Content-Type-Options': 'nosniff',
           },
         });

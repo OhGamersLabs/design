@@ -361,6 +361,8 @@ def r7(c):
                 page_assets=page_assets|files
         if p.path in ('/history/','/history/bonnie-pillar') and (c.cfg.root/'docs/.vitepress/data/bonnie-live2d.json').is_file():
             page_assets=page_assets|{'/site/live2d/bonnie/poster.jpg'}
+        if p.path=='/characters/bonnie/' and (c.cfg.root/'docs/.vitepress/data/bonnie-pv.json').is_file():
+            page_assets=page_assets|{'/site/films/bonnie/ticket.webp'}
         for node,url in refs(p):
             resolved=resolve_url(url,p.path)
             if resolved is None or resolved[0] not in page_assets:errors.append(fail('R7',p.path,'address is outside asset allowlist: '+url))

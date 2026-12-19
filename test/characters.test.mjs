@@ -269,6 +269,7 @@ async function renderComponent(name, data, path, props = {}, frontmatter = {}) {
     './PlateStar.vue': { default: empty }, './OrbitDial.vue': { default: empty },
     './ChapterBar.vue': { default: empty }, './CharacterHero.vue': { default: empty },
     './LatestList.vue': { default: empty }, '../bonnie/BonnieSignature.vue': { default: empty },
+    '../bonnie/BonnieFilm.vue': { default: { template: '<button>角色 PV</button>' } },
     '../../data/site.data.mjs': { data },
     '../character-site.mjs': { assetById, buildAssetIndex, coverIllustration, focusAfterStep, readingNeighbors, stepIndex }, './AssetImage.vue': { default: { props: ['id', 'group'], render() { return vue.h('figure', { 'data-image-id': this.id, 'data-group': this.group }) } } },
     './ReleaseImage.vue': { default: { props: ['src', 'group'], render() { return vue.h('figure', { 'data-source': this.src, 'data-group': this.group }) } } },
@@ -464,10 +465,11 @@ test('each profile opens on the current character before the design gallery', as
     assert.ok(html.includes(character.name.replaceAll('&', '&amp;')) && html.includes('href="#design"'), id)
     assert.ok(html.indexOf('</header>') < html.indexOf('id="design"'), id)
     if (id === 'bonnie') {
+      assert.match(html, /角色 PV/)
       assert.match(html, /<iframe[^>]+src="\/characters\/bonnie\/cloud-breeze-latest\.svg"[^>]+sandbox="allow-same-origin"/)
       assert.doesNotMatch(html, /site\/live2d|倚柱远眺/)
     } else {
-      assert.doesNotMatch(html, /<iframe|cloud-breeze|site\/live2d/)
+      assert.doesNotMatch(html, /<iframe|cloud-breeze|site\/live2d|角色 PV/)
       const plate = character.home.tabs.find(tab => tab.key === 'card') ?? character.home.tabs[0]
       assert.ok(html.includes(character.assets[plate.assets[0]].web.path), id)
     }

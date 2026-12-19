@@ -8,6 +8,7 @@ import ChapterBar from './ChapterBar.vue'
 import CharacterHero from './CharacterHero.vue'
 import LatestList from './LatestList.vue'
 import BonnieSignature from '../bonnie/BonnieSignature.vue'
+import BonnieFilm from '../bonnie/BonnieFilm.vue'
 import PlateStar from './PlateStar.vue'
 import OrbitDial from './OrbitDial.vue'
 
@@ -19,6 +20,7 @@ const artwork = withBase('/characters/bonnie/cloud-breeze-latest.svg')
 const banner = ref<HTMLElement>()
 const scene = ref<HTMLIFrameElement>()
 const paused = ref(false)
+let watchingFilm = false
 const animated = ref(false)
 const expanded = ref(false)
 const failed = ref(false)
@@ -31,9 +33,14 @@ function syncPlayback() {
   const tracks = scene.value?.contentDocument?.getAnimations?.() ?? []
   animated.value = tracks.length > 0
   for (const track of tracks) {
-    if (paused.value || !visible || document.hidden) track.pause()
+    if (paused.value || watchingFilm || !visible || document.hidden) track.pause()
     else if (track.playState === 'paused') track.play()
   }
+}
+
+function filmVisibility(open: boolean) {
+  watchingFilm = open
+  syncPlayback()
 }
 
 function sceneLoaded() {
@@ -92,74 +99,77 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <header ref="banner" class="profile-opening" :data-subject="character.id"
-    :class="sky && !failed ? 'bonnie-sky' : 'portrait-cover'" :aria-label="sky && !failed ? '云上来风' : character.name">
-    <iframe
-      v-if="sky && !failed"
-      ref="scene"
-      :src="artwork"
-      class="scene"
-      sandbox="allow-same-origin"
-      title="银发的邦妮倚坐在钢梁上，望着云海与飞行器，迎风轻晃着脚。"
-      tabindex="-1"
-      @load="sceneLoaded"
-    ></iframe>
-    <figure v-else class="release-image opening-plate" :data-asset-id="art.id">
-      <img :src="withBase(art.web.path)" :width="art.web.width" :height="art.web.height"
-        alt="" decoding="async" fetchpriority="high" />
-      <OrbitDial />
-    </figure>
+  <div class="profile-stage" :class="{ 'has-film': sky }">
+    <header ref="banner" class="profile-opening" :data-subject="character.id"
+      :class="sky && !failed ? 'bonnie-sky' : 'portrait-cover'" :aria-label="sky && !failed ? '云上来风' : character.name">
+      <iframe
+        v-if="sky && !failed"
+        ref="scene"
+        :src="artwork"
+        class="scene"
+        sandbox="allow-same-origin"
+        title="银发的邦妮倚坐在钢梁上，望着云海与飞行器，迎风轻晃着脚。"
+        tabindex="-1"
+        @load="sceneLoaded"
+      ></iframe>
+      <figure v-else class="release-image opening-plate" :data-asset-id="art.id">
+        <img :src="withBase(art.web.path)" :width="art.web.width" :height="art.web.height"
+          alt="" decoding="async" fetchpriority="high" />
+        <OrbitDial />
+      </figure>
 
-    <div class="cover">
-      <svg class="chart" viewBox="0 0 560 580" fill="none" aria-hidden="true">
-        <g stroke="currentColor">
-          <circle cx="98" cy="222" r="329" />
-          <circle cx="98" cy="222" r="314" stroke-dasharray="1 7" stroke-width="5" />
-          <path d="M0 496Q302 537 502 0M0 180 420 0M0 494 425 353" />
-          <path d="M134 0 22 580" stroke-dasharray="2 6" />
-        </g>
-        <g fill="currentColor">
-          <path d="m345 112 3 12 11 3-11 3-3 12-3-12-11-3 11-3Z" />
-          <circle cx="278" cy="407" r="3" /><circle cx="417" cy="140" r="2" />
-        </g>
-      </svg>
-      <div class="plate">
-        <PlateStar />
-        <span>{{ character.group === 'major-cast' ? '剧情人物' : '角色图鉴' }}</span>
-        <span lang="en">Nº {{ String(character.order).padStart(2, '0') }}</span>
-      </div>
-      <div class="title">
-        <div class="name">{{ character.name }}</div>
-        <BonnieSignature v-if="sky" role="img" :aria-label="lore?.enName" />
-        <div v-else-if="lore?.enName" class="latin" lang="en">{{ lore.enName }}</div>
-        <div class="persona"><b>{{ character.role }}</b>{{ lore?.raceLabel }}</div>
-      </div>
-      <a class="jump" href="#design">
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-          <path d="M10 2v15m-6-6 6 6 6-6" />
+      <div class="cover">
+        <svg class="chart" viewBox="0 0 560 580" fill="none" aria-hidden="true">
+          <g stroke="currentColor">
+            <circle cx="98" cy="222" r="329" />
+            <circle cx="98" cy="222" r="314" stroke-dasharray="1 7" stroke-width="5" />
+            <path d="M0 496Q302 537 502 0M0 180 420 0M0 494 425 353" />
+            <path d="M134 0 22 580" stroke-dasharray="2 6" />
+          </g>
+          <g fill="currentColor">
+            <path d="m345 112 3 12 11 3-11 3-3 12-3-12-11-3 11-3Z" />
+            <circle cx="278" cy="407" r="3" /><circle cx="417" cy="140" r="2" />
+          </g>
         </svg>
-        浏览设定
-      </a>
-    </div>
+        <div class="plate">
+          <PlateStar />
+          <span>{{ character.group === 'major-cast' ? '剧情人物' : '角色图鉴' }}</span>
+          <span lang="en">Nº {{ String(character.order).padStart(2, '0') }}</span>
+        </div>
+        <div class="title">
+          <div class="name">{{ character.name }}</div>
+          <BonnieSignature v-if="sky" role="img" :aria-label="lore?.enName" />
+          <div v-else-if="lore?.enName" class="latin" lang="en">{{ lore.enName }}</div>
+          <div class="persona"><b>{{ character.role }}</b>{{ lore?.raceLabel }}</div>
+        </div>
+        <a class="jump" href="#design">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M10 2v15m-6-6 6 6 6-6" />
+          </svg>
+          浏览设定
+        </a>
+      </div>
 
-    <div v-if="failed" class="controls">
-      <button type="button" class="retry" @click="failed = false">重试动态封面</button>
-    </div>
-    <div v-else-if="sky" class="controls">
-      <button v-if="animated" type="button" :aria-label="paused ? '继续动画' : '暂停动画'" :title="paused ? '继续动画' : '暂停动画'" @click="toggleMotion">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path v-if="paused" d="M6 3.5 20 12 6 20.5Z" />
-          <path v-else d="M6 4h4v16H6zM14 4h4v16h-4z" />
-        </svg>
-      </button>
-      <a :href="artwork" target="_blank" rel="noopener" :aria-label="expanded ? '退出全屏' : '查看完整画面'" :title="expanded ? '退出全屏' : '查看完整画面'" @click="toggleView">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path v-if="expanded" d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6" />
-          <path v-else d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" />
-        </svg>
-      </a>
-    </div>
-  </header>
+      <div v-if="failed" class="controls">
+        <button type="button" class="retry" @click="failed = false">重试动态封面</button>
+      </div>
+      <div v-else-if="sky" class="controls">
+        <button v-if="animated" type="button" :aria-label="paused ? '继续动画' : '暂停动画'" :title="paused ? '继续动画' : '暂停动画'" @click="toggleMotion">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path v-if="paused" d="M6 3.5 20 12 6 20.5Z" />
+            <path v-else d="M6 4h4v16H6zM14 4h4v16h-4z" />
+          </svg>
+        </button>
+        <a :href="artwork" target="_blank" rel="noopener" :aria-label="expanded ? '退出全屏' : '查看完整画面'" :title="expanded ? '退出全屏' : '查看完整画面'" @click="toggleView">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path v-if="expanded" d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6" />
+            <path v-else d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" />
+          </svg>
+        </a>
+      </div>
+    </header>
+    <BonnieFilm v-if="sky" @visibility="filmVisibility" />
+  </div>
   <ChapterBar />
   <section id="design" class="profile-design" aria-label="设计档案">
     <CharacterHero />
@@ -168,6 +178,7 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
+.has-film { position: relative; container-type: inline-size; }
 .profile-opening {
   --glint: #ffac50;
   --ink: #101e31;
@@ -237,6 +248,21 @@ onBeforeUnmount(() => {
 }
 .jump svg { width: 1.4em; color: var(--glint); }
 .profile-opening .jump:hover { color: var(--glint); }
+@media (min-width: 761px) {
+  .has-film .title { top: 41.5%; }
+  .has-film .jump {
+    top: 4.05cqw;
+    bottom: auto;
+    right: 68.5%;
+    transform: translateY(-50%);
+    gap: .35em;
+    font-size: max(12px, .95cqw);
+    letter-spacing: .08em;
+  }
+}
+@media (min-width: 761px) and (max-width: 920px) {
+  .has-film .jump { display: none; }
+}
 .controls {
   position: absolute;
   display: flex;

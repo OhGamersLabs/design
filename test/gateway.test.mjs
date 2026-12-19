@@ -21,6 +21,82 @@ const request = (suffix = path, options) => new Request(`https://design.ohgamers
 const uploaded = new Date('2026-10-31T05:06:07.000Z');
 const metadata = { size: 7, httpEtag: '"current-etag"', uploaded };
 
+const film = { file: 'parkour-0123456789abcdef.mp4', sha256: '0123456789abcdef'.repeat(4), bytes: 7 };
+const filmPath = '/media/bonnie/' + film.file;
+const films = createHandler(catalog(), { '720p': film });
+
+test('film requests cannot select other objects or silently serve truncated files', async () => {
+  for (const file of ['../original.mp4', 'parkour-0000000000000000.mp4', film.file + '?raw']) {
+    assert.throws(() => createHandler(catalog(), { '720p': { ...film, file } }), /Invalid Bonnie/);
+    const { calls, env } = bindings();
+    assert.equal((await films.fetch(request('/media/bonnie/' + file), env)).status, 404);
+    assert.deepEqual(calls, []);
+  }
+  assert.throws(() => createHandler(catalog(), { a: film, b: film }), /Invalid Bonnie/);
+  const { env } = bindings({ object: { ...metadata, size: 3, body: 'bad' } });
+  assert.equal((await films.fetch(request(filmPath), env)).status, 503);
+});
+
+test('film HEAD advertises length, type, byte seeking and immutable identity', async () => {
+  const { calls, env } = bindings();
+  const response = await films.fetch(request(filmPath, { method: 'HEAD', headers: { Range: 'bytes=1-' } }), env);
+  assert.deepEqual(calls, [['head', 'x_ops/design/films/bonnie/' + film.file]]);
+  assert.equal(response.status, 200);
+  assert.equal(response.body, null);
+  assert.equal(response.headers.get('content-type'), 'video/mp4');
+  assert.equal(response.headers.get('accept-ranges'), 'bytes');
+  assert.equal(response.headers.get('content-length'), '7');
+  assert.match(response.headers.get('cache-control'), /immutable/);
+});
+
+for (const [range, offset, length] of [['bytes=0-1', 0, 2], ['bytes=4-', 4, 3], ['bytes=-2', 5, 2],
+  ['bytes=1-99', 1, 6], ['bytes=-99', 0, 7]]) {
+  test('film seek ' + range, async () => {
+    const body = 'content'.slice(offset, offset + length);
+    const { calls, env } = bindings({ object: { ...metadata, body } });
+    const req = request(filmPath, { headers: { Range: range } });
+    const response = await films.fetch(req, env);
+    assert.deepEqual(calls, [['get', 'x_ops/design/films/bonnie/' + film.file,
+      { onlyIf: req.headers, range: { offset, length } }]]);
+    assert.equal(response.status, 206);
+    assert.equal(response.headers.get('content-length'), String(length));
+    assert.equal(response.headers.get('content-range'), `bytes ${offset}-${offset + length - 1}/7`);
+    assert.equal(await response.text(), body);
+  });
+}
+
+test('film unsatisfiable intervals, unsupported range sets and validators', async () => {
+  for (const Range of ['bytes=7-', 'bytes=-0', 'bytes=9-20']) {
+    const { calls, env } = bindings();
+    const response = await films.fetch(request(filmPath, { headers: { Range } }), env);
+    assert.equal(response.status, 416);
+    assert.equal(response.headers.get('content-range'), 'bytes */7');
+    assert.deepEqual(calls, [['head', 'x_ops/design/films/bonnie/' + film.file]]);
+  }
+  for (const [condition, status] of [[{ 'If-None-Match': metadata.httpEtag }, 304], [{ 'If-Match': '"old"' }, 412]]) {
+    const { calls, env } = bindings({ object: metadata });
+    const response = await films.fetch(request(filmPath, { headers: { Range: 'bytes=9-', ...condition } }), env);
+    assert.equal(response.status, status);
+    assert.equal(response.headers.has('content-range'), false);
+    assert.deepEqual(calls, [['head', 'x_ops/design/films/bonnie/' + film.file]]);
+  }
+  for (const headers of [{}, { Range: 'bytes=1-2,4-5' }, { Range: 'bytes=2-', 'If-Range': '"old"' }]) {
+    const { env } = bindings();
+    const response = await films.fetch(request(filmPath, { headers }), env);
+    assert.equal(response.status, 200);
+    assert.equal(await response.text(), 'content');
+  }
+  const partial = await films.fetch(request(filmPath, { headers: {
+    Range: 'bytes=4-', 'If-Range': metadata.httpEtag,
+  } }), bindings({ object: { ...metadata, body: 'ent' } }).env);
+  assert.equal(partial.status, 206);
+  const cached = await films.fetch(request(filmPath, { headers: {
+    Range: 'bytes=0-', 'If-None-Match': metadata.httpEtag,
+  } }), bindings({ object: metadata }).env);
+  assert.equal(cached.status, 304);
+  assert.equal(cached.headers.has('content-range'), false);
+});
+
 function bindings({ object, fail = false } = {}) {
   const calls = [];
   const result = object === undefined

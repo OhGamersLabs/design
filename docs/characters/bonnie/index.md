@@ -11,6 +11,8 @@ releaseReady: false
 
 ## 云上来风 · Live2D {#live2d .bunny-sr-only}
 
+## 邦妮角色 PV · 绝路与抢在窗前 · 跑酷追逐 {#pv .bunny-sr-only}
+
 <ProfileCover />
 
 <div class="bunny-section-heading">
