@@ -185,7 +185,7 @@ onBeforeUnmount(() => {
     </div>
     <div v-else class="note" role="status">
       <span v-if="playback === 'error'">{{ problem }}</span>
-      <span v-else>点击播放后加载约 {{ Math.round(catalog.bytes / 1048576) }} MB。移动指针或轻触画面可查看景深变化。</span>
+      <span v-else>点击播放后加载约 {{ Math.round(catalog.bytes / 1048576) }} MB。移动鼠标或左右滑动画面，查看视差效果。</span>
     </div>
   </section>
 </template>
