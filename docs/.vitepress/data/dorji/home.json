@@ -3,7 +3,7 @@
     {
       "key": "card",
       "label": "先锋角色卡",
-      "caption": "先锋重坦完整造型动态角色卡：裸臂裸肩、单铜孔颈环、纯白双盾臂铠与暖燕麦毛线帽，2026-11-22 定稿",
+      "caption": "先锋重坦完整造型动态角色卡：裸臂裸肩、单铜孔颈环、纯白双盾臂铠与暖燕麦毛线帽",
       "assets": [
         "character-card-latest"
       ]
@@ -11,7 +11,7 @@
     {
       "key": "scene",
       "label": "Q 版角色卡",
-      "caption": "日常 Q 版完整造型跳跃动态角色卡：白炭灰分节宇航服、胸前核心盒、悬浮背包与暖燕麦毛线帽，2026-11-22 定稿",
+      "caption": "日常 Q 版完整造型跳跃动态角色卡：白炭灰分节宇航服、胸前核心盒、悬浮背包与暖燕麦毛线帽",
       "assets": [
         "chibi-card-latest"
       ]
@@ -40,25 +40,25 @@
   ],
   "highlights": [
     {
-      "date": "2026-11-22",
+      "date": "2026-12-15",
       "title": "先锋角色卡定稿",
       "asset": "character-card-latest",
       "caption": "约七头身战神先锋重坦动态立姿定稿，双上臂全程裸毛不穿盔甲。"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-15",
       "title": "Q 版角色卡定稿",
       "asset": "chibi-card-latest",
       "caption": "约二头身日常 Q 版跳跃姿势定稿，呈现招牌闭眼咧嘴吐舌笑。"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-15",
       "title": "先锋重坦分层拆解",
       "asset": "vanguard-breakdown-sheet-latest",
       "caption": "先锋重坦素体、内搭腿甲、胸甲双盾与毛线帽四阶段一图总览。"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-15",
       "title": "日常 Q 版分层拆解",
       "asset": "breakdown-sheet-latest",
       "caption": "日常 Q 版身体、宇航服、胸盒背包与毛线帽四阶段一图总览。"
@@ -125,7 +125,7 @@
   ],
   "chipNote": "取自服装圣经的实测色",
   "status": "本地审阅版，不是生产发布",
-  "updated": "2026-11-22",
+  "updated": "2026-12-15",
   "chapters": [
     {
       "id": "identity",

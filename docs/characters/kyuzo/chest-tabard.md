@@ -31,6 +31,6 @@ aside: false
 - **重磅战术前后垂帘**：哑光暖灰褐厚实织物垂帘自腰腹扣带自然垂落至膝盖上方，前后片底缘均嵌有深炭灰金属配重压条。
 - **单侧腰胯挂载锁死**：仅角色左胯腰带挂载一只倒角哑光深灰矩形战术工具盒；角色右胯圆鼓保持素净空置，不设任何副刃或短鞘。
 
-<AssetImage id="chest-tabard-board-latest" group="layer-1-structure" detail="4K 灰模分件与穿戴结构（强化胸甲 / 战术垂帘 / 角色左胯工具盒）" />
+<AssetImage id="chest-tabard-board-latest" group="layer-1-structure" show-dimensions detail="灰模分件与穿戴结构（强化胸甲 / 战术垂帘 / 角色左胯工具盒）" />
 
 <AssetImage id="chest-tabard-3q-left-latest" group="layer-1-structure" caption="3/4 角色左侧面" detail="贴身胸甲与战术垂帘穿戴立姿对照" />

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import WhiteTowerCrossing from './WhiteTowerCrossing.vue'
 import { ref } from 'vue'
+import { withBase } from 'vitepress'
 import { data as city } from '../../data/white-tower-relief.data.mjs'
 import WorldImage from './WorldImage.vue'
 import ReleaseImage from './ReleaseImage.vue'
@@ -9,7 +10,7 @@ const { hero, trails, survey } = city.relief
 const reserved = survey.candidates.reduce((sum, item) => sum + item.area, 0)
 const signed = (n: number) => (n > 0 ? '+' : '−') + Math.abs(n).toFixed(2)
 const streetEntry = (key: string) => '?trail=' + key + '&street=walk'
-const plan = ref('lower')
+const plan = defineModel<string>('plan', { default: 'lower' })
 const plans = [
   { id: 'lower', name: '下城山海', detail: '按山势深浅着色。红线串起西山、炉坊、峡湾、运河与回响酒馆。青线分别通往炉街眺台和松岭眺台。' },
   { id: 'upper', name: '上城环渠', detail: '三道环渠半径约 667、1,050、1,433 米。浅青色径向带为九条透光晶廊，黑色空心圆为六座主井。' },
@@ -95,7 +96,7 @@ async function copyTrail(query: string) {
       <article v-for="(t, i) in trails" :id="'trail-' + t.key" :key="t.key" class="wt-trail">
         <div class="wt-trail-head">
           <h3><em>0{{ i + 2 }}</em>{{ t.title }}</h3>
-          <a :href="'#zone-' + t.zone">下 {{ t.zone }} 区 · {{ t.ecosystem }}</a>
+          <a :href="withBase('/history/disc#zone-' + t.zone)">下 {{ t.zone }} 区 · {{ t.ecosystem }}</a>
         </div>
         <div class="wt-columns">
           <WorldImage :assets="city.assets" :id="t.id" :caption="t.title + ' · 设定画'" group="mountain-studies" />

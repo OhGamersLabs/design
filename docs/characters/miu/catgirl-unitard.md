@@ -31,4 +31,4 @@ aside: false
 - **后背拉链与中背双锚插槽**：背部中线竖拉链精确止步于骶骨尾孔环上方，中背脊柱两侧嵌入一对平齐刚性背翼锚定插槽，确保翼包低位重心直插稳固而胸前无需多余束带。
 - **电光青项圈**：贴颈黑色战术项圈仅在偏角色右锁骨前领位置嵌一枚平涂电光青指示方片，双臂、双腿与赤足保持裸露待穿第 5 层。
 
-<AssetImage id="catgirl-unitard-board-latest" group="layer-4-structure" detail="3520×2352 4K 无头灰人台连体战衣与项圈结构板" />
+<AssetImage id="catgirl-unitard-board-latest" group="layer-4-structure" show-dimensions detail="无头灰人台连体战衣与项圈结构板" />

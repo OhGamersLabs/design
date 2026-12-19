@@ -158,7 +158,7 @@ releaseReady: false
     <div class="bunny-blade bunny-blade--ivory"><div class="bunny-blade__label"><b>骨白高频弯刃</b><span>角色左手，总长设计目标约 0.263 H0</span></div><div class="bunny-blade__bar"><span></span></div></div>
     <dl class="bunny-home-facts">
       <div><dt>收纳</dt><dd>收纳于背后裤腰皮带的前后错层哑黑硬壳双短鞘中（双铆接皮带卡扣、鞘口橙色快拔锁扣）；刀尖至柄尾连线相对水平的设计目标为 28°，骨白在外浅 X 交叉，双鞘尖端完整收束于红短裤臀宽内</dd></div>
-      <div><dt>握法</dt><dd>站姿立绘为角色右手垂握、角色左手反手后腰握柄；SUN-05 中两手同为正握</dd></div>
+      <div><dt>握法</dt><dd>站姿立绘为角色右手垂握、角色左手反手后腰握柄；双持时角色右手反握、角色左手正握</dd></div>
     </dl>
   </div>
 </div>
@@ -173,30 +173,11 @@ releaseReady: false
 
 <div class="bunny-section-heading">
 
-## 动作与场景 {#action}
+## 双持与动作 {#action}
 
-<p>SUN-05 张臂前冲，从线稿到场景定稿。</p>
+<p>双持时角色右手反握墨黑微链刃，角色左手正握骨白弯刃。</p>
 </div>
 
-<div class="bunny-action-grid">
-  <div>
-    <AssetImage id="sun05-scene-latest" caption="场景定稿" detail="2026-10-29" group="action" use-thumb />
-    <dl class="bunny-home-facts">
-      <div><dt>场景</dt><dd>在巨树枝干上向镜头冲刺</dd></div>
-      <div><dt>环境</dt><dd>层叠的蓝绿森林</dd></div>
-      <div><dt>光</dt><dd>画面左上方的日光，树皮上有投影</dd></div>
-    </dl>
-  </div>
-  <div>
-    <AssetImage id="structure20-lineart-latest" detail="2026-10-28 通过" group="action" use-thumb />
-    <dl class="bunny-home-facts">
-      <div><dt>动作</dt><dd>SUN-05 张臂前冲</dd></div>
-      <div><dt>视角</dt><dd>俯视角，头胸领先</dd></div>
-      <div><dt>握法</dt><dd>两手同为正握</dd></div>
-    </dl>
-  </div>
-  <div>
-    <AssetImage id="sun05-pose-structure-latest" caption="SUN-05 人体结构稿，手中为占位杆" group="action" use-thumb />
-    <p>肩线、躯干与屈伸腿势用于对照张臂前冲，手中的占位杆只表示握持方向。</p>
-  </div>
-</div>
+<AssetImage id="daggers-dual-wield-latest" caption="角色右手反握内收，角色左手正握外展" group="action" use-thumb />
+
+<p class="bunny-section-links"><a href="/characters/bonnie/weapon#combat-stance">持握说明</a> · <a href="/history/origins#action">往期档案 · 林间前冲</a></p>

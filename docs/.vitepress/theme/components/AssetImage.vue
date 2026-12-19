@@ -11,6 +11,7 @@ const props = withDefaults(defineProps<{
   detail?: string
   group?: string
   useThumb?: boolean
+  showDimensions?: boolean
 }>(), { useThumb: false })
 
 const data = useCharacter(() => props.character)
@@ -35,7 +36,7 @@ const asset = computed(() => {
     :alt="asset.name"
     :caption="caption ?? asset.name"
     :lightbox-caption="asset.name"
-    :detail="detail"
+    :detail="showDimensions ? [asset.original.width + '×' + asset.original.height, detail].filter(Boolean).join(' ') : detail"
     :group="group"
     :asset-id="id"
   />

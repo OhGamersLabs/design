@@ -1,5 +1,21 @@
 <script setup lang="ts">
 import DefaultTheme from 'vitepress/theme'
+import { onBeforeUnmount, onMounted, watch } from 'vue'
+import { useData, withBase } from 'vitepress'
+import { previousEdition } from '../editions.mjs'
+
+const { page } = useData()
+function followBookmark() {
+  const path = '/' + page.value.relativePath.replace(/(\/|^)index\.md$/, '$1').replace(/\.md$/, '')
+  const target = previousEdition(path, location.hash, location.search)
+  if (target) location.replace(withBase(target))
+}
+onMounted(() => {
+  followBookmark()
+  window.addEventListener('hashchange', followBookmark)
+})
+watch(() => page.value.relativePath, followBookmark, { flush: 'post' })
+onBeforeUnmount(() => window.removeEventListener('hashchange', followBookmark))
 </script>
 
 <template>

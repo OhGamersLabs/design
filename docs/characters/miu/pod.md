@@ -30,4 +30,4 @@ aside: false
 
 ## 分件结构 <small>宇航服 · 头盔 · 太空舱蓝图</small> {#construction}
 
-<AssetImage id="pod-board-latest" detail="3520×2352 4K 灰人台宇航服、头盔与空载球形太空舱多视角蓝图" group="layer-2" />
+<AssetImage id="pod-board-latest" show-dimensions detail="灰人台宇航服、头盔与空载球形太空舱多视角蓝图" group="layer-2" />

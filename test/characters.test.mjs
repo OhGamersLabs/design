@@ -123,13 +123,8 @@ for (const count of [0, 1, 2]) test(`siteNav lists ${count} characters in one �
       { text: '剧情角色与敌方图鉴', link: '/world/cast', activeMatch: '^/world/cast' },
     ],
   }
-  const story = {
-    text: '主线连载', activeMatch: '^/story/',
-    items: [
-      { text: '连载总览', link: '/story/', activeMatch: '^/story/$' },
-      { text: '第 01 话：0.00 的游戏币', link: '/story/ep01', activeMatch: '^/story/ep01' },
-    ],
-  }
+  const story = { text: '主线故事', link: '/story/', activeMatch: '^/story/' }
+  const history = { text: '往期档案', link: '/history/', activeMatch: '^/history/' }
   const standards = {
     text: '通用规范', activeMatch: '^/standards/',
     items: [
@@ -143,7 +138,7 @@ for (const count of [0, 1, 2]) test(`siteNav lists ${count} characters in one �
   const expected = count ? [{ text: '角色', activeMatch: '^/characters/', items: [
     { text: 'Bunny', link: '/characters/bunny/', activeMatch: '^/characters/bunny/' },
     ...(count === 2 ? [{ text: 'Robot', link: '/characters/robot/', activeMatch: '^/characters/robot/' }] : []),
-  ] }, world, story, standards] : [world, story, standards]
+  ] }, world, story, standards, history] : [world, story, standards, history]
   assert.deepEqual(siteNav(loadCharacters(root).roster), expected)
 })
 for (const portrait of ['missing-latest', 'robot-original-latest']) test(`registry rejects portrait ${portrait} even without pages`, (t) => {
@@ -267,7 +262,7 @@ async function renderComponent(name, data, path, props = {}, frontmatter = {}) {
   const baseBodies = baseBodiesLoader.load()
   const world = worldLoader.load()
   const story = storyLoader.load()
-  const modules = { vue, 'vue/server-renderer': serverRenderer, vitepress: context.vitepress, '../data/site.data.mjs': { data }, '../data/base-bodies.data.mjs': { data: baseBodies }, '../../data/base-bodies.data.mjs': { data: baseBodies }, '../data/world.data.mjs': { data: world }, '../../data/world.data.mjs': { data: world }, '../data/story.data.mjs': { data: story }, '../../data/story.data.mjs': { data: story }, './components/WorldImage.vue': { default: empty }, './components/StoryImage.vue': { default: empty }, '../use-character': context.composable, './use-character': context.composable,
+  const modules = { vue, 'vue/server-renderer': serverRenderer, vitepress: context.vitepress, '../data/site.data.mjs': { data }, '../data/base-bodies.data.mjs': { data: baseBodies }, '../../data/base-bodies.data.mjs': { data: baseBodies }, '../data/world.data.mjs': { data: world }, '../../data/world.data.mjs': { data: world }, '../data/story.data.mjs': { data: story }, '../../data/story.data.mjs': { data: story }, './components/CoverPlate.vue': { default: empty }, './components/WorldImage.vue': { default: empty }, './components/StoryImage.vue': { default: empty }, '../use-character': context.composable, './use-character': context.composable,
     '../character-site.mjs': { assetById, buildAssetIndex, focusAfterStep, readingNeighbors, stepIndex }, './AssetImage.vue': { default: { props: ['id', 'group'], render() { return vue.h('figure', { 'data-image-id': this.id, 'data-group': this.group }) } } },
     './ReleaseImage.vue': { default: { props: ['src', 'group'], render() { return vue.h('figure', { 'data-source': this.src, 'data-group': this.group }) } } },
     './components/LayerCard.vue': { default: empty }, './components/ReferenceCard.vue': { default: empty }, './components/PagePager.vue': { default: empty }, './components/RedirectStub.vue': { default: empty } }
@@ -281,9 +276,9 @@ test('CharacterRoster renders the listed data with its thumbnail, date and decor
   const html = await renderComponent('CharacterRoster.vue', loadCharacters(root), 'index.md')
   assert.match(html, /class="character-card" href="\/characters\/fixture\/" data-character-id="fixture" data-asset-id="body-front-latest"/)
   assert.match(html, /src="\/site\/thumbs\/fixture\/body-front-latest.webp" width="24" height="32" alt="" loading="lazy" decoding="async"/)
-  assert.match(html, /class="character-card__name">Fixture<\/h2>/)
-  assert.match(html, /class="character-card__role">守卫<\/p>/)
-  assert.match(html, /最近更新 <time datetime="2026-11-16">2026-11-16<\/time>/)
+  assert.match(html, /class="character-card__name"[^>]*>Fixture<\/h2>/)
+  assert.match(html, /class="character-card__role"[^>]*>守卫<\/p>/)
+  assert.match(html, /最近更新 <time datetime="2026-11-16"[^>]*>2026-11-16<\/time>/)
   assert.match(html, /class="base-body-card" href="\/standards\/female-standard" data-base-body-id="female-standard" data-asset-id="female-standard-front-latest"/)
   assert.match(html, /class="base-body-card" href="\/standards\/female-curvy" data-base-body-id="female-curvy" data-asset-id="female-curvy-front-latest"/)
   assert.match(html, /class="base-body-card" href="\/standards\/male-standard" data-base-body-id="male-standard" data-asset-id="male-standard-front-latest"/)
@@ -339,7 +334,7 @@ test('world lore registry loads all five races and covers every listed character
   for (const parentId of ['renn-darrow', 'eileen-darrow']) {
     const card = world.storyCast.standardCards.find((c) => c.id === parentId)
     assert.ok(card, `Missing standardCard for ${parentId}`)
-    assert.equal(card.updated, '2026-12-07')
+    assert.equal(card.updated, '2026-12-09')
     assert.equal(card.expressionPlates.length, 6)
     for (const plate of card.expressionPlates) {
       assert.ok(plate.image, `Missing resolved image for ${plate.id}`)
@@ -373,7 +368,7 @@ test('world lore registry loads all five races and covers every listed character
     const childCard = world.storyCast.standardCards.find((c) => c.id === childId)
     assert.ok(childCard, `Missing standardCard for ${childId}`)
     assert.equal(childCard.collection, 'darrow')
-    assert.equal(childCard.updated, '2026-11-25')
+    assert.equal(childCard.updated, '2026-11-26')
     assert.equal(childCard.expressionPlates.length, 2)
     for (const plate of childCard.expressionPlates) {
       assert.ok(plate.image, `Missing resolved image for ${plate.id}`)
@@ -388,7 +383,7 @@ test('world lore registry loads all five races and covers every listed character
   const lornCard = world.storyCast.standardCards.find((c) => c.id === 'lorn-vele')
   assert.ok(lornCard)
   assert.equal(lornCard.collection, 'world')
-  assert.equal(lornCard.updated, '2026-11-25')
+  assert.equal(lornCard.updated, '2026-11-26')
   assert.equal(lornCard.expressionPlates.length, 3)
   for (const plate of lornCard.expressionPlates) {
     assert.ok(plate.image, `Missing resolved image for ${plate.id}`)
@@ -444,13 +439,12 @@ test('a card hero tab renders its own panel kind, phones show it whole, and unkn
   mutate(root, dir, 'home.json', (value) => { value.tabs[0].key = 'poster' })
   assert.throws(() => loadCharacters(root), /Invalid hero tab: poster/)
 })
-test('OriginNote selects the current character original with the existing caption and detail', async (t) => {
+test('OriginNote links to the character’s own archived drawing, without embedding an earlier design', async (t) => {
   const root = sandbox(t); addCharacter(root, 'robot')
   const html = await renderComponent('components/OriginNote.vue', loadCharacters(root), 'characters/robot/index.md')
-  assert.match(html, /data-image-id="robot-original-latest"/)
-  assert.match(html, /caption="画师原稿 · 设计依据"/)
-  assert.match(html, /detail="现行造型以本站三视为准"/)
-  assert.doesNotMatch(html, /data-group/)
+  assert.match(html, /href="\/history\/origins#robot"/)
+  assert.match(html, /往期档案 · 画师原稿/)
+  assert.doesNotMatch(html, /data-group|<img|data-image-id/)
 })
 test('ReleaseImage excludes every origins source from groups while retaining ordinary groups', async () => {
   const data = loader.load()

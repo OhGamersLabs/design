@@ -6,6 +6,20 @@ import { list, number, parseManifest, parseNames, readJson, record, text } from 
 
 const defaultRoot = fileURLToPath(new URL('../../', import.meta.url))
 
+export function pageCountLabel(pages) {
+  let next = 1
+  let spreads = 0
+  const number = n => String(n).padStart(2, '0')
+  for (const [index, page] of pages.entries()) {
+    const label = 'P' + number(next) + (page.spread ? '–' + number(next + 1) : '')
+    if (page.index !== index + 1 || page.pageLabel !== label) throw new Error('Missing or misnumbered story page: ' + label)
+    next += page.spread ? 2 : 1
+    if (page.spread) spreads++
+  }
+  if (!pages.length) throw new Error('Missing story pages')
+  return (next - 1) + ' 页全彩（' + (pages.length - spreads) + ' 单页 + ' + spreads + ' 组双页跨页）'
+}
+
 export function loadStory(root = defaultRoot) {
   const source = record(readJson(resolve(root, 'docs/.vitepress/data/story/story.json')))
   const manifestPath = resolve(root, 'catalog/story/manifest.json')
@@ -54,7 +68,7 @@ export function loadStory(root = defaultRoot) {
       enTitle: text(ep.enTitle),
       path: text(ep.path),
       updated: text(ep.updated),
-      pageCountLabel: text(ep.pageCountLabel),
+      pageCountLabel: pageCountLabel(pages),
       readingDirection: text(ep.readingDirection),
       coverAsset,
       coverThumb: { asset: coverAsset, ...assetById(assets, coverAsset).thumb },

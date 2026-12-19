@@ -100,11 +100,11 @@ releaseReady: false
 
 ## 总拆解与角色卡 {#breakdown}
 
-<p>八层完整 4K 分层拆解图谱、动态英雄角色卡与齐射驻地全火力展开立绘。</p>
+<p>完整的八层拆解图谱、动态英雄角色卡与齐射驻地全火力展开立绘。</p>
 </div>
 
 <div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="第 0 至第 7 层完整 4K 八层拆解与独立部件总图" />
+  <AssetImage id="breakdown-sheet-latest" show-dimensions detail="第 0 至第 7 层拆解与独立部件总图" />
   <AssetImage id="character-card-latest" detail="宽站重装动态角色卡 · 战队素灰底终稿" use-thumb />
 </div>
 

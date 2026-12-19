@@ -3,7 +3,7 @@
     {
       "key": "card",
       "label": "角色卡",
-      "caption": "原稿的站立持扳手姿势，换上完整造型，2026-11-22 定稿",
+      "caption": "原稿的站立持扳手姿势，换上完整造型",
       "assets": [
         "character-card-latest"
       ]
@@ -32,28 +32,28 @@
   ],
   "highlights": [
     {
-      "date": "2026-11-22",
-      "title": "角色卡定稿",
-      "asset": "character-card-latest",
-      "caption": "原稿的持扳手站姿，统一完整六层服装、外侧鞋旋钮与角色左腿青色登山扣。"
-    },
-    {
-      "date": "2026-11-22",
+      "date": "2026-12-14",
       "title": "六层穿戴完成",
       "asset": "back-rig-front-latest",
       "caption": "从女性标准素体到背部肩带背板与大扳手，每层配备 A 姿三视与 T 姿四视。"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-14",
+      "title": "全套拆解图",
+      "asset": "breakdown-sheet-latest",
+      "caption": "第 0 到第 5 层一图看完。"
+    },
+    {
+      "date": "2026-11-25",
       "title": "3×4 演技表定稿",
       "asset": "expressions-sheet-latest",
       "caption": "12 格 3×4 剧场版演技，穿蓝灰战术夹克立领，涵盖扛扳手核善笑、咬垫圈瞄准、三倍苦咖啡黑眼圈与被夸蹭鼻脸红。"
     },
     {
-      "date": "2026-11-22",
-      "title": "全套拆解图",
-      "asset": "breakdown-sheet-latest",
-      "caption": "第 0 到第 5 层一图看完。"
+      "date": "2026-11-23",
+      "title": "角色卡定稿",
+      "asset": "character-card-latest",
+      "caption": "原稿的持扳手站姿，统一完整六层服装、外侧鞋旋钮与角色左腿青色登山扣。"
     }
   ],
   "facts": [
@@ -107,7 +107,7 @@
   ],
   "chipNote": "小麦肤色与哑光深炭灰背板、枪灰金属件形成高对比工程识别。",
   "status": "本地审阅版，不是生产发布",
-  "updated": "2026-11-22",
+  "updated": "2026-12-14",
   "chapters": [
     {
       "id": "identity",

@@ -31,4 +31,4 @@ aside: false
 - **无袖章角色右大臂与角色左大臂竖拉链袋**：严格沿用双主角统一的无袖章红线，罗娅角色右大臂（正面图位于画面左边，背面图位于画面右边）保持 100% 干净无章的冷灰白拼板岩灰切块（`OG` 徽章专属留于金币上）；角色左大臂（正面图位于画面右边，背面图位于画面左边）嵌一只竖向黑橙拉链袖袋，袖口以单按扣冷灰白折片收束于黑银手套腕环上方。
 - **居中分叉双尖燕尾后摆**：背部腰际以下延伸出居中倒 V 分叉燕尾后摆，贴合身形轻盈悬停于大腿后侧，不遮挡后侧短裤袋与膝弯双黑带。
 
-<AssetImage id="female-parka-board-latest" group="layer-8-structure" detail="3520×2352 原生 4K 燕尾派克外套无章角色右袖与分件结构板" />
+<AssetImage id="female-parka-board-latest" group="layer-8-structure" show-dimensions detail="原生 燕尾派克外套无章角色右袖与分件结构板" />

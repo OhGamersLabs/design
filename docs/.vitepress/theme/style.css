@@ -65,32 +65,14 @@ body {
   align-items: center;
   gap: 10px;
 }
-.VPNavBarTitle .title::before {
-  content: "契";
-  display: inline-grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  background: var(--artbook-vermilion);
-  border: 1px solid #962819;
-  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .24);
-  color: #fffdf9;
-  font-family: var(--artbook-serif);
-  font-size: 14px;
-  font-weight: 700;
+/* Keep search and the flyouts reachable on compact screens. */
+@media (max-width: 480px), (min-width: 768px) and (max-width: 1020px) {
+  .VPNavBarTitle .title { font-size: 14px; gap: 4px; }
+  .VPNavBarTitle .og-site-nav-mark { margin-right: 2px; width: 25px; }
 }
-/* Keep the search and menu controls on-screen beside the atlas title. */
-@media (max-width: 440px), (min-width: 768px) and (max-width: 900px) {
-  body:has(.world-page--starport) .VPNavBarTitle .title {
-    font-size: 14px;
-    gap: 4px;
-  }
-  body:has(.world-page--starport) .VPNavBarTitle .title::before { display: none; }
-  body:has(.world-page--starport) .VPNavBarTitle .og-site-nav-mark { margin-right: 2px; width: 25px; }
-}
-@media (max-width: 360px), (min-width: 768px) and (max-width: 805px) {
-  body:has(.world-page--starport) .VPNavBarTitle .title { font-size: 12px; }
-  body:has(.world-page--starport) .VPNavBarTitle .og-site-nav-mark { display: none; }
+@media (max-width: 360px), (min-width: 768px) and (max-width: 900px) {
+  .VPNavBarTitle .title { font-size: 12px; }
+  .VPNavBarTitle .og-site-nav-mark { display: none; }
 }
 .VPHome { padding-bottom: 80px !important; }
 .VPHomeHero { padding-top: 88px !important; padding-bottom: 56px !important; }
@@ -161,7 +143,7 @@ body {
 .bunny-hero__panel--tpose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 6px; }
 .bunny-hero__panel .release-image__caption, .bunny-hero__panel .release-image__hint { display: none; }
 .bunny-hero__tabbar { display: flex; align-items: center; flex-wrap: wrap; gap: 0 18px; padding: 0 12px; background: var(--bunny-paper); border-bottom: 1px solid var(--bunny-rule-strong); }
-.bunny-hero__tabs { display: flex; gap: 2px; }
+.bunny-hero__tabs { display: flex; flex-wrap: wrap; gap: 2px; }
 .bunny-hero__tabs button { padding: 11px 12px 9px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--bunny-ink-2); font-size: 15px; white-space: nowrap; cursor: pointer; }
 .bunny-hero__tabs button[aria-selected="true"] { border-bottom-color: var(--bunny-orange); color: var(--bunny-ink); font-weight: 600; }
 .bunny-hero .bunny-hero__view-caption { margin: 0 0 0 auto; padding: 8px 0; color: var(--bunny-ink-2); font-size: 13px; }
@@ -365,7 +347,7 @@ body {
   .bunny-hero__panel { aspect-ratio: 4 / 3; }
   .bunny-hero__panel .release-image__trigger img { object-fit: cover; object-position: 42% 40%; }
   .bunny-hero__panel--three .release-image__trigger img, .bunny-hero__panel--tpose .release-image__trigger img, .bunny-hero__panel--card .release-image__trigger img { object-fit: contain; }
-  .bunny-hero__tabs button { padding: 10px 8px 8px; font-size: 14px; }
+  .bunny-hero__tabs button { padding: 10px clamp(3px, 1.4vw, 8px) 8px; font-size: 14px; }
   .bunny-hero .bunny-hero__view-caption { width: 100%; margin-left: 0; padding-top: 0; }
   .bunny-idcard { padding: 20px 18px; }
   .bunny-page--home .bunny-idcard { margin-top: 16px; }

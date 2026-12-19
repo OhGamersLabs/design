@@ -3,7 +3,7 @@
     {
       "key": "card",
       "label": "角色卡",
-      "caption": "原稿的低姿持枪战备站姿，换上完整造型并拉直枪管，2026-11-22 定稿",
+      "caption": "原稿的低姿持枪战备站姿，换上完整造型并拉直枪管",
       "assets": [
         "character-card-latest"
       ]
@@ -32,28 +32,28 @@
   ],
   "highlights": [
     {
-      "date": "2026-11-22",
-      "title": "角色卡定稿",
-      "asset": "character-card-latest",
-      "caption": "低姿战备双手持握刚性一体重型能量步枪，统一钢钴蓝对称臂甲、双膝枪灰护膝与笔直枪轴。"
-    },
-    {
-      "date": "2026-11-22",
+      "date": "2026-12-13",
       "title": "六层穿戴完成",
       "asset": "rifle-front-latest",
       "caption": "从重壮男素体到等比斜挂重型步枪与背部导轨，每层配备 A 姿三视与 T 姿四视。"
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-13",
+      "title": "全套拆解图",
+      "asset": "breakdown-sheet-latest",
+      "caption": "第 0 到第 5 层一图看完。"
+    },
+    {
+      "date": "2026-11-25",
       "title": "3×4 演技表定稿",
       "asset": "expressions-sheet-latest",
       "caption": "12 格 3×4 剧场版演技，打通无面罩僵硬微笑、半解呼吸面罩端杯吹热气与全扣绿光 V 镜实战锁敌三态。"
     },
     {
-      "date": "2026-11-22",
-      "title": "全套拆解图",
-      "asset": "breakdown-sheet-latest",
-      "caption": "第 0 到第 5 层一图看完。"
+      "date": "2026-11-23",
+      "title": "角色卡定稿",
+      "asset": "character-card-latest",
+      "caption": "低姿战备双手持握刚性一体重型能量步枪，统一钢钴蓝对称臂甲、双膝枪灰护膝与笔直枪轴。"
     }
   ],
   "facts": [
@@ -107,7 +107,7 @@
   ],
   "chipNote": "哑光炭黑战术长裤与卡其长袖托底，衬托高对比银白闭合 OG 胸甲与钢钴蓝对称重甲。",
   "status": "本地审阅版，不是生产发布",
-  "updated": "2026-11-22",
+  "updated": "2026-12-13",
   "chapters": [
     {
       "id": "identity",

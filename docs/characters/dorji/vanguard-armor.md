@@ -31,4 +31,4 @@ aside: false
 - **前胸核心甲与紧凑脊甲桥**：前胸安装折面科技白配亮橘点缀的立体核心胸甲，正中嵌一条横向电光青光条与双侧肋橘边织带；背面在肩胛正中挂载对应 Q 版背包中缝脊骨的白橘双青缝紧凑脊甲桥，不遮盖上背无袖内搭轮廓。
 - **双前臂六边形盾牌臂铠**：双上臂仍全程裸毛且绝不加肩甲；双前臂包裹科技白配亮橘折角的多边形重盾臂铠，前缘镶嵌垂直电光青硬光刃口，角色左前臂与角色右前臂白盾外侧均保持纯净素白无字。
 
-<AssetImage id="vanguard-armor-board-latest" group="layer-6-structure" detail="3520×2352 灰模分件与穿戴结构" />
+<AssetImage id="vanguard-armor-board-latest" group="layer-6-structure" show-dimensions detail="灰模分件与穿戴结构" />

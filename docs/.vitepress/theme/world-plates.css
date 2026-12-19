@@ -1,0 +1,123 @@
+.world-relic-card {
+  padding: 22px 24px 24px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg);
+}
+.world-relic-card__head h3,
+.world-relic-card__head h4 {
+  margin: 6px 0 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.mountain-side {
+  max-height: calc(100dvh - var(--vp-nav-height) - 36px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+@media (max-width: 760px) {
+  .world-page--starport.bunny-page--inner { display: flex; flex-direction: column; gap: 22px; }
+  .mountain-side { position: static; order: 2; width: 100%; max-height: none; }
+  .world-page--starport > .bunny-page__body { width: 100%; }
+}
+.world-starport-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 20px 0 32px;
+}
+.world-starport-fact {
+  padding: 12px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+.world-starport-fact dt {
+  margin: 0;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  font-weight: 600;
+}
+.world-starport-fact dd {
+  margin: 4px 0 0;
+  color: var(--vp-c-text-1);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.world-starport-fact dd small {
+  display: block;
+  margin-top: 2px;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+  font-weight: 400;
+}
+.world-starport-plates {
+  display: grid;
+  gap: 22px;
+  margin: 18px 0 28px;
+}
+#starport-chart-02 {
+  scroll-margin-top: calc(var(--vp-nav-height) + 16px);
+}
+.world-starport-plates--spaced {
+  margin-top: 22px;
+}
+.world-starport-zone__head h3 {
+  margin: 6px 0 10px !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+}
+.world-starport-pov {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+.world-starport-pov__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+.world-starport-pov__grid :deep(.release-image) {
+  margin: 0 !important;
+}
+@media (max-width: 760px) {
+  .world-starport-pov__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.world-relic-card :deep(.release-image) {
+  margin: 16px 0 18px;
+}
+.world-relic-badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 12px;
+}
+.world-relic-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+}
+.world-relic-badge b {
+  color: var(--vp-c-text-1);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.world-relic-badge span {
+  color: var(--vp-c-text-2);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+@media (max-width: 640px) {
+  .world-relic-card {
+    padding: 16px;
+  }
+}

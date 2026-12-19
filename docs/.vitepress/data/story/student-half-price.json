@@ -1,0 +1,522 @@
+{
+  "title": "学生半价",
+  "status": "最新审阅稿",
+  "date": "2026-12-13",
+  "readerSha256": "429b0e727abc8d487f7678b53d8a330c8a3b9d66b2918ea787c8d4336502d2f4",
+  "scenes": [
+    {
+      "at": 1,
+      "name": "运河",
+      "time": "清晨六点"
+    },
+    {
+      "at": 9,
+      "name": "修船小院",
+      "time": "晨"
+    },
+    {
+      "at": 18,
+      "name": "回响水手酒馆",
+      "time": "午前"
+    },
+    {
+      "at": 22,
+      "name": "旧货桥",
+      "time": "午后"
+    },
+    {
+      "at": 35,
+      "name": "金秤云台",
+      "time": "稍早"
+    },
+    {
+      "at": 42,
+      "name": "巨柱脚下",
+      "time": "傍晚"
+    },
+    {
+      "at": 49,
+      "name": "云台外廊",
+      "time": "傍晚"
+    },
+    {
+      "at": 54,
+      "name": "三岔死角",
+      "time": "入夜"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "title": "雾里",
+      "span": 1,
+      "panels": 3,
+      "sha256": "82f3648773012a864eb3cc0e1633a10987e68792bc087000d454e4fe361c39b5",
+      "thumbSha256": "081045ddec06423b5aa34b93eba51e484c0c6331f9fe425f2f3269d4ade59a01"
+    },
+    {
+      "page": 2,
+      "title": "底下",
+      "span": 1,
+      "panels": 4,
+      "sha256": "9feecc11b325530195e8c07971d639f91acee21d54b70b0004e01850a9d28bd2",
+      "thumbSha256": "322abd3935017d4b645c1b43e16e2721d708c0a23977421d24ef9a18814a8df8"
+    },
+    {
+      "page": 3,
+      "title": "手气",
+      "span": 1,
+      "panels": 3,
+      "sha256": "701d60cbf53d27c56cafb12a36bb736fc60c3ee8d44db038769fa4ee54d9b0f9",
+      "thumbSha256": "38e178a573e3398980c86ac928f0ffded8fa170c3f8592817b3ee01ec6309407"
+    },
+    {
+      "page": 4,
+      "title": "八回",
+      "span": 1,
+      "panels": 4,
+      "sha256": "3755a9730fb37d0e40ed68e31bd585f4d88f037c9d532d18dafd0c1251265686",
+      "thumbSha256": "6189d4f144c1ba5284abbe7965618681203827e5b3d5d050cbf9980080d04b47"
+    },
+    {
+      "page": 5,
+      "title": "远征一号",
+      "span": 1,
+      "panels": 3,
+      "sha256": "19b1c1128460d05054f160a2b3a66a005e59eab77a746241eeaff5978d278992",
+      "thumbSha256": "ea109deed1508ab46ac266812ead4801604cddf017453af199e530571248a004"
+    },
+    {
+      "page": 6,
+      "title": "谁输谁下",
+      "span": 1,
+      "panels": 3,
+      "sha256": "435f079579a5991c141144affd789da12575d067bd2d1b8ce4834d4e157e1a5b",
+      "thumbSha256": "b41df459c4afb53b729c06b84d823b64a9f2227a27be7caeb407c9909928cf2f"
+    },
+    {
+      "page": 7,
+      "title": "开港纪念周",
+      "span": 1,
+      "panels": 1,
+      "sha256": "4a610019ce25203bdf8a9fc0d6ae50ada34f0e9d42035a623320be90abe619b7",
+      "thumbSha256": "f2f5a7d2b3971a5c60f69eb7ab530633a7d0b768c2deaee8938340b35e3cfb39"
+    },
+    {
+      "page": 8,
+      "title": "加一单",
+      "span": 1,
+      "panels": 3,
+      "sha256": "3501b30ef2822f408ef50657f13d90ab1505a133dda33ad331e6435a149043c3",
+      "thumbSha256": "0ac887ddd57e347f61a51dd52952ada8a0c95bbaa93d315bd19e9c77abc30b5c"
+    },
+    {
+      "page": 9,
+      "title": "有你的",
+      "span": 1,
+      "panels": 4,
+      "sha256": "65a4890252d2b432bdd5a46703cfea0c9a668d4375f7e043fa7cb6689d5c92d3",
+      "thumbSha256": "e97347a3b0de1b9a0b806fa4f7b49d306a3b1b438cb3f85fd93bd5adb6918d10"
+    },
+    {
+      "page": 10,
+      "title": "姜多",
+      "span": 1,
+      "panels": 4,
+      "sha256": "d2e54e1e87e92cf5e4dd7f711ec7ac46a2c39e65a0027c7c2fe604739de3c129",
+      "thumbSha256": "bc5ed7127c77efa6a2dc87526fc7d960487d547f6ea64922db33b6dbcbebc26b"
+    },
+    {
+      "page": 11,
+      "title": "四十七锚",
+      "span": 1,
+      "panels": 4,
+      "sha256": "773c13b7f4f50eaf34345eab66c4c878c472569e6b8ba9b3a58e6002c09b7fac",
+      "thumbSha256": "c9b078554db420135a2077ed79140ec3f74ba00e7fb72ca4c684e2dd5a7e0f2b"
+    },
+    {
+      "page": 12,
+      "title": "绝版",
+      "span": 1,
+      "panels": 4,
+      "sha256": "10ce0ecdd3750466580ebebea05956a1c0eecb75165fe8c86451cb876223967f",
+      "thumbSha256": "35262e55ad31bc846fd8b64003d88ed49bc3c9484a8d5e15e4acc92ea4ae67c7"
+    },
+    {
+      "page": 13,
+      "title": "同一条船",
+      "span": 1,
+      "panels": 3,
+      "sha256": "07e0cc7f8e106071a7c8f9cd6e5300e255b6689b2ce0fbd248a0cbcaea8cf16e",
+      "thumbSha256": "dc97eec5447a67af8677bcbe3fce21d8f8a517d706b05a7cc44aeb61b201576c"
+    },
+    {
+      "page": 14,
+      "title": "两名",
+      "span": 1,
+      "panels": 4,
+      "sha256": "313e197504a39d5f501838e471222472156cd926c79033d24e8daa269143a9ed",
+      "thumbSha256": "68b19c0428f4ef90cb3a1661d36b4a7812db99021f0e08843932b0a40a612998"
+    },
+    {
+      "page": 15,
+      "title": "站直",
+      "span": 1,
+      "panels": 4,
+      "sha256": "e81b9fd661abd9ed8f19e8e3dce287b585568db3830fbefe0760185c745bf1d5",
+      "thumbSha256": "340023faf72f55262ab61688a5e5fabdc0bfaaa03e0c0d171453980acae2e1b7"
+    },
+    {
+      "page": 16,
+      "title": "十一分钟",
+      "span": 1,
+      "panels": 3,
+      "sha256": "a4747452368307b52ebe1553fb5f7d14982e70cfb904af49ca92feccb1887a30",
+      "thumbSha256": "ce1a46af1d3baa9f2f8a16712ccced30d747fd03294e54445210f048045953f9"
+    },
+    {
+      "page": 17,
+      "title": "放不下",
+      "span": 1,
+      "panels": 4,
+      "sha256": "98b03ffc2333b0d56e303846d9c7ad2134288a9c1fca74faad9ecd0133a7d09d",
+      "thumbSha256": "53bd591d353783d666beb7bc5f967afbcd853c677f524e3dc53fdd76901f937a"
+    },
+    {
+      "page": 18,
+      "title": "自荐",
+      "span": 1,
+      "panels": 4,
+      "sha256": "9575c392de5b619ea4e33725bedd37049c79326890897349f71a0571438d9a6c",
+      "thumbSha256": "3b29e04cb16068b4a51fd1f959a120611f91ca7cf44d3a975709d96a0af7e635"
+    },
+    {
+      "page": 19,
+      "title": "学生半价",
+      "span": 1,
+      "panels": 4,
+      "sha256": "f89e6ea3b10e453d42096ae74ab35a81f05dda88d347b1341d9adbf89d5ff5f1",
+      "thumbSha256": "fca6998d8f72e87e99c2e389242ca31bb022801b6f4bbac8b6e87062e0d1d07d"
+    },
+    {
+      "page": 20,
+      "title": "今日归港",
+      "span": 1,
+      "panels": 3,
+      "sha256": "ac14c696e0e6de56dcacda7a9c88f9b7db2f4ddb4460ae8fea8dc70074c8a534",
+      "thumbSha256": "47cf455fd047241fb434e4bddc17b4a4f12889ec108276f7975d6db9a9e494fb"
+    },
+    {
+      "page": 21,
+      "title": "另外四十",
+      "span": 1,
+      "panels": 4,
+      "sha256": "b170c6bee4454d6cd292c1acab986c877dad7c130fc0383376d56e04feb32518",
+      "thumbSha256": "40ce95732c5b2c490acce8e112f5c64fa1b987eb59216fa2d78538f8df51e010"
+    },
+    {
+      "page": 22,
+      "title": "最后一张",
+      "span": 1,
+      "panels": 4,
+      "sha256": "cbf0676ef5550e5efbec7593355336a29bea19c1d83a25e23a9028fea34ad56a",
+      "thumbSha256": "2528b95d8f1b719b17a97eb9ed6b92bb91dc34d5650fad8733fb5e3966137a4b"
+    },
+    {
+      "page": 23,
+      "title": "别翻",
+      "span": 1,
+      "panels": 4,
+      "sha256": "06459590b047137362ab255a440f95ded8e911d65573e2c68139152b0eb7cded",
+      "thumbSha256": "29d26fc8853e64bb2437398460033f618e544e86c06fb91e79651410c0142780"
+    },
+    {
+      "page": 24,
+      "title": "名字",
+      "span": 1,
+      "panels": 4,
+      "sha256": "72ebeec0fd1275f80154561c0768477583190937dc8d3d9a49f9deb4a9975a8d",
+      "thumbSha256": "e5bb99234aed2bcf3c2e3bddc50e1dcf325d923468fd94c8e5478a68bcb08faf"
+    },
+    {
+      "page": 25,
+      "title": "送行",
+      "span": 1,
+      "panels": 4,
+      "sha256": "d36f6273303e77f754a81b822b434bd5327eac6108a060f256fe464f4e05cf64",
+      "thumbSha256": "3d93703681f48f15f97c491c641fead669d00091394eb27733e682ed2d3cab08"
+    },
+    {
+      "page": 26,
+      "title": "零钱",
+      "span": 1,
+      "panels": 4,
+      "sha256": "2f5ff48547ba1a4341898a882dbfdbd847cc0caf8a13b756a3ff7194cd5f29fc",
+      "thumbSha256": "af0cd972aec8d2e6f5f00aa3a3d22911803602b09bccd5ab769d8e22d39a1e2d"
+    },
+    {
+      "page": 27,
+      "title": "长途",
+      "span": 1,
+      "panels": 3,
+      "sha256": "1bc744502e8d6bca4544582d5b3e2de47d754702c1ef5efc8b9d8762780b960d",
+      "thumbSha256": "ef2c802bb02d5a68045ef81d8f87add818164aa13d9b8d28d63d174c0c2ecb10"
+    },
+    {
+      "page": 28,
+      "title": "四条",
+      "span": 1,
+      "panels": 1,
+      "sha256": "89fc3a6374d9cbf11b752d1c01a3cdcea5790f5ab75cdf92f756d597c4e5c6b0",
+      "thumbSha256": "8abea22d640274d63e7337f7b55f79921f93ea952e34fa68e1b663faf96c8ef6"
+    },
+    {
+      "page": 29,
+      "title": "六条",
+      "span": 1,
+      "panels": 3,
+      "sha256": "97235a54c3260a4ce9c1f1b8ad3f0ce82002803eda29cdd232642da26c580e49",
+      "thumbSha256": "f966db5d4026698f21f338e852af4dbcf843e2e04fa5f60c4a6f05c2d77e92a5"
+    },
+    {
+      "page": 30,
+      "title": "怎么排",
+      "span": 1,
+      "panels": 2,
+      "sha256": "7a7bfb119c2d8f7b981246b77db050dd62669533985440674ffe884d7d2e564c",
+      "thumbSha256": "8ae7c60444251f52466b585342641cfc9378e6aa2278fa7d90507561c44a1e13"
+    },
+    {
+      "page": 31,
+      "title": "结账",
+      "span": 1,
+      "panels": 4,
+      "sha256": "513645b7dd7b0ce12f3f36c6f01bee9f93de24947bfb7a2117a341e73187cf57",
+      "thumbSha256": "8366a941d3c9893abf16c892c1e6a5d98f7abdcabdb100cd267f25bce6814df9"
+    },
+    {
+      "page": 32,
+      "title": "接着",
+      "span": 1,
+      "panels": 3,
+      "sha256": "2e40d7f9b0b8dd1553a082267cb480a6974ae9b24ac09ed89f9f17b66ec103ff",
+      "thumbSha256": "f310f55d0259ab218eb6e7864b8fd3cf6a90989f125089585596f92ccb319ba2"
+    },
+    {
+      "page": 33,
+      "title": "一个都没落下",
+      "span": 1,
+      "panels": 4,
+      "sha256": "8dfdb9ce58e6a73a4069d4e38194247413e71a8528a82439c57b181b6e2ba73a",
+      "thumbSha256": "9a2f7d7c733cb4239e5a868ba9144fd75c3da05de15261dffa67fbd5de2169b3"
+    },
+    {
+      "page": 34,
+      "title": "桥洞",
+      "span": 1,
+      "panels": 3,
+      "sha256": "f24b52c16c40e42f49ba3a11323d25ce4b7e02a6957f84f497be83271b906729",
+      "thumbSha256": "b9de1a7eceecfd9491c1238734071efb4b9f79b40ef5abe70c21b5864012467d"
+    },
+    {
+      "page": 35,
+      "title": "焦糖",
+      "span": 1,
+      "panels": 3,
+      "sha256": "27ac6a5b4448ccf0ba88731cdaea64ab072dae3a59d9e159494793a66cb973d2",
+      "thumbSha256": "e6051a1392052697d98cf5badc1320af1b89544b3bc21c9aeb22517abe25ce3c"
+    },
+    {
+      "page": 36,
+      "title": "报位置",
+      "span": 1,
+      "panels": 3,
+      "sha256": "14b3185a65c4d57b743837c544d68a29bde4c63c15e409b50b70564915064a0d",
+      "thumbSha256": "1d732fac39d7017a9498dfef7ef9403ccb81ba730faecc1eadb61d8211df907c"
+    },
+    {
+      "page": 37,
+      "title": "接单",
+      "span": 1,
+      "panels": 4,
+      "sha256": "99b58a74e1db1b844037940979b0614e414db7e89f065f752a46c320568dec84",
+      "thumbSha256": "fe2b22380dbab582ec050d8dd3154deed68de8642e2cab1a70e72e6824b6d744"
+    },
+    {
+      "page": 38,
+      "title": "申请",
+      "span": 1,
+      "panels": 4,
+      "sha256": "a298d6012c6822fbd23874f7c3f1510d83dce93eec87b4aa32595b4b46f98a27",
+      "thumbSha256": "5b26bb2666ab938740c9dde84b5711f9095a999f0222be32be779fdc3fb28495"
+    },
+    {
+      "page": 39,
+      "title": "换盘",
+      "span": 1,
+      "panels": 4,
+      "sha256": "33493cbebce9b0edf4b9330a55f969ce60218acd0864f0e323cdd7e56ca415c8",
+      "thumbSha256": "1708a809ceab484e6080b483d6425c415ce29b8f1be9fe9b9cbd2bf55e5eefad"
+    },
+    {
+      "page": 40,
+      "title": "那扇门",
+      "span": 1,
+      "panels": 3,
+      "sha256": "aa8a8f1bcd0b79bde93e93a8976cb52e12d23c1ed31e0314fe60cd861c27bcfd",
+      "thumbSha256": "f1c8f69dc92b6c368215edc7bdbe6f2f3e5a001ccff7e46669f1f01613fe8483"
+    },
+    {
+      "page": 41,
+      "title": "请慢用",
+      "span": 1,
+      "panels": 3,
+      "sha256": "602c8c81c803b78501305c55cbed129b89c8e6be0e3cb8c0692a3bf753b91ab0",
+      "thumbSha256": "829beb55d3a279c5b6ea4883aa1cdfd6cf5a5b114b1f047ec2924879e99a1778"
+    },
+    {
+      "page": 42,
+      "title": "又见碎花",
+      "span": 1,
+      "panels": 4,
+      "sha256": "7be5bbe2d60f1571340d23ec529a82ee046ea18b046d045546540710ee02b1f0",
+      "thumbSha256": "1775d98fc60e1d8b58b25f74ba7872192e6fa5bda92024c4156b84dc3034c62e"
+    },
+    {
+      "page": 43,
+      "title": "收好",
+      "span": 1,
+      "panels": 4,
+      "sha256": "c99244746fa7dd5bae9714b8aa9d2875c2c7de087d23541df5011666c158e901",
+      "thumbSha256": "5343672778b27db04fa0e415f54fa659d2179992d74958285f528f5d9fb3b65f"
+    },
+    {
+      "page": 44,
+      "title": "一道缝",
+      "span": 1,
+      "panels": 4,
+      "sha256": "044409e05e9fb60db5017457264366da50e35b519019c92e8291af3e8d469086",
+      "thumbSha256": "6e8d9e608ea6f145d7837638a69de874ede4a626e219b0f14a96e6a29a8f4788"
+    },
+    {
+      "page": 45,
+      "title": "再等一步",
+      "span": 1,
+      "panels": 4,
+      "sha256": "1b8305985439e7b32fcd4567466ab07ee62571feb6c249dd07afba9b0cf4c469",
+      "thumbSha256": "80b0c32d492a2f9e5d57d94718b65e33abdc9a5e76d6f6c5be317c320bfc4130"
+    },
+    {
+      "page": 46,
+      "title": "积雨",
+      "span": 1,
+      "panels": 3,
+      "sha256": "1ffa680c8ebc871d9e69a1c97c7c1d6f9a15ca1b05c247de2e89be276fbf38fd",
+      "thumbSha256": "d13016b411251abce063763ef333f0b1250fba0acbfa3ddafa2b669e6b3c3121"
+    },
+    {
+      "page": 47,
+      "title": "分工",
+      "span": 1,
+      "panels": 4,
+      "sha256": "1d707de9019c6e2142aedd340edb5610d4a1cd9a7f9de9b746e93921895e7c08",
+      "thumbSha256": "28900096e8168c41541cdddfa1cbca7c72a2f27153de428e8a1e4dbbe3b592c7"
+    },
+    {
+      "page": 48,
+      "title": "止痛贴",
+      "span": 1,
+      "panels": 4,
+      "sha256": "5b5f3069796941465b43f028ffe794191fb11a74023bdd0ce659984811dd273b",
+      "thumbSha256": "a157479ed880ea2ac6cbfb1aa63da1820fd6f3076e2b68571b77be119eb52292"
+    },
+    {
+      "page": 49,
+      "title": "最后一只",
+      "span": 1,
+      "panels": 3,
+      "sha256": "e7c73820c64b8d3a174e63b33921d32a3a129b03bef984f2cb3a71f1c58ead23",
+      "thumbSha256": "ca766273ce74e6b02d1eb17e629ebaa28c59408f4897777aa3aae65d5affdef7"
+    },
+    {
+      "page": 50,
+      "title": "空了",
+      "span": 1,
+      "panels": 4,
+      "sha256": "c5e9b54a69ff5a31e631098d1317cbfb9830361ec5e739e4abb16e61b7ad1a54",
+      "thumbSha256": "9245a43d12fed3116ebabd7bb0330f43bed40fa7acf22b9a888bcd000588c701"
+    },
+    {
+      "page": 51,
+      "title": "回廊",
+      "span": 1,
+      "panels": 3,
+      "sha256": "1a05c4f38d1fa5a9ff081013e6bebed169cf8b32ee76d4def9a8a1eb448da4a2",
+      "thumbSha256": "0d5a3ad686c09c4b8691307a08440052343ce895abeea301a032f05cf9e77f83"
+    },
+    {
+      "page": 52,
+      "title": "加钱",
+      "span": 1,
+      "panels": 4,
+      "sha256": "c75beebf0e8fefcb3433f96f60e3e2fffd5549b4e1a45d9484c145bb1ce3c8e3",
+      "thumbSha256": "bc061a1912f3ce3e18a2e410a7ec433a3cb5e70e60b90b882c8f4fa50c07e824"
+    },
+    {
+      "page": 53,
+      "title": "薄牌",
+      "span": 1,
+      "panels": 3,
+      "sha256": "b1e6e6cff2f7275756520a92fb5db60a4c843b29de755d7833f7a1b5f1693359",
+      "thumbSha256": "9a19fc8f9f7165d91a0a10526d2509580a5fb70235e7d944c673a7ab72068eba"
+    },
+    {
+      "page": 54,
+      "title": "岔路",
+      "span": 1,
+      "panels": 3,
+      "sha256": "a34341b459fa024653eb55ebbe00c029c0da6c364ec4345f2c5f501c3a6826b9",
+      "thumbSha256": "56d4c1e90fe2b5f41d1ca7c4f51a00728245d06d971030c5676c0575493f59e2"
+    },
+    {
+      "page": 55,
+      "title": "左边",
+      "span": 1,
+      "panels": 3,
+      "sha256": "df439122c883d17072be6a0adc62531c05e57bd9b5d0f943458c738a5cff00e2",
+      "thumbSha256": "73b60d21a753d64ccf11a4ce9bf2a8454d38193e1d1add79e4bba8c6c915593b"
+    },
+    {
+      "page": 56,
+      "title": "老规矩",
+      "span": 1,
+      "panels": 3,
+      "sha256": "9900670e5d26e94ce22007a495fac2a42f0c50f7e0ab3d7edc49e148b60792fe",
+      "thumbSha256": "16c15c2a39ae081a76e4cf95c681c22c1d2897c650a29b680d21be84a05806a8"
+    },
+    {
+      "page": 57,
+      "title": "下面看看",
+      "span": 1,
+      "panels": 3,
+      "sha256": "357244a472ef01ab3dd94106c3d368a70caaa93efa785cd65a26951fca5d8efd",
+      "thumbSha256": "69d9aec9a8c0efe9eb0ac39ea7b730ce7ab5fd943692fc4fe963856fdaf23671"
+    },
+    {
+      "page": 58,
+      "title": "正面",
+      "span": 1,
+      "panels": 4,
+      "sha256": "01f1a57102272b7659bfa6a81747cd79680012b32b162572662291ff64391b24",
+      "thumbSha256": "0242bcbbae4888ed51fafa560194f2a8325b7b7eba555c56b34b30d32cd76959"
+    },
+    {
+      "page": 59,
+      "title": "你俩",
+      "span": 2,
+      "panels": 1,
+      "sha256": "abe22bce9a49047ae2b56fbf560a5a41d84f5fe630b44b3f451bac6d93381ff5",
+      "thumbSha256": "b46161aa58d3fc54d09a6dafd8bb1a56dafa66cdb1a2b2940d2dfddc1fd7b870"
+    }
+  ]
+}

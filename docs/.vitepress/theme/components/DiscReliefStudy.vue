@@ -1,18 +1,21 @@
 <script setup lang="ts">
+import { withBase } from 'vitepress'
 import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
 import { data as city } from '../../data/white-tower-relief.data.mjs'
 import WhiteTowerAtlas from './WhiteTowerAtlas.vue'
 import WorldImage from './WorldImage.vue'
 
 const expanded = ref(false)
+const plan = ref('lower')
 const plates = [city.relief.hero, ...city.relief.trails]
 const pages = new Set([
-  'starport-relief', 'disc-plan', 'starport-section', 'starport-crossing', 'starport-trails',
+  'starport-relief', 'disc-plan', 'wt-plan-lower', 'wt-plan-upper', 'starport-section', 'starport-crossing', 'starport-trails',
   'starport-survey', ...city.relief.trails.map(t => 'trail-' + t.key),
 ])
 async function followPage() {
   const page = window.location.hash.slice(1)
   if (!pages.has(page)) return
+  if (page.startsWith('wt-plan-')) plan.value = page.slice(8)
   expanded.value = true
   await nextTick()
   document.getElementById(page)?.scrollIntoView()
@@ -33,12 +36,13 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', followPage))
 <template>
   <section id="disc-relief" class="disc-relief" aria-labelledby="relief-title">
     <h2 id="relief-title">五公里双层城手稿存档</h2>
-    <p>上盘西接山脊，下城沿峡湾伸向东海湾。这里的地形、步道与入口参数只适用于这版双层城。现行山城请看<a href="#starport-plan">塔庭与五片街坊</a>。</p>
+    <p>上盘西接山脊，下城沿峡湾伸向东海湾。这里的地形、步道与入口参数只适用于这版双层城。现行山城请看<a :href="withBase('/world/starport#starport-plan')">塔庭与五片街坊</a>。</p>
+    <p><a :href="withBase('/catalog/world/wt-relief-notes.md')" download>下载步道测量手稿 ↓</a></p>
     <button type="button" aria-controls="relief-pages" :aria-expanded="expanded" @click="toggle">
       {{ expanded ? '收起山海手稿' : '展开总图、纵剖与四条步道' }}
     </button>
     <div id="relief-pages">
-      <WhiteTowerAtlas v-if="expanded" />
+      <WhiteTowerAtlas v-if="expanded" v-model:plan="plan" />
       <div v-else class="disc-plates">
         <WorldImage v-for="plate in plates" :key="plate.id" :id="plate.id"
           :assets="city.assets" :caption="'title' in plate ? plate.title : plate.caption" use-thumb group="disc-relief-plates" />

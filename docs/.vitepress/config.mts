@@ -7,7 +7,7 @@ const { roster, majorCast } = loadCharacters()
 export default defineConfig({
   lang: 'zh-CN',
   title: 'OhGamers 星环设定集',
-  description: 'OhGamers 星环纪元官方美术设定集：十一人全员主视觉、角色图鉴、世界总纲、主线漫画连载与通用制作规范。',
+  description: '查阅达罗兄妹与星环小队的多视图、白塔山城图册、母域星图、主线故事和制作规范。',
   cleanUrls: true,
   // Serve the superseded technical manuscript as a download only. Indexing
   // it as a second page would return obsolete elevations in local search.
@@ -37,7 +37,7 @@ export default defineConfig({
     skipToContentLabel: '跳至正文',
     footer: {
       message: '角色、美术、漫画与相关 IP 资产的使用须另行获得授权。',
-      copyright: 'OhGamers · Astral Ring Official Art & Design Archive',
+      copyright: 'OhGamers · Astral Ring Design Library',
     },
     search: {
       provider: 'local',

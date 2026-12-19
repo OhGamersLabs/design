@@ -31,6 +31,6 @@ aside: false
 - **单侧角色左大腿银扣绑带**：与罗伊双腿带形成鲜明区分，罗娅仅在角色左大腿短裤下缘与过膝袜口之间的裸肤处环绕一条带小银扣的哑光黑水平腿带（正面图位于画面右边，背面图位于画面左边），角色右大腿维持 100% 干净裸肤无任何绑带。
 - **六边形银甲护膝与五指黑银手套**：双膝正面居中扣合六边形切面银白硬壳护膝，并在膝弯背面收束为双道平行黑松紧带（背面不露银甲片）；双手配全指黑银甲战术手套，掌背与指背嵌分段银白护片，五指轮廓清晰分离。
 
-纪念币外衣、内部先驱母核晶圆与角色右腰磁吸快抽金币匣的统一比例标准正投影三视图、A-A 包芯全剖视及图面尺寸标尺见[核心信物正交三视与尺寸规范](/world/#relic-dimensions)。
+纪念币与双生腕环的关系见[母核与空间规则](/world/#coin-pact)。[往期档案 · 两代外壳与腰匣量测图](/history/mechanics#relic-dimensions)仅供早期造型对照。
 
-<AssetImage id="female-belt-guards-board-latest" group="layer-7-structure" detail="3520×2352 原生 4K 灰模分件与六视角单腿带结构板" />
+<AssetImage id="female-belt-guards-board-latest" group="layer-7-structure" show-dimensions detail="原生 灰模分件与六视角单腿带结构板" />

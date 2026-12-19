@@ -31,6 +31,6 @@ aside: false
 - **全长极细半开放磁吸脊轨**：自第 2 层背部肩轭角色右侧接口伸出短铁灰枢转支臂，将哑黑配仿古黄铜磁吸锁座托举于撕裂长披风外表面之上（绝不穿透披风，亦避开机械脏辫），向下延伸仅贴合刀背钝脊的极细半开放哑黑磁吸脊轨与浅亮黄充电光条。
 - **收纳态 vs 拔刀态（正面拔刀空轨＋背面裸刃外露）**：在全部日常 A 姿三视与 T 姿四视中双手空手自然立正，正宗冷银裸刃贴合磁吸在背部脊轨上斜穿画面左下；而在 3/4 角色左侧面拔刀姿与角色卡立绘中，角色左手紧贴黄铜刀镡向前下方斜挥激发态热能正宗，角色右肩后上方仅露出空置黑铜锁座口，撕裂披风后下摆露出一小段空置黑黄脊轨尾端。
 
-<AssetImage id="masamune-board-latest" group="layer-4-structure" detail="4K 灰模分件与穿戴结构（热能出鞘正宗 / 空置黑黄脊轨 / 背面冷银裸刃收纳 / 肩领磁吸锁座详图）" />
+<AssetImage id="masamune-board-latest" group="layer-4-structure" show-dimensions detail="灰模分件与穿戴结构（热能出鞘正宗 / 空置黑黄脊轨 / 背面冷银裸刃收纳 / 肩领磁吸锁座详图）" />
 
 <AssetImage id="masamune-3q-left-latest" group="layer-4-structure" caption="3/4 角色左侧面拔刀姿" detail="角色左手挥持激发态热能正宗、背后仅露空置磁吸上座与尾轨" />

@@ -38,4 +38,4 @@ aside: false
 - **双态橙红战术护目镜**：哑光炭黑斜角框配柔性内垫圈与拱形鼻梁避让，嵌入一体式高饱和半透明橙红曲面镜片；常态推扣前额时，空气刘海与角色左额暖灰褐挑染发丝自然轻压镜框上缘，完整露出眉眼与面部神态。
 - **方案 B 发下暗藏束带逻辑**：灰头模部品板完整交代护目镜外侧铰链、绕耳黑弹性束带及后脑居中枪灰调节扣，供三维建模精确还原闭环结构；而在第 9 层人物实穿侧背视图中采用方案 B 发下埋带处理，镜脚在太阳穴后即藏入齐下巴层次墨黑短发内侧，使背面发冠与发尾始终清爽利落、零横带勒痕。
 
-<AssetImage id="female-goggles-board-latest" group="layer-9-structure" detail="3520×2352 原生 4K 灰头模护目镜与绕耳后脑束带拆解板" />
+<AssetImage id="female-goggles-board-latest" group="layer-9-structure" show-dimensions detail="原生 灰头模护目镜与绕耳后脑束带拆解板" />

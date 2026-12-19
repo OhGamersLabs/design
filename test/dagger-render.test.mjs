@@ -56,7 +56,7 @@ function renderPage(page, extra = '') {
     // These unrelated measurement children do not supply any dagger text.
     setup: () => ({ measurements: {}, garments: {} }), render,
   })
-  for (const name of ['BodyMeasurements', 'GarmentMeasurements', 'AssetImage', 'LayerTpose', 'LayerStrip', 'LatestList', 'OriginNote', 'CharacterHero', 'ChapterBar']) app.component(name, Empty)
+  for (const name of ['BodyMeasurements', 'GarmentMeasurements', 'AssetImage', 'LayerTpose', 'LayerStrip', 'LatestList', 'OriginNote', 'CharacterHero', 'CharacterLore', 'CharacterPersona', 'ChapterBar']) app.component(name, Empty)
   app.mount(container)
   const result = { text: textOf(container), tree: snapshot(container) }
   app.unmount()
