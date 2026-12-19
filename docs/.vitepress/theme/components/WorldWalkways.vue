@@ -2,6 +2,7 @@
 import { computed, ref, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import { withBase } from 'vitepress'
 import { data as archive } from '../../data/white-tower-streets.data.mjs'
+import { restoreDiscPanel } from './restore-disc-panel.mjs'
 import ReleaseImage from './ReleaseImage.vue'
 
 interface XY { x: number; y: number; u: number; v: number }
@@ -102,7 +103,7 @@ function choose(key: string, mode: View = 'walk', detail: string = '', edit = tr
   if (edit) history.replaceState(history.state, '', '#' + hash)
   nextTick(() => {
     // VitePress scrolls to the SSR index entry in its next frame. Show the chosen map after it.
-    if (!edit) requestAnimationFrame(() => desk.value?.scrollIntoView({ block: 'start' }))
+    if (!edit) restoreDiscPanel(desk.value)
     else if ((desk.value?.getBoundingClientRect().top ?? 0) < -58) {
       const phone = (desk.value?.clientWidth ?? 760) < 640
       if (phone && same && detail && panel.value) panel.value.scrollIntoView({ block: 'nearest' })
@@ -292,7 +293,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
 .directory button { display: grid; text-align: left; gap: 4px; padding: 9px 8px; min-width: 0; border-bottom: 2px solid transparent; font-size: clamp(13px,1.7cqw,16px); }
 .directory small { font-size: 11px; color: var(--bunny-ink-2); letter-spacing: .08em; }
 .directory button[aria-pressed=true] { background: var(--pale); border-color: var(--teal); color: var(--teal); font-weight: 650; }
-.desk { scroll-margin-top: 80px; border-block: var(--rule); }
+.desk { scroll-margin-top: var(--history-scroll-offset, 80px); border-block: var(--rule); }
 .controls { justify-content: space-between; gap: 14px; padding: 14px 0; align-items: stretch; }
 .controls .pickers { min-width: 0; gap: 16px; font-weight: 620; }
 .controls .ward-index { flex-shrink: 0; }
@@ -333,7 +334,7 @@ onBeforeUnmount(() => window.removeEventListener('hashchange', restore))
 .key span:nth-child(3)::before { background: #194e75; }
 .key span:nth-child(4)::before { background: #e5aa53; border-radius: 100%; }
 .area + .key span:nth-child(4)::before { background: #ffe4a7; border: 1px solid #165169; }
-.pictures { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-width: 0; scroll-margin-block: 80px 30px; }
+.pictures { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; min-width: 0; scroll-margin-block: var(--history-scroll-offset, 80px) 30px; }
 .pictures :deep(.release-image), .pictures :deep(.release-image__trigger) { display: block; margin: 0; width: 100%; }
 .pictures :deep(.release-image__trigger img) { width: 100%; height: auto; aspect-ratio: 16/9; display: block; object-fit: cover; }
 .modes { gap: clamp(12px,2.75cqw,34px); border-bottom: var(--rule); }
