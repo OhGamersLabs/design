@@ -67,36 +67,25 @@ releaseReady: false
 
 ## 面部与表情 {#expressions}
 
-<p>日常 Q 版与战斗猫娘各自拥有一套裸头三视图，以及紧扣「低电量省电猫 × 看戏乐子人 × 狩猎本能破功」的 3×4 双态性格演技表。</p>
+<p>两种形态各有十二格表情。裸头三视见<a href="#identity">身份与画风</a>。</p>
 </div>
 
-<div class="bunny-expression-grid">
+<div class="bunny-expression-grid bunny-dual-expressions">
   <AssetImage id="catgirl-expressions-sheet-latest" detail="战斗猫娘 12 格 3×4 演技表 · 省电哈欠、黑瞳追光点挽尊与无重力冷冽拳手" />
-  <AssetImage id="catgirl-face-sheet-latest" detail="战斗猫娘裸头三视图 · 正面 / 角色右侧面 / 背面" use-thumb />
-</div>
-
-<div class="bunny-expression-grid">
   <AssetImage id="expressions-sheet-latest" detail="日常 Q 版 12 格 3×4 演技表 · 瘫成猫饼、端小鱼干看戏与嫌弃苦药" />
-  <AssetImage id="face-sheet-latest" detail="日常 Q 版裸头三视图 · 正面 / 微 3/4 / 角色右侧面" use-thumb />
 </div>
 
 <p class="bunny-expression-note">双态均锁定三段式虹膜（上暗青、中蓝青、下暖金）与零人类侧耳结构：涵盖半阖省电倦态、捂嘴软哈欠、端小鱼干促狭看戏，见到激光红点瞬间放大成滚圆黑瞳、扑空后舔爪或理白挑染刘海假装无事发生，遇洗澡苦药炸毛哈气，以及进入无重力死斗时压平冠位猫耳的冰冷狩猎神情。</p>
 
 <div class="bunny-section-heading">
 
-## 拆解与角色卡 {#breakdown}
+## 双形态拆解 {#breakdown}
 
-<p>双形态分层拆解总览与最终动态角色卡。</p>
+<p>乘舱时看头盔与宇航服的衔接，战斗时看背后的推进翼包。两套造型分别展开。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="catgirl-breakdown-sheet-latest" show-dimensions detail="战斗猫娘 · 第 3 到第 6 层拆解总览" />
-  <AssetImage id="character-card-latest" detail="战斗猫娘动态角色卡" use-thumb />
-</div>
+<LayerComparison :start="0" :end="2" title="日常 Q 版 · 宇航服与头盔" />
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" show-dimensions detail="日常 Q 版 · 第 0 到第 2 层及太空舱拆解总览" />
-  <AssetImage id="chibi-card-latest" detail="日常 Q 版乘舱动态角色卡" use-thumb />
-</div>
+<LayerComparison :start="3" :end="6" title="战斗猫娘 · 战衣与推进翼包" />
 
 <p class="bunny-section-links"><a href="/characters/miu/body">第 0 层：Q 版身体</a> · <a href="/characters/miu/pod">第 2 层：Q 版太空舱与头盔</a> · <a href="/characters/miu/catgirl-body">第 3 层：猫娘素体</a> · <a href="/characters/miu/catgirl-pack">第 6 层：猫娘推进翼包与猫耳通讯器</a></p>

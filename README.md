@@ -11,7 +11,7 @@ OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站
 - `/world/` 收录母核、抛币与归航号。山城图册、星港和母域星图在 `/world/starport`，种族谱系和剧情图鉴分别在 `/world/races` 和 `/world/cast`。对应文字设定来自 `docs/.vitepress/data/world/world.json`，山城图册从 `docs/public/atlas/white-tower/` 读取。
 - `/story/` 是主线总览。`/story/student-half-price` 收录第一话《学生半价》最新审阅稿。阅读图与缩略图在 `docs/public/books/student-half-price/`，页序、跨页、场次和文件指纹在 `docs/.vitepress/data/story/student-half-price.json`。读者可以用 `#p-19` 等页码分享书签。画中沿用的地名只适用于本稿，现行地理设定查山城图册。
 - `/standards/` 收录四档通用素体、表演和徽记规范。通用素体使用共享集合 `base-bodies`。
-- `/history/` 分组收录圆盘城、地形步道试作、群像、角色原稿与动作研究、母核与归航号早期图解，以及《0.00 的游戏币》。原 `/story/ep01` 书签继续定位到这部作品。
+- `/history/` 分组收录圆盘城、地形步道试作、群像、角色原稿与动作研究、往期角色立绘与表情、母核与归航号早期图解，以及《0.00 的游戏币》。原 `/story/ep01` 书签继续定位到这部作品。
 
 ## 如何归档一版内容
 
@@ -22,6 +22,24 @@ OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站
 5. 更新首页、正文、最近更新与搜索标题，移除现行页中的过期图文。重新构建并检查原书签、档案回链和默认搜索。新漫画若替换了整部作品，也需为前一部另建档案，保留原始页序、跨页及文件指纹。
 
 `npm run build` 完成后会自动运行 `npm run check:editions`。检查覆盖档案归属和指纹、回链、旧书签冲突、原稿、角色最近更新、漫画阅读文件及生成的搜索索引。搜索结果必须落在现行页的有效锚点上。再用 `npm run check:site` 和 `npm run check:local` 校验链接及原始文件。
+
+### 角色换稿
+
+先按用途核对当前多视图、表情、装备和剧情年龄。检查总图内部的每个小图，以及角色头像、首页轮播、全部页签、最近更新、分层页、图注、灯箱和原图。绘制时间只用于定位候选，独立形态、年龄和仍适用的结构参考可分别保留。
+
+被替换的角色图用 `npm run archive:pin -- character-studies <角色 ID>/<图稿 ID> ...` 登记，并在 `docs/.vitepress/data/character-studies.json` 填写该组图的归档原因、现行章节链接和图稿 ID。角色页与档案按角色 ID 互链。画师原稿和早期动作研究继续归入 `origins`。混有往期小图的总图须整体归档，正背对照可用 `LayerComparison` 直接读取现行分层，避免另存一张拼图。
+
+构建检查会逐层核对各角度和原图链接，检查每件角色图稿能从本人章节或所属档案打开。归档清单、归档图、替代链接必须对应，旧图不能从其他章节、隐藏页签或原图链接重新进入现行页。
+
+如果图稿附有测量表，换图时请同步检查取点、原图指纹、正文与下载文件。邦妮的三份现行表在 `catalog/bonnie/`，前两份由构建同步，双匕首表要一并更新 `docs/public/catalog/bonnie/` 中的副本。`npm run check:editions` 会校验下载内容、第一层参照值与武器图来源。往期取点另存为固定附件，仅在档案中提供下载。
+
+双匕首表的 `schemaVersion` 为 2。整长目标仍在 `designTargets.values`，图面分段长度读取 `sourceObservations[0].observations[].segments.*.length_px`。皮挂片、过期接缝坐标及旧版测量证据已移出，硬鞘视图见 `carryingDesign.acceptedFigureSources` 与 `carryingDesign.mountBoard`。数字 28° 指单刀相对水平线的设计角，不能用作两刀交角。
+
+### 邦妮《倚柱远眺》
+
+角色页 `/characters/bonnie/#live2d` 提供 56 层交互审阅稿。播放器使用 WebGL 2，打开页面只展示封面，点击后才加载约 20 MB 的无损 WebP。旗帜层按六条分别播放，故实际需要 61 张贴图。原始整层旗帜、未裁切分层、PSD、Cubism 工程和制作工具留在本地。
+
+播放目录 `docs/public/site/live2d/bonnie/` 只收录封面和贴图。`docs/.vitepress/data/bonnie-live2d.json` 中的顺序对应 `theme/bonnie/rig.generated.mjs` 的绘制顺序。换版时需一起核对画面、动作、贴图尺寸和文件指纹。构建会检查文件范围、指纹、角色页入口与搜索落点。
 
 ## 本地运行
 

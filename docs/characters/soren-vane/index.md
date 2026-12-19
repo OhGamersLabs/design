@@ -33,7 +33,7 @@ releaseReady: false
     <p>采用纯正日系二次元近黑线稿与硬边二分赛璐璐平涂上色，画面左上方主光，与全库角色保持统一线重与比例标尺。</p>
     <OriginNote />
   </div>
-  <AssetImage id="character-card-latest" detail="重点角色卡定稿：角色右手轻执纯白温室玫瑰，角色左手提握空腔先驱六角外模" use-thumb />
+  <AssetImage id="magistrate-coat-front-latest" detail="索伦 · 五十二岁，戴细钛眼镜，六角外模挂在角色左胯" use-thumb />
   <AssetImage id="face-sheet-latest" detail="五十二岁温厚学者骨相、七三偏分霜灰短发与刚性细钛圆角老花镜（上排裸脸三视与下排神态）" use-thumb />
 </div>
 
@@ -84,10 +84,6 @@ releaseReady: false
   <AssetImage id="expressions-desires-latest" detail="第 6 板 · 六欲克制与暗藏温情（3 面孔：角色左手托白瓷茶托角色右手持杯盖轻拨苦茶单挑角色右眉微哂 / 摘下刚性细钛镜平放桌面交叠双手闭目静憩 / 挑葱花排成一排被当场抓包角色左手停筷角色右手食指推镜框偏眸窘迫）" group="soren52-expressions-spectrum" />
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="face-sheet-latest" detail="正面、3/4 与角色右侧面清朗裸脸骨相及刚性细钛圆角老花镜动态眉眼基准" use-thumb />
-</div>
-
 <p class="bunny-expression-note">五十二岁执印官六板十八面孔严守金属镜架几何刚性与温暖裸手五指解剖：日常与政务态架起对称细钛圆角半框老花镜，以平舒学者眉、拨盖品苦茶单挑角色右眉、镜片冷白反光平眉镇压及挑葱花被抓包停筷推镜窘迫拉开层次；白玫瑰花园态脱下亚麻长衫仅穿挽袖深炭羊毛马甲裸手剪花或背手听夜雨；深夜独处静憩时完整摘下刚性细钛镜平放桌面，眉眼舒展闭目养神。</p>
 
 <CharacterPersona
@@ -98,15 +94,12 @@ releaseReady: false
 
 <div class="bunny-section-heading">
 
-## 拆解与角色卡 {#breakdown}
+## 分层对照 {#breakdown}
 
-<p>第 0 至第 3 层四阶段正背总览、三块灰模结构板与重点角色卡定稿。</p>
+<p>五十二岁的索伦从亚麻衬衣穿到执政长衫。第 2 层挽起衣袖，第 3 层戴上细钛眼镜，六角外模挂在角色左胯。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="第 0 到第 3 层四阶段拆解与三块灰模部件板全览" />
-  <AssetImage id="character-card-latest" detail="白塔天秤最高执印官重点角色卡定稿" use-thumb />
-</div>
+<LayerComparison :start="0" :end="3" title="执印官 · 四层正背对照" />
 
 <div class="bunny-section-heading">
 

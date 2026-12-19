@@ -32,7 +32,7 @@ releaseReady: false
     <p>采用日系二次元手绘线稿与硬边赛璐璐平涂上色，画面左上方主光，与全家族角色保持统一线重和头身比例。</p>
     <OriginNote />
   </div>
-  <AssetImage id="anchor-card-latest" detail="原稿立绘重绘成统一赛璐璐动画画风" use-thumb />
+  <AssetImage id="back-rig-front-latest" detail="克露丝 · 肩带绕过夹克两侧，扳手开口露出角色右肩" use-thumb />
   <AssetImage id="face-sheet-latest" detail="正面、角色右侧面与背面，不对称斜刘海配高丸子头" use-thumb />
 </div>
 
@@ -67,26 +67,20 @@ releaseReady: false
 
 ## 面部与表情 {#expressions}
 
-<p>同一张脸的面部结构三视，以及穿戴蓝灰夹克立领、融入船坞总工日常习惯的 3×4 性格演技表。</p>
+<p>十二格表情记录克露丝在工坊的反应。发髻和刘海的三视见<a href="#identity">身份与画风</a>。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="expressions-sheet-latest" detail="12 格 · 3×4 护船工头、技术狂热与被夸蹭鼻脸红演技排列" />
-  <AssetImage id="face-sheet-latest" detail="正面、角色右侧面、背面" use-thumb />
-</div>
+<AssetImage id="expressions-sheet-latest" detail="12 格 · 3×4 护船工头、技术狂热与被夸蹭鼻脸红演技排列" />
 
 <p class="bunny-expression-note">按行从画面左至画面右：第一行干练总工自信笑 / 扛大扳手核善威胁笑 / 嘴叼垫圈单眼游标卡尺校准；第二行见先驱构件双眸放光 / 熬夜黑眼圈捧杯灌三倍苦咖啡 / 揉太阳穴打大哈欠；第三行机库大嗓门呵斥 / 脸上沾机油咬牙抢修 / 捏断齿齿轮半月眼叹气；第四行被夸手艺拿手套手背蹭鼻尖脸红 / 深夜专注调校零件 / 爽朗仰头大笑。</p>
 
 <div class="bunny-section-heading">
 
-## 拆解与角色卡 {#breakdown}
+## 全装拆解 {#breakdown}
 
-<p>第 0 至第 5 层六阶总览与最终角色卡定稿。</p>
+<p>从连体工装到扳手入架。打开背面图可核对两只卡箍与背板的相对位置。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="第 0 到第 5 层六阶段拆解全览" />
-  <AssetImage id="character-card-latest" detail="手持大扳手的最终角色卡定稿" use-thumb />
-</div>
+<LayerComparison :start="0" :end="5" title="工装与背负系统" />
 
 <p class="bunny-section-links"><a href="/characters/cruz/body">第 0 层：身体</a> · <a href="/characters/cruz/back-rig">第 5 层：肩带背板与大扳手</a></p>

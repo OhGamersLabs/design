@@ -2,18 +2,17 @@
   "tabs": [
     {
       "key": "card",
-      "label": "双主角角色卡",
-      "caption": "罗伊与罗娅背靠背，同时抛起手中的硬币。两人角色右腰的磁吸匣均为空槽。",
+      "label": "兄妹并肩",
+      "caption": "同一地线上对照罗伊与罗娅的身高和穿戴。以罗娅为 1.00，罗伊为 1.08。",
       "assets": [
-        "character-card-latest"
+        "duo-front-latest"
       ]
     },
     {
       "key": "three",
-      "label": "兄妹立绘对照",
-      "caption": "兄妹 1.08× 与 1.00× 并肩正面立绘，以及罗伊与罗娅各自战备下拉戴眼态正面对照",
+      "label": "战备戴镜",
+      "caption": "罗伊的深红镜片与罗娅的橙红镜片。",
       "assets": [
-        "duo-front-latest",
         "goggles-over-eyes-latest",
         "female-goggles-over-eyes-latest"
       ]
@@ -32,28 +31,28 @@
   ],
   "highlights": [
     {
-      "asset": "base-kit-front-latest",
       "date": "2026-12-13",
-      "title": "罗伊内搭与机能球鞋 · 站姿正面",
-      "caption": "罗伊内搭与机能球鞋 · 站姿正面"
+      "title": "兄妹身高对照",
+      "asset": "duo-front-latest",
+      "caption": "同一地线上的完整装束。罗伊穿长裤，罗娅穿短裤和过膝袜。"
     },
     {
-      "date": "2026-12-09",
-      "title": "罗伊 · 七情六欲八板三十面孔",
-      "asset": "expressions-desires-latest",
-      "caption": "按 ESTP 护短赌徒人格拆解八板三十张独立面孔，兑现痛辣扇风、迎风敞领、揉眼起床气与护短逆鳞反差。"
+      "date": "2026-12-13",
+      "title": "罗伊 · 背面",
+      "asset": "goggles-back-latest",
+      "caption": "对照兜帽下缘、燕尾分叉和双腿带的位置。"
     },
     {
-      "date": "2026-12-09",
-      "title": "罗娅 · 七情六欲九板二十八面孔",
-      "asset": "female-expressions-desires-pleasure-latest",
-      "caption": "按 ESTJ 实干管家人格拆解九板二十八张独立面孔，兑现归零划勾、手剥金橘、掐鼻抗困与越框锁敌神态。"
+      "date": "2026-12-13",
+      "title": "罗娅 · 背面",
+      "asset": "female-goggles-back-latest",
+      "caption": "对照短发下的镜带、燕尾与角色左腿的单侧腿带。"
     },
     {
-      "date": "2026-11-25",
-      "title": "幼年罗伊设定卡",
-      "asset": "child-roy-card-latest",
-      "caption": "八岁零号事变期设定卡：约五点二头身孩童比例、无护目镜与战术手套，同期幼年兄妹双卡详见页末专章。"
+      "date": "2026-12-13",
+      "title": "战备戴镜",
+      "asset": "female-goggles-over-eyes-latest",
+      "caption": "镜片落到眉弓下方，仍能看清罗娅的眼神。"
     }
   ],
   "facts": [
@@ -131,7 +130,7 @@
     },
     {
       "id": "breakdown",
-      "label": "拆解与角色卡"
+      "label": "分层对照"
     },
     {
       "id": "childhood",

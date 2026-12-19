@@ -13,6 +13,7 @@ import { discoverCharacters, loadCharacters, siteNav } from '../docs/.vitepress/
 import { loadBaseBodies } from '../docs/.vitepress/base-bodies.mjs'
 import { loadWorld } from '../docs/.vitepress/world.mjs'
 import { parseChip } from '../docs/.vitepress/data/character-data.mjs'
+import studies from '../docs/.vitepress/data/character-studies.json' with { type: 'json' }
 import loader from '../docs/.vitepress/data/site.data.mjs'
 import baseBodiesLoader from '../docs/.vitepress/data/base-bodies.data.mjs'
 import worldLoader from '../docs/.vitepress/data/world.data.mjs'
@@ -263,6 +264,8 @@ async function renderComponent(name, data, path, props = {}, frontmatter = {}) {
   const world = worldLoader.load()
   const story = storyLoader.load()
   const modules = { vue, 'vue/server-renderer': serverRenderer, vitepress: context.vitepress, '../data/site.data.mjs': { data }, '../data/base-bodies.data.mjs': { data: baseBodies }, '../../data/base-bodies.data.mjs': { data: baseBodies }, '../data/world.data.mjs': { data: world }, '../../data/world.data.mjs': { data: world }, '../data/story.data.mjs': { data: story }, '../../data/story.data.mjs': { data: story }, './components/CoverPlate.vue': { default: empty }, './components/WorldImage.vue': { default: empty }, './components/StoryImage.vue': { default: empty }, '../use-character': context.composable, './use-character': context.composable,
+    '../../data/character-studies.json': { default: studies },
+    '../../data/site.data.mjs': { data },
     '../character-site.mjs': { assetById, buildAssetIndex, focusAfterStep, readingNeighbors, stepIndex }, './AssetImage.vue': { default: { props: ['id', 'group'], render() { return vue.h('figure', { 'data-image-id': this.id, 'data-group': this.group }) } } },
     './ReleaseImage.vue': { default: { props: ['src', 'group'], render() { return vue.h('figure', { 'data-source': this.src, 'data-group': this.group }) } } },
     './components/LayerCard.vue': { default: empty }, './components/ReferenceCard.vue': { default: empty }, './components/PagePager.vue': { default: empty }, './components/RedirectStub.vue': { default: empty } }
@@ -444,7 +447,35 @@ test('OriginNote links to the character’s own archived drawing, without embedd
   const html = await renderComponent('components/OriginNote.vue', loadCharacters(root), 'characters/robot/index.md')
   assert.match(html, /href="\/history\/origins#robot"/)
   assert.match(html, /往期档案 · 画师原稿/)
-  assert.doesNotMatch(html, /data-group|<img|data-image-id/)
+  assert.doesNotMatch(html, /data-group|<img|data-image-id|character-studies/)
+  const darrow = await renderComponent('components/OriginNote.vue', loader.load(), 'characters/darrow/index.md')
+  assert.match(darrow, /href="\/history\/character-studies#darrow"/)
+  assert.doesNotMatch(darrow, /data-group|<img|data-image-id/)
+})
+test('the cover uses the same first illustration as the active character page', async () => {
+  const data = loader.load()
+  const cover = () => renderComponent('components/CoverPlate.vue', data, 'index.md')
+  assert.match(await cover(), /\/characters\/darrow\/duo-front-latest.webp/)
+  data.characters.darrow.home.tabs[0].assets = ['goggles-front-latest']
+  assert.match(await cover(), /\/characters\/darrow\/goggles-front-latest.webp/)
+})
+test('comparison plates follow each sibling’s actual layers, in order, without embedding an old expression grid', async () => {
+  const data = loader.load()
+  for (const start of [0, 5]) {
+    const html = await renderComponent('components/LayerComparison.vue', data, 'characters/darrow/index.md', { start, end: start + 4, title: '对照' })
+    assert.deepEqual([...html.matchAll(/data-image-id="([^"]+)"/g)].map(m => m[1]),
+      data.characters.darrow.layers.items.slice(start, start + 5).flatMap(item => [item.front, item.back]))
+  }
+})
+test('character studies identify the current material with links and isolate the lightboxes by group', async () => {
+  const html = await renderComponent('components/CharacterStudies.vue', loader.load(), 'history/character-studies.md')
+  for (const [id, sections] of Object.entries(studies)) {
+    assert.ok(html.includes('id="' + id + '"'))
+    sections.forEach(({ current, assets }, index) => {
+      assert.ok(html.includes('href="' + current + '"'))
+      for (const slug of assets) assert.ok(html.includes('data-image-id="' + slug + '" data-group="archive-' + id + '-' + index + '"'))
+    })
+  }
 })
 test('ReleaseImage excludes every origins source from groups while retaining ordinary groups', async () => {
   const data = loader.load()

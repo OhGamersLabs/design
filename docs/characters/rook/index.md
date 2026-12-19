@@ -89,10 +89,7 @@ releaseReady: false
 <p>串联第 7 层重装玫瑰粉伪装头盔与第 0 层双粉核心本体，以宽琥珀目镜、角色左耳镜头对焦、导弹舱开合与肢体反差呈现机甲灵魂的 3×4 演技表。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="expressions-sheet-latest" detail="12 格 · 3×4 重炮竖大拇指、护漆怒开导弹舱与三瓣爆甲露双粉本体反差演技" />
-  <AssetImage id="helmet-purge-latest" detail="伪装头盔三瓣爆甲显露白色 V 字天线本体基准" use-thumb />
-</div>
+<AssetImage id="expressions-sheet-latest" detail="12 格 · 3×4 重炮竖大拇指、护漆怒开导弹舱与三瓣爆甲露双粉本体反差演技" />
 
 <p class="bunny-expression-note">按行从画面左至画面右：第一行重装态暖琥珀目镜温和待机 / 竖起粗壮机械大拇指憨厚点赞 / 低头避让脚下小动物并点亮角色左耳圆筒镜头青光对焦；第二行握长柄软毛刷把胸前玫瑰粉主胸甲擦出星芒 / 低头惊见胸口粉漆被蹭黑一块 / 护漆暴怒切猩红目镜并掀开双肩导弹舱盖；第三行角色右肩双红镜锁定举炮齐射 / 琥珀爆破栓引爆三瓣脱壳显露本体头 / 双粉核心本体拔刃凌厉迎敌；第四行脱壳打赢后害羞抱臂催重装外甲 / 核心本体双指敬礼 / 重装肩头安稳停落蓝色小鸟。</p>
 

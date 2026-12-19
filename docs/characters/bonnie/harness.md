@@ -53,6 +53,6 @@ aside: false
 | 06 RIGHT SIDE | 角色右侧面：皮带随裤腰向前下倾，前端可见扣件侧缘。 |
 | 07 DIMENSIONS | 板面印字标注与俯视位置：belt w（带宽）= 0.0125 H0；buckle（扣件）= 1.5 w × 1.25 w，w 为带宽。0 为前中扣位，五个裤袢标为 30、110、180、250、330；R / L 分别为角色右 / 角色左。 |
 
-这张板只展示皮带、扣件、收尾环及它们穿过裤袢的关系。第 9 层双匕首的黑色皮挂片不在本板内，见[双匕首挂片挂法](/characters/bonnie/weapon#dagger-waist-mount-structure)。板上的 H0 是身体发冠至赤脚地面的设计单位，所列比例为板面印字标注，未登记为设计目标。穿着图带宽约 0.016 H0（含描线），印字 0.0125 H0，待复核。
+这张板只展示皮带、扣件、收尾环及它们穿过裤袢的关系。第 9 层另加两只铆接皮带卡扣和硬壳双短鞘，见[后腰双鞘挂法](/characters/bonnie/weapon#dagger-waist-mount-structure)。板上的 H0 是身体发冠至赤脚地面的设计单位，所列比例为板面印字标注，未登记为设计目标。穿着图带宽约 0.016 H0（含描线），印字 0.0125 H0，待复核。
 
 皮带与扣件说明外观和连接位置，不能据此推断制造尺寸或动态间隙。身体、白衣、红裤和夹克的尺寸分别参照[身体尺寸](/characters/bonnie/dimensions#body-dimensions)与[服装尺寸](/characters/bonnie/dimensions#garment-dimensions)。

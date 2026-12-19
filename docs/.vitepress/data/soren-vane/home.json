@@ -1,14 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "角色卡",
-      "caption": "索伦手持白玫瑰与六角空腔外模，佩戴细钛圆角镜架。",
-      "assets": [
-        "character-card-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "完整三视",
       "caption": "正面、角色右侧面、背面，敞怀米白亚麻立领执政长衫配角色左外胯挂扣携行的空腔先驱六角外模",
@@ -39,21 +31,21 @@
     },
     {
       "date": "2026-12-14",
-      "title": "全套拆解图",
-      "asset": "breakdown-sheet-latest",
-      "caption": "第 0 到第 3 层及三块灰模结构板一图全览。"
+      "title": "执政长衫 · 背面",
+      "asset": "magistrate-coat-back-latest",
+      "caption": "核对长衫后摆和角色左胯的外模挂点。"
     },
     {
-      "date": "2026-12-09",
-      "title": "五十二岁执印官 · 六板十八面孔谱系",
-      "asset": "expressions-desires-latest",
-      "caption": "按 ISTJ·6w5 守夜执印官人格拆解六板十八张独立面孔，兑现温室裸手剪花、刚性镜片冷白反光、拨盖品苦茶、摘镜静憩与挑葱花被抓包窘迫。"
+      "date": "2026-12-14",
+      "title": "花园里的马甲",
+      "asset": "vest-rig-front-latest",
+      "caption": "脱下外层长衫，露出深炭色马甲与卷起的亚麻袖口。"
     },
     {
-      "date": "2026-11-25",
-      "title": "四十二岁副领队 · 四板十二面孔谱系",
-      "asset": "young-soren-expressions-metamorphosis-latest",
-      "caption": "完整定格十年前前十一格裸眼清朗学者、果糖白手帕世交叔父至第十二格雨夜轿车内带伤角色右食指首次推上细钛圆角眼镜的蜕变弧光。"
+      "date": "2026-12-14",
+      "title": "亚麻衬衣与腕表",
+      "asset": "inner-shirt-front-latest",
+      "caption": "对照衬衣袖口和角色左腕的零点谐振探针腕表。"
     }
   ],
   "facts": [
@@ -136,7 +128,7 @@
     },
     {
       "id": "breakdown",
-      "label": "拆解与角色卡"
+      "label": "分层对照"
     },
     {
       "id": "expedition-era",

@@ -53,15 +53,15 @@
     },
     {
       "date": "2026-12-15",
-      "title": "先锋重坦分层拆解",
-      "asset": "vanguard-breakdown-sheet-latest",
-      "caption": "先锋重坦素体、内搭腿甲、胸甲双盾与毛线帽四阶段一图总览。"
+      "title": "先锋重坦双盾臂铠",
+      "asset": "vanguard-armor-front-latest",
+      "caption": "正面可对照胸甲、颈环和双盾臂铠的高度。"
     },
     {
       "date": "2026-12-15",
-      "title": "日常 Q 版分层拆解",
-      "asset": "breakdown-sheet-latest",
-      "caption": "日常 Q 版身体、宇航服、胸盒背包与毛线帽四阶段一图总览。"
+      "title": "日常背包",
+      "asset": "pack-back-latest",
+      "caption": "背面可见背包、肩带与卷尾的相对位置。"
     }
   ],
   "facts": [
@@ -149,7 +149,7 @@
     },
     {
       "id": "breakdown",
-      "label": "拆解与角色卡"
+      "label": "双形态拆解"
     }
   ]
 }

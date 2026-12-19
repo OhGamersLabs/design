@@ -53,15 +53,15 @@
     },
     {
       "date": "2026-12-14",
-      "title": "战斗猫娘分层拆解",
-      "asset": "catgirl-breakdown-sheet-latest",
-      "caption": "猫娘素体、战衣颈圈、护臂战靴与微推翼包耳夹四阶段 拆解总览。"
+      "title": "推进翼包背面",
+      "asset": "catgirl-pack-back-latest",
+      "caption": "背面可见翼包主机与两侧微推组件。"
     },
     {
       "date": "2026-12-14",
-      "title": "日常 Q 版载具拆解",
-      "asset": "breakdown-sheet-latest",
-      "caption": "Q 版奶牛猫素体、宇航服、头盔与空载球形太空舱四阶段 拆解总览。"
+      "title": "乘舱前的头盔",
+      "asset": "pod-front-latest",
+      "caption": "正面可对照猫耳、开放式护目盔与宇航服领口。"
     }
   ],
   "facts": [
@@ -149,7 +149,7 @@
     },
     {
       "id": "breakdown",
-      "label": "拆解与角色卡"
+      "label": "双形态拆解"
     }
   ]
 }

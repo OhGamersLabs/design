@@ -1,14 +1,6 @@
 {
   "tabs": [
     {
-      "key": "card",
-      "label": "角色卡",
-      "caption": "原稿的低姿持枪战备站姿，换上完整造型并拉直枪管",
-      "assets": [
-        "character-card-latest"
-      ]
-    },
-    {
       "key": "three",
       "label": "完整三视",
       "caption": "正面、角色右侧面、背面，刚性一体重型步枪等比斜挂于背部银白护甲导轨",
@@ -39,21 +31,21 @@
     },
     {
       "date": "2026-12-13",
-      "title": "全套拆解图",
-      "asset": "breakdown-sheet-latest",
-      "caption": "第 0 到第 5 层一图看完。"
+      "title": "背部导轨与步枪",
+      "asset": "rifle-back-latest",
+      "caption": "从枪托沿背甲向下看，枪口停在角色左膝上方。"
     },
     {
-      "date": "2026-11-25",
-      "title": "3×4 演技表定稿",
-      "asset": "expressions-sheet-latest",
-      "caption": "12 格 3×4 剧场版演技，打通无面罩僵硬微笑、半解呼吸面罩端杯吹热气与全扣绿光 V 镜实战锁敌三态。"
+      "date": "2026-12-13",
+      "title": "绿光护目镜与面罩",
+      "asset": "visor-mask-front-latest",
+      "caption": "装上步枪前，先看护目镜、面罩与胸甲领口的间距。"
     },
     {
-      "date": "2026-11-23",
-      "title": "角色卡定稿",
-      "asset": "character-card-latest",
-      "caption": "低姿战备双手持握刚性一体重型能量步枪，统一钢钴蓝对称臂甲、双膝枪灰护膝与笔直枪轴。"
+      "date": "2026-12-13",
+      "title": "战术腰带与护膝",
+      "asset": "tactical-rig-board-latest",
+      "caption": "腰带独立固定。两侧护膝和手套在这一层穿戴，胸背甲在下一层装配。"
     }
   ],
   "facts": [
@@ -75,7 +67,7 @@
     {
       "term": "标志武器",
       "value": "重型科幻能量步枪",
-      "note": "全长刚性一体不折叠，日常 A 姿与 T 姿视图中等比斜挂于背部六角导轨，角色卡姿势中双手端持"
+      "note": "整枪沿银白背甲的导轨斜挂，固定枪托从角色右肩后方露出，枪口止于角色左膝上方。"
     },
     {
       "term": "穿戴层级",
@@ -131,7 +123,7 @@
     },
     {
       "id": "breakdown",
-      "label": "拆解与角色卡"
+      "label": "全装拆解"
     }
   ]
 }

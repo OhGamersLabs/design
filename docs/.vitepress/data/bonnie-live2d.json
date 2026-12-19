@@ -1,0 +1,315 @@
+{
+  "layers": 56,
+  "bytes": 20874838,
+  "poster": "poster.jpg",
+  "posterSha256": "81bb65dc2e1443457c3590dd6069fbe3c71e2f6f0a0a7a767d1cd0d5f4061145",
+  "rigSha256": "e8625a6f957d819cb2aa085cd18c3093db79d1205b95fe6fe67784762aa57b75",
+  "texturesSha256": "1099364b2d797cf56ab82ad3b743cad958e5134afb051b8e471cc4f1ef15d8b4",
+  "textures": [
+    {
+      "file": "70e9cf1c64a8d4b4.webp",
+      "width": 2880,
+      "height": 1620
+    },
+    {
+      "file": "86a57b636a382ac5.webp",
+      "width": 2880,
+      "height": 846
+    },
+    {
+      "file": "56ace196bd0a8ae5.webp",
+      "width": 772,
+      "height": 81
+    },
+    {
+      "file": "138eaaca3f3d953c.webp",
+      "width": 78,
+      "height": 70
+    },
+    {
+      "file": "7c3f8f4ec92f6371.webp",
+      "width": 2880,
+      "height": 243
+    },
+    {
+      "file": "004e433f1f9e2564.webp",
+      "width": 2880,
+      "height": 380
+    },
+    {
+      "file": "cb73210e21cab000.webp",
+      "width": 2880,
+      "height": 1620
+    },
+    {
+      "file": "dc1e45911ce5b716.webp",
+      "width": 2880,
+      "height": 933
+    },
+    {
+      "file": "e12fc48a7bc79862.webp",
+      "width": 2880,
+      "height": 1620
+    },
+    {
+      "file": "6dc40ba0a9bf4e09.webp",
+      "width": 1415,
+      "height": 1787
+    },
+    {
+      "file": "88f4b96a98a1b9db.webp",
+      "width": 2855,
+      "height": 2880
+    },
+    {
+      "file": "e644d7b524f66293.webp",
+      "width": 2351,
+      "height": 1581
+    },
+    {
+      "file": "2780d5d4b9ef11cc.webp",
+      "width": 329,
+      "height": 502
+    },
+    {
+      "file": "7e71f1a4b128c8e8.webp",
+      "width": 967,
+      "height": 428
+    },
+    {
+      "file": "49aaf6c9a7a8f302.webp",
+      "width": 552,
+      "height": 767
+    },
+    {
+      "file": "5dde00eac81c44fb.webp",
+      "width": 491,
+      "height": 791
+    },
+    {
+      "file": "88c17f4a487e3b49.webp",
+      "width": 1017,
+      "height": 862
+    },
+    {
+      "file": "f3d0029ace538b56.webp",
+      "width": 538,
+      "height": 383
+    },
+    {
+      "file": "3342697734002174.webp",
+      "width": 1160,
+      "height": 639
+    },
+    {
+      "file": "e04b764af99f26a7.webp",
+      "width": 374,
+      "height": 717
+    },
+    {
+      "file": "75de0667310a73c9.webp",
+      "width": 975,
+      "height": 899
+    },
+    {
+      "file": "7720cfba9ad358c7.webp",
+      "width": 1198,
+      "height": 572
+    },
+    {
+      "file": "c7c38ffb449516fa.webp",
+      "width": 709,
+      "height": 428
+    },
+    {
+      "file": "11d7ead5716c601d.webp",
+      "width": 565,
+      "height": 1028
+    },
+    {
+      "file": "50593e8a4dcd502e.webp",
+      "width": 308,
+      "height": 384
+    },
+    {
+      "file": "d9bb127306dc548a.webp",
+      "width": 1057,
+      "height": 499
+    },
+    {
+      "file": "a968c2e4ea3154b8.webp",
+      "width": 910,
+      "height": 1474
+    },
+    {
+      "file": "e55d3194ab7fb862.webp",
+      "width": 920,
+      "height": 675
+    },
+    {
+      "file": "085b8cd9182c1a7c.webp",
+      "width": 576,
+      "height": 552
+    },
+    {
+      "file": "91145d09f2c1b8db.webp",
+      "width": 606,
+      "height": 503
+    },
+    {
+      "file": "6f97581705d53340.webp",
+      "width": 145,
+      "height": 578
+    },
+    {
+      "file": "e405b2ce81887ff7.webp",
+      "width": 399,
+      "height": 783
+    },
+    {
+      "file": "3860cd629fffe0a8.webp",
+      "width": 542,
+      "height": 824
+    },
+    {
+      "file": "28b5fc1a9e62d800.webp",
+      "width": 484,
+      "height": 999
+    },
+    {
+      "file": "8df36f5819b0983a.webp",
+      "width": 812,
+      "height": 1148
+    },
+    {
+      "file": "a85be58dcc84ac6e.webp",
+      "width": 372,
+      "height": 401
+    },
+    {
+      "file": "95850d5ff3fffd52.webp",
+      "width": 254,
+      "height": 169
+    },
+    {
+      "file": "02b4f842b7c9605c.webp",
+      "width": 439,
+      "height": 304
+    },
+    {
+      "file": "8109c9e140dae4cb.webp",
+      "width": 819,
+      "height": 527
+    },
+    {
+      "file": "338a2727b58bf3e3.webp",
+      "width": 675,
+      "height": 526
+    },
+    {
+      "file": "f00abef0eb399ab3.webp",
+      "width": 172,
+      "height": 166
+    },
+    {
+      "file": "92ce4afca3229a45.webp",
+      "width": 73,
+      "height": 162
+    },
+    {
+      "file": "c091054ab59f7ad9.webp",
+      "width": 178,
+      "height": 131
+    },
+    {
+      "file": "6c304edfce1e9c62.webp",
+      "width": 281,
+      "height": 163
+    },
+    {
+      "file": "fb3064db4af5faff.webp",
+      "width": 268,
+      "height": 112
+    },
+    {
+      "file": "801c8acd0c627418.webp",
+      "width": 375,
+      "height": 104
+    },
+    {
+      "file": "61edddbd174c4118.webp",
+      "width": 215,
+      "height": 90
+    },
+    {
+      "file": "62dac95407d9c0ad.webp",
+      "width": 529,
+      "height": 234
+    },
+    {
+      "file": "ec06de4b28cd2621.webp",
+      "width": 358,
+      "height": 208
+    },
+    {
+      "file": "710dcc80ee3198dd.webp",
+      "width": 334,
+      "height": 612
+    },
+    {
+      "file": "cc06c87e5802225a.webp",
+      "width": 958,
+      "height": 536
+    },
+    {
+      "file": "285306796d9b48bd.webp",
+      "width": 280,
+      "height": 420
+    },
+    {
+      "file": "d1c6c6d0ea1e7880.webp",
+      "width": 348,
+      "height": 373
+    },
+    {
+      "file": "1fbff1e50a0a9500.webp",
+      "width": 734,
+      "height": 313
+    },
+    {
+      "file": "b4623945feca83c7.webp",
+      "width": 2564,
+      "height": 1329
+    },
+    {
+      "file": "c82f27b759b65e35.webp",
+      "width": 51,
+      "height": 170
+    },
+    {
+      "file": "808944a34276107d.webp",
+      "width": 58,
+      "height": 229
+    },
+    {
+      "file": "e9615fb81de77e9b.webp",
+      "width": 72,
+      "height": 272
+    },
+    {
+      "file": "5f196fc572a3614f.webp",
+      "width": 107,
+      "height": 332
+    },
+    {
+      "file": "dc39d86daa2d59cf.webp",
+      "width": 66,
+      "height": 322
+    },
+    {
+      "file": "9ae987d2a811a570.webp",
+      "width": 68,
+      "height": 198
+    }
+  ]
+}

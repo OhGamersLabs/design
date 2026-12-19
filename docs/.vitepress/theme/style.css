@@ -139,11 +139,14 @@ body {
 .bunny-hero__panel > .release-image { width: 100%; height: 100%; }
 .bunny-hero__panel .release-image__trigger { height: 100%; padding: 0; }
 .bunny-hero__panel .release-image__trigger img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
-.bunny-hero__panel--three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr); gap: 6px; }
+.bunny-hero__panel--three { display: grid; grid-template-columns: repeat(var(--view-count, 3), minmax(0, 1fr)); grid-template-rows: minmax(0, 1fr); gap: 6px; }
 .bunny-hero__panel--tpose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 6px; }
 .bunny-hero__panel .release-image__caption, .bunny-hero__panel .release-image__hint { display: none; }
 .bunny-hero__tabbar { display: flex; align-items: center; flex-wrap: wrap; gap: 0 18px; padding: 0 12px; background: var(--bunny-paper); border-bottom: 1px solid var(--bunny-rule-strong); }
 .bunny-hero__tabs { display: flex; flex-wrap: wrap; gap: 2px; }
+.bunny-page a.bunny-hero__motion { display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 20px; background: var(--bunny-ink); color: var(--bunny-paper); font-size: 13px; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.bunny-hero__motion svg { color: var(--bunny-orange); }
+.bunny-page a.bunny-hero__motion:hover { text-decoration: underline; }
 .bunny-hero__tabs button { padding: 11px 12px 9px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--bunny-ink-2); font-size: 15px; white-space: nowrap; cursor: pointer; }
 .bunny-hero__tabs button[aria-selected="true"] { border-bottom-color: var(--bunny-orange); color: var(--bunny-ink); font-weight: 600; }
 .bunny-hero .bunny-hero__view-caption { margin: 0 0 0 auto; padding: 8px 0; color: var(--bunny-ink-2); font-size: 13px; }
@@ -178,7 +181,7 @@ body {
 .bunny-latest li { min-width: 0; margin: 0 !important; padding-top: 10px; border-top: 2px solid var(--bunny-ink); }
 .bunny-latest li.bunny-latest__newest { border-top-color: var(--bunny-red); }
 .bunny-latest .release-image__trigger { padding: 0; }
-.bunny-latest .release-image__trigger img { aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 52%; }
+.bunny-latest .release-image__trigger img { aspect-ratio: 3 / 2; object-fit: contain; }
 .bunny-latest .release-image__caption, .bunny-latest .release-image__hint { display: none; }
 .bunny-latest time { display: block; margin-top: 8px; color: var(--bunny-ink-2); font-size: 12.5px; }
 .bunny-latest p { min-height: 2.9em; margin: 0; font-size: 14.5px; font-weight: 600; line-height: 1.45 !important; }
@@ -289,6 +292,7 @@ body {
 .bunny-ruler-facts .bunny-ruler-facts__number { font-size: 44px; line-height: 1; letter-spacing: -.02em; }
 .bunny-expression-grid, .bunny-weapon-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .bunny-expression-grid { align-items: end; }
+.bunny-dual-expressions { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 .bunny-page .bunny-expression-note { margin-bottom: 0; }
 .bunny-blades { padding: 22px 22px 18px; background: var(--bunny-paper); }
 .bunny-blade { margin-bottom: 16px; }
@@ -345,8 +349,9 @@ body {
   .bunny-body-views { gap: 8px; }
   .bunny-hero__stage { padding: 8px; }
   .bunny-hero__panel { aspect-ratio: 4 / 3; }
-  .bunny-hero__panel .release-image__trigger img { object-fit: cover; object-position: 42% 40%; }
-  .bunny-hero__panel--three .release-image__trigger img, .bunny-hero__panel--tpose .release-image__trigger img, .bunny-hero__panel--card .release-image__trigger img { object-fit: contain; }
+  .bunny-hero__panel--scene .release-image__trigger img, .bunny-hero__panel--line .release-image__trigger img,
+  .bunny-hero__panel--three .release-image__trigger img, .bunny-hero__panel--tpose .release-image__trigger img,
+  .bunny-hero__panel--card .release-image__trigger img { object-fit: contain; }
   .bunny-hero__tabs button { padding: 10px clamp(3px, 1.4vw, 8px) 8px; font-size: 14px; }
   .bunny-hero .bunny-hero__view-caption { width: 100%; margin-left: 0; padding-top: 0; }
   .bunny-idcard { padding: 20px 18px; }

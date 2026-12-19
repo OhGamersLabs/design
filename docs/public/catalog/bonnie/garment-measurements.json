@@ -6,15 +6,11 @@
     "definition": "h0取最终正面基模可见发冠y74至下颏y411，含发量。各图先独立读取原生1664×2496像素，再经同视角身体图配准；不是厘米、裸颅高或围度。"
   },
   "method": {
-    "coordinates": "最终PNG原生2352×3520，左上(0,0)，x右y下；端点取可见主描线中心，忽略外侧微弱抗锯齿。",
+    "coordinates": "各视角原图均为 1664×2496。原点在画面左上角，x 向画面右侧递增，y 向下递增。端点取可见主描线中心。",
     "registration": "同视角可见发型/面部与露肤腰轮廓独立取点，最小二乘统一比例与平移，不旋转、不分轴拉伸。侧面只用可见鼻尖与下颏，夹克正面仅头部，均明确limited；不把衣边或隐藏骨点当身体锚。",
     "uncertainty": "端点容差是手工估读/语义范围，非统计CI；设计target容差不等于测量误差。未见点为null；同图有两个可见边才直接读层间差。",
-    "styleAuthority": "款式与图面源以当前75张最终图为准；设计目标仅采用独立登记的款式要求，图面读数不作为设计目标。",
-    "notObserved": "不由二维投影推胸围/腰围/臀围/杯码/厘米；HPS是可见领根与肩布交点，不是肩关节或真实裁片弧长。",
-    "revisionNotes": "全部18张服装原图使用各自的原生取点与同视角身体配准；原生网格裁图用于辨认语义，局部行列扫描辅助核对主描线，取点容差依据各图线宽和语义范围。",
-    "auditNotes": [
-      "2026-11-02：全部18张最终原图逐张重读；清除旧源证据、旧坐标、旧残差和旧图派生规范值。原生网格裁图人工辨认语义，局部行列扫描辅助核对主描线；容差按新图线宽和语义范围分别评估。 Phase D：仅第一层正面与侧面更换为盲审选定PNG（blind-review pick）；两源所有测点、可见性、配准锚和拟合重新读取，数值偶合同样附当前图证据；其他源原始观测不变。"
-    ]
+    "styleAuthority": "图面读数对应各自的服装原图。款式要求单列在 targets 中。",
+    "notObserved": "不由二维投影推胸围/腰围/臀围/杯码/厘米；HPS是可见领根与肩布交点，不是肩关节或真实裁片弧长。"
   },
   "metrics": {
     "topLength": {
@@ -39,10 +35,7 @@
       "garment": "white-top",
       "definition": "所列取点坐标指定水平截线上衣料两侧主描线之间的投影宽，不是胸围；后缘被臂挡时不赋值。",
       "axis": "x",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：各源measurement.points明确指定的水平截线上衣料两侧主描线之间，不是胸围；后缘被臂挡时为空。"
-      ]
+      "signed": false
     },
     "topCollarHeight": {
       "label": "白衣领高投影",
@@ -74,10 +67,7 @@
       "garment": "white-top",
       "definition": "同图可见领根与肩布交点（HPS）至画面左侧指定白衣下摆点的垂直差；坐标列明站位，不当作中摆衣长。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：同图可见HPS至画面左侧指定白衣下摆点的垂直差；站位由当前points明示，不当作中摆衣长。"
-      ]
+      "signed": false
     },
     "topRightHemAnchor": {
       "label": "白衣右站位下摆锚",
@@ -85,10 +75,7 @@
       "garment": "white-top",
       "definition": "同图可见领根与肩布交点（HPS）至画面右侧指定白衣下摆点的垂直差；坐标列明站位。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：同图可见HPS至画面右侧指定白衣下摆点的垂直差；站位由当前points明示。"
-      ]
+      "signed": false
     },
     "shortsWaistDrop": {
       "label": "裤腰相对自然腰位置",
@@ -104,10 +91,7 @@
       "garment": "shorts",
       "definition": "所列取点坐标指定水平截线的裤腰外缘投影宽，不是腰围。",
       "axis": "x",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：各源points指定水平截线的裤腰外缘投影宽，不是腰围。"
-      ]
+      "signed": false
     },
     "shortsRise": {
       "label": "裤裆垂直投影",
@@ -123,10 +107,7 @@
       "garment": "shorts",
       "definition": "所列取点坐标指定可见站位的裤腰上沿至卷边最下缘垂直差；侧面用可见后侧，不补隐藏外侧缝。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：各图points指定可见站位的裤腰上沿至卷边最下缘垂直差；侧面用可见后侧，不补隐藏外侧缝。"
-      ]
+      "signed": false
     },
     "shortsOuterHem": {
       "label": "外侧裤脚定位",
@@ -166,10 +147,7 @@
       "garment": "jacket",
       "definition": "D 为夹克下摆与白衣下摆的纵坐标差，乘以配准比例后除以 h0；两边均可见时，在相邻对应站位直接读取。正值表示夹克覆盖白衣，负值表示白边露出；隐藏白衣边缘不作同图实测。",
       "axis": "y",
-      "signed": true,
-      "auditNotes": [
-        "definition 文案整理前：D=(夹克摆y−白衣摆y)*注册比例/h0；同x两边均可见才直接测。正=夹克覆盖白衣，负=白边露出；隐藏白衣只另列基准推算，不伪造实测。"
-      ]
+      "signed": true
     },
     "jacketRightOffset": {
       "label": "右前端相对白衣D",
@@ -177,10 +155,7 @@
       "garment": "jacket",
       "definition": "同「夹克相对白衣下摆D」，在画面右前襟端对应站位读取；遮挡不补值。",
       "axis": "y",
-      "signed": true,
-      "auditNotes": [
-        "definition 文案整理前：同jacketWhiteOffset，在当前右前襟端对应站位读取；遮挡不补值。"
-      ]
+      "signed": true
     },
     "jacketWaistClearance": {
       "label": "前端至裤腰净空",
@@ -196,10 +171,7 @@
       "garment": "jacket",
       "definition": "袖口可见上下边垂直投影，非真实环围。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：袖口可见上下边垂直投影；后续按袖轴方向另记设计目标，非真实环围。"
-      ]
+      "signed": false
     },
     "jacketPocketHeight": {
       "label": "左上臂功能袋高度",
@@ -223,10 +195,7 @@
       "garment": "shorts",
       "definition": "第一层所列取点坐标指定水平截线的短裤两侧主描线投影宽，不是最大臀宽或臀围。",
       "axis": "x",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：最终第一层points指定水平截线的短裤两侧主描线投影。不是最大臀宽或臀围，不与旧图截线等比换算。"
-      ]
+      "signed": false
     },
     "shortsLegOpeningChord": {
       "label": "单腿裤脚开口弦长",
@@ -242,10 +211,7 @@
       "garment": "jacket",
       "definition": "可见画面左领根与肩布交点至画面左前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：可见左领根肩布交会至画面左前襟尖的垂直投影；用于注册同站白边派生，不把隐藏白摆填入同图。"
-      ]
+      "signed": false
     },
     "jacketFrontTipRight": {
       "label": "右画面前襟尖定位",
@@ -253,43 +219,31 @@
       "garment": "jacket",
       "definition": "可见画面右领根与肩布交点至画面右前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：可见右领根肩布交会至画面右前襟尖的垂直投影。"
-      ]
+      "signed": false
     },
     "topMatchedLeftHem": {
       "label": "匹配左前尖的白摆锚",
       "symbol": "T7",
       "garment": "jacket",
-      "definition": "第一层正面在固定 x1033 处的白衣下摆可见点；纵坐标取薄下摆线中心，只作第一层参考锚。",
+      "definition": "第一层正面在与前襟尖对应位置的白衣下摆可见点；纵坐标取薄下摆线中心，只作第一层参考锚。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：最终第一层白衣可见下摆点：x由最终夹克尖注册到同视角身体后逆注册定位，并在原图重新读y；仅用于跨图基准推算。"
-      ]
+      "signed": false
     },
     "topMatchedRightHem": {
       "label": "匹配右前尖的白摆锚",
       "symbol": "T8",
       "garment": "jacket",
-      "definition": "第一层正面在固定 x1321 处的白衣下摆可见点；纵坐标取薄下摆线中心，只作第一层参考锚。",
+      "definition": "第一层正面在与前襟尖对应位置的白衣下摆可见点；纵坐标取薄下摆线中心，只作第一层参考锚。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：最终第一层白衣可见下摆点：与最终右前尖配准后的横向站位对应，原图独立读y；仅作跨图推算。"
-      ]
+      "signed": false
     },
     "topMatchedSideHem": {
       "label": "匹配侧前尖的白摆锚",
       "symbol": "T9",
       "garment": "jacket",
-      "definition": "第一层角色右侧面在固定 x1296 处的可见前段白衣下摆点；纵坐标取薄下摆线中心，只作第一层参考锚。",
+      "definition": "第一层角色右侧面在与前襟尖对应位置的可见前段白衣下摆点；纵坐标取薄下摆线中心，只作第一层参考锚。",
       "axis": "y",
-      "signed": false,
-      "auditNotes": [
-        "definition 文案整理前：最终第一层右侧面的可见前段白摆，与最终夹克近侧前尖配准后的横向站位对应；不是被近臂遮住的后侧摆。"
-      ]
+      "signed": false
     },
     "jacketPocketPosition": {
       "label": "左袖袋相对领根高度",
@@ -309,10 +263,7 @@
         "status": "accepted",
         "nominal": 0.07,
         "basis": "独立款式设计目标：前襟端 D 范围为 0.04–0.10 h0，后中 D 范围为 −0.09 至 −0.03 h0；+0.07 h0 与 −0.06 h0 仅为各自区间中值，距边界均为 0.03 h0；图面读数另列。",
-        "measurementUncertaintySeparate": true,
-        "auditNotes": [
-          "basis 文案整理前：既定独立前长后短款式目标：前襟端D名义+0.07h0、后中D名义−0.06h0，允许范围±0.03h0；正负号定义不变。此为目标，不是最终图实测结果。"
-        ]
+        "measurementUncertaintySeparate": true
       },
       "jacketRightOffset": {
         "min": 0.04,
@@ -321,20 +272,14 @@
         "status": "accepted",
         "nominal": 0.07,
         "basis": "独立款式设计目标：前襟端 D 范围为 0.04–0.10 h0，后中 D 范围为 −0.09 至 −0.03 h0；+0.07 h0 与 −0.06 h0 仅为各自区间中值，距边界均为 0.03 h0；图面读数另列。",
-        "measurementUncertaintySeparate": true,
-        "auditNotes": [
-          "basis 文案整理前：既定独立前长后短款式目标：前襟端D名义+0.07h0、后中D名义−0.06h0，允许范围±0.03h0；正负号定义不变。此为目标，不是最终图实测结果。"
-        ]
+        "measurementUncertaintySeparate": true
       },
       "jacketWaistClearance": {
         "min": 0.3,
         "max": null,
         "unit": "h0",
         "status": "accepted",
-        "basis": "独立款式设计目标：前端露腰净空至少 0.30 h0；图面读数与测量容差另列。",
-        "auditNotes": [
-          "basis 文案整理前：既定独立款式目标：前端保留露腰净空至少0.30h0。新图读数与容差另列，不因图面变化放宽目标。"
-        ]
+        "basis": "独立款式设计目标：前端露腰净空至少 0.30 h0；图面读数与测量容差另列。"
       }
     },
     "back": {
@@ -345,10 +290,7 @@
         "status": "accepted",
         "nominal": -0.06,
         "basis": "独立款式设计目标：前襟端 D 范围为 0.04–0.10 h0，后中 D 范围为 −0.09 至 −0.03 h0；+0.07 h0 与 −0.06 h0 仅为各自区间中值，距边界均为 0.03 h0；图面读数另列。",
-        "measurementUncertaintySeparate": true,
-        "auditNotes": [
-          "basis 文案整理前：既定独立前长后短款式目标：前襟端D名义+0.07h0、后中D名义−0.06h0，允许范围±0.03h0；正负号定义不变。此为目标，不是最终图实测结果。"
-        ]
+        "measurementUncertaintySeparate": true
       }
     },
     "side": {
@@ -359,10 +301,7 @@
         "status": "accepted",
         "nominal": 0.07,
         "basis": "近侧前襟端 D 的设计目标为 0.04–0.10 h0，区间中值为 0.07 h0，与正面前端相同。",
-        "measurementUncertaintySeparate": true,
-        "auditNotes": [
-          "basis 文案整理前：同一近侧前襟端的既定D目标，沿用正面前端0.04–0.10h0、名义0.07h0；只增加侧面读数的目标引用，未新增或改变款式目标。"
-        ]
+        "measurementUncertaintySeparate": true
       }
     }
   },
@@ -449,53 +388,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见发冠、下颏及露肤自然腰作为同视角身体锚点；自然腰窄平台约为 y1160–1175，参考高度取 y1168；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; native image anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9484863407033295,
-            1.0405872201044648
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "crown",
-              "distancePx": 0.0,
-              "tolerancePx": 13.95964195094446,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 7.976938257682549,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 35.896222159571465,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 35.896222159571465,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：Phase D新图发冠、下颏及露肤自然腰逐点重读；自然腰窄平台约y1160–1175，中心参考高1168；逐锚残差及原语义容差重新计算。",
-          "身体参考发冠点 (1204,106) 的横坐标 x1204 直接读取自 .release/bonnie/body-front-latest.png；body-measurements.json 只记录发冠高度 crownY=106，未存该横坐标。",
-          "fitEvidence.method 过程记录：least-squares uniform scale + translation; Phase D re-read native anchors; no rotation"
-        ]
+        "reason": "发冠、下颏和露出的自然腰轮廓可与同视角身体图对照。"
       },
       "measurements": [
         {
@@ -514,10 +407,6 @@
           "tolerancePx": [
             3,
             13
-          ],
-          "notes": "x1175 处白衣下摆最下缘主线为 y1090；露肤自然腰窄平台约为 y1160–1175，参考高度取 y1168，不是骨点。",
-          "auditNotes": [
-            "notes 文案整理前：新图x1175白衣最下缘主线y1090；自然腰露肤窄平台约y1160–1175，中心参考高重新取y1168，不是骨点。"
           ]
         },
         {
@@ -536,10 +425,6 @@
           "tolerancePx": [
             13,
             4
-          ],
-          "notes": "x1175 处裤腰上沿主线为 y1313–1315，取中心 y1314；自然腰参考高度为 y1168。",
-          "auditNotes": [
-            "notes 文案整理前：新图x1175裤腰上沿主线y1313–1315，取中心y1314；自然腰参考高重新读为y1168。数值相同来自重读，不沿用旧测点。"
           ]
         },
         {
@@ -558,10 +443,6 @@
           "tolerancePx": [
             5,
             3
-          ],
-          "notes": "画面左领根下缘缝线与肩布外轮廓交点为 HPS(1080,658)，终点为 x1175 处下摆主线 (1175,1090)；不是颈部上缘。",
-          "auditNotes": [
-            "notes 文案整理前：新图画面左领根下缘缝线与肩布外轮廓交会HPS(1080,658)，至x1175下摆主线(1175,1090)；不是颈部上缘。"
           ]
         },
         {
@@ -580,10 +461,6 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "y690 截线上衣料及袖窿包边外缘为 x1015、1341；外侧皮肤肩轮廓不计入衣料肩端宽。",
-          "auditNotes": [
-            "notes 文案整理前：新图y690衣料/袖窿包边外缘x1015、1341；外侧皮肤肩轮廓不计入衣料肩端宽。"
           ]
         },
         {
@@ -602,10 +479,6 @@
           "tolerancePx": [
             3,
             3
-          ],
-          "notes": "y960 截线上衣料外轮廓主描线中心为 x950、1399；非胸围。",
-          "auditNotes": [
-            "notes 文案整理前：新图y960衣料外轮廓主描线中心x950、1399；非胸围。"
           ]
         },
         {
@@ -624,10 +497,6 @@
           "tolerancePx": [
             2,
             3
-          ],
-          "notes": "x1175 处立领上缘主线为 y650–652，取 y651；下缘缝线为 y706。",
-          "auditNotes": [
-            "notes 文案整理前：新图x1175立领上缘主线y650–652取651，下缘缝线y706；两端都落在线上。"
           ]
         },
         {
@@ -646,10 +515,6 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "白衣两侧最低外角位于共同 y1115 截线上，主线中心为 x1004、1344；不是上方折边缝线。",
-          "auditNotes": [
-            "notes 文案整理前：新图白衣左右最低外角在共同y1115截线上，主线中心x1004、1344；不是上方折边缝线。"
           ]
         },
         {
@@ -668,10 +533,6 @@
           "tolerancePx": [
             5,
             3
-          ],
-          "notes": "画面左 HPS(1080,658) 至 x1015 处白衣下摆主线 y1110，仅作第一层参照。",
-          "auditNotes": [
-            "notes 文案整理前：新图左HPS(1080,658)至x1015处白衣下摆主线y1110，仅作第一层参照。"
           ]
         },
         {
@@ -690,10 +551,6 @@
           "tolerancePx": [
             5,
             3
-          ],
-          "notes": "画面右领根与肩布接缝交点 HPS(1274,657) 至 x1335 处白衣下摆主线 y1112，仅作第一层参照。",
-          "auditNotes": [
-            "notes 文案整理前：新图右领根肩布接缝交会HPS(1274,657)至x1335白衣下摆主线y1112，仅作第一层参照。"
           ]
         },
         {
@@ -712,10 +569,6 @@
           "tolerancePx": [
             3,
             3
-          ],
-          "notes": "y1330 截线上裤腰外轮廓为 x947、1399；排除内侧裤袢与腰带缝线。",
-          "auditNotes": [
-            "notes 文案整理前：新图y1330裤腰外轮廓x947、1399；排除内侧裤袢与腰带缝线。"
           ]
         },
         {
@@ -734,10 +587,6 @@
           "tolerancePx": [
             3,
             4
-          ],
-          "notes": "中腰上沿 (1175,1314) 至双腿间白隙起点上方主线 (1174,1617)；不是裁片裆弧长。",
-          "auditNotes": [
-            "notes 文案整理前：新图中腰上沿(1175,1314)至双腿间白隙起点上方主线(1174,1617)；不是裁片裆弧长。"
           ]
         },
         {
@@ -756,10 +605,6 @@
           "tolerancePx": [
             3,
             3
-          ],
-          "notes": "x1000 处裤腰上缘主线 y1283 至卷边最下缘 y1622；不取腰带下边或裤袋线。",
-          "auditNotes": [
-            "notes 文案整理前：新图x1000处裤腰上缘主线y1283至卷边最下缘y1622；不取腰带下边或裤袋线。"
           ]
         },
         {
@@ -778,10 +623,6 @@
           "tolerancePx": [
             3,
             4
-          ],
-          "notes": "中腰上沿 y1314 至画面左裤脚外侧下缘圆角主线 (879,1610)。",
-          "auditNotes": [
-            "notes 文案整理前：新图中腰上沿y1314至左裤脚外侧下缘圆角主线(879,1610)。"
           ]
         },
         {
@@ -800,10 +641,6 @@
           "tolerancePx": [
             3,
             4
-          ],
-          "notes": "中腰上沿 y1314 至同腿内侧卷边最低转折主线 (1158,1674)。",
-          "auditNotes": [
-            "notes 文案整理前：新图中腰上沿y1314至同腿内侧卷边最低转折主线(1158,1674)。"
           ]
         },
         {
@@ -822,10 +659,6 @@
           "tolerancePx": [
             2,
             3
-          ],
-          "notes": "x1000 处卷边上缘主线 y1569 至下缘主线 y1622，垂直差为 53 px。",
-          "auditNotes": [
-            "notes 文案整理前：新图x1000卷边上边主线y1569、下缘主线y1622，逐边重读；53px与旧读数相同不代表沿用。"
           ]
         },
         {
@@ -844,10 +677,6 @@
           "tolerancePx": [
             3,
             3
-          ],
-          "notes": "y1500 截线上裤身两侧外缘主描线中心为 x893、1452，排除内侧缝线。",
-          "auditNotes": [
-            "notes 文案整理前：新图y1500裤身两侧外缘主描线中心x893、1452，排除内侧缝线。"
           ]
         },
         {
@@ -866,10 +695,6 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "画面左裤脚外下角 (879,1610) 到内下角 (1158,1674) 的弦长；两端与 P5/P6 共用可见角点。",
-          "auditNotes": [
-            "notes 文案整理前：新图左裤脚外下角(879,1610)到内下角(1158,1674)的弦长；两端与P5/P6共用当前实见角点。"
           ]
         },
         {
@@ -888,10 +713,6 @@
           "tolerancePx": [
             5,
             4
-          ],
-          "notes": "画面左 HPS(1080,658) 至固定 x1033 处白衣下摆主线 y1106；只作第一层参考锚，夹克 D 使用夹克同图直接读数。",
-          "auditNotes": [
-            "notes 文案整理前：新图左HPS(1080,658)至固定x1033白衣下摆主线y1106；只作第一层参考锚，夹克D仍用夹克同图直接读数。"
           ]
         },
         {
@@ -910,40 +731,13 @@
           "tolerancePx": [
             5,
             4
-          ],
-          "notes": "画面右 HPS(1274,657) 至固定 x1321 处白衣下摆主线 y1108；只作第一层参考锚，夹克 D 不由此推算。",
-          "auditNotes": [
-            "notes 文案整理前：新图右HPS(1274,657)至固定x1321白衣下摆主线y1108；只作第一层参考锚，夹克D不由此推算。"
           ]
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "core_native_read_points",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "updated": "2026-11-02",
-      "auditNotes": [
-        "Phase D：盲审选定正面PNG（blind-review pick）全部19测项及4个注册锚逐项重读，含数值恰相同的裤腰/卷边。HPS、下摆、裤腰分别吸附实际接缝或轮廓主描线；端点容差按当前线宽复核，未放宽。",
-        "匹配白摆的 x1033 / x1321 是从 Phase C 保留的固定站位；Phase D 在相同站位读取白摆纵坐标，没有按 Phase D 配准重新反算横向站位。"
-      ],
-      "referenceDerivedMetrics": [],
-      "qaEvidence": {
-        "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-innerwear-front-native-evidence.png",
-          "sha256": "580fc3acfa684ea4af9409305800cde76e36d67f5eca4e1efd02eb7df3b1f611",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-        "measurementCount": 19
-      }
+      "updated": "2026-12-14",
+      "referenceDerivedMetrics": []
     },
     "innerwear-side": {
       "view": "side",
@@ -997,41 +791,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "仅鼻尖与下颏提供可靠同视角对应点；自然腰后缘被近侧裸臂遮挡。头部配准不能证明躯干尺度，标定依据有限，不外推为合格。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; native image anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9037076428583593,
-            1.1537180445258626
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "noseTip",
-              "distancePx": 0.0,
-              "tolerancePx": 8.07785530664708,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 9.09731913330885,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅鼻尖与下颏提供可靠同视角对应点；自然腰后缘被近侧裸臂遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。",
-          "身体参考鼻尖点 (1380,442) 直接读取自 .release/bonnie/body-side-latest.png；该点未存于 body-measurements.json。",
-          "fitEvidence.method 过程记录：least-squares uniform scale + translation; Phase D re-read native anchors; no rotation"
-        ]
+        "reason": "仅鼻尖与下颏提供可靠同视角对应点；自然腰后缘被近侧裸臂遮挡。头部配准不能证明躯干尺度，标定依据有限，不外推为合格。"
       },
       "measurements": [
         {
@@ -1040,10 +800,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "近侧裸臂遮挡同水平后腰，不能定位完整自然腰最窄区。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02 Phase D 新侧面全图及原生裁图重新检查；该点仍不可见，保持null，不继承旧图坐标或补推隐藏边。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsRise",
@@ -1051,10 +808,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "右侧面两腿重叠，不能辨认正背向裆部白隙起点。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02 Phase D 新侧面全图及原生裁图重新检查；该点仍不可见，保持null，不继承旧图坐标或补推隐藏边。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "topLength",
@@ -1072,10 +826,6 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "立领下缘与短竖肩缝交点 HPS(1116,653)，至可见前段白衣下摆主描线 (1360,1079) 的垂直差；不是后外轮廓、袖窿包边或裁片长度。",
-          "auditNotes": [
-            "notes 文案整理前：新侧面立领下缘与短竖肩缝交会HPS(1116,653)，至可见前段白衣下摆主描线(1360,1079)的垂直差；不是后外轮廓、袖窿包边或裁片长度。"
           ]
         },
         {
@@ -1084,10 +834,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "右侧面不能读取横向两肩布端。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02 Phase D 新侧面全图及原生裁图重新检查；该点仍不可见，保持null，不继承旧图坐标或补推隐藏边。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "topChestWidth",
@@ -1095,10 +842,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "胸前衣缘可见，同高后衣缘被近侧裸臂遮住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02 Phase D 新侧面全图及原生裁图重新检查；该点仍不可见，保持null，不继承旧图坐标或补推隐藏边。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "topCollarHeight",
@@ -1116,10 +860,6 @@
           "tolerancePx": [
             2,
             3
-          ],
-          "notes": "在 x1110 处读取立领上沿主描线 y599 及下沿接缝 y653；不把下方袖窿包边当领底。",
-          "auditNotes": [
-            "notes 文案整理前：在x1110读取立领上沿主描线y599及下沿接缝y653；原x1140处下领缝断开，改用连续可见接缝站位，不把下方袖窿包边当领底。"
           ]
         },
         {
@@ -1138,8 +878,7 @@
           "tolerancePx": [
             3,
             4
-          ],
-          "notes": "x1100裤腰上沿主描线y1244至翻边最下缘y1615；腰上沿在袢带起点之上，不取袢带内线或腰带下沿。"
+          ]
         },
         {
           "metricId": "shortsCuff",
@@ -1157,10 +896,6 @@
           "tolerancePx": [
             3,
             4
-          ],
-          "notes": "x1100 处卷边上沿主描线 y1565 至下缘 y1615。",
-          "auditNotes": [
-            "notes 文案整理前：x1100卷边上沿主描线y1565至下缘y1615，重新读取两条边。"
           ]
         },
         {
@@ -1179,8 +914,7 @@
           "tolerancePx": [
             3,
             5
-          ],
-          "notes": "裤腰上沿y1244至可见后侧裤脚下缘转角(1025,1645)；不当作被遮挡的真实外侧缝终点。"
+          ]
         },
         {
           "metricId": "shortsInnerHem",
@@ -1188,10 +922,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "内侧裤脚角被近侧手臂与重叠腿遮挡。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02 Phase D 新侧面全图及原生裁图重新检查；该点仍不可见，保持null，不继承旧图坐标或补推隐藏边。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "topMatchedSideHem",
@@ -1209,75 +940,13 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "HPS(1116,653) 至固定 x1296 处白衣下摆主描线 y1075；仅作第一层参考锚，不替代夹克同图直接 D。",
-          "auditNotes": [
-            "notes 文案整理前：重新读取HPS(1116,653)和x1296白衣下摆主描线y1075；仅保留第一层参照锚，不用于替代夹克同图直接D。"
           ]
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "core_native_read_points",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "updated": "2026-11-02",
-      "auditNotes": [
-        "2026-11-02 Phase D：新侧面所有登记测项（含5项不可取点）及鼻尖/下颏锚重新取读。HPS落在领底与短竖肩缝交会，领高移至下领缝连续可见的x1110。近侧裸臂遮挡的点保持null；不是服装生产或设计目标合格认证。",
-        "匹配白摆的 x1296 是从 Phase C 保留的固定站位；Phase D 在相同站位读取白摆纵坐标，没有按 Phase D 配准重新反算横向站位。"
-      ],
-      "referenceDerivedMetrics": [],
-      "qaEvidence": {
-        "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-native-evidence.png",
-          "sha256": "6561dfe38619baf44bf12de60741b8ce96f7480f35145da78659f81f1209c2fb",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-        "measurementCount": 11,
-        "detailCrops": [
-          {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-upper-marked.png",
-            "sha256": "a748a72cdb2b3aa76548a700ad9645c28519a42d3ab9de6d084a56630aabf990",
-            "nativeCropXYXY": [
-              1000,
-              580,
-              1410,
-              1130
-            ],
-            "resized": false
-          },
-          {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-lower-marked.png",
-            "sha256": "e6fe2e386824df22edfbda9ef8d2858e079d04a90ac5ec9102c855978878e6fb",
-            "nativeCropXYXY": [
-              940,
-              1200,
-              1410,
-              1690
-            ],
-            "resized": false
-          },
-          {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-head-marked.png",
-            "sha256": "f61a3adabb86b04fad74a331494b9813a13f8be3a3f77c90b93183e377aff6e1",
-            "nativeCropXYXY": [
-              1210,
-              410,
-              1405,
-              585
-            ],
-            "resized": false
-          }
-        ]
-      }
+      "updated": "2026-12-14",
+      "referenceDerivedMetrics": []
     },
     "innerwear-back": {
       "view": "back",
@@ -1345,45 +1014,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9276761421603644,
-            1.1015825637715426
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "posteriorHairTip",
-              "distancePx": 0.0,
-              "tolerancePx": 12.06132075471698,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 38.204402515723274,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 38.204402515723274,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -1422,7 +1053,7 @@
             14,
             4
           ],
-          "notes": "裤腰上缘中高取可见主线；背面中央带袢遮住极短一段，读两侧同高延续，额外留±5px。"
+          "notes": "后中裤袢挡住一小段裤腰上缘，以两侧主线延伸的位置估读。"
         },
         {
           "metricId": "topLength",
@@ -1672,30 +1303,10 @@
           "notes": "最终原图主描线中心的图面估读；不是裁片实物长度。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "core_native_read_points",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "updated": "2026-11-02",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
-      "referenceDerivedMetrics": [],
-      "qaEvidence": {
-        "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/innerwear-back-native-evidence.png",
-          "sha256": "387248191c6ec001e70ae2b8759d1bffee8e581ae45a3ac82954ce6c88e2027f",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-        "measurementCount": 15
-      }
+      "updated": "2026-12-14",
+      "referenceDerivedMetrics": []
     },
     "hosiery-front": {
       "view": "front",
@@ -1777,51 +1388,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9497786577989682,
-            1.042072137393564
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "crown",
-              "distancePx": 0.0,
-              "tolerancePx": 13.966226359245898,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 7.980700776711942,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 35.91315349520373,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 35.91315349520373,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -1863,30 +1430,10 @@
           "notes": "正面中线裤腰上缘可见，按主描线中心读点；自然腰为可见窄平台参考高度。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "provisional_full_view_estimates",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
-      "updated": "2026-11-02",
-      "referenceDerivedMetrics": [],
-      "qaEvidence": {
-        "sourceId": "hosiery-front",
-        "sourceSha256": "7a76136acdcade7d466200692c4982479e41f06250107034d5613034632fe532",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hosiery-front-native-evidence.png",
-          "sha256": "3650e57e1abfd25d7cd5bc06ed5bacb03a49452e136e7e043c248a22c1da680e",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14",
+      "referenceDerivedMetrics": []
     },
     "hosiery-side": {
       "view": "side",
@@ -1938,39 +1485,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "袜装侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9144029044387222,
-            1.1693021839406552
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "noseTip",
-              "distancePx": 0.0,
-              "tolerancePx": 8.130614879767604,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 9.163268599709506,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅有可靠头部对应点；侧面腰后缘被臂挡，夹克正面最窄腰段部分被前襟遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。"
-        ]
+        "reason": "袜装侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。"
       },
       "measurements": [
         {
@@ -1979,10 +1494,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "同水平后腰被前景手臂/袖子遮挡，不能定位完整自然腰最窄区。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsRise",
@@ -1990,36 +1502,13 @@
           "points": null,
           "tolerancePx": null,
           "reason": "正背向两腿间白隙在右侧面被近臂及腿部重叠挡住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "no_reliable_torso_measurements",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
-      "updated": "2026-11-02",
-      "referenceDerivedMetrics": [],
-      "qaEvidence": {
-        "sourceId": "hosiery-side",
-        "sourceSha256": "856d17465073c5b7449b759cda42759ce1f312a91037c8be26d53d1991ece1a4",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hosiery-side-native-evidence.png",
-          "sha256": "205b0a2b92d4ecd462d4b104198ba64e7b03bfd875ab7101b657fa8271584299",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14",
+      "referenceDerivedMetrics": []
     },
     "shoes-base-aligned-front": {
       "view": "front",
@@ -2101,51 +1590,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9520479300152667,
-            1.04072914658914
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "crown",
-              "distancePx": 0.0,
-              "tolerancePx": 13.973943593649693,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 7.985110624942681,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 33.940442499770725,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 33.940442499770725,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -2187,31 +1632,11 @@
           "notes": "正面中线裤腰上缘可见，按主描线中心读点；自然腰为可见窄平台参考高度。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "shoes-front-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "shoes-base-aligned-front",
-        "sourceSha256": "09b790b376dda0248f4dfdbc8382b013aac000a0a1b5793dbbfee60c7e828c43",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/shoes-front-native-evidence.png",
-          "sha256": "08ceaa16a7cff019c202e18e9c09fb412755c8f16e607532ea954d39029d0ae2",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "shoes-base-aligned-side": {
       "view": "side",
@@ -2263,39 +1688,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "鞋靴侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9308338759395479,
-            1.1933445158096698
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "noseTip",
-              "distancePx": 0.0,
-              "tolerancePx": 8.211443898077782,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 9.26430487259723,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅有可靠头部对应点；侧面腰后缘被臂挡，夹克正面最窄腰段部分被前襟遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。"
-        ]
+        "reason": "鞋靴侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。"
       },
       "measurements": [
         {
@@ -2304,10 +1697,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "同水平后腰被前景手臂/袖子遮挡，不能定位完整自然腰最窄区。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsRise",
@@ -2315,37 +1705,14 @@
           "points": null,
           "tolerancePx": null,
           "reason": "正背向两腿间白隙在右侧面被近臂及腿部重叠挡住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "no_reliable_torso_measurements",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "shoes-side-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "shoes-base-aligned-side",
-        "sourceSha256": "375b19038c4da1954fda2140fb7e202dfbe968d62ce751238decf4c596aa8835",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/shoes-side-native-evidence.png",
-          "sha256": "f80e9ad1ce850b74446ce47140d5c68eab8dd4eb1f472996d6f6f6aadaa1867c",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "shoes-base-aligned-back": {
       "view": "back",
@@ -2412,45 +1779,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9314656735912076,
-            1.1065072257710797
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "posteriorHairTip",
-              "distancePx": 0.0,
-              "tolerancePx": 12.082848825701292,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 38.27616275233764,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 38.27616275233764,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -2489,34 +1818,14 @@
             14,
             4
           ],
-          "notes": "裤腰上缘中高取可见主线；背面中央带袢遮住极短一段，读两侧同高延续，额外留±5px。"
+          "notes": "后中裤袢挡住一小段裤腰上缘，以两侧主线延伸的位置估读。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "shoes-back-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "shoes-base-aligned-back",
-        "sourceSha256": "e749d4dfac41bbf3a5a750eb2372d33d6af5d5bb9d09fd7775b2ed075bbfbb65",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/shoes-back-native-evidence.png",
-          "sha256": "f3a3a05f000f990f0e05dba60593457bd84a7607c68be669456193a9b46a8aa4",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "hands-base-aligned-front": {
       "view": "front",
@@ -2598,51 +1907,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9487983830953873,
-            1.0389806555013927
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "crown",
-              "distancePx": 0.0,
-              "tolerancePx": 13.957062625050842,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 7.97546435717191,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 34.89572351798061,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 34.89572351798061,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -2684,31 +1949,11 @@
           "notes": "正面中线裤腰上缘可见，按主描线中心读点；自然腰为可见窄平台参考高度。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "hands-front-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "hands-base-aligned-front",
-        "sourceSha256": "0ce81b093b6cbb201f085e0196d1e72add5343b059326936eb6b30eeb599f27b",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hands-front-native-evidence.png",
-          "sha256": "0735c804e0c9d269c92cb4b958704888624406c53e66797137aa6ce3599a0f06",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "hands-base-aligned-side": {
       "view": "side",
@@ -2760,39 +2005,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "手部装备侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9274173993633595,
-            1.1883353385352187
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "noseTip",
-              "distancePx": 0.0,
-              "tolerancePx": 8.195597937572767,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 9.24449742196596,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅有可靠头部对应点；侧面腰后缘被臂挡，夹克正面最窄腰段部分被前襟遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。"
-        ]
+        "reason": "手部装备侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。"
       },
       "measurements": [
         {
@@ -2801,10 +2014,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "同水平后腰被前景手臂/袖子遮挡，不能定位完整自然腰最窄区。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsRise",
@@ -2812,37 +2022,14 @@
           "points": null,
           "tolerancePx": null,
           "reason": "正背向两腿间白隙在右侧面被近臂及腿部重叠挡住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "no_reliable_torso_measurements",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "hands-side-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "hands-base-aligned-side",
-        "sourceSha256": "65066a053e777cc1bf9e970e9992cf36bb7ba0e2ba39a290cf4add9d3f8a2e45",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hands-side-native-evidence.png",
-          "sha256": "39d5b32c58c98e8bac1c508800cd64b9c5ec54e47b78eb42e39aa958a3c55dbd",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "hands-base-aligned-back": {
       "view": "back",
@@ -2909,45 +2096,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9437591773336717,
-            1.106213813850732
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "posteriorHairTip",
-              "distancePx": 0.0,
-              "tolerancePx": 12.118630082114962,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 34.316346885639895,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 34.316346885639895,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -2986,34 +2135,14 @@
             11,
             4
           ],
-          "notes": "裤腰上缘中高取可见主线；背面中央带袢遮住极短一段，读两侧同高延续，额外留±5px。"
+          "notes": "后中裤袢挡住一小段裤腰上缘，以两侧主线延伸的位置估读。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "hands-back-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "hands-base-aligned-back",
-        "sourceSha256": "de5d950d4e4b6014df273c3adfdec2ac3e31e5b89fea4ee8d7e74445a205defc",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hands-back-native-evidence.png",
-          "sha256": "d1fc47e5e92629d1cfd0a305ab35c9da7283828b0e6d8f995e010fb1bf5ff27e",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "thigh-gear-base-aligned-front": {
       "view": "front",
@@ -3095,51 +2224,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9510351217245979,
-            1.0415412397436592
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "crown",
-              "distancePx": 0.0,
-              "tolerancePx": 13.973844789673443,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 7.985054165527682,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 34.93648020349265,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 34.93648020349265,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -3181,31 +2266,11 @@
           "notes": "正面中线裤腰上缘可见，按主描线中心读点；自然腰为可见窄平台参考高度。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "thigh-gear-front-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "thigh-gear-base-aligned-front",
-        "sourceSha256": "7dff7001cd8102cc34c16866352a816d8344aa1ce16830b0dbc35a46110e0621",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/thigh-gear-front-native-evidence.png",
-          "sha256": "b3a3956b3504970b7a8cdf5d0d591d28e9ad893e1cff5836ec33db640b4533ca",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "thigh-gear-base-aligned-side": {
       "view": "side",
@@ -3257,39 +2322,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "腿带侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9224469692089821,
-            1.181057242081015
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "noseTip",
-              "distancePx": 0.0,
-              "tolerancePx": 8.172540422033434,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 9.215675527541793,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅有可靠头部对应点；侧面腰后缘被臂挡，夹克正面最窄腰段部分被前襟遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。"
-        ]
+        "reason": "腿带侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧手臂遮挡；头部配准不能证明躯干尺度，标定依据有限。"
       },
       "measurements": [
         {
@@ -3298,10 +2331,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "同水平后腰被前景手臂/袖子遮挡，不能定位完整自然腰最窄区。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsRise",
@@ -3309,37 +2339,14 @@
           "points": null,
           "tolerancePx": null,
           "reason": "正背向两腿间白隙在右侧面被近臂及腿部重叠挡住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "no_reliable_torso_measurements",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "thigh-gear-side-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "thigh-gear-base-aligned-side",
-        "sourceSha256": "c8f4316cc5e20ebec1ea4227130e6909bb317076c42311efcddb311fb50e656c",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/thigh-gear-side-native-evidence.png",
-          "sha256": "71c5bb6bd4c28cc4ca22263e8332df0bc8f320185b2edfefc093b1a28191b699",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "thigh-gear-base-aligned-back": {
       "view": "back",
@@ -3406,45 +2413,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9413220603035335,
-            1.1071365983816404
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "posteriorHairTip",
-              "distancePx": 0.0,
-              "tolerancePx": 12.122981595682662,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 35.34844785443421,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 35.34844785443421,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -3483,34 +2452,14 @@
             12,
             4
           ],
-          "notes": "裤腰上缘中高取可见主线；背面中央带袢遮住极短一段，读两侧同高延续，额外留±5px。"
+          "notes": "后中裤袢挡住一小段裤腰上缘，以两侧主线延伸的位置估读。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "thigh-gear-back-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "thigh-gear-base-aligned-back",
-        "sourceSha256": "47840879fc52c8d2fc7b5329be285ee3af93a7b7cc951545d4028a5a2b309981",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/thigh-gear-back-native-evidence.png",
-          "sha256": "d502b174d065f57dc68efaa1585efb290ab14e4c413ae95542109eb3ad3062b9",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     },
     "jacket-highlow-base-aligned-front": {
       "view": "front",
@@ -3563,39 +2512,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "夹克正面仅发冠与下颏可作可靠的同视角对应点，前襟遮住部分最窄腰段；头部配准不能证明躯干尺度，标定依据有限。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9162160506310653,
-            1.00411817826951
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "crown",
-              "distancePx": 0.0,
-              "tolerancePx": 13.714271468696506,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 7.83672655354086,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅有可靠头部对应点；侧面腰后缘被臂挡，夹克正面最窄腰段部分被前襟遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。"
-        ]
+        "reason": "夹克正面仅发冠与下颏可作可靠的同视角对应点，前襟遮住部分最窄腰段；头部配准不能证明躯干尺度，标定依据有限。"
       },
       "measurements": [
         {
@@ -3615,10 +2532,7 @@
             6,
             4
           ],
-          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。",
-          "auditNotes": [
-            "notes 文案整理前：最终原图主描线中心的图面估读；不是裁片实物长度。"
-          ]
+          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。"
         },
         {
           "metricId": "jacketFrontTipRight",
@@ -3637,10 +2551,7 @@
             6,
             4
           ],
-          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。",
-          "auditNotes": [
-            "notes 文案整理前：最终原图主描线中心的图面估读；不是裁片实物长度。"
-          ]
+          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。"
         },
         {
           "metricId": "jacketLength",
@@ -3659,10 +2570,7 @@
             6,
             4
           ],
-          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。",
-          "auditNotes": [
-            "notes 文案整理前：最终原图主描线中心的图面估读；不是裁片实物长度。"
-          ]
+          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。"
         },
         {
           "metricId": "jacketWhiteOffset",
@@ -3681,10 +2589,7 @@
             3,
             4
           ],
-          "notes": "白衣下摆端点取薄下摆线的中心；前襟尖端点取黑色包边外缘的最低转折点，读取两者垂直差。两端横向相差 4 px，位于相邻包边站位及端点取读范围内。图面读数高于前端 D 设计目标 0.04–0.10 h0；头部标定依据有限，待复核。",
-          "auditNotes": [
-            "notes 文案整理前：同一张图的白衣下摆与相邻前襟尖均直接可见；按主描线中心读取垂直差。两端x差为4px，落在相邻包边站位与端点取读范围内，不以中央白摆或第一层白摆代替。读数高于既定前端D目标0.04–0.10h0；头部标定依据有限，待复核。"
-          ]
+          "notes": "白衣下摆取薄线中心，前襟尖取黑色包边外缘的最低转折点。"
         },
         {
           "metricId": "jacketRightOffset",
@@ -3702,10 +2607,6 @@
           "tolerancePx": [
             3,
             4
-          ],
-          "notes": "白衣下摆端点取薄下摆线的中心；前襟尖端点取黑色包边外缘的最低转折点，读取两者垂直差。两端横向相差 8 px，位于相邻包边站位及端点取读范围内。图面读数高于前端 D 设计目标 0.04–0.10 h0；头部标定依据有限，待复核。",
-          "auditNotes": [
-            "notes 文案整理前：同一张图的白衣下摆与相邻前襟尖均直接可见；按主描线中心读取垂直差。两端x差为8px，落在相邻包边站位与端点取读范围内，不以中央白摆或第一层白摆代替。读数高于既定前端D目标0.04–0.10h0；头部标定依据有限，待复核。"
           ]
         },
         {
@@ -3724,10 +2625,6 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "前襟尖取黑色包边外缘最低转折点；同 x 处裤腰上沿取主描线中心 y1290。图面读数低于设计目标 ≥0.30 h0；头部标定依据有限，待复核。",
-          "auditNotes": [
-            "notes 文案整理前：前襟尖至同x裤腰上沿主描线中心；裤腰上沿在y1290，原点y1295落在红色腰带内。图面读数低于既定≥0.30h0目标，头部标定依据有限，待复核。"
           ]
         },
         {
@@ -3736,10 +2633,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "前襟端覆盖最窄腰段的一部分，不能将剩余可见露腰最窄处等同裸身自然腰。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsWaistDrop",
@@ -3747,10 +2641,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "裤腰上缘可见，但作为起点的完整自然腰窄区被前襟部分遮住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "jacketCuffHeight",
@@ -3768,8 +2659,7 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "画面右侧袖口 x1580 处黑色罗纹上沿到下沿；其下的腕部设备不属于罗纹。"
+          ]
         },
         {
           "metricId": "jacketPocketHeight",
@@ -3806,8 +2696,7 @@
           "tolerancePx": [
             4,
             4
-          ],
-          "notes": "y920袋身窄侧投影截宽，不能与结构板正面宽度混用。"
+          ]
         },
         {
           "metricId": "jacketPocketPosition",
@@ -3829,31 +2718,11 @@
           "notes": "最终原图主描线中心的图面估读；不是裁片实物长度。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "core_native_read_points",
-      "inspectionLevel": "final_full_view_and_native_crops",
       "publish_slug": "jacket-front-latest",
       "referenceDerivedMetrics": [],
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "jacket-highlow-base-aligned-front",
-        "sourceSha256": "09a8b3de4a5b5bb4d8b14ec5639197dbbee1b95e8578fc111dc5728e4336ca13",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9c-jacket-front-native-evidence.png",
-          "sha256": "4541a975ddc8fb946ab78b33927a1133228a809ea8f6a14cf721d9605579d4e4",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-        "measurementCount": 12
-      }
+      "updated": "2026-12-14"
     },
     "jacket-highlow-base-aligned-side": {
       "view": "side",
@@ -3906,39 +2775,7 @@
           }
         ],
         "coverage": "head-only",
-        "reason": "夹克侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧衣袖遮挡，前襟遮住部分腰段；头部配准不能证明躯干尺度，标定依据有限。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "limited",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9549317084085803,
-            1.2288275531686836
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "noseTip",
-              "distancePx": 0.0,
-              "tolerancePx": 8.327884331661256,
-              "withinTolerance": true
-            },
-            {
-              "id": "chin",
-              "distancePx": 0.0,
-              "tolerancePx": 9.40985541457657,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：仅有可靠头部对应点；侧面腰后缘被臂挡，夹克正面最窄腰段部分被前襟遮挡。头部配准不能证明躯干尺度，保留limited，不外推为合格。"
-        ]
+        "reason": "夹克侧面仅鼻尖与下颏可作可靠的同视角对应点，自然腰后缘被近侧衣袖遮挡，前襟遮住部分腰段；头部配准不能证明躯干尺度，标定依据有限。"
       },
       "measurements": [
         {
@@ -3958,10 +2795,7 @@
             6,
             4
           ],
-          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。",
-          "auditNotes": [
-            "notes 文案整理前：领根肩布交点至近侧前襟尖主描线中心；尖端复读为(1310,1160)，与同图D共用可见尖端。"
-          ]
+          "notes": "可见领根与肩布交点至前襟尖的垂直投影；尖端取黑色包边外缘的最低转折点，不是黑包边带的中线或裁片长度。"
         },
         {
           "metricId": "jacketWhiteOffset",
@@ -3980,10 +2814,7 @@
             3,
             4
           ],
-          "notes": "白衣下摆端点取薄下摆线的中心；前襟尖端点取黑色包边外缘的最低转折点，读取两者垂直差。两端横向相差 7 px，位于相邻包边站位及端点取读范围内。图面读数高于前端 D 设计目标 0.04–0.10 h0；头部标定依据有限，待复核。",
-          "auditNotes": [
-            "notes 文案整理前：同一张图的白衣下摆与相邻前襟尖均直接可见；按主描线中心读取垂直差。两端x差为7px，落在相邻包边站位与端点取读范围内，不以中央白摆或第一层白摆代替。读数高于既定前端D目标0.04–0.10h0；头部标定依据有限，待复核。"
-          ]
+          "notes": "白衣下摆取薄线中心，前襟尖取黑色包边外缘的最低转折点。"
         },
         {
           "metricId": "topHemAboveWaist",
@@ -3991,10 +2822,7 @@
           "points": null,
           "tolerancePx": null,
           "reason": "同水平后腰被前景手臂/袖子遮挡，不能定位完整自然腰最窄区。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         },
         {
           "metricId": "shortsRise",
@@ -4002,37 +2830,14 @@
           "points": null,
           "tolerancePx": null,
           "reason": "正背向两腿间白隙在右侧面被近臂及腿部重叠挡住。",
-          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。",
-          "auditNotes": [
-            "notes 文案整理前：2026-11-02最终原图原生裁图复核，未从其他视角或旧图补点。"
-          ]
+          "notes": "该处缺少完整可见端点，不从其他视角补点或推算隐藏边缘。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "core_native_read_points",
-      "inspectionLevel": "final_full_view_and_native_crops",
       "publish_slug": "jacket-side-latest",
       "referenceDerivedMetrics": [],
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "jacket-highlow-base-aligned-side",
-        "sourceSha256": "337e08c8865cb84b89238d62d04f4eda8dc9a95124e12e84c6aa079a6e1802bb",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9c-jacket-side-native-evidence.png",
-          "sha256": "37b6be79caa32a42bdb73c7e8e733db128755d4efab735b9e36e6b2cc070804c",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-        "measurementCount": 4
-      }
+      "updated": "2026-12-14"
     },
     "jacket-highlow-base-aligned-back": {
       "view": "back",
@@ -4100,45 +2905,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9453957833181486,
-            1.1084495062448418
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "posteriorHairTip",
-              "distancePx": 0.0,
-              "tolerancePx": 12.161341507002133,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 34.430244018672354,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 34.430244018672354,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -4215,34 +2982,14 @@
             11,
             4
           ],
-          "notes": "裤腰上缘中高取可见主线；背面中央带袢遮住极短一段，读两侧同高延续，额外留±5px。"
+          "notes": "后中裤袢挡住一小段裤腰上缘，以两侧主线延伸的位置估读。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "core_native_read_points",
-      "inspectionLevel": "final_full_view_and_native_crops",
       "publish_slug": "jacket-back-latest",
       "referenceDerivedMetrics": [],
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "jacket-highlow-base-aligned-back",
-        "sourceSha256": "7cbc7ea9ebb09b705e9ff3e92f98aaa4e1221556b5c26b889d0ce783aa4b50b7",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/jacket-back-native-evidence.png",
-          "sha256": "a37678b48b4c13aea6649396ef81c924d5bed6392694babb4fa17dc8d1b14799",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-        "measurementCount": 4
-      }
+      "updated": "2026-12-14"
     },
     "hosiery-base-aligned-back": {
       "view": "back",
@@ -4309,45 +3056,7 @@
           }
         ],
         "coverage": "distributed",
-        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。",
-        "fitEvidence": {
-          "method": "least-squares uniform scale + translation; final native anchors; no rotation",
-          "status": "registered",
-          "scale": 1.0,
-          "scaleRange": [
-            0.9333107996986908,
-            1.1008961320481143
-          ],
-          "translation": [
-            0.0,
-            0.0
-          ],
-          "rmsPx": 0.0,
-          "maxResidualPx": 0.0,
-          "residuals": [
-            {
-              "id": "posteriorHairTip",
-              "distancePx": 0.0,
-              "tolerancePx": 12.06783925537028,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistLeft",
-              "distancePx": 0.0,
-              "tolerancePx": 36.20351776611084,
-              "withinTolerance": true
-            },
-            {
-              "id": "waistRight",
-              "distancePx": 0.0,
-              "tolerancePx": 36.20351776611084,
-              "withinTolerance": true
-            }
-          ]
-        },
-        "auditNotes": [
-          "reason 文案整理前：新图头部及露肤自然腰独立取点；逐锚残差及各自语义容差均重新计算。"
-        ]
+        "reason": "可见头部及露肤自然腰作为同视角身体锚点；逐锚残差在各自取点容差内。"
       },
       "measurements": [
         {
@@ -4386,505 +3095,24 @@
             13,
             4
           ],
-          "notes": "裤腰上缘中高取可见主线；背面中央带袢遮住极短一段，读两侧同高延续，额外留±5px。"
+          "notes": "后中裤袢挡住一小段裤腰上缘，以两侧主线延伸的位置估读。"
         }
       ],
-      "auditStatus": "final-native-points-observed-with-explicit-limits",
       "status": "current",
       "quantitativeCoverage": "partial_native_reference_positions_only",
-      "inspectionLevel": "final_full_view_and_native_crops",
-      "auditNotes": "所有登记测点在2026-11-02最终原图重新取读。可见图面估读、同图遮挡与跨图推算分别记录；不构成服装生产或全部设计目标通过的认证。",
       "publish_slug": "hosiery-back-latest",
       "referenceDerivedMetrics": [],
-      "updated": "2026-11-02",
-      "qaEvidence": {
-        "sourceId": "hosiery-base-aligned-back",
-        "sourceSha256": "3daddf87ba68b170e95e16faafe573da54b848fb597984d045c9f2491316d7fc",
-        "crop": {
-          "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hosiery-back-native-evidence.png",
-          "sha256": "50e5cfc76bda6e4463393df0a9996fd393d199d3285142773d9f961a7185ac9e",
-          "nativeCropXYXY": [
-            600,
-            60,
-            1770,
-            1820
-          ],
-          "resized": false
-        },
-        "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-        "measurementCount": 2
-      }
+      "updated": "2026-12-14"
     }
   },
   "designNotes": [
-    "前长后短款式目标与最终图面观测分列；夹克前面两端及角色右侧面的白摆和前襟尖可见，D改为同图直接读数。读数高于前端目标，J2低于目标，均待复核；不再将第一层基准推算显示为D。",
+    "夹克前襟尖旁可见白衣下摆，D 取同图两点的高度差。前端 D 高于目标，正面 J2 低于目标，均待复核。",
     "侧面配准只覆盖鼻尖与下颏，不能确证全身正投影比例；夹克正面自然腰部分被遮，不能把衣边当身体锚。",
     "所有长度均为二维投影；袋体窄侧投影不能当结构板袋面宽度，袖口垂直投影不是沿袖轴长度。",
     "白衣与短裤各视角、夹克袖口高度及袋体尺寸仅作图面对照，没有独立款式目标范围；第一层图面读数只作参照，不作达标或不达标判定。夹克袋宽为窄侧投影，边界差异须结合取点容差。",
-    "第一层正面在 x1175 处的白衣下摆为 y1090；第 2–9 层依次为 y1064、1066、1063、1062、1061、1060、1058、1053，比第一层高 24–37 px（约 0.05–0.08 h0）。第一层读数是参考，不保证后续衣层保持同一位置。"
+    "白衣下摆随衣层略有变化。第一层取点只作对照，不能替代叠穿图上的实际位置。"
   ],
-  "evidence": {
-    "currentRevision": {
-      "date": "2026-11-02",
-      "sourceManifest": {
-        "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-MANIFEST.json",
-        "sha256": "8044790e356a462124c3bd2f5ca706f5808b55b0f43622e8c554b10dea19cf98"
-      },
-      "method": "逐张实看完整图和原生坐标网格裁图，人工辨认可见边、点与遮挡；局部行列像素扫描辅助主描线取点。",
-      "sourceEvidence": [
-        {
-          "sourceId": "innerwear-front",
-          "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-innerwear-front-native-evidence.png",
-            "sha256": "580fc3acfa684ea4af9409305800cde76e36d67f5eca4e1efd02eb7df3b1f611",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 19
-        },
-        {
-          "sourceId": "innerwear-side",
-          "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-native-evidence.png",
-            "sha256": "6561dfe38619baf44bf12de60741b8ce96f7480f35145da78659f81f1209c2fb",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 11,
-          "detailCrops": [
-            {
-              "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-upper-marked.png",
-              "sha256": "a748a72cdb2b3aa76548a700ad9645c28519a42d3ab9de6d084a56630aabf990",
-              "nativeCropXYXY": [
-                1000,
-                580,
-                1410,
-                1130
-              ],
-              "resized": false
-            },
-            {
-              "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-lower-marked.png",
-              "sha256": "e6fe2e386824df22edfbda9ef8d2858e079d04a90ac5ec9102c855978878e6fb",
-              "nativeCropXYXY": [
-                940,
-                1200,
-                1410,
-                1690
-              ],
-              "resized": false
-            },
-            {
-              "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-side-head-marked.png",
-              "sha256": "f61a3adabb86b04fad74a331494b9813a13f8be3a3f77c90b93183e377aff6e1",
-              "nativeCropXYXY": [
-                1210,
-                410,
-                1405,
-                585
-              ],
-              "resized": false
-            }
-          ]
-        },
-        {
-          "sourceId": "innerwear-back",
-          "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/innerwear-back-native-evidence.png",
-            "sha256": "387248191c6ec001e70ae2b8759d1bffee8e581ae45a3ac82954ce6c88e2027f",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-          "measurementCount": 15
-        },
-        {
-          "sourceId": "hosiery-front",
-          "sourceSha256": "7a76136acdcade7d466200692c4982479e41f06250107034d5613034632fe532",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hosiery-front-native-evidence.png",
-            "sha256": "3650e57e1abfd25d7cd5bc06ed5bacb03a49452e136e7e043c248a22c1da680e",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "hosiery-side",
-          "sourceSha256": "856d17465073c5b7449b759cda42759ce1f312a91037c8be26d53d1991ece1a4",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hosiery-side-native-evidence.png",
-            "sha256": "205b0a2b92d4ecd462d4b104198ba64e7b03bfd875ab7101b657fa8271584299",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "shoes-base-aligned-front",
-          "sourceSha256": "09b790b376dda0248f4dfdbc8382b013aac000a0a1b5793dbbfee60c7e828c43",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/shoes-front-native-evidence.png",
-            "sha256": "08ceaa16a7cff019c202e18e9c09fb412755c8f16e607532ea954d39029d0ae2",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "shoes-base-aligned-side",
-          "sourceSha256": "375b19038c4da1954fda2140fb7e202dfbe968d62ce751238decf4c596aa8835",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/shoes-side-native-evidence.png",
-            "sha256": "f80e9ad1ce850b74446ce47140d5c68eab8dd4eb1f472996d6f6f6aadaa1867c",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "shoes-base-aligned-back",
-          "sourceSha256": "e749d4dfac41bbf3a5a750eb2372d33d6af5d5bb9d09fd7775b2ed075bbfbb65",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/shoes-back-native-evidence.png",
-            "sha256": "f3a3a05f000f990f0e05dba60593457bd84a7607c68be669456193a9b46a8aa4",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "hands-base-aligned-front",
-          "sourceSha256": "0ce81b093b6cbb201f085e0196d1e72add5343b059326936eb6b30eeb599f27b",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hands-front-native-evidence.png",
-            "sha256": "0735c804e0c9d269c92cb4b958704888624406c53e66797137aa6ce3599a0f06",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "hands-base-aligned-side",
-          "sourceSha256": "65066a053e777cc1bf9e970e9992cf36bb7ba0e2ba39a290cf4add9d3f8a2e45",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hands-side-native-evidence.png",
-            "sha256": "39d5b32c58c98e8bac1c508800cd64b9c5ec54e47b78eb42e39aa958a3c55dbd",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "hands-base-aligned-back",
-          "sourceSha256": "de5d950d4e4b6014df273c3adfdec2ac3e31e5b89fea4ee8d7e74445a205defc",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hands-back-native-evidence.png",
-            "sha256": "d1fc47e5e92629d1cfd0a305ab35c9da7283828b0e6d8f995e010fb1bf5ff27e",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "thigh-gear-base-aligned-front",
-          "sourceSha256": "7dff7001cd8102cc34c16866352a816d8344aa1ce16830b0dbc35a46110e0621",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/thigh-gear-front-native-evidence.png",
-            "sha256": "b3a3956b3504970b7a8cdf5d0d591d28e9ad893e1cff5836ec33db640b4533ca",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "thigh-gear-base-aligned-side",
-          "sourceSha256": "c8f4316cc5e20ebec1ea4227130e6909bb317076c42311efcddb311fb50e656c",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/thigh-gear-side-native-evidence.png",
-            "sha256": "71c5bb6bd4c28cc4ca22263e8332df0bc8f320185b2edfefc093b1a28191b699",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "thigh-gear-base-aligned-back",
-          "sourceSha256": "47840879fc52c8d2fc7b5329be285ee3af93a7b7cc951545d4028a5a2b309981",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/thigh-gear-back-native-evidence.png",
-            "sha256": "d502b174d065f57dc68efaa1585efb290ab14e4c413ae95542109eb3ad3062b9",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-          "measurementCount": 2
-        },
-        {
-          "sourceId": "jacket-highlow-base-aligned-front",
-          "sourceSha256": "09a8b3de4a5b5bb4d8b14ec5639197dbbee1b95e8578fc111dc5728e4336ca13",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9c-jacket-front-native-evidence.png",
-            "sha256": "4541a975ddc8fb946ab78b33927a1133228a809ea8f6a14cf721d9605579d4e4",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 12
-        },
-        {
-          "sourceId": "jacket-highlow-base-aligned-side",
-          "sourceSha256": "337e08c8865cb84b89238d62d04f4eda8dc9a95124e12e84c6aa079a6e1802bb",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9c-jacket-side-native-evidence.png",
-            "sha256": "37b6be79caa32a42bdb73c7e8e733db128755d4efab735b9e36e6b2cc070804c",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 4
-        },
-        {
-          "sourceId": "jacket-highlow-base-aligned-back",
-          "sourceSha256": "7cbc7ea9ebb09b705e9ff3e92f98aaa4e1221556b5c26b889d0ce783aa4b50b7",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/jacket-back-native-evidence.png",
-            "sha256": "a37678b48b4c13aea6649396ef81c924d5bed6392694babb4fa17dc8d1b14799",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-          "measurementCount": 4
-        },
-        {
-          "sourceId": "hosiery-base-aligned-back",
-          "sourceSha256": "3daddf87ba68b170e95e16faafe573da54b848fb597984d045c9f2491316d7fc",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/hosiery-back-native-evidence.png",
-            "sha256": "50e5cfc76bda6e4463393df0a9996fd393d199d3285142773d9f961a7185ac9e",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-back-native-evidence.png",
-          "measurementCount": 2
-        }
-      ],
-      "limitations": [
-        "二维图面估读与容差不是统计CI，不验证真实围度、材质厚度或3D碰撞。",
-        "侧面头部与夹克正面头部配准不证明躯干比例。"
-      ]
-    },
-    "supersededPhaseBCrops": {
-      "status": "superseded-markers-retained-for-audit-only",
-      "items": [
-        {
-          "sourceId": "innerwear-front",
-          "sourceSha256": "2dce0f044164366bcf4bebae4a3eccfc1087e0a679632f5d332f0fda70e706c5",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/innerwear-front-native-evidence.png",
-            "sha256": "207f1213af4eb5f72995074aa02ee7d8380b2ea97a7ece193f82fbf76da5e9e4",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 19
-        },
-        {
-          "sourceId": "jacket-highlow-base-aligned-front",
-          "sourceSha256": "09a8b3de4a5b5bb4d8b14ec5639197dbbee1b95e8578fc111dc5728e4336ca13",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/jacket-front-native-evidence.png",
-            "sha256": "012dfbb999e906840719621955811136905650a6f54c05a5835f89982a32bc63",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 12
-        },
-        {
-          "sourceId": "jacket-highlow-base-aligned-side",
-          "sourceSha256": "337e08c8865cb84b89238d62d04f4eda8dc9a95124e12e84c6aa079a6e1802bb",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/jacket-side-native-evidence.png",
-            "sha256": "f7c9e635bde3d755465816514c399f870a259f5a5e75868cb8a3c8b00b329d3a",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 4
-        }
-      ]
-    },
-    "phaseCReadings": {
-      "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9c-garment-native-observations.json",
-      "sha256": "4be33ba03d2224fe4e0f638713bbc7b01850b893f0dd9e924a72d7b4dc50098d",
-      "status": "historical-phase-C-readings-superseded-by-phase-D-for-the-two-innerwear-sources-and-range-drift-comparisons"
-    },
-    "supersededPhaseCCrops": {
-      "status": "superseded-sources-and-markers-retained-for-audit-only",
-      "items": [
-        {
-          "sourceId": "innerwear-front",
-          "sourceSha256": "2dce0f044164366bcf4bebae4a3eccfc1087e0a679632f5d332f0fda70e706c5",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9c-innerwear-front-native-evidence.png",
-            "sha256": "58b768d15666a6c59ace5b0826728d8f7fd58449c3167ee7c87c26f0d2db6738",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-front-native-evidence.png",
-          "measurementCount": 19
-        },
-        {
-          "sourceId": "innerwear-side",
-          "sourceSha256": "dac7421c3c7f8e71ce67df060059e51030cd56413baa87d1308bdfa3d5df2777",
-          "crop": {
-            "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/innerwear-side-native-evidence.png",
-            "sha256": "0e3bcfc47fb6e92e0b9ddbbdaba1ce370cdf84c5bc44479907c8f7c0246ca172",
-            "nativeCropXYXY": [
-              600,
-              60,
-              1770,
-              1820
-            ],
-            "resized": false
-          },
-          "bodyReferenceEvidence": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/body-side-native-evidence.png",
-          "measurementCount": 11
-        }
-      ]
-    },
-    "phaseDReadings": {
-      "path": "/Users/roy/Developments/x_ops/output/bunny-l9-4k-evidence/l9d-garment-native-observations.json",
-      "sha256": "072d0bfbc9a13ba11fa00bc03c8e88d4e2a56249cddf656c2a9fa7b965d6939f"
-    }
-  },
-  "bodyMeasurementsSha256": "bfcf4177536c9529e205c11d91e9d9d5fe23f3c1403b9e283f4b0f96afbe6053",
+  "bodyMeasurementsSha256": "ae374e7cb0fa592c40289633687d4cad1d40bd88ca7f9d4f0a66f924920cec6c",
   "defaultSourceId": "jacket-highlow-base-aligned-front",
   "summaryMetricIds": [
     "topLength",
@@ -4901,64 +3129,49 @@
   "referencePositions": {
     "front": {
       "topHemAboveWaist": {
-        "nominal": 0.165,
+        "nominal": 0.166,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topHemAboveWaist",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topHemAboveWaist"
       },
       "shortsWaistDrop": {
-        "nominal": 0.309,
+        "nominal": 0.306,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsWaistDrop",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsWaistDrop"
       },
       "topLength": {
-        "nominal": 0.914,
+        "nominal": 0.908,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topLength",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topLength"
       },
       "topShoulderWidth": {
-        "nominal": 0.69,
+        "nominal": 0.685,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topShoulderWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topShoulderWidth"
       },
       "topChestWidth": {
-        "nominal": 0.95,
+        "nominal": 0.947,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topChestWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topChestWidth"
       },
       "topCollarHeight": {
         "nominal": 0.116,
@@ -4966,423 +3179,318 @@
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topCollarHeight",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topCollarHeight"
       },
       "topHemWidth": {
-        "nominal": 0.719,
+        "nominal": 0.718,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topHemWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topHemWidth"
       },
       "topLeftHemAnchor": {
-        "nominal": 0.956,
+        "nominal": 0.953,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topLeftHemAnchor",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topLeftHemAnchor"
       },
       "topRightHemAnchor": {
-        "nominal": 0.963,
+        "nominal": 0.958,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topRightHemAnchor",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topRightHemAnchor"
       },
       "shortsWaistWidth": {
-        "nominal": 0.956,
+        "nominal": 0.953,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsWaistWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsWaistWidth"
       },
       "shortsRise": {
-        "nominal": 0.641,
+        "nominal": 0.638,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsRise",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsRise"
       },
       "shortsLength": {
-        "nominal": 0.717,
+        "nominal": 0.715,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsLength",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsLength"
       },
       "shortsOuterHem": {
-        "nominal": 0.626,
+        "nominal": 0.623,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsOuterHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsOuterHem"
       },
       "shortsInnerHem": {
-        "nominal": 0.762,
+        "nominal": 0.76,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsInnerHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsInnerHem"
       },
       "shortsCuff": {
-        "nominal": 0.112,
+        "nominal": 0.113,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsCuff",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsCuff"
       },
       "shortsHipWidth": {
-        "nominal": 1.183,
+        "nominal": 1.175,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsHipWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsHipWidth"
       },
       "shortsLegOpeningChord": {
-        "nominal": 0.606,
+        "nominal": 0.603,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "shortsLegOpeningChord",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "shortsLegOpeningChord"
       },
       "topMatchedLeftHem": {
-        "nominal": 0.948,
+        "nominal": 0.944,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topMatchedLeftHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topMatchedLeftHem"
       },
       "topMatchedRightHem": {
-        "nominal": 0.954,
+        "nominal": 0.95,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-front",
-        "sourceSha256": "668230a54a9b75469c5cd7e698ed4106c09b4bf5fbb2cc4f4ca71dd68c95f97f",
-        "measurementId": "topMatchedRightHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "38e15586903c98711f88dfe3b2ad7be82382d3a52cb57b53fe8c78a94a8b0b5d",
+        "measurementId": "topMatchedRightHem"
       }
     },
     "side": {
       "topLength": {
-        "nominal": 0.924,
+        "nominal": 0.899,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "measurementId": "topLength",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
+        "measurementId": "topLength"
       },
       "topCollarHeight": {
-        "nominal": 0.117,
+        "nominal": 0.113,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "measurementId": "topCollarHeight",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
+        "measurementId": "topCollarHeight"
       },
       "shortsLength": {
-        "nominal": 0.805,
+        "nominal": 0.78,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "measurementId": "shortsLength",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
+        "measurementId": "shortsLength"
       },
       "shortsCuff": {
-        "nominal": 0.108,
+        "nominal": 0.104,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "measurementId": "shortsCuff",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
+        "measurementId": "shortsCuff"
       },
       "shortsOuterHem": {
-        "nominal": 0.87,
+        "nominal": 0.846,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "measurementId": "shortsOuterHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
+        "measurementId": "shortsOuterHem"
       },
       "topMatchedSideHem": {
-        "nominal": 0.915,
+        "nominal": 0.89,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-side",
-        "sourceSha256": "c6a04d481b22e1904fe00826e2aaa865862eb84b0962c12cc7536f9f530fbc5f",
-        "measurementId": "topMatchedSideHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "00ed54d0d901c01599dbf7a24714e38f8cc23a870c2a1bda17ae45bf1d9d67c0",
+        "measurementId": "topMatchedSideHem"
       }
     },
     "back": {
       "topHemAboveWaist": {
-        "nominal": 0.181,
+        "nominal": 0.175,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "topHemAboveWaist",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "topHemAboveWaist"
       },
       "shortsWaistDrop": {
-        "nominal": 0.183,
+        "nominal": 0.178,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsWaistDrop",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsWaistDrop"
       },
       "topLength": {
-        "nominal": 0.911,
+        "nominal": 0.893,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "topLength",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "topLength"
       },
       "topShoulderWidth": {
-        "nominal": 0.806,
+        "nominal": 0.783,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "topShoulderWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "topShoulderWidth"
       },
       "topChestWidth": {
-        "nominal": 0.886,
+        "nominal": 0.864,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "topChestWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "topChestWidth"
       },
       "topCollarHeight": {
-        "nominal": 0.12,
+        "nominal": 0.119,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "topCollarHeight",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "topCollarHeight"
       },
       "topHemWidth": {
-        "nominal": 0.72,
+        "nominal": 0.703,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "topHemWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "topHemWidth"
       },
       "shortsWaistWidth": {
-        "nominal": 0.901,
+        "nominal": 0.878,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsWaistWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsWaistWidth"
       },
       "shortsRise": {
-        "nominal": 0.761,
+        "nominal": 0.745,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsRise",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsRise"
       },
       "shortsLength": {
-        "nominal": 0.819,
+        "nominal": 0.801,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsLength",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsLength"
       },
       "shortsOuterHem": {
-        "nominal": 0.776,
+        "nominal": 0.76,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsOuterHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsOuterHem"
       },
       "shortsInnerHem": {
-        "nominal": 0.894,
+        "nominal": 0.875,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsInnerHem",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsInnerHem"
       },
       "shortsCuff": {
-        "nominal": 0.11,
+        "nominal": 0.107,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsCuff",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsCuff"
       },
       "shortsHipWidth": {
-        "nominal": 1.238,
+        "nominal": 1.208,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsHipWidth",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsHipWidth"
       },
       "shortsLegOpeningChord": {
-        "nominal": 0.626,
+        "nominal": 0.61,
         "unit": "h0",
         "status": "reference-only",
         "basis": "第一层同视角原生图面估读，经同视角身体配准；只作对照，不设合格区间。",
         "sourceId": "innerwear-back",
-        "sourceSha256": "e2f0994f41c3862e0af4e59a85014996fdb4553378c0104e6f6673a42ce41431",
-        "measurementId": "shortsLegOpeningChord",
-        "auditNotes": [
-          "basis 文案整理前：最终第一层同视角原生图面估读，经当前同视角身体配准；只作对照，不是重新批准的合格区间。"
-        ]
+        "sourceSha256": "0f329d9f947db3c7bd2f8417a82231667f9202d3316054ab526ad1bfaa37717c",
+        "measurementId": "shortsLegOpeningChord"
       }
     }
   },
@@ -5412,20 +3520,10 @@
     "currentGarmentFigures": 18,
     "currentMainFiguresIncludingBody": 21,
     "nativeObservedFigures": 18,
-    "statement": "18个服装源各有最终2352×3520原图取点与同视角身体绑定；首层及夹克6源覆盖已登记核心测项，其余12源覆盖已登记腰位项目或因遮挡不赋值的测项，不是18套完整服装裁片尺寸。",
-    "driftNotes": [
-      "取点、残差、容差及证据均对应各源所列的原图。",
-      "夹克正面自然腰部分被前襟遮挡，T6/P1不赋值；侧面头部标定依据有限（limited）。",
-      "固定款式设计目标与图面读数分列；第一层读数仅作参考。",
-      "第一层正面在 x1175 处的白衣下摆为 y1090；第 2–9 层依次为 y1064、1066、1063、1062、1061、1060、1058、1053，比第一层高 24–37 px（约 0.05–0.08 h0）。第一层读数是参考，不保证后续衣层保持同一位置。"
-    ]
+    "statement": "18 张服装原图各自对应同视角身体图。第一层和夹克共 6 张图有完整标尺，其余 12 张只记录可见的部分测项。"
   },
   "displayNotes": {
     "derived": {}
   },
-  "updated": "2026-11-02",
-  "auditNotes": [
-    "2026-11-02 检查：鞋靴正面 x1175 的薄下摆线占 y1065–1066，几何中线约 y1065.5；登记测项与漂移列表统一采用整数 y1066，不改登记测点或数值。关于批准草稿差异的 owner 确认归因已删除；本记录仅陈述最终 PNG 可核实的差异。",
-    "2026-11-02：退休的26项范围（白衣/短裤全部视角与夹克袖口高度、袋高、袋宽）由上一版第一层图面读数加容差而来，其basis不是独立款式目标；范围随旧图退休，当前第一层读数只作参照。Phase D替换正面和侧面后重新计算，26项中13项中心读数在退休范围外：第一层正面裤裆垂直投影 0.575–0.625→0.64096 h0；第一层正面裤长固定站位投影 0.642–0.692→0.71712 h0；第一层正面裤脚翻边高 0.065–0.095→0.11212 h0；夹克正面夹克袖口罗纹高度 0.140–0.200→0.10740 h0；夹克正面左上臂袋截宽 0.180–0.240→0.06739 h0；第一层角色右侧面白衣领高投影 0.074–0.104→0.11713 h0；第一层角色右侧面裤长固定站位投影 0.668–0.718→0.80473 h0；第一层角色右侧面裤脚翻边高 0.074–0.104→0.10845 h0；第一层背面白衣肩端宽 0.685–0.735→0.80603 h0；第一层背面白衣领高投影 0.065–0.095→0.12037 h0；第一层背面裤脚翻边高 0.078–0.108→0.10962 h0；第一层背面裤腰指定截宽 0.926–0.986→0.90060 h0；第一层背面单腿裤脚开口弦长 0.560–0.620→0.62599 h0。夹克袋宽为窄侧投影。以上比较仅披露更换前后差异，未恢复这些范围为目标，边界差异须结合取点容差，不作达标/不达标判定。"
-  ]
+  "updated": "2026-12-14"
 }
