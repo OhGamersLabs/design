@@ -79,19 +79,13 @@ releaseReady: false
 
 <div class="bunny-section-heading">
 
-## 拆解与角色卡 {#breakdown}
+## 双形态拆解 {#breakdown}
 
-<p>两套形态四阶段分层拆解总览与最终动态角色卡。</p>
+<p>从胸盒到盾臂铠，两套形态都戴毛线帽。打开相应衣层可看三视与部件。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="vanguard-breakdown-sheet-latest" detail="先锋重坦 · 第 4 到第 7 层拆解总览" />
-  <AssetImage id="character-card-latest" detail="先锋重坦动态角色卡" use-thumb />
-</div>
+<LayerComparison :start="0" :end="3" title="日常 Q 版 · 从宇航服到毛线帽" />
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="日常 Q 版 · 第 0 到第 3 层拆解总览" />
-  <AssetImage id="chibi-card-latest" detail="日常 Q 版跳跃角色卡" use-thumb />
-</div>
+<LayerComparison :start="4" :end="7" title="先锋重坦 · 从腿甲到双盾臂铠" />
 
 <p class="bunny-section-links"><a href="/characters/dorji/body">第 0 层：Q 版身体</a> · <a href="/characters/dorji/beanie">第 3 层：Q 版毛线帽</a> · <a href="/characters/dorji/vanguard-body">第 4 层：先锋重坦素体</a> · <a href="/characters/dorji/vanguard-beanie">第 7 层：先锋毛线帽</a></p>

@@ -243,6 +243,7 @@ test('the archived coordinates remain distinct from current figures and contain 
 
 test('downloadable dagger specification matches the approved staggered hard-sheath carry source', () => {
   const source = json('../catalog/bonnie/dagger-dimensions.json')
+  assert.equal(source.schemaVersion, 2)
   assert.deepEqual(json('../docs/public/catalog/bonnie/dagger-dimensions.json'), source)
   const carry = source.carryingDesign.definition
   const visible = source.carryingDesign.visibleAppearance
@@ -251,6 +252,19 @@ test('downloadable dagger specification matches the approved staggered hard-shea
   for (const term of ['铆接皮带卡扣', '硬壳双短鞘', '28°', '快拔锁扣']) assert.ok(carry.includes(term), term)
   for (const term of ['硬壳双短鞘', '几何视窗', '六角战术尾环', '超薄叠层']) assert.ok(visible.includes(term), term)
   assert.doesNotMatch(carry + visible, /不带鞘|黑色皮挂片|圆形银按扣|穿刀窄口/)
+})
+
+test('the belt, visual guide and latest section use the same sheath and pommel designs as the weapon page', () => {
+  const chapter = name => readFileSync(new URL('../docs/characters/bonnie/' + name + '.md', import.meta.url), 'utf8')
+  const latest = json('../docs/.vitepress/data/bonnie/home.json').highlights.find(h => h.asset === 'daggers-scale-board-latest')
+  assert.match(chapter('harness'), /铆接皮带卡扣.*硬壳双短鞘/)
+  for (const text of [latest.caption, chapter('visual-language'), chapter('weapon')]) {
+    assert.match(text, /切面.*橙点.*柄尾|切面柄尾.*橙点/)
+    assert.match(text, /六角战术尾环/)
+  }
+  for (const text of [latest.caption, ...['visual-language', 'weapon', 'application', 'dimensions', 'harness'].map(chapter)]) {
+    assert.doesNotMatch(text, /皮挂片|挂片挂法|八角直柄|八角柄尾/)
+  }
 })
 
 test('dagger totals and every master proportion use the current ergonomic dual-dagger decision', () => {

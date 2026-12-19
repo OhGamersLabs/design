@@ -175,12 +175,16 @@ test('the character archive excludes previous cards, studies and composites with
     assert.throws(() => validateHighlights(c, owners), /archived character/)
   }
   for (const key of ['darrow/breakdown-sheet', 'darrow/female-breakdown-sheet', 'darrow/expressions-sheet',
+    'cruz/breakdown-sheet', 'gunnar/breakdown-sheet', 'wylin/breakdown-sheet', 'dorji/breakdown-sheet',
+    'dorji/vanguard-breakdown-sheet', 'miu/breakdown-sheet', 'miu/catgirl-breakdown-sheet',
     'darrow/female-expressions-sheet', 'soren-vane/breakdown-sheet', 'bonnie/expressions-sheet',
     'bonnie/daggers-armed-expressions', 'bonnie/goggles-over-eyes', 'cruz/anchor-card', 'gunnar/anchor-card']) {
     assert.equal(owners.get(key + '-latest'), 'character-studies')
   }
   for (const key of ['darrow/child-roy-card', 'darrow/child-roya-card', 'soren-vane/young-soren-card',
-    'miu/chibi-card', 'dorji/chibi-card', 'rook/purge-tristate', 'bonnie/daggers-dual-wield']) {
+    'miu/chibi-card', 'dorji/chibi-card', 'rook/purge-tristate', 'bonnie/daggers-dual-wield',
+    'cruz/expressions-sheet', 'wylin/expressions-sheet', 'miu/catgirl-expressions-sheet',
+    'dorji/vanguard-expressions-sheet', 'kyuzo/breakdown-sheet', 'rook/breakdown-sheet']) {
     assert.equal(owners.has(key + '-latest'), false)
   }
 })

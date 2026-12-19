@@ -33,6 +33,8 @@ OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站
 
 如果图稿附有测量表，换图时请同步检查取点、原图指纹、正文与下载文件。邦妮的三份现行表在 `catalog/bonnie/`，前两份由构建同步，双匕首表要一并更新 `docs/public/catalog/bonnie/` 中的副本。`npm run check:editions` 会校验下载内容、第一层参照值与武器图来源。往期取点另存为固定附件，仅在档案中提供下载。
 
+双匕首表的 `schemaVersion` 为 2。整长目标仍在 `designTargets.values`，图面分段长度读取 `sourceObservations[0].observations[].segments.*.length_px`。皮挂片、过期接缝坐标及旧版测量证据已移出，硬鞘视图见 `carryingDesign.acceptedFigureSources` 与 `carryingDesign.mountBoard`。数字 28° 指单刀相对水平线的设计角，不能用作两刀交角。
+
 ## 本地运行
 
 使用 Node.js 22 或更高版本，以及装有 Pillow 的 Python 3.10 或更高版本。

@@ -81,9 +81,6 @@ releaseReady: false
 <p>从连体工装到扳手入架。打开背面图可核对两只卡箍与背板的相对位置。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="第 0 到第 5 层六阶段拆解全览" />
-  <AssetImage id="back-rig-back-latest" detail="第 5 层 · 背负位置" use-thumb />
-</div>
+<LayerComparison :start="0" :end="5" title="工装与背负系统" />
 
 <p class="bunny-section-links"><a href="/characters/cruz/body">第 0 层：身体</a> · <a href="/characters/cruz/back-rig">第 5 层：肩带背板与大扳手</a></p>

@@ -74,6 +74,15 @@
         "anchor-card-latest",
         "character-card-latest"
       ]
+    },
+    {
+      "title": "六层工装与十六格表情",
+      "note": "工装总图仍嵌有早期的十六格头像。工坊里的动作和表情见十二格演技表，穿戴关系见六层正背对照。",
+      "current": "/characters/cruz/#breakdown",
+      "link": "工装六层对照",
+      "assets": [
+        "breakdown-sheet-latest"
+      ]
     }
   ],
   "gunnar": [
@@ -85,6 +94,50 @@
       "assets": [
         "anchor-card-latest",
         "character-card-latest"
+      ]
+    },
+    {
+      "title": "以工作名排版的六层总图",
+      "note": "图中沿用角色定名前的工作名。冈纳的六层穿戴次序、重装步兵身份与各部件名称见现行分层页。",
+      "current": "/characters/gunnar/#breakdown",
+      "link": "冈纳六层对照",
+      "assets": [
+        "breakdown-sheet-latest"
+      ]
+    }
+  ],
+  "dorji": [
+    {
+      "title": "日常与先锋形态总图",
+      "note": "两张总图仍带十六格表情和分开编号的衣层。现行表情分两套十二格，日常穿戴占第 0 至 3 层，先锋重坦接续第 4 至 7 层。",
+      "current": "/characters/dorji/#breakdown",
+      "link": "多吉双形态对照",
+      "assets": [
+        "vanguard-breakdown-sheet-latest",
+        "breakdown-sheet-latest"
+      ]
+    }
+  ],
+  "miu": [
+    {
+      "title": "乘舱与战斗形态总图",
+      "note": "两张总图都夹有早期十六格表情，战斗形态还从第 0 层单独编号。现行表情按两套十二格查看，穿戴从日常第 0 层排到战斗第 6 层。",
+      "current": "/characters/miu/#breakdown",
+      "link": "弥羽双形态对照",
+      "assets": [
+        "catgirl-breakdown-sheet-latest",
+        "breakdown-sheet-latest"
+      ]
+    }
+  ],
+  "wylin": [
+    {
+      "title": "三层风衣与十六格表情",
+      "note": "这张总图嵌有十六格面部试画。维琳的神态已收录在十二格演技表，风衣与导能环另按三层展示。",
+      "current": "/characters/wylin/#breakdown",
+      "link": "维琳三层对照",
+      "assets": [
+        "breakdown-sheet-latest"
       ]
     }
   ],

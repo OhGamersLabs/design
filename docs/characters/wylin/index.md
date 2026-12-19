@@ -76,14 +76,11 @@ releaseReady: false
 
 <div class="bunny-section-heading">
 
-## 拆解与角色卡 {#breakdown}
+## 装备拆解 {#breakdown}
 
-<p>第 0 至第 2 层三阶段总览、部件板、T 姿正交基准与最终浮空角色卡定稿。</p>
+<p>对照导能环、束腰前帘与燕尾风衣的叠穿次序。各层另附部件和 T 姿参考。</p>
 </div>
 
-<div class="bunny-expression-grid">
-  <AssetImage id="breakdown-sheet-latest" detail="第 0 到第 2 层三阶段拆解、部件板与 T 姿正交全览" />
-  <AssetImage id="character-card-latest" detail="半空悬浮双掌托雷动态角色卡定稿" use-thumb />
-</div>
+<LayerComparison :start="0" :end="2" title="从导能环到燕尾风衣" />
 
 <p class="bunny-section-links"><a href="/characters/wylin/body">第 0 层：身体</a> · <a href="/characters/wylin/arcane-coat">第 2 层：高立领半袖燕尾奥术风衣</a></p>
