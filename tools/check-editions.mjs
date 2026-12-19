@@ -8,6 +8,7 @@ import { editionAssets } from '../docs/.vitepress/edition-assets.mjs'
 import { loadCharacters } from '../docs/.vitepress/characters.mjs'
 import studies from '../docs/.vitepress/data/character-studies.json' with { type: 'json' }
 import { checkMeasurementDownloads } from './check-bonnie-measurements.mjs'
+import { checkPlayer, checkPlayerPages } from './check-bonnie-live2d.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const pinFile = resolve(root, 'docs/.vitepress/data/edition-pins.json')
@@ -283,6 +284,9 @@ export async function runChecks() {
   checkPages(pages, owners)
   checkStudies(pages, owners)
   checkMeasurementDownloads(root, dist, pages, owners)
+  checkPlayerPages(pages)
+  const player = json(resolve(root, 'docs/.vitepress/data/bonnie-live2d.json'))
+  checkPlayer(player, resolve(dist, 'site/live2d/bonnie'), resolve(root, 'docs/.vitepress/theme/bonnie/rig.generated.mjs'))
   for (const { id } of [...site.roster, ...site.majorCast]) checkCharacterPages(site.characters[id], pages, owners)
   const book = json(resolve(root, 'docs/.vitepress/data/story/student-half-price.json'))
   checkReview(book, resolve(dist, 'books/student-half-price'))
@@ -298,6 +302,8 @@ export async function runChecks() {
   const documents = Object.values(JSON.parse(serialized).documentIds)
   validateSearch(documents, pages)
   ensure(documents.includes(route + '#reader'), 'Missing reader search entry')
+  ensure(documents.includes('/characters/bonnie/#live2d'), 'Missing Bonnie Live2D search entry')
+  console.log('Verified Bonnie Live2D playback: %d layers, %d textures and poster.', player.layers, player.textures.length)
   console.log('Verified %d review sheets and thumbnails across %d scenes.', book.pages.length, book.scenes.length)
   const attachments = [...owners.keys()].filter(key => key.startsWith('/')).length
   console.log('Edition checks passed: %d pages, %d search entries, %d archives, %d pinned images, %d attachments.',

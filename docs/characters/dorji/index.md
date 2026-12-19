@@ -81,7 +81,7 @@ releaseReady: false
 
 ## 双形态拆解 {#breakdown}
 
-<p>从胸盒到盾臂铠，两套形态都戴毛线帽。打开相应衣层可看三视与部件。</p>
+<p>从胸盒到盾臂铠，两套形态都戴毛线帽。第 3 层与第 7 层的部件图可对照两种形态的帽檐与耳位。</p>
 </div>
 
 <LayerComparison :start="0" :end="3" title="日常 Q 版 · 从宇航服到毛线帽" />

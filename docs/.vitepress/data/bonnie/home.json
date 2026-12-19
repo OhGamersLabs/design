@@ -89,6 +89,10 @@
   "updated": "2026-12-14",
   "chapters": [
     {
+      "id": "live2d",
+      "label": "Live2D"
+    },
+    {
       "id": "identity",
       "label": "身份与画风"
     },

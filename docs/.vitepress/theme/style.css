@@ -144,6 +144,9 @@ body {
 .bunny-hero__panel .release-image__caption, .bunny-hero__panel .release-image__hint { display: none; }
 .bunny-hero__tabbar { display: flex; align-items: center; flex-wrap: wrap; gap: 0 18px; padding: 0 12px; background: var(--bunny-paper); border-bottom: 1px solid var(--bunny-rule-strong); }
 .bunny-hero__tabs { display: flex; flex-wrap: wrap; gap: 2px; }
+.bunny-page a.bunny-hero__motion { display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border-radius: 20px; background: var(--bunny-ink); color: var(--bunny-paper); font-size: 13px; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.bunny-hero__motion svg { color: var(--bunny-orange); }
+.bunny-page a.bunny-hero__motion:hover { text-decoration: underline; }
 .bunny-hero__tabs button { padding: 11px 12px 9px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--bunny-ink-2); font-size: 15px; white-space: nowrap; cursor: pointer; }
 .bunny-hero__tabs button[aria-selected="true"] { border-bottom-color: var(--bunny-orange); color: var(--bunny-ink); font-weight: 600; }
 .bunny-hero .bunny-hero__view-caption { margin: 0 0 0 auto; padding: 8px 0; color: var(--bunny-ink-2); font-size: 13px; }

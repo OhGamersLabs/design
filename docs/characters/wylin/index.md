@@ -78,7 +78,7 @@ releaseReady: false
 
 ## 装备拆解 {#breakdown}
 
-<p>对照导能环、束腰前帘与燕尾风衣的叠穿次序。各层另附部件和 T 姿参考。</p>
+<p>对照导能环、束腰前帘与燕尾风衣的叠穿次序。每层都有 T 姿参考，第 1 层和第 2 层另附部件图。</p>
 </div>
 
 <LayerComparison :start="0" :end="2" title="从导能环到燕尾风衣" />

@@ -35,6 +35,12 @@ OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站
 
 双匕首表的 `schemaVersion` 为 2。整长目标仍在 `designTargets.values`，图面分段长度读取 `sourceObservations[0].observations[].segments.*.length_px`。皮挂片、过期接缝坐标及旧版测量证据已移出，硬鞘视图见 `carryingDesign.acceptedFigureSources` 与 `carryingDesign.mountBoard`。数字 28° 指单刀相对水平线的设计角，不能用作两刀交角。
 
+### 邦妮《倚柱远眺》
+
+角色页 `/characters/bonnie/#live2d` 提供 56 层交互审阅稿。播放器使用 WebGL 2，打开页面只展示封面，点击后才加载约 20 MB 的无损 WebP。旗帜层按六条分别播放，故实际需要 61 张贴图。原始整层旗帜、未裁切分层、PSD、Cubism 工程和制作工具留在本地。
+
+播放目录 `docs/public/site/live2d/bonnie/` 只收录封面和贴图。`docs/.vitepress/data/bonnie-live2d.json` 中的顺序对应 `theme/bonnie/rig.generated.mjs` 的绘制顺序。换版时需一起核对画面、动作、贴图尺寸和文件指纹。构建会检查文件范围、指纹、角色页入口与搜索落点。
+
 ## 本地运行
 
 使用 Node.js 22 或更高版本，以及装有 Pillow 的 Python 3.10 或更高版本。

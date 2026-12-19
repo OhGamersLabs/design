@@ -67,6 +67,10 @@ function onTabKeydown(event: KeyboardEvent, index: number) {
             @keydown="onTabKeydown($event, index)"
           >{{ tab.label }}</button>
         </div>
+        <a v-if="data.home.chapters.some(chapter => chapter.id === 'live2d')" class="bunny-hero__motion" href="#live2d">
+          <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path fill="currentColor" d="M2 1v10l9-5z"/></svg>
+          Live2D
+        </a>
         <p class="bunny-hero__view-caption" aria-live="polite">{{ activeTab?.caption }}</p>
       </div>
     </div>
