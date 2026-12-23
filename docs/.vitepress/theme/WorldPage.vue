@@ -361,7 +361,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           <template v-if="world.starport.aerialPlates.length">
             <div class="bunny-section-heading">
               <h2 id="starport-aerial">外海基地与轨道星港全景</h2>
-              <p>离开山城，穿过东海湾，火山礁链上的投射轨把穿梭舰送向太空。轨道星港在海拔 1,600 公里处接收来舰。</p>
+              <p>从白塔去轨道星港，旅客在海岸总站搭磁浮，到外海基地换乘穿梭舰。火山礁链上的投射轨把穿梭舰送向太空，星港在海拔 1,600 公里处接收来舰。归航号这次靠修复的舰上回路从悬街升空，没借用投射轨。</p>
             </div>
             <div class="world-starport-plates">
               <article v-for="plate in world.starport.aerialPlates" :key="plate.id" class="world-relic-card world-starport-plate">
