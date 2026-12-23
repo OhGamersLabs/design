@@ -1,16 +1,11 @@
 <script setup lang="ts">
 import { withBase } from 'vitepress'
 import { data as world } from '../data/world.data.mjs'
+import { chapters } from '../data/human-arc.mjs'
 import { data as book } from '../data/student.data.mjs'
 import OrbitDial from './components/OrbitDial.vue'
 import PlateStar from './components/PlateStar.vue'
 import WorldImage from './components/WorldImage.vue'
-
-const chapters = [
-  { id: 'bonnie', range: '城内 · 数公里', title: '岔路口', place: '抛币与换位', link: '/world/#coin-pact' },
-  { id: 'cruz', range: '近轨 · 约两千公里', title: '归航号的中继台', place: '归航号展场', link: '/world/starport#starport-walks' },
-  { id: 'gunnar', range: '边陲 · 四十光年', title: '零号母门', place: '母门的启动与通航', link: '/world/starport#wt-space-zero-gate-activation-latest' },
-]
 </script>
 
 <template>
@@ -38,7 +33,7 @@ const chapters = [
 
     <div class="story-intro">
       <h2>从白塔出发</h2>
-      <p>一枚硬币，一艘停泊四百年的船。达罗兄妹第一次联系到的伙伴就在城里，第三次，信号穿过了四十光年。</p>
+      <p>一枚硬币，一艘沉睡了四百年的船。达罗兄妹第一次联系到的伙伴就在城里，第三次，信号穿过了四十光年。</p>
     </div>
     <div class="spread">
       <div>

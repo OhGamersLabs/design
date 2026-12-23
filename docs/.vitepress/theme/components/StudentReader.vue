@@ -112,7 +112,7 @@ onBeforeUnmount(() => {
           <small>{{ String(item.at).padStart(2, '0') }}</small>{{ item.name }}<span>{{ item.time }}</span>
         </button>
       </nav>
-      <p class="note">画中“下三区”“上一区”为审阅稿用语。现行区划见<a :href="withBase('/world/starport')">白塔山城 ↗</a></p>
+      <p class="note">画中区号、日照和巨柱沿用早期审阅稿。现行街区与展场见<a :href="withBase('/world/starport')">白塔山城 ↗</a></p>
     </aside>
     <section aria-label="彩漫阅读">
       <div class="tools">
