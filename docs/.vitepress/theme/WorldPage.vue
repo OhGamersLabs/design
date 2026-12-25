@@ -82,7 +82,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
         </a>
       </nav>
       <p class="bunny-side-card__callout">
-        <b>姓氏与种族</b>五族姓氏各自遵循独立的构词文化：人族沿袭家族行会，天羽族取自苍穹古音，硅碳族承继精瓷工坊，智械族立于锻炉炉心，星兽族守望物种图腾。
+        <b>姓氏与种族</b>各族姓氏各有来处。人族沿袭家族行会，天羽族取自苍穹古音，硅碳族承继精瓷工坊，弥拉瑟隆族取自锻炉与炉心，星兽族守望物种图腾。
       </p>
     </aside>
 

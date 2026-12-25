@@ -23,7 +23,7 @@ releaseReady: false
     <p class="bunny-identity-statement">OhGamers 家族赛博浪人武士男性角色，基于 <a href="/standards/male-standard">标准青年男素体</a> 构建全机械外骨骼本体，戴冷浅青灰倒 V 掠食者压眉战盔配十至十二股分段波纹液压机械脏辫与猩红窄目镜，着暖灰褐可动悬臂肩甲、前后战术垂帘与撕裂长披风，背挂全长半开放磁吸脊轨并挥持约身长一点零五倍超长热能正宗野太刀。</p>
     <dl class="bunny-home-facts">
       <div><dt>正式全名</dt><dd>荒铁·久藏（Kyuzo Aragane）</dd></div>
-      <div><dt>所属种族</dt><dd><a href="/world/races#automaton">智械族 · 东方锻系</a></dd></div>
+      <div><dt>所属种族</dt><dd><a href="/world/races#automaton">弥拉瑟隆族 · 东方锻系</a></dd></div>
       <div><dt>职业定位</dt><dd>武士</dd></div>
       <div><dt>素体基准</dt><dd><a href="/standards/male-standard">标准青年男素体（赤脚约 7.42 头身）</a></dd></div>
     </dl>
