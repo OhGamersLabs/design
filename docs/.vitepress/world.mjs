@@ -147,6 +147,7 @@ export function loadWorld(root = defaultRoot) {
     { path: '/world/', title: '世界观总览' },
     { path: '/world/starport', title: '白塔星城与星港' },
     { path: '/world/races', title: '五大种族与姓氏谱系' },
+    { path: '/world/mirathelon', title: '零点之下 · 弥拉瑟隆' },
     { path: '/world/cast', title: '剧情角色与敌方图鉴' },
   ]
   const rawStarport = source.starport === undefined ? null : record(source.starport)
