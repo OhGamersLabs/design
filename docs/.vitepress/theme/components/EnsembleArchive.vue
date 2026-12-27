@@ -119,7 +119,7 @@ const ensemblePins: HotspotPin[] = [
     "displayName": "罗克·卡迈恩",
     "enName": "Rook Carmine",
     "kicker": "NO. 09 · 双核爆甲重装机甲",
-    "summary": "弥拉瑟隆族 · 重火力机甲。逾三点五米高的移动火力壁垒，胸甲正中主动喷涂纯白 OG 队徽。",
+    "summary": "智械族 · 重火力机甲。逾三点五米高的移动火力壁垒，胸甲正中主动喷涂纯白 OG 队徽。",
     "artbook": {
       "x": 48.5,
       "y": 8.2
@@ -173,7 +173,7 @@ const ensemblePins: HotspotPin[] = [
     "displayName": "荒铁·久藏",
     "enName": "Kyuzo Aragane",
     "kicker": "NO. 08 · 东方锻系长生机魂剑客",
-    "summary": "弥拉瑟隆族 · 武士。拒绝财团格式化编号的浪人机魂，佩热能正宗野太刀跨越世代守望信诺。",
+    "summary": "智械族 · 武士。拒绝财团格式化编号的浪人机魂，佩热能正宗野太刀跨越世代守望信诺。",
     "artbook": {
       "x": 46.8,
       "y": 38.2

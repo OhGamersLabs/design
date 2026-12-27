@@ -141,6 +141,7 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
           :title="world.title" subtitle="The World of Astral Ring">
           <p class="world-hero__subtitle">从山城的街巷出发，循着航线走向四十光年外的零号母门。</p>
           <nav class="world-hero__actions" aria-label="查阅世界观">
+            <a :href="withBase('/world/mirathelon')">弥拉瑟隆文明史 ↗</a>
             <a :href="withBase('/world/starport')">白塔星城图册 ↗</a>
             <a :href="withBase('/world/races')">五大种族 ↗</a>
             <a :href="withBase('/world/cast')">剧情人物 ↗</a>
@@ -519,11 +520,14 @@ function castSpectrumNote(npcId: string, plateCount: number): string {
       <template v-else-if="mode === 'races'">
         <div class="vp-doc">
           <h1 class="world-detail-title">五大种族与姓氏谱系</h1>
-          <p class="world-detail-lead">炽环星域由五大生命谱系共同构筑。各族在生理构造、寿命跨度、栖居生态与能源驾驭上各具边界，其姓氏体系亦直接映照族群文化与来处。</p>
+          <p class="world-detail-lead">这里收录星环小队成员所属的五个族群。由他们的名字读起，看看他们从哪里来，又怎样在各自的家园生活。</p>
 
           <section v-for="race in world.races" :key="race.id" class="world-race-detail">
             <h2 :id="race.id">{{ race.name }} <small>{{ race.enName }}</small></h2>
             <p class="world-race-detail__tagline">{{ race.tagline }}</p>
+            <p v-if="race.id === 'automaton'">
+              <a :href="withBase('/world/mirathelon')">读《零点之下》弥拉瑟隆文明史 ↗</a>
+            </p>
             <dl class="world-race-detail__dl">
               <div>
                 <dt>生命形态</dt>

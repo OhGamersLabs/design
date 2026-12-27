@@ -112,6 +112,7 @@ export function siteNav(roster, majorCast = []) {
       text: '世界观', activeMatch: '^/world/',
       items: [
         { text: '世界观总览', link: '/world/', activeMatch: '^/world/$' },
+        { text: '零点之下 · 弥拉瑟隆', link: '/world/mirathelon', activeMatch: '^/world/mirathelon' },
         { text: '抛币结契交互图解', link: '/world/#coin-pact' },
         { text: '白塔星城与星港', link: '/world/starport', activeMatch: '^/world/starport' },
         { text: '五大种族与姓氏谱系', link: '/world/races', activeMatch: '^/world/races' },
