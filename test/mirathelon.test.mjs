@@ -30,11 +30,18 @@ test('the chronicle is searchable by chapter, with matching previous and next pa
   const html = createSearchRender()(read(path), env, md)
   const anchors = [...html.matchAll(/<h[23] id="([^"]+)"/g)].map(match => match[1])
   assert.equal(anchors.length, new Set(anchors).size)
-  for (const id of ['one-body', 'one-thought', 'nearby', 'kinship', 'echoes', 'later-voyagers']) {
+  for (const id of [
+    'one-body', 'one-thought', 'staying-behind', 'one-message', 'nearby', 'kinship', 'echoes',
+    'memory', 'death', 'memory-and-thought', 'the-catch', 'mimicry', 'porcelain', 'later-voyagers',
+  ]) {
     assert.ok(anchors.includes(id), id)
   }
   for (const [, link] of html.matchAll(/href="#([^"]+)"/g)) {
     assert.ok(anchors.includes(link), link)
+  }
+  for (const id of ['mimicry', 'porcelain', 'later-voyagers']) {
+    const heading = html.match(new RegExp('<h3 id="' + id + '"[^>]*>(.*?)</h3>'))
+    assert.match(heading[1], /已定方向/, id)
   }
   const index = world.readingOrder.findIndex(page => page.path === '/world/mirathelon')
   assert.ok(index > 0)
