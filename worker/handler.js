@@ -1,4 +1,5 @@
 import { validateCatalog } from './catalog.js';
+import { headFiles } from './head.js';
 import { filmFiles, filmRange } from './film.js';
 
 function errorResponse(status, method, extraHeaders = {}) {
@@ -37,9 +38,9 @@ function conditionalStatus(headers, object) {
 }
 
 /** The binding can access the bucket; this handler only reads exact catalog keys. */
-export function createHandler(doc, copies = {}) {
+export function createHandler(doc, copies = {}, head = null) {
   const images = validateCatalog(doc);
-  const films = filmFiles(copies);
+  const immutable = new Map([...filmFiles(copies), ...headFiles(head)]);
 
   return {
     async fetch(request, env) {
@@ -53,27 +54,27 @@ export function createHandler(doc, copies = {}) {
       }
       if (/[?%\\#]/.test(request.url)) return errorResponse(404, request.method);
 
-      const film = films.get(rawPath);
-      const asset = film ?? images.get(rawPath);
+      const pinned = immutable.get(rawPath);
+      const asset = pinned ?? images.get(rawPath);
       if (!asset) return errorResponse(404, request.method);
 
       try {
         const options = { onlyIf: request.headers };
         let object;
-        if (film && request.method === 'GET' && request.headers.has('Range')) {
-          let range = filmRange(request.headers.get('Range'), film.bytes);
+        if (pinned && request.method === 'GET' && request.headers.has('Range')) {
+          let range = filmRange(request.headers.get('Range'), pinned.bytes);
           const validator = request.headers.get('If-Range');
           if (range && (validator || range.length <= 0)) {
-            const meta = await env.PUBLIC_RELEASES.head(film.key);
+            const meta = await env.PUBLIC_RELEASES.head(pinned.key);
             if (!meta) return errorResponse(404, request.method);
-            if (meta.size !== film.bytes) return errorResponse(503, request.method);
+            if (meta.size !== pinned.bytes) return errorResponse(503, request.method);
             // Evaluate preconditions before ranges, including unsatisfiable ones.
             if (conditionalStatus(request.headers, meta) !== 200) {
               object = meta;
             } else if (validator && validator !== meta.httpEtag && validator !== new Date(meta.uploaded).toUTCString()) {
               range = null;
             } else if (range.length <= 0) {
-              return errorResponse(416, request.method, { 'Content-Range': `bytes */${film.bytes}` });
+              return errorResponse(416, request.method, { 'Content-Range': `bytes */${pinned.bytes}` });
             }
           }
           if (range && !object) options.range = range;
@@ -82,7 +83,7 @@ export function createHandler(doc, copies = {}) {
           ? await env.PUBLIC_RELEASES.head(asset.key)
           : await env.PUBLIC_RELEASES.get(asset.key, options);
         if (!object) return errorResponse(404, request.method);
-        if (film && object.size !== film.bytes) return errorResponse(503, request.method);
+        if (pinned && object.size !== pinned.bytes) return errorResponse(503, request.method);
 
         const status = conditionalStatus(request.headers, object);
         if (status === 412 || (status === 200 && request.method === 'GET' && !('body' in object))) {
@@ -96,12 +97,12 @@ export function createHandler(doc, copies = {}) {
           headers: {
             'Content-Type': asset.contentType,
             'Content-Length': String(partial?.length ?? object.size),
-            ...(film && { 'Accept-Ranges': 'bytes' }),
+            ...(pinned && { 'Accept-Ranges': 'bytes' }),
             ...(partial && { 'Content-Range': `bytes ${start}-${start + partial.length - 1}/${object.size}` }),
-            'Content-Disposition': `inline; filename="${filename}"`,
+            'Content-Disposition': `${asset.contentType === 'image/x-exr' ? 'attachment' : 'inline'}; filename="${filename}"`,
             'ETag': object.httpEtag,
             'Last-Modified': new Date(object.uploaded).toUTCString(),
-            'Cache-Control': film ? 'public, max-age=31536000, immutable' : 'public, max-age=60, must-revalidate',
+            'Cache-Control': pinned ? 'public, max-age=31536000, immutable' : 'public, max-age=60, must-revalidate',
             'X-Content-Type-Options': 'nosniff',
           },
         });

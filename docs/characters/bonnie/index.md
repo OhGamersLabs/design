@@ -31,6 +31,7 @@ releaseReady: false
       <div><dt>职业定位</dt><dd>刺客</dd></div>
     </dl>
     <p>采用日系二次元手绘线稿与赛璐璐上色。<a href="/characters/bonnie/visual-language">画风与配色</a></p>
+    <p><a href="/characters/bonnie/head-model">头部建模 · 逐层八视图 →</a><br>从光头到完整发型，逐层对照原画、法线、深度与部件。</p>
     <OriginNote />
   </div>
   <AssetImage id="daggers-front-latest" use-thumb />

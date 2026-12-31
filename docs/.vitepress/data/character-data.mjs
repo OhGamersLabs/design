@@ -78,7 +78,8 @@ export function parseHome(value) {
     }),
     highlights: list(home.highlights).map((entry) => {
       const item = record(entry)
-      return { date: text(item.date), title: text(item.title), asset: text(item.asset), caption: text(item.caption) }
+      return { date: text(item.date), title: text(item.title), asset: text(item.asset), caption: text(item.caption),
+        ...(item.href === undefined ? {} : { href: text(item.href) }) }
     }),
     facts: parseFacts(home.facts),
     chips: list(home.chips).map(parseChip),

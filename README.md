@@ -37,6 +37,8 @@ OhGamers 星环设定集使用 VitePress 1.6.4 和 Vue 3。首页、导航和站
 
 ### 角色封面与动画档案
 
+邦妮的 [头部建模](/docs/characters/bonnie/head-model.md) 收录光头和七层累进发型，每层含八个角度。页面仅按需加载当前视图。索引 `docs/public/catalog/bonnie/head-model.json` 记录坐标约定、色表、各视角边界和文件指纹。构建时校验索引与 `docs/public/site/models/bonnie/` 里的 WebP。原尺寸 PNG 和浮点 EXR 在本地 `.release/bonnie/head/`，运行 `node tools/head-assets.mjs --local` 或 `npm run check:local` 校验。通过现有 R2 绑定读取 `x_ops/design/models/bonnie/head/` 下已登记的同名文件。更新时先上传核验完整数据，再切换站点。禁止覆盖不同内容的同名文件。
+
 角色页统一使用 `ProfileCover`，先展示封面和章节栏，`#design` 接入现行设计图。邦妮的 `/characters/bonnie/#live2d` 打开《云上来风》，沿用 #42 的独立 SVG 和手写签名。离屏或切入后台时暂停，系统开启减少动态效果时显示静帧。其余封面优先选取现行图集内的角色卡，没有角色卡时采用首张设定图。图集默认展示三视图，罗克展示满装四视，达罗兄妹共用双人正面图。
 
 《倚柱远眺》56 层交互审阅稿归入 `/history/bonnie-pillar`。播放器使用 WebGL 2，打开档案只展示封面，点击后才加载约 20 MB 的无损 WebP。旗帜层按六条分别播放，故实际需要 61 张贴图。原始整层旗帜、未裁切分层、PSD、Cubism 工程和制作工具留在本地。
@@ -114,6 +116,8 @@ python3 tools/cloudflare-local.py publish              # 默认 --dry-run，只�
 python3 tools/cloudflare-local.py publish --apply       # 上传原图；此命令会写 R2
 python3 tools/cloudflare-local.py publish-film          # 只核对两档影片并列出计划
 python3 tools/cloudflare-local.py publish-film --apply  # 仅上传缺少的影片，读回校验，拒绝覆盖同名不同内容
+python3 tools/cloudflare-local.py publish-head         # 预检头部建模原图与浮点数据
+python3 tools/cloudflare-local.py publish-head --apply # 只传缺少的文件，逐件读回校验
 python3 tools/cloudflare-local.py dry-run               # Worker 部署预检
 python3 tools/cloudflare-local.py deploy                # 此命令会部署 Worker/静态站
 ```

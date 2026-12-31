@@ -161,9 +161,21 @@ for (const key of ['pages', 'stubs', 'latest', 'unexpected']) test(`site-check r
 test('loader exposes all characters, roster, merged map and wildcard watch paths', () => {
   const data = loader.load()
   assert.deepEqual(Object.keys(data).sort(), ['characters', 'majorCast', 'roster'])
-  assert.equal(data.characters.bonnie.readingOrder.length, 14)
+  const order = data.characters.bonnie.readingOrder
+  assert.equal(order.length, 15)
+  assert.equal(data.characters.bonnie.home.highlights[0].href, order[12].path)
+  assert.deepEqual(order.slice(11, 14).map(page => page.path),
+    ['dimensions', 'head-model', 'visual-language'].map(name => '/characters/bonnie/' + name))
   assert.equal(data.characters.bonnie.layers.items.length, 10)
   assert.deepEqual(loader.watch.map((path) => path.slice(path.indexOf('/docs/') >= 0 ? path.indexOf('/docs/') : path.indexOf('/catalog/'))), ['/docs/.vitepress/data/*/*.json', '/catalog/*/manifest.json', '/docs/public/site/thumbs/index.json'])
+})
+test('highlight links must resolve to a registered page of this character', t => {
+  const root = sandbox(t)
+  const dir = addCharacter(root, 'robot')
+  for (const href of ['https://example.org/', '/characters/bonnie/head-model', '/characters/robot/missing']) {
+    mutate(root, dir, 'home.json', data => { data.highlights[0].href = href })
+    assert.throws(() => loadCharacters(root), /Unknown highlight page/)
+  }
 })
 test('two characters share local asset ids without sharing artwork or originals', (t) => {
   const root = sandbox(t)

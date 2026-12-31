@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, useId } from 'vue'
+import { withBase } from 'vitepress'
 import { useCharacter } from '../use-character'
 import AssetImage from './AssetImage.vue'
 
@@ -15,7 +16,10 @@ const headingId = useId()
       <li v-for="(entry, index) in latest" :key="entry.asset" :data-asset-id="entry.asset" :class="{ 'bunny-latest__newest': index === 0 }">
         <AssetImage :id="entry.asset" :caption="entry.caption" group="latest" use-thumb />
         <time :datetime="entry.date">{{ entry.date }}</time>
-        <p data-latest-title>{{ entry.title }}</p>
+        <p data-latest-title>
+          <a v-if="entry.href" :href="withBase(entry.href)">{{ entry.title }}</a>
+          <template v-else>{{ entry.title }}</template>
+        </p>
       </li>
     </ol>
   </section>
