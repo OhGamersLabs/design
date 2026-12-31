@@ -9,6 +9,7 @@ import { loadCharacters } from '../docs/.vitepress/characters.mjs'
 import studies from '../docs/.vitepress/data/character-studies.json' with { type: 'json' }
 import { checkMeasurementDownloads } from './check-bonnie-measurements.mjs'
 import { checkPlayer, checkPlayerPages } from './check-bonnie-live2d.mjs'
+import { checkHead } from './head-assets.mjs'
 import { filmFiles } from '../worker/film.js'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -312,6 +313,8 @@ export async function runChecks() {
   checkStudies(pages, owners)
   checkMeasurementDownloads(root, dist, pages, owners)
   checkPlayerPages(pages, dist)
+  checkHead(dist)
+  ensure(pages.has('/characters/bonnie/head-model'), 'Missing Bonnie head reference page')
   checkFilm(json(resolve(root, 'docs/.vitepress/data/bonnie-pv.json')), resolve(dist, 'site/films/bonnie'), pages)
   const player = json(resolve(root, 'docs/.vitepress/data/bonnie-live2d.json'))
   checkPlayer(player, resolve(dist, 'site/live2d/bonnie'), resolve(root, 'docs/.vitepress/theme/bonnie/rig.generated.mjs'))
@@ -331,6 +334,7 @@ export async function runChecks() {
   validateSearch(documents, pages)
   ensure(documents.includes(route + '#reader'), 'Missing reader search entry')
   ensure(documents.includes('/characters/bonnie/#live2d'), 'Missing Bonnie Live2D search entry')
+  ensure(documents.includes('/characters/bonnie/head-model#views'), 'Missing head reference search entry')
   ensure(documents.includes('/characters/bonnie/#pv'), 'Missing Bonnie PV search entry')
   console.log('Verified Bonnie sky cover and archived playback: %d layers, %d textures and poster.', player.layers, player.textures.length)
   console.log('Verified %d review sheets and thumbnails across %d scenes.', book.pages.length, book.scenes.length)

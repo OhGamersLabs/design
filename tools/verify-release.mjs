@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { isDeepStrictEqual } from 'node:util'
+import { checkHead } from './head-assets.mjs'
 import { validateCatalog } from '../worker/catalog.js'
 
 const defaultRoot = resolve(import.meta.dirname, '..')
@@ -117,6 +118,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const local = process.argv.includes('--local')
     const result = await verifyRelease(defaultRoot, { production: !local, verifyOriginals: local })
     if (local) {
+      checkHead(resolve(defaultRoot, 'docs/public'), true)
       const film = JSON.parse(await readFile(resolve(defaultRoot, 'docs/.vitepress/data/bonnie-pv.json'), 'utf8'))
       for (const copy of Object.values(film.copies)) {
         if (!/^parkour-[0-9a-f]{16}\.mp4$/.test(copy.file)) throw new Error('Invalid Bonnie film name')

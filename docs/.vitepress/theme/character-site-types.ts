@@ -34,7 +34,7 @@ export type ColorChip = { name: string; use: string } & (
 
 export interface HomeData {
   tabs: HeroTab[]
-  highlights: { date: string; title: string; asset: string; caption: string }[]
+  highlights: { date: string; title: string; asset: string; caption: string; href?: string }[]
   facts: Fact[]
   chips: ColorChip[]
   chipNote: string

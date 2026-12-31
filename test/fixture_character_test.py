@@ -129,7 +129,7 @@ class FixtureCharacterTest(unittest.TestCase):
             main=re.search(r'<main\b[^>]*\bclass="[^"]*\bbunny-page\b[^"]*"[^>]*>.*?</main>',html,re.S)
             self.assertIsNotNone(main,str(file))
             result[file.name]=main[0]
-        self.assertEqual(len(result),14,'every Bonnie character page must be compared')
+        self.assertEqual(len(result),15,'every Bonnie character page must be compared')
         return result
 
     def parsed(self,root,path):

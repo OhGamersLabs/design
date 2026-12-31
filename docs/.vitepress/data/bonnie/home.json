@@ -86,7 +86,7 @@
   ],
   "chipNote": "取自定稿图的近似色",
   "status": "本地审阅版，不是生产发布",
-  "updated": "2026-12-14",
+  "updated": "2026-12-31",
   "chapters": [
     {
       "id": "design",
@@ -131,6 +131,13 @@
   ],
   "highlights": [
     {
+      "date": "2026-12-31",
+      "title": "头部建模 · 逐层八视图",
+      "href": "/characters/bonnie/head-model",
+      "asset": "head-reference-latest",
+      "caption": "从光头到完整发型，按八个角度查看每层发束的起点、走向和遮挡。"
+    },
+    {
       "date": "2026-12-14",
       "title": "完整装备三视",
       "asset": "daggers-front-latest",
@@ -147,12 +154,6 @@
       "title": "异构工业双匕首比例母版",
       "asset": "daggers-scale-board-latest",
       "caption": "对照墨黑微链刃的切面橙点柄尾与骨白高频弯刃的六角战术尾环。"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "表情分板 · 八组三十张",
-      "asset": "expressions-desires-latest",
-      "caption": "举起金条、咬下酥塔、搓手卖乖。看邦妮眼里的光和鼓起的脸颊。"
     }
   ]
 }

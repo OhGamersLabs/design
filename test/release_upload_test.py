@@ -82,6 +82,36 @@ class FakeR2:
         return [path for path, method in self.calls if method == 'GET' and '/objects/' in path]
 
 
+class HeadPublishTest(unittest.TestCase):
+    def test_pinned_objects_only_and_full_readback(self):
+        body = b'model data'
+        digest = hashlib.sha256(body).hexdigest()
+        name = '00-normal-' + digest[:16] + '.png'
+        key = 'x_ops/design/models/bonnie/head/' + name
+        routes = {'/media/bonnie/head/' + name: {
+            'key': key, 'sha256': digest, 'bytes': len(body), 'contentType': 'image/png'}}
+        with tempfile.TemporaryDirectory() as folder, patch.object(
+                deployment.subprocess, 'check_output', return_value=json.dumps(routes)):
+            root = Path(folder)
+            path = root / '.release/bonnie/head' / name
+            path.parent.mkdir(parents=True)
+            path.write_bytes(body)
+            client = FakeR2()
+            self.assertEqual(list(deployment.publish_head(client, root))[0]['status'], 'upload_planned')
+            self.assertFalse(client.puts())
+            self.assertEqual(list(deployment.publish_head(client, root, True))[0]['status'], 'uploaded_and_verified')
+            self.assertEqual(list(deployment.publish_head(client, root, True))[0]['status'], 'already_verified')
+            self.assertEqual(client.puts(), [key])
+            self.assertEqual(len(client.downloads()), 2)
+            client.objects[key] = b'incorrect!'
+            with self.assertRaisesRegex(RuntimeError, 'readback'):
+                list(deployment.publish_head(client, root, True))
+            self.assertEqual(client.puts(), [key])
+            path.write_bytes(b'local change')
+            with self.assertRaisesRegex(RuntimeError, 'Local head'):
+                list(deployment.publish_head(client, root, True))
+
+
 class FilmPublishTest(unittest.TestCase):
     def setUp(self):
         directory = tempfile.TemporaryDirectory()

@@ -6,6 +6,8 @@ import { join } from 'node:path';
 import test from 'node:test';
 import { validateCatalog } from '../worker/catalog.js';
 import { createHandler } from '../worker/handler.js';
+import { headFiles } from '../worker/head.js';
+import model from '../docs/public/catalog/bonnie/head-model.json' with { type: 'json' };
 
 const fixture = (overrides = {}) => ({
   character: 'bunny',
@@ -24,6 +26,35 @@ const metadata = { size: 7, httpEtag: '"current-etag"', uploaded };
 const film = { file: 'parkour-0123456789abcdef.mp4', sha256: '0123456789abcdef'.repeat(4), bytes: 7 };
 const filmPath = '/media/bonnie/' + film.file;
 const films = createHandler(catalog(), { '720p': film });
+
+test('head references allow only complete, fingerprinted, stage-specific files', async () => {
+  const routes = headFiles(model);
+  assert.equal(routes.size, 113);
+  assert.equal([...routes.values()].filter(x => x.contentType === 'image/x-exr').length, 16);
+  const handler = createHandler(catalog(), {}, model);
+  for (const [path, asset] of routes) {
+    const { calls, env } = bindings({ object: { ...metadata, size: asset.bytes } });
+    const res = await handler.fetch(request(path, { method: 'HEAD' }), env);
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get('content-type'), asset.contentType);
+    assert.equal(res.headers.get('content-length'), String(asset.bytes));
+    assert.match(res.headers.get('content-disposition'), path.endsWith('.exr') ? /^attachment/ : /^inline/);
+    assert.deepEqual(calls, [['head', 'x_ops/design/models/bonnie/head/' + path.split('/').pop()]]);
+  }
+  const { calls, env } = bindings();
+  const file = model.stages[7].files.geometry.file;
+  for (const name of ['index.json', file + '?v=2', 'other/' + file, 'raw.exr', file.replace('07-', '00-')]) {
+    assert.equal((await handler.fetch(request('/media/bonnie/head/' + name), env)).status, 404);
+  }
+  assert.deepEqual(calls, []);
+  assert.equal((await handler.fetch(request('/media/bonnie/head/' + file), env)).status, 503);
+  for (const change of [s => delete s.files.views, s => { s.files.normal.file = '../secret.png'; },
+    s => { s.files.geometry = s.files.normal; }, s => { s.files.drawing.bytes = -1; }]) {
+    const invalid = structuredClone(model);
+    change(invalid.stages[2]);
+    assert.throws(() => headFiles(invalid), /head reference/);
+  }
+});
 
 test('film requests cannot select other objects or silently serve truncated files', async () => {
   for (const file of ['../original.mp4', 'parkour-0000000000000000.mp4', film.file + '?raw']) {

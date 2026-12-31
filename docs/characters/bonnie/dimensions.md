@@ -10,6 +10,8 @@ aside: false
 <span id="v2-·-图面尺寸与比例"></span>
 <span id="人物与武器统一尺寸"></span>
 
+[头部建模 · 逐层八视图](/characters/bonnie/head-model) 可对照光头与发冠的轮廓，查看各层发束和五官的可见范围。
+
 ## 身体尺寸 {#body-dimensions}
 <span id="current-body-measurements"></span>
 

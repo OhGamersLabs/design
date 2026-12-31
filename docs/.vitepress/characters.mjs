@@ -50,6 +50,9 @@ export function loadCharacters(root = defaultRoot) {
     const assets = buildAssetIndex({ character: id, manifests, names: parseNames(files['asset-names.json']), thumbs })
     if (assetById(assets, portrait).collection !== id) throw new Error(`Portrait must belong to character collection: ${id}/${portrait}`)
     const home = parseHome(files['home.json'])
+    for (const { href } of home.highlights) {
+      if (href !== undefined && !pages.some(page => page.path === href)) throw new Error('Unknown highlight page: ' + href)
+    }
     const layers = files['layers.json'] === undefined ? null : parseLayers(files['layers.json'])
     const displayText = Object.fromEntries(Object.entries(record(files['display-text.json'])).map(([key, value]) => [key, parseNames(value)]))
     if (layers) {

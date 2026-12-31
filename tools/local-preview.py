@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
 """Loopback-only built-site preview with exact local release-file mappings."""
 import argparse
+from functools import lru_cache
 import http.server
 import json
 import mimetypes
 from pathlib import Path
 import re
+import subprocess
 import urllib.parse
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = ROOT / 'docs/.vitepress/dist'
+
+
+@lru_cache(maxsize=1)
+def head_media():
+    routes = json.loads(subprocess.check_output(['node', str(ROOT / 'tools/head-assets.mjs')], cwd=ROOT))
+    return {route: ROOT / '.release' / route.removeprefix('/media/') for route in routes}
 
 
 def local_media():
@@ -22,6 +30,7 @@ def local_media():
         name = item['file']
         if re.fullmatch(r'parkour-[0-9a-f]{16}\.mp4', name):
             files['/media/bonnie/' + name] = ROOT / '.release/bonnie' / name
+    files.update(head_media())
     return files
 
 
@@ -66,8 +75,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
             if not path.resolve().is_relative_to(STATIC.resolve()) or not path.is_file():
                 return self.send_error(404)
         size = path.stat().st_size
-        is_film = path.suffix == '.mp4'
-        portion = video_range(self.headers.get('Range', ''), size) if is_film and not head else None
+        supports_range = path.suffix == '.mp4' or url.path.startswith('/media/bonnie/head/')
+        portion = video_range(self.headers.get('Range', ''), size) if supports_range and not head else None
         start, end = portion or (0, size - 1)
         if portion and start > end:
             self.send_response(416)
@@ -76,11 +85,15 @@ class Handler(http.server.BaseHTTPRequestHandler):
             self.end_headers()
             return
         self.send_response(206 if portion else 200)
-        if is_film:
+        if supports_range:
             self.send_header('Accept-Ranges', 'bytes')
         if portion:
             self.send_header('Content-Range', f'bytes {start}-{end}/{size}')
-        self.send_header('Content-Type', mimetypes.guess_type(path.name)[0] or 'application/octet-stream')
+        if path.suffix == '.exr':
+            self.send_header('Content-Type', 'image/x-exr')
+            self.send_header('Content-Disposition', f'attachment; filename="{path.name}"')
+        else:
+            self.send_header('Content-Type', mimetypes.guess_type(path.name)[0] or 'application/octet-stream')
         remaining = end - start + 1
         self.send_header('Content-Length', str(remaining))
         self.send_header('Cache-Control', 'no-store')

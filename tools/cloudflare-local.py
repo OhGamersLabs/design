@@ -248,6 +248,32 @@ def verify_object(client, key, expected):
         raise RuntimeError('Object readback hash or size mismatch: ' + key)
 
 
+def publish_head(client, root=ROOT, apply=False, large_put=None):
+    """Validate the complete set first. Only upload missing, content-addressed modeling files."""
+    routes = json.loads(subprocess.check_output(
+        ['node', str(root / 'tools/head-assets.mjs'), '--local'], cwd=root))
+    prefix = 'x_ops/design/models/bonnie/head/'
+    present = list_objects(client, prefix)
+    for route, item in routes.items():
+        name = route.rsplit('/', 1)[-1]
+        key = item['key']
+        if (route != '/media/bonnie/head/' + name or key != prefix + name
+                or not re.fullmatch(r'0[0-7]-[a-z-]+-[0-9a-f]{16}\.(png|exr)', name)):
+            raise RuntimeError('Invalid head reference path')
+        body = (root / '.release/bonnie/head' / name).read_bytes()
+        if len(body) != item['bytes'] or hashlib.sha256(body).hexdigest() != item['sha256']:
+            raise RuntimeError('Local head reference integrity mismatch: ' + name)
+        status = 'upload_planned'
+        if key in present:
+            verify_object(client, key, body)
+            status = 'already_verified'
+        elif apply:
+            put_bytes(client, key, body, item['contentType'], large_put=large_put)
+            verify_object(client, key, body)
+            status = 'uploaded_and_verified'
+        yield {'key': key, 'status': status, 'bytes': len(body)}
+
+
 def publish_film(client, root=ROOT, apply=False, large_put=None):
     """Only stage the two named web encodes. Never replace an existing film."""
     copies = json.loads((root / 'docs/.vitepress/data/bonnie-pv.json').read_text())['copies']
@@ -375,7 +401,7 @@ def wrangler(key, email, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['preflight', 'publish', 'publish-film', 'dry-run', 'deploy', 'status'])
+    parser.add_argument('action', choices=['preflight', 'publish', 'publish-film', 'publish-head', 'dry-run', 'deploy', 'status'])
     parser.add_argument('--credentials', required=True, help='Local env file; never copied')
     parser.add_argument('--email', required=True)
     mode = parser.add_mutually_exclusive_group()
@@ -383,8 +409,8 @@ def main():
     mode.add_argument('--apply', action='store_true', help='Apply publish operations and verify every uploaded object')
     parser.set_defaults(apply=False)
     args = parser.parse_args()
-    if args.apply and args.action not in ('publish', 'publish-film'):
-        parser.error('--apply is only valid with publish or publish-film')
+    if args.apply and args.action not in ('publish', 'publish-film', 'publish-head'):
+        parser.error('--apply is only valid with publish, publish-film or publish-head')
     key = credential(args.credentials)
     client = Client(key, args.email)
     if args.action == 'preflight':
@@ -392,6 +418,10 @@ def main():
     elif args.action == 'publish':
         preflight(client)
         publish(client, apply=args.apply)
+    elif args.action == 'publish-head':
+        preflight(client)
+        for result in publish_head(client, apply=args.apply):
+            print(json.dumps(result), flush=True)
     elif args.action == 'publish-film':
         preflight(client)
         for result in publish_film(client, apply=args.apply):
